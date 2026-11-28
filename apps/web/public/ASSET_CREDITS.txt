@@ -1,0 +1,24 @@
+infini.golf — scenery credits
+
+Cozy Garden kit: twelve original models by Phoenix Feather Studios.
+Created in Blender for infini.golf: tea cottage, garden gazebo, flower cart,
+wishing well, lily pond, picnic nook, lantern post, lavender planter,
+mushroom grove, birdhouse, bunny topiary and stone arch.
+No third-party models or textures were used for these twelve assets.
+Editable Blender source, individual GLBs and reproducible authoring script
+are included in the private source package.
+
+Selected scenery models by Kenney (https://kenney.nl), licensed CC0 1.0:
+
+Nature Kit: https://kenney.nl/assets/nature-kit
+Trees, shrubs, flowers, mushrooms and rocks.
+
+Minigolf Kit: https://kenney.nl/assets/minigolf-kit
+Decorative windmill.
+
+License: https://creativecommons.org/publicdomain/zero/1.0/
+Kenney confirms commercial use: https://kenney.nl/support
+
+Adaptations by Phoenix Feather Studios: warm palette, normalized scale,
+vertex colors and an animated windmill pivot. These decorative models do
+not change playable collision geometry. No Kenney logo is used.

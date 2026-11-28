@@ -1,0 +1,420 @@
+{
+  "at": "2026-09-24T20:42:41.545Z",
+  "reports": [
+    "range-flight-initial-browser-results.json",
+    "range-flight-putting-portal-browser-results.json",
+    "range-flight-route-debug-browser-results.json",
+    "range-flight-refined-browser-results.json",
+    "range-flight-webkit-range-browser-results.json",
+    "range-flight-cup-mobile-browser-results.json",
+    "range-flight-final-browser-results.json"
+  ],
+  "cases": [
+    {
+      "file": "meadow-range.spec.ts",
+      "title": "hub entry, genuine driver scoring, reload recovery and no competitive reward writes",
+      "project": "chromium",
+      "status": "passed",
+      "report": "range-flight-final-browser-results.json"
+    },
+    {
+      "file": "meadow-range.spec.ts",
+      "title": "ten real shots complete exactly once, preserve best, share a fresh public round and restart",
+      "project": "chromium",
+      "status": "passed",
+      "report": "range-flight-final-browser-results.json"
+    },
+    {
+      "file": "meadow-range.spec.ts",
+      "title": "invalid values, cancel, pause and in-flight reload never add an accidental ball",
+      "project": "chromium",
+      "status": "passed",
+      "report": "range-flight-final-browser-results.json"
+    },
+    {
+      "file": "meadow-range.spec.ts",
+      "title": "360px target and power controls fit; session outage and denied save do not block practice",
+      "project": "chromium",
+      "status": "passed",
+      "report": "range-flight-final-browser-results.json"
+    },
+    {
+      "file": "meadow-range.spec.ts",
+      "title": "malformed local score cannot invent points; keyboard field controls and modal blocking work",
+      "project": "chromium",
+      "status": "passed",
+      "report": "range-flight-final-browser-results.json"
+    },
+    {
+      "file": "meadow-range.spec.ts",
+      "title": "hub entry, genuine driver scoring, reload recovery and no competitive reward writes",
+      "project": "webkit",
+      "status": "passed",
+      "report": "range-flight-final-browser-results.json"
+    },
+    {
+      "file": "meadow-range.spec.ts",
+      "title": "ten real shots complete exactly once, preserve best, share a fresh public round and restart",
+      "project": "webkit",
+      "status": "passed",
+      "report": "range-flight-final-browser-results.json"
+    },
+    {
+      "file": "meadow-range.spec.ts",
+      "title": "invalid values, cancel, pause and in-flight reload never add an accidental ball",
+      "project": "webkit",
+      "status": "passed",
+      "report": "range-flight-final-browser-results.json"
+    },
+    {
+      "file": "meadow-range.spec.ts",
+      "title": "360px target and power controls fit; session outage and denied save do not block practice",
+      "project": "webkit",
+      "status": "passed",
+      "report": "range-flight-final-browser-results.json"
+    },
+    {
+      "file": "meadow-range.spec.ts",
+      "title": "malformed local score cannot invent points; keyboard field controls and modal blocking work",
+      "project": "webkit",
+      "status": "passed",
+      "report": "range-flight-final-browser-results.json"
+    },
+    {
+      "file": "range-alignment.spec.ts",
+      "title": "normal and rotated camera pulls each record one real shot; camera tools keep power predictable",
+      "project": "chromium",
+      "status": "passed",
+      "report": "range-flight-final-browser-results.json"
+    },
+    {
+      "file": "range-alignment.spec.ts",
+      "title": "dead zone, Escape, Cancel aim, blur and sharing interrupt held pulls without spending a ball",
+      "project": "chromium",
+      "status": "passed",
+      "report": "range-flight-final-browser-results.json"
+    },
+    {
+      "file": "range-alignment.spec.ts",
+      "title": "360px pull shows high-power feedback without overflow and touch cancellation remains free",
+      "project": "chromium",
+      "status": "passed",
+      "report": "range-flight-final-browser-results.json"
+    },
+    {
+      "file": "range-alignment.spec.ts",
+      "title": "denied WebGL retains real fallback aiming, camera controls and target scoring",
+      "project": "chromium",
+      "status": "passed",
+      "report": "range-flight-final-browser-results.json"
+    },
+    {
+      "file": "range-alignment.spec.ts",
+      "title": "the original version-one basket survives renderer context loss and appends only the next shot",
+      "project": "chromium",
+      "status": "passed",
+      "report": "range-flight-final-browser-results.json"
+    },
+    {
+      "file": "range-flight.spec.ts",
+      "title": "1366px driver view follows a real drive, pauses, and returns to the tee",
+      "project": "chromium",
+      "status": "passed",
+      "report": "range-flight-final-browser-results.json"
+    },
+    {
+      "file": "range-flight.spec.ts",
+      "title": "360px driver view follows a real drive, pauses, and returns to the tee",
+      "project": "chromium",
+      "status": "passed",
+      "report": "range-flight-final-browser-results.json"
+    },
+    {
+      "file": "range-flight.spec.ts",
+      "title": "reduced motion keeps a stationary camera and an ordinary scoring result",
+      "project": "chromium",
+      "status": "passed",
+      "report": "range-flight-final-browser-results.json"
+    },
+    {
+      "file": "range-flight.spec.ts",
+      "title": "another numeric drive during the landing hold starts with the new ball on screen",
+      "project": "chromium",
+      "status": "passed",
+      "report": "range-flight-final-browser-results.json"
+    },
+    {
+      "file": "range-flight.spec.ts",
+      "title": "1366px driver view follows a real drive, pauses, and returns to the tee",
+      "project": "webkit",
+      "status": "passed",
+      "report": "range-flight-final-browser-results.json"
+    },
+    {
+      "file": "range-flight.spec.ts",
+      "title": "360px driver view follows a real drive, pauses, and returns to the tee",
+      "project": "webkit",
+      "status": "passed",
+      "report": "range-flight-final-browser-results.json"
+    },
+    {
+      "file": "range-flight.spec.ts",
+      "title": "reduced motion keeps a stationary camera and an ordinary scoring result",
+      "project": "webkit",
+      "status": "passed",
+      "report": "range-flight-final-browser-results.json"
+    },
+    {
+      "file": "range-flight.spec.ts",
+      "title": "another numeric drive during the landing hold starts with the new ball on screen",
+      "project": "webkit",
+      "status": "passed",
+      "report": "range-flight-final-browser-results.json"
+    },
+    {
+      "file": "range-route-recovery.spec.ts",
+      "title": "fresh lowercase and mixed-case range links open practice while the account service is unavailable",
+      "project": "chromium",
+      "status": "passed",
+      "report": "range-flight-final-browser-results.json"
+    },
+    {
+      "file": "range-route-recovery.spec.ts",
+      "title": "one failed range chunk offers a working document retry and preserves a paused pending basket",
+      "project": "chromium",
+      "status": "passed",
+      "report": "range-flight-final-browser-results.json"
+    },
+    {
+      "file": "range-route-recovery.spec.ts",
+      "title": "fresh lowercase and mixed-case range links open practice while the account service is unavailable",
+      "project": "webkit",
+      "status": "passed",
+      "report": "range-flight-final-browser-results.json"
+    },
+    {
+      "file": "range-route-recovery.spec.ts",
+      "title": "one failed range chunk offers a working document retry and preserves a paused pending basket",
+      "project": "webkit",
+      "status": "passed",
+      "report": "range-flight-final-browser-results.json"
+    },
+    {
+      "file": "camera-charge.spec.ts",
+      "title": "1366px camera rotation preserves a putt and cancels numeric and pointer aim",
+      "project": "chromium",
+      "status": "passed",
+      "report": "range-flight-putting-portal-browser-results.json"
+    },
+    {
+      "file": "camera-charge.spec.ts",
+      "title": "1366px charging shows readable above-ball power and a growing arrow without cancel misfires",
+      "project": "chromium",
+      "status": "passed",
+      "report": "range-flight-putting-portal-browser-results.json"
+    },
+    {
+      "file": "camera-charge.spec.ts",
+      "title": "360px camera rotation preserves a putt and cancels numeric and pointer aim",
+      "project": "chromium",
+      "status": "passed",
+      "report": "range-flight-putting-portal-browser-results.json"
+    },
+    {
+      "file": "camera-charge.spec.ts",
+      "title": "360px charging shows readable above-ball power and a growing arrow without cancel misfires",
+      "project": "chromium",
+      "status": "passed",
+      "report": "range-flight-putting-portal-browser-results.json"
+    },
+    {
+      "file": "camera-charge.spec.ts",
+      "title": "1366px camera rotation preserves a putt and cancels numeric and pointer aim",
+      "project": "webkit",
+      "status": "passed",
+      "report": "range-flight-putting-portal-browser-results.json"
+    },
+    {
+      "file": "camera-charge.spec.ts",
+      "title": "1366px charging shows readable above-ball power and a growing arrow without cancel misfires",
+      "project": "webkit",
+      "status": "passed",
+      "report": "range-flight-putting-portal-browser-results.json"
+    },
+    {
+      "file": "camera-charge.spec.ts",
+      "title": "360px camera rotation preserves a putt and cancels numeric and pointer aim",
+      "project": "webkit",
+      "status": "passed",
+      "report": "range-flight-putting-portal-browser-results.json"
+    },
+    {
+      "file": "camera-charge.spec.ts",
+      "title": "360px charging shows readable above-ball power and a growing arrow without cancel misfires",
+      "project": "webkit",
+      "status": "passed",
+      "report": "range-flight-putting-portal-browser-results.json"
+    },
+    {
+      "file": "cup-skip.spec.ts",
+      "title": "a real fast version2 cup crossing hops, explains the miss, and freezes its feedback when paused",
+      "project": "chromium",
+      "status": "passed",
+      "report": "range-flight-cup-mobile-browser-results.json"
+    },
+    {
+      "file": "cup-skip.spec.ts",
+      "title": "a real fast version1 cup crossing hops, explains the miss, and freezes its feedback when paused",
+      "project": "chromium",
+      "status": "passed",
+      "report": "range-flight-cup-mobile-browser-results.json"
+    },
+    {
+      "file": "cup-skip.spec.ts",
+      "title": "reduced-motion Canvas fallback explains the same fast pass without a cosmetic jump",
+      "project": "chromium",
+      "status": "passed",
+      "report": "range-flight-cup-mobile-browser-results.json"
+    },
+    {
+      "file": "cup-skip.spec.ts",
+      "title": "a real fast version2 cup crossing hops, explains the miss, and freezes its feedback when paused",
+      "project": "webkit",
+      "status": "passed",
+      "report": "range-flight-cup-mobile-browser-results.json"
+    },
+    {
+      "file": "cup-skip.spec.ts",
+      "title": "a real fast version1 cup crossing hops, explains the miss, and freezes its feedback when paused",
+      "project": "webkit",
+      "status": "passed",
+      "report": "range-flight-cup-mobile-browser-results.json"
+    },
+    {
+      "file": "cup-skip.spec.ts",
+      "title": "reduced-motion Canvas fallback explains the same fast pass without a cosmetic jump",
+      "project": "webkit",
+      "status": "passed",
+      "report": "range-flight-cup-mobile-browser-results.json"
+    },
+    {
+      "file": "portal-practice.spec.ts",
+      "title": "standalone clear unlocks the next green and survives reload without API, account, remote assets or service worker",
+      "project": "chromium",
+      "status": "passed",
+      "report": "range-flight-putting-portal-browser-results.json"
+    },
+    {
+      "file": "portal-practice.spec.ts",
+      "title": "denied browser storage keeps a real clear and next green playable while explaining session-only progress",
+      "project": "chromium",
+      "status": "passed",
+      "report": "range-flight-putting-portal-browser-results.json"
+    },
+    {
+      "file": "portal-practice.spec.ts",
+      "title": "malformed local progress recovers visibly and a subsequent real clear saves a usable replacement",
+      "project": "chromium",
+      "status": "passed",
+      "report": "range-flight-putting-portal-browser-results.json"
+    },
+    {
+      "file": "portal-practice.spec.ts",
+      "title": "standalone Canvas compatibility renderer draws and clears when every WebGL context is unavailable",
+      "project": "chromium",
+      "status": "passed",
+      "report": "range-flight-putting-portal-browser-results.json"
+    },
+    {
+      "file": "portal-practice.spec.ts",
+      "title": "360px practice controls fit, reject invalid input, cancel aim, rotate and pause without resetting a putt",
+      "project": "chromium",
+      "status": "passed",
+      "report": "range-flight-putting-portal-browser-results.json"
+    },
+    {
+      "file": "portal-practice.spec.ts",
+      "title": "standalone clear unlocks the next green and survives reload without API, account, remote assets or service worker",
+      "project": "webkit",
+      "status": "passed",
+      "report": "range-flight-putting-portal-browser-results.json"
+    },
+    {
+      "file": "portal-practice.spec.ts",
+      "title": "denied browser storage keeps a real clear and next green playable while explaining session-only progress",
+      "project": "webkit",
+      "status": "passed",
+      "report": "range-flight-putting-portal-browser-results.json"
+    },
+    {
+      "file": "portal-practice.spec.ts",
+      "title": "malformed local progress recovers visibly and a subsequent real clear saves a usable replacement",
+      "project": "webkit",
+      "status": "passed",
+      "report": "range-flight-putting-portal-browser-results.json"
+    },
+    {
+      "file": "portal-practice.spec.ts",
+      "title": "standalone Canvas compatibility renderer draws and clears when every WebGL context is unavailable",
+      "project": "webkit",
+      "status": "passed",
+      "report": "range-flight-putting-portal-browser-results.json"
+    },
+    {
+      "file": "portal-practice.spec.ts",
+      "title": "360px practice controls fit, reject invalid input, cancel aim, rotate and pause without resetting a putt",
+      "project": "webkit",
+      "status": "passed",
+      "report": "range-flight-putting-portal-browser-results.json"
+    },
+    {
+      "file": "range-alignment.spec.ts",
+      "title": "normal and rotated camera pulls each record one real shot; camera tools keep power predictable",
+      "project": "webkit",
+      "status": "passed",
+      "report": "range-flight-final-browser-results.json"
+    },
+    {
+      "file": "range-alignment.spec.ts",
+      "title": "dead zone, Escape, Cancel aim, blur and sharing interrupt held pulls without spending a ball",
+      "project": "webkit",
+      "status": "passed",
+      "report": "range-flight-final-browser-results.json"
+    },
+    {
+      "file": "range-alignment.spec.ts",
+      "title": "360px pull shows high-power feedback without overflow and touch cancellation remains free",
+      "project": "webkit",
+      "status": "passed",
+      "report": "range-flight-final-browser-results.json"
+    },
+    {
+      "file": "range-alignment.spec.ts",
+      "title": "denied WebGL retains real fallback aiming, camera controls and target scoring",
+      "project": "webkit",
+      "status": "passed",
+      "report": "range-flight-final-browser-results.json"
+    },
+    {
+      "file": "range-alignment.spec.ts",
+      "title": "the original version-one basket survives renderer context loss and appends only the next shot",
+      "project": "webkit",
+      "status": "passed",
+      "report": "range-flight-final-browser-results.json"
+    },
+    {
+      "file": "range-route-recovery.spec.ts",
+      "title": "repeated range download failures each get a fresh module URL without requiring device storage",
+      "project": "chromium",
+      "status": "passed",
+      "report": "range-flight-final-browser-results.json"
+    },
+    {
+      "file": "range-route-recovery.spec.ts",
+      "title": "repeated range download failures each get a fresh module URL without requiring device storage",
+      "project": "webkit",
+      "status": "passed",
+      "report": "range-flight-final-browser-results.json"
+    }
+  ]
+}

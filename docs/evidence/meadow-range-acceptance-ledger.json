@@ -1,0 +1,243 @@
+{
+  "generatedAt": "2026-09-23T22:46:24.396Z",
+  "method": "Latest executed result for each project/file/suite/title, in report start-time order. Earlier failures remain in the source reports. Unrun fail-fast entries never replace an executed result.",
+  "counts": {
+    "passed": 24
+  },
+  "reports": [
+    {
+      "name": "meadow-range-initial-results.json",
+      "startTime": "2026-09-23T22:33:48.142Z",
+      "duration": 45824.901999999995,
+      "expected": 10,
+      "skipped": 0,
+      "unexpected": 0,
+      "flaky": 0,
+      "runnerErrorCount": 0
+    },
+    {
+      "name": "meadow-range-final-results.json",
+      "startTime": "2026-09-23T22:36:51.661Z",
+      "duration": 52762.253000000004,
+      "expected": 10,
+      "skipped": 13,
+      "unexpected": 1,
+      "flaky": 0,
+      "runnerErrorCount": 1
+    },
+    {
+      "name": "meadow-range-mobile-fix-results.json",
+      "startTime": "2026-09-23T22:43:34.804Z",
+      "duration": 8347.673999999999,
+      "expected": 2,
+      "skipped": 0,
+      "unexpected": 0,
+      "flaky": 0,
+      "runnerErrorCount": 0
+    },
+    {
+      "name": "meadow-range-release-results.json",
+      "startTime": "2026-09-23T22:43:58.095Z",
+      "duration": 130008.02900000001,
+      "expected": 24,
+      "skipped": 0,
+      "unexpected": 0,
+      "flaky": 0,
+      "runnerErrorCount": 0
+    }
+  ],
+  "cases": [
+    {
+      "project": "chromium",
+      "file": "account-access.spec.ts",
+      "title": "account-access.spec.ts › 360px header, collection, feedback and staff entry points open the correct separate account screen without overflow",
+      "status": "passed",
+      "durationMs": 2859,
+      "report": "meadow-range-release-results.json"
+    },
+    {
+      "project": "chromium",
+      "file": "account-access.spec.ts",
+      "title": "account-access.spec.ts › creating an account keeps the guest collection; Enter signs back into the same account without creating another",
+      "status": "passed",
+      "durationMs": 6031,
+      "report": "meadow-range-release-results.json"
+    },
+    {
+      "project": "chromium",
+      "file": "account-access.spec.ts",
+      "title": "account-access.spec.ts › failed sign-in stays on its own form, prevents pending duplicates, and clears passwords and errors when switching screens",
+      "status": "passed",
+      "durationMs": 1229,
+      "report": "meadow-range-release-results.json"
+    },
+    {
+      "project": "chromium",
+      "file": "hub-sharing.spec.ts",
+      "title": "hub-sharing.spec.ts › a failed catalogue request has an inline retry that restores courses and clears the error",
+      "status": "passed",
+      "durationMs": 684,
+      "report": "meadow-range-release-results.json"
+    },
+    {
+      "project": "chromium",
+      "file": "hub-sharing.spec.ts",
+      "title": "hub-sharing.spec.ts › course and home sharing preserve canonical exact versions, copy messages, and handle native cancellation and blocked clipboard at 360px",
+      "status": "passed",
+      "durationMs": 6805,
+      "report": "meadow-range-release-results.json"
+    },
+    {
+      "project": "chromium",
+      "file": "hub-sharing.spec.ts",
+      "title": "hub-sharing.spec.ts › desktop and 360px hub filters, searches and pages real courses without loading the game renderer",
+      "status": "passed",
+      "durationMs": 3685,
+      "report": "meadow-range-release-results.json"
+    },
+    {
+      "project": "chromium",
+      "file": "hub-sharing.spec.ts",
+      "title": "hub-sharing.spec.ts › sharing a running collection or Daily uses the public target, and private creator playtests have no public share action",
+      "status": "passed",
+      "durationMs": 12144,
+      "report": "meadow-range-release-results.json"
+    },
+    {
+      "project": "chromium",
+      "file": "meadow-range.spec.ts",
+      "title": "meadow-range.spec.ts › 360px target and power controls fit; session outage and denied save do not block practice",
+      "status": "passed",
+      "durationMs": 2957,
+      "report": "meadow-range-release-results.json"
+    },
+    {
+      "project": "chromium",
+      "file": "meadow-range.spec.ts",
+      "title": "meadow-range.spec.ts › hub entry, genuine driver scoring, reload recovery and no competitive reward writes",
+      "status": "passed",
+      "durationMs": 3308,
+      "report": "meadow-range-release-results.json"
+    },
+    {
+      "project": "chromium",
+      "file": "meadow-range.spec.ts",
+      "title": "meadow-range.spec.ts › invalid values, cancel, pause and in-flight reload never add an accidental ball",
+      "status": "passed",
+      "durationMs": 4849,
+      "report": "meadow-range-release-results.json"
+    },
+    {
+      "project": "chromium",
+      "file": "meadow-range.spec.ts",
+      "title": "meadow-range.spec.ts › malformed local score cannot invent points; keyboard field controls and modal blocking work",
+      "status": "passed",
+      "durationMs": 2458,
+      "report": "meadow-range-release-results.json"
+    },
+    {
+      "project": "chromium",
+      "file": "meadow-range.spec.ts",
+      "title": "meadow-range.spec.ts › ten real shots complete exactly once, preserve best, share a fresh public round and restart",
+      "status": "passed",
+      "durationMs": 3147,
+      "report": "meadow-range-release-results.json"
+    },
+    {
+      "project": "webkit",
+      "file": "account-access.spec.ts",
+      "title": "account-access.spec.ts › 360px header, collection, feedback and staff entry points open the correct separate account screen without overflow",
+      "status": "passed",
+      "durationMs": 7625,
+      "report": "meadow-range-release-results.json"
+    },
+    {
+      "project": "webkit",
+      "file": "account-access.spec.ts",
+      "title": "account-access.spec.ts › creating an account keeps the guest collection; Enter signs back into the same account without creating another",
+      "status": "passed",
+      "durationMs": 6074,
+      "report": "meadow-range-release-results.json"
+    },
+    {
+      "project": "webkit",
+      "file": "account-access.spec.ts",
+      "title": "account-access.spec.ts › failed sign-in stays on its own form, prevents pending duplicates, and clears passwords and errors when switching screens",
+      "status": "passed",
+      "durationMs": 3877,
+      "report": "meadow-range-release-results.json"
+    },
+    {
+      "project": "webkit",
+      "file": "hub-sharing.spec.ts",
+      "title": "hub-sharing.spec.ts › a failed catalogue request has an inline retry that restores courses and clears the error",
+      "status": "passed",
+      "durationMs": 1487,
+      "report": "meadow-range-release-results.json"
+    },
+    {
+      "project": "webkit",
+      "file": "hub-sharing.spec.ts",
+      "title": "hub-sharing.spec.ts › course and home sharing preserve canonical exact versions, copy messages, and handle native cancellation and blocked clipboard at 360px",
+      "status": "passed",
+      "durationMs": 11675,
+      "report": "meadow-range-release-results.json"
+    },
+    {
+      "project": "webkit",
+      "file": "hub-sharing.spec.ts",
+      "title": "hub-sharing.spec.ts › desktop and 360px hub filters, searches and pages real courses without loading the game renderer",
+      "status": "passed",
+      "durationMs": 6233,
+      "report": "meadow-range-release-results.json"
+    },
+    {
+      "project": "webkit",
+      "file": "hub-sharing.spec.ts",
+      "title": "hub-sharing.spec.ts › sharing a running collection or Daily uses the public target, and private creator playtests have no public share action",
+      "status": "passed",
+      "durationMs": 12771,
+      "report": "meadow-range-release-results.json"
+    },
+    {
+      "project": "webkit",
+      "file": "meadow-range.spec.ts",
+      "title": "meadow-range.spec.ts › 360px target and power controls fit; session outage and denied save do not block practice",
+      "status": "passed",
+      "durationMs": 4581,
+      "report": "meadow-range-release-results.json"
+    },
+    {
+      "project": "webkit",
+      "file": "meadow-range.spec.ts",
+      "title": "meadow-range.spec.ts › hub entry, genuine driver scoring, reload recovery and no competitive reward writes",
+      "status": "passed",
+      "durationMs": 5492,
+      "report": "meadow-range-release-results.json"
+    },
+    {
+      "project": "webkit",
+      "file": "meadow-range.spec.ts",
+      "title": "meadow-range.spec.ts › invalid values, cancel, pause and in-flight reload never add an accidental ball",
+      "status": "passed",
+      "durationMs": 9103,
+      "report": "meadow-range-release-results.json"
+    },
+    {
+      "project": "webkit",
+      "file": "meadow-range.spec.ts",
+      "title": "meadow-range.spec.ts › malformed local score cannot invent points; keyboard field controls and modal blocking work",
+      "status": "passed",
+      "durationMs": 3894,
+      "report": "meadow-range-release-results.json"
+    },
+    {
+      "project": "webkit",
+      "file": "meadow-range.spec.ts",
+      "title": "meadow-range.spec.ts › ten real shots complete exactly once, preserve best, share a fresh public round and restart",
+      "status": "passed",
+      "durationMs": 5677,
+      "report": "meadow-range-release-results.json"
+    }
+  ]
+}

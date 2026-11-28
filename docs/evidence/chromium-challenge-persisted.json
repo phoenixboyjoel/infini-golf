@@ -1,0 +1,88 @@
+{
+  "token": "7bnIx3DXR6RHQZFZDpemJehTAgoOXL2M",
+  "title": "Friendly QA chromium 1790063655946",
+  "creatorId": "94a0f7a6-980c-4ff6-987a-7b1f4176d37c",
+  "holes": [
+    {
+      "holeId": "hello-cup",
+      "version": 2
+    },
+    {
+      "holeId": "bank-on-it",
+      "version": 2
+    },
+    {
+      "holeId": "sand-wishes",
+      "version": 2
+    }
+  ],
+  "participants": [
+    {
+      "id": "94a0f7a6-980c-4ff6-987a-7b1f4176d37c",
+      "name": "Golfer 94A0",
+      "status": "accepted",
+      "scores": [
+        {
+          "stage": 0,
+          "strokes": 1,
+          "elapsedMs": 3315,
+          "completed": 1
+        },
+        {
+          "stage": 1,
+          "strokes": 2,
+          "elapsedMs": 6892,
+          "completed": 1
+        },
+        {
+          "stage": 2,
+          "strokes": 1,
+          "elapsedMs": 2520,
+          "completed": 1
+        }
+      ],
+      "nextHole": 3,
+      "strokes": 4,
+      "elapsedMs": 12727,
+      "finished": true,
+      "completed": true
+    },
+    {
+      "id": "dfac79ed-0919-44ac-9460-856c973ece9d",
+      "name": "Golfer DFAC",
+      "status": "accepted",
+      "scores": [
+        {
+          "stage": 0,
+          "strokes": 1,
+          "elapsedMs": 3157,
+          "completed": 1
+        },
+        {
+          "stage": 1,
+          "strokes": 2,
+          "elapsedMs": 6110,
+          "completed": 1
+        },
+        {
+          "stage": 2,
+          "strokes": 1,
+          "elapsedMs": 2172,
+          "completed": 1
+        }
+      ],
+      "nextHole": 3,
+      "strokes": 4,
+      "elapsedMs": 11439,
+      "finished": true,
+      "completed": true
+    }
+  ],
+  "winnerId": "dfac79ed-0919-44ac-9460-856c973ece9d",
+  "tiedWinnerIds": [],
+  "status": "open",
+  "expiresAt": "2026-10-06T07:54:18.284Z",
+  "url": "http://127.0.0.1:3100/challenge/7bnIx3DXR6RHQZFZDpemJehTAgoOXL2M",
+  "joined": true,
+  "rules": "One committed attempt per hole. Connected wall-clock time includes pauses and is at least the verified replay duration. DNF cannot beat a completed scorecard. Exact stroke/time ties draw."
+}

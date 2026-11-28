@@ -1,0 +1,221 @@
+{
+  "at": "2026-09-25T02:33:06.131Z",
+  "reports": [
+    "classic-gardens-initial-browser-results.json",
+    "classic-gardens-final-preview-browser-results.json",
+    "classic-gardens-builder-retry-browser-results.json",
+    "classic-gardens-regression-browser-results.json"
+  ],
+  "cases": [
+    {
+      "file": "charge-placement.spec.ts",
+      "title": "1366px putting power stays clear across shot directions and rotated top-down cameras",
+      "project": "chromium",
+      "status": "passed",
+      "report": "classic-gardens-final-preview-browser-results.json"
+    },
+    {
+      "file": "charge-placement.spec.ts",
+      "title": "1366px range drag power clears the arrow in driver, rotated and overview cameras",
+      "project": "chromium",
+      "status": "passed",
+      "report": "classic-gardens-final-preview-browser-results.json"
+    },
+    {
+      "file": "charge-placement.spec.ts",
+      "title": "360px putting power stays clear across shot directions and rotated top-down cameras",
+      "project": "chromium",
+      "status": "passed",
+      "report": "classic-gardens-final-preview-browser-results.json"
+    },
+    {
+      "file": "charge-placement.spec.ts",
+      "title": "360px range drag power clears the arrow in driver, rotated and overview cameras",
+      "project": "chromium",
+      "status": "passed",
+      "report": "classic-gardens-final-preview-browser-results.json"
+    },
+    {
+      "file": "charge-placement.spec.ts",
+      "title": "360px standalone Canvas practice keeps rotated drag power clear without firing",
+      "project": "chromium",
+      "status": "passed",
+      "report": "classic-gardens-final-preview-browser-results.json"
+    },
+    {
+      "file": "charge-placement.spec.ts",
+      "title": "1366px putting power stays clear across shot directions and rotated top-down cameras",
+      "project": "webkit",
+      "status": "passed",
+      "report": "classic-gardens-final-preview-browser-results.json"
+    },
+    {
+      "file": "charge-placement.spec.ts",
+      "title": "1366px range drag power clears the arrow in driver, rotated and overview cameras",
+      "project": "webkit",
+      "status": "passed",
+      "report": "classic-gardens-final-preview-browser-results.json"
+    },
+    {
+      "file": "charge-placement.spec.ts",
+      "title": "360px putting power stays clear across shot directions and rotated top-down cameras",
+      "project": "webkit",
+      "status": "passed",
+      "report": "classic-gardens-final-preview-browser-results.json"
+    },
+    {
+      "file": "charge-placement.spec.ts",
+      "title": "360px range drag power clears the arrow in driver, rotated and overview cameras",
+      "project": "webkit",
+      "status": "passed",
+      "report": "classic-gardens-final-preview-browser-results.json"
+    },
+    {
+      "file": "charge-placement.spec.ts",
+      "title": "360px standalone Canvas practice keeps rotated drag power clear without firing",
+      "project": "webkit",
+      "status": "passed",
+      "report": "classic-gardens-final-preview-browser-results.json"
+    },
+    {
+      "file": "classic-gardens.spec.ts",
+      "title": "the hub opens Classic Gardens and earlier links keep their original layout until explicitly upgraded",
+      "project": "chromium",
+      "status": "passed",
+      "report": "classic-gardens-final-preview-browser-results.json"
+    },
+    {
+      "file": "classic-gardens.spec.ts",
+      "title": "WebGL waterfall is visibly drawn with normal motion",
+      "project": "chromium",
+      "status": "passed",
+      "report": "classic-gardens-final-preview-browser-results.json"
+    },
+    {
+      "file": "classic-gardens.spec.ts",
+      "title": "WebGL waterfall is visibly drawn with reduced motion",
+      "project": "chromium",
+      "status": "passed",
+      "report": "classic-gardens-final-preview-browser-results.json"
+    },
+    {
+      "file": "classic-gardens.spec.ts",
+      "title": "Canvas waterfall is visibly drawn with normal motion",
+      "project": "chromium",
+      "status": "passed",
+      "report": "classic-gardens-final-preview-browser-results.json"
+    },
+    {
+      "file": "classic-gardens.spec.ts",
+      "title": "Canvas waterfall is visibly drawn with reduced motion",
+      "project": "chromium",
+      "status": "passed",
+      "report": "classic-gardens-final-preview-browser-results.json"
+    },
+    {
+      "file": "classic-gardens.spec.ts",
+      "title": "a real waterfall lesson clear earns its part, then the builder rotates, configures and saves it",
+      "project": "chromium",
+      "status": "passed",
+      "report": "classic-gardens-builder-retry-browser-results.json"
+    },
+    {
+      "file": "classic-gardens.spec.ts",
+      "title": "the hub opens Classic Gardens and earlier links keep their original layout until explicitly upgraded",
+      "project": "webkit",
+      "status": "passed",
+      "report": "classic-gardens-final-preview-browser-results.json"
+    },
+    {
+      "file": "classic-gardens.spec.ts",
+      "title": "WebGL waterfall is visibly drawn with normal motion",
+      "project": "webkit",
+      "status": "passed",
+      "report": "classic-gardens-final-preview-browser-results.json"
+    },
+    {
+      "file": "classic-gardens.spec.ts",
+      "title": "WebGL waterfall is visibly drawn with reduced motion",
+      "project": "webkit",
+      "status": "passed",
+      "report": "classic-gardens-final-preview-browser-results.json"
+    },
+    {
+      "file": "classic-gardens.spec.ts",
+      "title": "Canvas waterfall is visibly drawn with normal motion",
+      "project": "webkit",
+      "status": "passed",
+      "report": "classic-gardens-final-preview-browser-results.json"
+    },
+    {
+      "file": "classic-gardens.spec.ts",
+      "title": "Canvas waterfall is visibly drawn with reduced motion",
+      "project": "webkit",
+      "status": "passed",
+      "report": "classic-gardens-final-preview-browser-results.json"
+    },
+    {
+      "file": "classic-gardens.spec.ts",
+      "title": "a real waterfall lesson clear earns its part, then the builder rotates, configures and saves it",
+      "project": "webkit",
+      "status": "passed",
+      "report": "classic-gardens-builder-retry-browser-results.json"
+    },
+    {
+      "file": "meadow-range.spec.ts",
+      "title": "hub entry, genuine driver scoring, reload recovery and no competitive reward writes",
+      "project": "chromium",
+      "status": "passed",
+      "report": "classic-gardens-regression-browser-results.json"
+    },
+    {
+      "file": "meadow-range.spec.ts",
+      "title": "hub entry, genuine driver scoring, reload recovery and no competitive reward writes",
+      "project": "webkit",
+      "status": "passed",
+      "report": "classic-gardens-regression-browser-results.json"
+    },
+    {
+      "file": "next-green.spec.ts",
+      "title": "an actual verified clear recommends Bank on It and starts that exact public version only when chosen",
+      "project": "chromium",
+      "status": "passed",
+      "report": "classic-gardens-regression-browser-results.json"
+    },
+    {
+      "file": "next-green.spec.ts",
+      "title": "an actual verified clear recommends Bank on It and starts that exact public version only when chosen",
+      "project": "webkit",
+      "status": "passed",
+      "report": "classic-gardens-regression-browser-results.json"
+    },
+    {
+      "file": "portal-boundaries.spec.ts",
+      "title": "all 23 allowlisted greens and hostile route/storage values stay inside the standalone boundary",
+      "project": "chromium",
+      "status": "passed",
+      "report": "classic-gardens-regression-browser-results.json"
+    },
+    {
+      "file": "portal-boundaries.spec.ts",
+      "title": "all 23 allowlisted greens and hostile route/storage values stay inside the standalone boundary",
+      "project": "webkit",
+      "status": "passed",
+      "report": "classic-gardens-regression-browser-results.json"
+    },
+    {
+      "file": "portal-practice.spec.ts",
+      "title": "standalone clear unlocks the next green and survives reload without API, account, remote assets or service worker",
+      "project": "chromium",
+      "status": "passed",
+      "report": "classic-gardens-regression-browser-results.json"
+    },
+    {
+      "file": "portal-practice.spec.ts",
+      "title": "standalone clear unlocks the next green and survives reload without API, account, remote assets or service worker",
+      "project": "webkit",
+      "status": "passed",
+      "report": "classic-gardens-regression-browser-results.json"
+    }
+  ]
+}

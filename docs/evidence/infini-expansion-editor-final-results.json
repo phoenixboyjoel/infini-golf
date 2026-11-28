@@ -1,0 +1,660 @@
+{
+  "config": {
+    "argv": [
+      "C:\\Program Files\\nodejs\\node.exe",
+      "Q:\\Projects\\Infini-Golf\\node_modules\\@playwright\\test\\cli.js",
+      "test",
+      "tests/e2e/creator.spec.ts",
+      "tests/e2e/expansion-editor.spec.ts",
+      "--project=chromium",
+      "--project=webkit",
+      "--workers=1",
+      "--reporter=list,json",
+      "--output=test-results-expansion-editor-final"
+    ],
+    "configFile": "Q:\\Projects\\Infini-Golf\\playwright.config.ts",
+    "rootDir": "Q:/Projects/Infini-Golf/tests/e2e",
+    "failOnFlakyTests": false,
+    "forbidOnly": false,
+    "fullyParallel": false,
+    "globalSetup": null,
+    "globalTeardown": null,
+    "globalTimeout": 0,
+    "grep": {},
+    "grepInvert": null,
+    "maxFailures": 0,
+    "metadata": {
+      "actualWorkers": 1
+    },
+    "preserveOutput": "always",
+    "projects": [
+      {
+        "outputDir": "Q:/Projects/Infini-Golf/test-results-expansion-editor-final",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "id": "chromium",
+        "name": "chromium",
+        "testDir": "Q:/Projects/Infini-Golf/tests/e2e",
+        "testIgnore": [],
+        "testMatch": [
+          "**/*.@(spec|test).?(c|m)[jt]s?(x)"
+        ],
+        "timeout": 60000
+      },
+      {
+        "outputDir": "Q:/Projects/Infini-Golf/test-results-expansion-editor-final",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "id": "firefox",
+        "name": "firefox",
+        "testDir": "Q:/Projects/Infini-Golf/tests/e2e",
+        "testIgnore": [],
+        "testMatch": [
+          "**/*.@(spec|test).?(c|m)[jt]s?(x)"
+        ],
+        "timeout": 60000
+      },
+      {
+        "outputDir": "Q:/Projects/Infini-Golf/test-results-expansion-editor-final",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "id": "webkit",
+        "name": "webkit",
+        "testDir": "Q:/Projects/Infini-Golf/tests/e2e",
+        "testIgnore": [],
+        "testMatch": [
+          "**/*.@(spec|test).?(c|m)[jt]s?(x)"
+        ],
+        "timeout": 60000
+      }
+    ],
+    "quiet": false,
+    "reporter": [
+      [
+        "list"
+      ],
+      [
+        "json"
+      ]
+    ],
+    "reportSlowTests": {
+      "max": 5,
+      "threshold": 300000
+    },
+    "shard": null,
+    "tags": [],
+    "updateSnapshots": "missing",
+    "updateSourceMethod": "patch",
+    "version": "1.63.0",
+    "workers": 1,
+    "webServer": null
+  },
+  "suites": [
+    {
+      "title": "creator.spec.ts",
+      "file": "creator.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [
+        {
+          "title": "slow identity shows loading and putting works once the verified course mounts",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 60000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "chromium",
+              "projectName": "chromium",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 4500,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-09-22T05:59:32.850Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "52f43aa405535c78cd0d-f5bc9b9bf6f922852998",
+          "file": "creator.spec.ts",
+          "line": 52,
+          "column": 1
+        },
+        {
+          "title": "earned part -> creator clear -> immutable publish -> independent visitor clear -> proof invalidation",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 150000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "chromium",
+              "projectName": "chromium",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 34894,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-09-22T05:59:37.454Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "two-session-persisted-result",
+                      "contentType": "application/json",
+                      "body": "ewogICJjcmVhdG9ySWQiOiAiNzI1ZjcxZjYtOTY4OC00ZGM2LThkNTUtYzAzNjY3OWE0MzgxIiwKICAidmlzaXRvcklkIjogImFjNzIzYjhkLWY2OWItNGNkYS1iN2MzLWJjYTExMjJjYmExZiIsCiAgImRyYWZ0SWQiOiAiMjU3ZTBmYWUtM2M1Ni00ZDFhLWIwZGQtMGFkZTY3NGM1YTEzIiwKICAicHVibGlzaGVkVmVyc2lvbiI6IDIsCiAgInNoYXJlUGF0aCI6ICIvWFhXU1QyNyIsCiAgInNjb3JlcyI6IFsKICAgIHsKICAgICAgIm5hbWUiOiAiR29sZmVyIEFDNzIiLAogICAgICAic3Ryb2tlcyI6IDEsCiAgICAgICJwZW5hbHRpZXMiOiAwLAogICAgICAiZWxhcHNlZE1zIjogMzM2OCwKICAgICAgInRpbWluZ0NsYXNzIjogImNvbm5lY3RlZCIsCiAgICAgICJjcmVhdGVkQXQiOiAiMjAyNi0wOS0yMlQwNjowMDowNS4xOTVaIgogICAgfQogIF0KfQ=="
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "52f43aa405535c78cd0d-363c3c7679e59fd9b30a",
+          "file": "creator.spec.ts",
+          "line": 76,
+          "column": 1
+        },
+        {
+          "title": "360px touch builder supports place, select, rotate, delete, undo, verified clear and publish",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 120000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "chromium",
+              "projectName": "chromium",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 12628,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-09-22T06:00:12.360Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "touch-publication",
+                      "contentType": "application/json",
+                      "body": "eyJ3aWR0aCI6MzYwLCJoYXNUb3VjaCI6dHJ1ZSwidGl0bGUiOiJUb3VjaCBnYXJkZW4gY2hyb21pdW0gMTc5MDA1NjgxODM4OCIsInNoYXJlUGF0aCI6Ii8zWlhRRUNGIiwiZHJhZnRJZCI6IjY4MWJiNjVjLTQ4ODctNDZlMi1hZDhiLTQ3YTMxYzg4ZmJhNSIsInZlcnNpb24iOjEsImhhc2giOiI1ZDA1MGRjNWVhMjJiNWUwYTdiNGJkMzc1MmU4ODg4ZmIzZWNiZGYwYWI0MmM3ZjFkMjNkMjY5NjRjNjcyYjFjIn0="
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "52f43aa405535c78cd0d-1dc0e859b00d9497893d",
+          "file": "creator.spec.ts",
+          "line": 182,
+          "column": 1
+        },
+        {
+          "title": "a two-finger canvas pinch never stamps a construction part",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 60000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "chromium",
+              "projectName": "chromium",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 5226,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-09-22T06:00:24.999Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "52f43aa405535c78cd0d-dc706e56867409fbc52c",
+          "file": "creator.spec.ts",
+          "line": 239,
+          "column": 1
+        },
+        {
+          "title": "slow identity shows loading and putting works once the verified course mounts",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 60000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "webkit",
+              "projectName": "webkit",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 4385,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-09-22T06:01:09.050Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "52f43aa405535c78cd0d-89e49f9a86b12995529e",
+          "file": "creator.spec.ts",
+          "line": 52,
+          "column": 1
+        },
+        {
+          "title": "earned part -> creator clear -> immutable publish -> independent visitor clear -> proof invalidation",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 150000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "webkit",
+              "projectName": "webkit",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 34647,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-09-22T06:01:13.513Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "two-session-persisted-result",
+                      "contentType": "application/json",
+                      "body": "ewogICJjcmVhdG9ySWQiOiAiNjk1ZTk1ZTktZTc4Ny00ZDRjLWI4ZWUtNjI0MDdlNTYyZjkzIiwKICAidmlzaXRvcklkIjogImFkMGY4MTc3LTM1OGUtNDExMS1hMjZlLWE1MzQ1NTUyMTRlZSIsCiAgImRyYWZ0SWQiOiAiNmE3YTg3ZGYtODc0NC00ODliLTllNWYtYWQ2ZGVmNjVmOTU4IiwKICAicHVibGlzaGVkVmVyc2lvbiI6IDIsCiAgInNoYXJlUGF0aCI6ICIvSlU2Q1NGSyIsCiAgInNjb3JlcyI6IFsKICAgIHsKICAgICAgIm5hbWUiOiAiR29sZmVyIEFEMEYiLAogICAgICAic3Ryb2tlcyI6IDEsCiAgICAgICJwZW5hbHRpZXMiOiAwLAogICAgICAiZWxhcHNlZE1zIjogMzYxMywKICAgICAgInRpbWluZ0NsYXNzIjogImNvbm5lY3RlZCIsCiAgICAgICJjcmVhdGVkQXQiOiAiMjAyNi0wOS0yMlQwNjowMTozOS43MDVaIgogICAgfQogIF0KfQ=="
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "52f43aa405535c78cd0d-b187834cb6027e050f71",
+          "file": "creator.spec.ts",
+          "line": 76,
+          "column": 1
+        },
+        {
+          "title": "360px touch builder supports place, select, rotate, delete, undo, verified clear and publish",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 120000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "webkit",
+              "projectName": "webkit",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 10666,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-09-22T06:01:48.170Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "touch-publication",
+                      "contentType": "application/json",
+                      "body": "eyJ3aWR0aCI6MzYwLCJoYXNUb3VjaCI6dHJ1ZSwidGl0bGUiOiJUb3VjaCBnYXJkZW4gd2Via2l0IDE3OTAwNTY5MTM5MjIiLCJzaGFyZVBhdGgiOiIvTTI5M01IQSIsImRyYWZ0SWQiOiI0NzFjZmIzOC1lOGE1LTQ3OTYtOWEwYi1hYTJlYzQ5Y2YxMWMiLCJ2ZXJzaW9uIjoxLCJoYXNoIjoiODllZjUxMTJjOWI4Mjg4NGU0YTQwYmUzZWZhNTMzMDViM2UyNjg0YmFmNGY4NzdhMjlkNTc0ODRmYjJhNWI0NiJ9"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "52f43aa405535c78cd0d-aad429f145b82a84dbaa",
+          "file": "creator.spec.ts",
+          "line": 182,
+          "column": 1
+        },
+        {
+          "title": "a two-finger canvas pinch never stamps a construction part",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 60000,
+              "annotations": [
+                {
+                  "type": "skip",
+                  "description": "Real multi-touch dispatch is provided by Chromium CDP; Firefox touch controls are covered separately.",
+                  "location": {
+                    "file": "Q:\\Projects\\Infini-Golf\\tests\\e2e\\creator.spec.ts",
+                    "line": 240,
+                    "column": 8
+                  }
+                }
+              ],
+              "expectedStatus": "skipped",
+              "projectId": "webkit",
+              "projectName": "webkit",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 0,
+                  "status": "skipped",
+                  "duration": 1,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-09-22T06:01:58.845Z",
+                  "annotations": [
+                    {
+                      "type": "skip",
+                      "description": "Real multi-touch dispatch is provided by Chromium CDP; Firefox touch controls are covered separately.",
+                      "location": {
+                        "file": "Q:\\Projects\\Infini-Golf\\tests\\e2e\\creator.spec.ts",
+                        "line": 240,
+                        "column": 8
+                      }
+                    }
+                  ],
+                  "attachments": []
+                }
+              ],
+              "status": "skipped"
+            }
+          ],
+          "id": "52f43aa405535c78cd0d-f82036a73613cb3040c7",
+          "file": "creator.spec.ts",
+          "line": 239,
+          "column": 1
+        }
+      ]
+    },
+    {
+      "title": "expansion-editor.spec.ts",
+      "file": "expansion-editor.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [
+        {
+          "title": "touch builder grows to 64 tiles, retains elevated terrain and prevents a destructive shrink",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 90000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "chromium",
+              "projectName": "chromium",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 15350,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-09-22T06:00:30.264Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "raised-layout-retained",
+                      "contentType": "application/json",
+                      "body": "eyJkcmFmdElkIjoiZmE0ZTFlOTAtMWU5Ny00YWY3LTllNjQtZmYzMjJhMDVmZTAxIiwid2lkdGgiOjY0LCJoZWlnaHQiOjY0LCJmbG9vciI6eyJ4Ijo0MCwieSI6NDIsImVsZXZhdGlvbiI6Miwia2luZCI6ImZhaXJ3YXkifSwicGFydCI6eyJpZCI6IjVmYjQ4MjMwLTYwYTUtNDIzYS05ODNhLWUyNjc4MGRhYmEzNiIsInBhcnRJZCI6InJhaWwiLCJ4Ijo0MC41LCJ5Ijo0Mi41LCJlbGV2YXRpb24iOjMsInJvdGF0aW9uIjo0NSwiY29uZmlnIjp7Imxlbmd0aCI6MX19fQ=="
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "d5fd2fea43958973504e-3b41c8deb26f4d72457c",
+          "file": "expansion-editor.spec.ts",
+          "line": 33,
+          "column": 1
+        },
+        {
+          "title": "the explicit large-board template creates a full rendered green and Undo restores the original",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 60000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "chromium",
+              "projectName": "chromium",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 8221,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-09-22T06:00:45.626Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "d5fd2fea43958973504e-79a3db3385b3e5d71cb7",
+          "file": "expansion-editor.spec.ts",
+          "line": 83,
+          "column": 1
+        },
+        {
+          "title": "a real uphill clear earns the ramp, windmill, loop and cat for configurable raised construction",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 90000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "chromium",
+              "projectName": "chromium",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 14725,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-09-22T06:00:53.856Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "d5fd2fea43958973504e-0d380ff1f7b4ab697b66",
+          "file": "expansion-editor.spec.ts",
+          "line": 96,
+          "column": 1
+        },
+        {
+          "title": "touch builder grows to 64 tiles, retains elevated terrain and prevents a destructive shrink",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 90000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "webkit",
+              "projectName": "webkit",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 11444,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-09-22T06:01:58.863Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "raised-layout-retained",
+                      "contentType": "application/json",
+                      "body": "eyJkcmFmdElkIjoiMjI0ZjQ0ZjQtNzQwOS00MTRlLTkyMTItOGVjMmI5MGJmMWM3Iiwid2lkdGgiOjY0LCJoZWlnaHQiOjY0LCJmbG9vciI6eyJ4Ijo0MCwieSI6NDIsImVsZXZhdGlvbiI6Miwia2luZCI6ImZhaXJ3YXkifSwicGFydCI6eyJpZCI6IjA5NjMwN2NmLWZlMjMtNDZhMy04MDFjLTM0M2JiODZiY2EyZSIsInBhcnRJZCI6InJhaWwiLCJ4Ijo0MC41LCJ5Ijo0Mi41LCJlbGV2YXRpb24iOjMsInJvdGF0aW9uIjo0NSwiY29uZmlnIjp7Imxlbmd0aCI6MX19fQ=="
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "d5fd2fea43958973504e-a95cb3d82f7381494512",
+          "file": "expansion-editor.spec.ts",
+          "line": 33,
+          "column": 1
+        },
+        {
+          "title": "the explicit large-board template creates a full rendered green and Undo restores the original",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 60000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "webkit",
+              "projectName": "webkit",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 4430,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-09-22T06:02:10.313Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "d5fd2fea43958973504e-af447c07c6441493d784",
+          "file": "expansion-editor.spec.ts",
+          "line": 83,
+          "column": 1
+        },
+        {
+          "title": "a real uphill clear earns the ramp, windmill, loop and cat for configurable raised construction",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 90000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "webkit",
+              "projectName": "webkit",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 11749,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-09-22T06:02:14.752Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "d5fd2fea43958973504e-c642b2ccb7d8f9b299de",
+          "file": "expansion-editor.spec.ts",
+          "line": 96,
+          "column": 1
+        }
+      ]
+    }
+  ],
+  "errors": [],
+  "stats": {
+    "startTime": "2026-09-22T05:59:32.371Z",
+    "duration": 174331.206,
+    "expected": 13,
+    "skipped": 1,
+    "unexpected": 0,
+    "flaky": 0
+  }
+}

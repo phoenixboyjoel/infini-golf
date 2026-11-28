@@ -1,0 +1,7 @@
+Read Create_Golf_Astra_Max_Master_Prompt.txt in this workspace or its containing package folder in full. It is the implementation brief for this task. Read source/Original_Spec_Extracted.txt and inspect all four image files in references/ using your image-viewing tools, then read Reference_Guide.md for the purpose of each reference.
+
+Build the specified CREATE.GOLF browser game now. Follow the master prompt's stack, connected product loops, implementation gates, and acceptance criteria. Use parallel specialist agents if available, with explicit ownership and lead integration. Do not stop at a plan, landing page, static mockup, or first playable screenshot.
+
+Prioritize satisfying putting and the complete play -> unlock a part -> build -> verify -> publish -> another session plays loop. Then finish the authored content, progression, asynchronous friends, daily/expedition modes, branded courses, serial-numbered collectibles, source inspection, and review workflows specified in the brief. Keep local/test services and production integrations honestly distinguished.
+
+Inspect the repository before modifying it, preserve useful existing work, and maintain docs/BUILD_STATE.md so work continues through context compaction. Run and visually inspect the actual application. Start with the first excellent playable hole and continue through the defined private MVP.

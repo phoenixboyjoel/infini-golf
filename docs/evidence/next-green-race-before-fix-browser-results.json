@@ -1,0 +1,181 @@
+{
+  "config": {
+    "argv": [
+      "C:\\Program Files\\nodejs\\node.exe",
+      "Q:\\Projects\\Infini-Golf\\node_modules\\@playwright\\test\\cli.js",
+      "test",
+      "tests/e2e/next-green.spec.ts",
+      "--grep",
+      "opening result sharing cancels",
+      "--project=chromium",
+      "--reporter=list,json",
+      "--output=test-results-next-green-race-before-fix",
+      "--max-failures=1",
+      "--timeout=25000"
+    ],
+    "configFile": "Q:\\Projects\\Infini-Golf\\playwright.config.ts",
+    "rootDir": "Q:/Projects/Infini-Golf/tests/e2e",
+    "failOnFlakyTests": false,
+    "forbidOnly": false,
+    "fullyParallel": false,
+    "globalSetup": null,
+    "globalTeardown": null,
+    "globalTimeout": 0,
+    "grep": {},
+    "grepInvert": null,
+    "maxFailures": 1,
+    "metadata": {
+      "actualWorkers": 1
+    },
+    "preserveOutput": "always",
+    "projects": [
+      {
+        "outputDir": "Q:/Projects/Infini-Golf/test-results-next-green-race-before-fix",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "id": "chromium",
+        "name": "chromium",
+        "testDir": "Q:/Projects/Infini-Golf/tests/e2e",
+        "testIgnore": [],
+        "testMatch": [
+          "**/*.@(spec|test).?(c|m)[jt]s?(x)"
+        ],
+        "timeout": 25000
+      },
+      {
+        "outputDir": "Q:/Projects/Infini-Golf/test-results-next-green-race-before-fix",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "id": "firefox",
+        "name": "firefox",
+        "testDir": "Q:/Projects/Infini-Golf/tests/e2e",
+        "testIgnore": [],
+        "testMatch": [
+          "**/*.@(spec|test).?(c|m)[jt]s?(x)"
+        ],
+        "timeout": 25000
+      },
+      {
+        "outputDir": "Q:/Projects/Infini-Golf/test-results-next-green-race-before-fix",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "id": "webkit",
+        "name": "webkit",
+        "testDir": "Q:/Projects/Infini-Golf/tests/e2e",
+        "testIgnore": [],
+        "testMatch": [
+          "**/*.@(spec|test).?(c|m)[jt]s?(x)"
+        ],
+        "timeout": 25000
+      }
+    ],
+    "quiet": false,
+    "reporter": [
+      [
+        "list"
+      ],
+      [
+        "json"
+      ]
+    ],
+    "reportSlowTests": {
+      "max": 5,
+      "threshold": 300000
+    },
+    "shard": null,
+    "tags": [],
+    "updateSnapshots": "missing",
+    "updateSourceMethod": "patch",
+    "version": "1.63.0",
+    "workers": 1,
+    "webServer": null
+  },
+  "suites": [
+    {
+      "title": "next-green.spec.ts",
+      "file": "next-green.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [
+        {
+          "title": "opening result sharing cancels a pending next-green read and keeps the verified round until an explicit retry",
+          "ok": false,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 25000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "chromium",
+              "projectName": "chromium",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "timedOut",
+                  "duration": 25066,
+                  "error": {
+                    "message": "\u001b[31mTest timeout of 25000ms exceeded.\u001b[39m",
+                    "stack": "\u001b[31mTest timeout of 25000ms exceeded.\u001b[39m"
+                  },
+                  "errors": [
+                    {
+                      "message": "\u001b[31mTest timeout of 25000ms exceeded.\u001b[39m"
+                    },
+                    {
+                      "location": {
+                        "file": "Q:\\Projects\\Infini-Golf\\tests\\e2e\\next-green.spec.ts",
+                        "column": 32,
+                        "line": 91
+                      },
+                      "message": "Error: page.unroute: Target page, context or browser has been closed\n\n  89 |   await page.keyboard.press('Escape');await expect(dialog).toHaveCount(0);await expect(round.locator('.reward-row')).toHaveText(reward,{useInnerText:true});await expect(page.locator('.play-heading')).toContainText('Hello, Cup');await expect(page.getByTestId('strokes')).toHaveText(/^1\\s*\\/\\s*12$/);await expect(shareButton).toBeFocused();await expect(primary).toBeEnabled();expect(starts).toBe(0);\n  90 |   const starting=attemptResponse(page);await primary.click();const accepted=await starting;expect(accepted.ok(),await accepted.text()).toBe(true);expect(accepted.request().postDataJSON()).toMatchObject({holeId:next.hole.id,version:next.hole.version});await ready(page);await expect(page.locator('.play-heading')).toContainText(next.hole.title);await expect(page.getByTestId('strokes')).toHaveText(/^0\\s*\\/\\s*12$/);expect(starts).toBe(1);\n> 91 |  }finally{release();await page.unroute(pattern);}\n     |                                ^\n  92 | });\n  93 |\n    at Q:\\Projects\\Infini-Golf\\tests\\e2e\\next-green.spec.ts:91:32"
+                    }
+                  ],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-09-24T07:06:54.541Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "error-context",
+                      "contentType": "text/markdown",
+                      "path": "Q:\\Projects\\Infini-Golf\\test-results-next-green-race-before-fix\\next-green-opening-result--2d018-und-until-an-explicit-retry-chromium\\error-context.md"
+                    }
+                  ]
+                }
+              ],
+              "status": "unexpected"
+            }
+          ],
+          "id": "f86663b278d3307c8c91-b8f6f0185bd846a45d8b",
+          "file": "next-green.spec.ts",
+          "line": 78,
+          "column": 1
+        }
+      ]
+    }
+  ],
+  "errors": [
+    {
+      "message": "\u001b[31mTesting stopped early after 1 maximum allowed failures.\u001b[39m"
+    }
+  ],
+  "stats": {
+    "startTime": "2026-09-24T07:06:53.928Z",
+    "duration": 25916.156,
+    "expected": 0,
+    "skipped": 0,
+    "unexpected": 1,
+    "flaky": 0
+  }
+}

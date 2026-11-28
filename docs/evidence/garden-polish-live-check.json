@@ -1,0 +1,22 @@
+{
+  "at": "2026-09-30T06:26:56.010Z",
+  "url": "https://infini.golf/PGWXMS5",
+  "client": "https://infini.golf/assets/index-foZ1XVyZ.js",
+  "coins": "● 25",
+  "profile": "Golfer C2B9LEVEL 1",
+  "renderer": "webgl",
+  "rotation": "0",
+  "strokes": "0 / 12",
+  "title": "Windmill Welcomegentle",
+  "logs": [],
+  "actions": [
+    "Opened a separate live tab; original tab preserved",
+    "Verified camera right45 then left0",
+    "Zoomed in twice",
+    "No shot or creator edit"
+  ],
+  "limits": [
+    "Manual check is desktop WebGL; compatibility/reduced-motion/mobile checks use automated preview evidence",
+    "No physical phone, Firefox, assistive technology or sustained performance check"
+  ]
+}

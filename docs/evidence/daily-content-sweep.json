@@ -1,0 +1,18 @@
+{
+  "generatorVersion": 1,
+  "physicsVersion": "rapier-deterministic-0.20.0-ig2",
+  "catalogVersion": "ig2",
+  "range": {"from":"2024-01-01","through":"2024-12-31"},
+  "dates": 366,
+  "uniqueCourseGeometries": 366,
+  "validHoleSnapshots": 1464,
+  "completedSimulatedHoles": 1464,
+  "ordinaryProofShots": 4854,
+  "penalties": 0,
+  "allAtOrBelowPar": true,
+  "simulationSweepElapsedMs": 16410,
+  "independentReplayVerificationWeeks": ["2026-09-21","2026-12-28","2024-02-26","2027-03-08"],
+  "independentlyReverifiedHoles": 112,
+  "browserChecked": false,
+  "humanDifficultyMeasured": false
+}

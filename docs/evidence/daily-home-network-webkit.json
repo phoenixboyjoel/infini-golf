@@ -1,0 +1,71 @@
+{
+  "scope": "Fresh local homepage resource timing; no compression/throttle guarantee, excludes worker-only requests and protocol overhead.",
+  "totalBytes": 202847,
+  "deferredScene": true,
+  "resources": [
+    {
+      "name": "https://infinigolf-i2jfiuk6c-joel-zacharys-projects.vercel.app/manifest.webmanifest",
+      "bytes": 652
+    },
+    {
+      "name": "https://infinigolf-i2jfiuk6c-joel-zacharys-projects.vercel.app/assets/index-DK5HMvOO.css",
+      "bytes": 11529
+    },
+    {
+      "name": "https://vercel.live/_next-live/feedback/feedback.js",
+      "bytes": 0
+    },
+    {
+      "name": "https://infinigolf-i2jfiuk6c-joel-zacharys-projects.vercel.app/assets/jsx-runtime-D3jfb0Ew.js",
+      "bytes": 3811
+    },
+    {
+      "name": "https://infinigolf-i2jfiuk6c-joel-zacharys-projects.vercel.app/assets/index-Cyipexl1.js",
+      "bytes": 117818
+    },
+    {
+      "name": "https://infinigolf-i2jfiuk6c-joel-zacharys-projects.vercel.app/assets/dm-sans-latin-400-normal-CW0RaeGs.woff2",
+      "bytes": 14500
+    },
+    {
+      "name": "https://infinigolf-i2jfiuk6c-joel-zacharys-projects.vercel.app/assets/dm-sans-latin-600-normal-Aqo67rzb.woff2",
+      "bytes": 14444
+    },
+    {
+      "name": "https://vercel.live/_next-live/feedback/feedback.html?dpl=dpl_FSu3UMxkVEZSUz3U1Rre4JB7tEYF",
+      "bytes": 0
+    },
+    {
+      "name": "https://infinigolf-i2jfiuk6c-joel-zacharys-projects.vercel.app/assets/manrope-latin-800-normal-BfWYOv1c.woff2",
+      "bytes": 13948
+    },
+    {
+      "name": "https://infinigolf-i2jfiuk6c-joel-zacharys-projects.vercel.app/api/session",
+      "bytes": 583
+    },
+    {
+      "name": "https://infinigolf-i2jfiuk6c-joel-zacharys-projects.vercel.app/sw.js",
+      "bytes": 1047
+    },
+    {
+      "name": "https://infinigolf-i2jfiuk6c-joel-zacharys-projects.vercel.app/.well-known/vercel/jwe",
+      "bytes": 300
+    },
+    {
+      "name": "https://infinigolf-i2jfiuk6c-joel-zacharys-projects.vercel.app/",
+      "bytes": 300
+    },
+    {
+      "name": "https://infinigolf-i2jfiuk6c-joel-zacharys-projects.vercel.app/assets/dm-sans-latin-700-normal-DvUfVpUG.woff2",
+      "bytes": 14648
+    },
+    {
+      "name": "https://infinigolf-i2jfiuk6c-joel-zacharys-projects.vercel.app/api/discover?sort=newest",
+      "bytes": 8523
+    },
+    {
+      "name": "https://infinigolf-i2jfiuk6c-joel-zacharys-projects.vercel.app/api/discovery-ratings",
+      "bytes": 744
+    }
+  ]
+}

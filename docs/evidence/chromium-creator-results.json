@@ -1,0 +1,259 @@
+{
+  "config": {
+    "argv": [
+      "C:\\Program Files\\nodejs\\node.exe",
+      "Q:\\Projects\\Create-Golf\\node_modules\\@playwright\\test\\cli.js",
+      "test",
+      "tests/e2e/creator.spec.ts",
+      "--project=chromium",
+      "--reporter=list,json",
+      "--output=test-results-creator-final"
+    ],
+    "configFile": "Q:\\Projects\\Create-Golf\\playwright.config.ts",
+    "rootDir": "Q:/Projects/Create-Golf/tests/e2e",
+    "failOnFlakyTests": false,
+    "forbidOnly": false,
+    "fullyParallel": false,
+    "globalSetup": null,
+    "globalTeardown": null,
+    "globalTimeout": 0,
+    "grep": {},
+    "grepInvert": null,
+    "maxFailures": 0,
+    "metadata": {
+      "actualWorkers": 1
+    },
+    "preserveOutput": "always",
+    "projects": [
+      {
+        "outputDir": "Q:/Projects/Create-Golf/test-results-creator-final",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "id": "chromium",
+        "name": "chromium",
+        "testDir": "Q:/Projects/Create-Golf/tests/e2e",
+        "testIgnore": [],
+        "testMatch": [
+          "**/*.@(spec|test).?(c|m)[jt]s?(x)"
+        ],
+        "timeout": 60000
+      },
+      {
+        "outputDir": "Q:/Projects/Create-Golf/test-results-creator-final",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "id": "firefox",
+        "name": "firefox",
+        "testDir": "Q:/Projects/Create-Golf/tests/e2e",
+        "testIgnore": [],
+        "testMatch": [
+          "**/*.@(spec|test).?(c|m)[jt]s?(x)"
+        ],
+        "timeout": 60000
+      },
+      {
+        "outputDir": "Q:/Projects/Create-Golf/test-results-creator-final",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "id": "webkit",
+        "name": "webkit",
+        "testDir": "Q:/Projects/Create-Golf/tests/e2e",
+        "testIgnore": [],
+        "testMatch": [
+          "**/*.@(spec|test).?(c|m)[jt]s?(x)"
+        ],
+        "timeout": 60000
+      }
+    ],
+    "quiet": false,
+    "reporter": [
+      [
+        "list"
+      ],
+      [
+        "json"
+      ]
+    ],
+    "reportSlowTests": {
+      "max": 5,
+      "threshold": 300000
+    },
+    "shard": null,
+    "tags": [],
+    "updateSnapshots": "missing",
+    "updateSourceMethod": "patch",
+    "version": "1.63.0",
+    "workers": 1,
+    "webServer": null
+  },
+  "suites": [
+    {
+      "title": "creator.spec.ts",
+      "file": "creator.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [
+        {
+          "title": "slow identity shows loading and putting works once the verified course mounts",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 60000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "chromium",
+              "projectName": "chromium",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 4632,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-09-22T03:55:27.615Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "52f43aa405535c78cd0d-f5bc9b9bf6f922852998",
+          "file": "creator.spec.ts",
+          "line": 50,
+          "column": 1
+        },
+        {
+          "title": "earned part -> creator clear -> immutable publish -> independent visitor clear -> proof invalidation",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 150000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "chromium",
+              "projectName": "chromium",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 42129,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-09-22T03:55:32.354Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "two-session-persisted-result",
+                      "contentType": "application/json",
+                      "body": "ewogICJjcmVhdG9ySWQiOiAiOGU3MWI1NzItZWY0Ni00MGViLWE0N2YtMDEwODViOTdkYThjIiwKICAidmlzaXRvcklkIjogIjE0OGEyOWE0LTgwNWQtNGFkZC1hYmQ0LWNiZWFmNzNlNTAyYiIsCiAgImRyYWZ0SWQiOiAiM2QzZDlkODctY2UwZC00MjQxLWJjMTktZTAwN2ZiOGZmOTUwIiwKICAicHVibGlzaGVkVmVyc2lvbiI6IDMsCiAgInNoYXJlUGF0aCI6ICIvaC8zZDNkOWQ4Ny1jZTBkLTQyNDEtYmMxOS1lMDA3ZmI4ZmY5NTA/dj0zIiwKICAic2NvcmVzIjogWwogICAgewogICAgICAibmFtZSI6ICJHb2xmZXIgMTQ4QSIsCiAgICAgICJzdHJva2VzIjogMSwKICAgICAgInBlbmFsdGllcyI6IDAsCiAgICAgICJlbGFwc2VkTXMiOiAzOTkxLAogICAgICAidGltaW5nQ2xhc3MiOiAiY29ubmVjdGVkIiwKICAgICAgImNyZWF0ZWRBdCI6ICIyMDI2LTA5LTIyVDAzOjU2OjA3LjMwOFoiCiAgICB9CiAgXQp9"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "52f43aa405535c78cd0d-363c3c7679e59fd9b30a",
+          "file": "creator.spec.ts",
+          "line": 74,
+          "column": 1
+        },
+        {
+          "title": "360px touch builder supports place, object select, rotate, delete, undo and test",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 90000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "chromium",
+              "projectName": "chromium",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 9749,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-09-22T03:56:14.496Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "52f43aa405535c78cd0d-8a34145fcf048f220148",
+          "file": "creator.spec.ts",
+          "line": 162,
+          "column": 1
+        },
+        {
+          "title": "a two-finger canvas pinch never stamps a construction part",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 60000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "chromium",
+              "projectName": "chromium",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 5596,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-09-22T03:56:24.265Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "52f43aa405535c78cd0d-dc706e56867409fbc52c",
+          "file": "creator.spec.ts",
+          "line": 189,
+          "column": 1
+        }
+      ]
+    }
+  ],
+  "errors": [],
+  "stats": {
+    "startTime": "2026-09-22T03:55:27.274Z",
+    "duration": 62740.226,
+    "expected": 4,
+    "skipped": 0,
+    "unexpected": 0,
+    "flaky": 0
+  }
+}

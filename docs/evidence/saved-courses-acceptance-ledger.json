@@ -1,0 +1,135 @@
+{
+  "at": "2026-09-24T05:22:16.574Z",
+  "reports": [
+    "saved-courses-regression-browser-results.json",
+    "saved-courses-journeys-browser-results.json"
+  ],
+  "cases": [
+    {
+      "file": "feedback-navigation.spec.ts",
+      "title": "all six navigation tabs fit phone, tablet and desktop widths and feedback survives browser history",
+      "project": "chromium",
+      "status": "passed",
+      "report": "saved-courses-regression-browser-results.json"
+    },
+    {
+      "file": "feedback-navigation.spec.ts",
+      "title": "all six navigation tabs fit phone, tablet and desktop widths and feedback survives browser history",
+      "project": "webkit",
+      "status": "passed",
+      "report": "saved-courses-regression-browser-results.json"
+    },
+    {
+      "file": "hub-sharing.spec.ts",
+      "title": "desktop and 360px hub filters, searches and pages real courses without loading the game renderer",
+      "project": "chromium",
+      "status": "passed",
+      "report": "saved-courses-regression-browser-results.json"
+    },
+    {
+      "file": "hub-sharing.spec.ts",
+      "title": "a failed catalogue request has an inline retry that restores courses and clears the error",
+      "project": "chromium",
+      "status": "passed",
+      "report": "saved-courses-regression-browser-results.json"
+    },
+    {
+      "file": "hub-sharing.spec.ts",
+      "title": "course and home sharing preserve canonical exact versions, copy messages, and handle native cancellation and blocked clipboard at 360px",
+      "project": "chromium",
+      "status": "passed",
+      "report": "saved-courses-regression-browser-results.json"
+    },
+    {
+      "file": "hub-sharing.spec.ts",
+      "title": "desktop and 360px hub filters, searches and pages real courses without loading the game renderer",
+      "project": "webkit",
+      "status": "passed",
+      "report": "saved-courses-regression-browser-results.json"
+    },
+    {
+      "file": "hub-sharing.spec.ts",
+      "title": "a failed catalogue request has an inline retry that restores courses and clears the error",
+      "project": "webkit",
+      "status": "passed",
+      "report": "saved-courses-regression-browser-results.json"
+    },
+    {
+      "file": "hub-sharing.spec.ts",
+      "title": "course and home sharing preserve canonical exact versions, copy messages, and handle native cancellation and blocked clipboard at 360px",
+      "project": "webkit",
+      "status": "passed",
+      "report": "saved-courses-regression-browser-results.json"
+    },
+    {
+      "file": "saved-courses.spec.ts",
+      "title": "a guest bookmarks without opening the card, reloads the pinned green, and removes it from the play toolbar",
+      "project": "chromium",
+      "status": "passed",
+      "report": "saved-courses-journeys-browser-results.json"
+    },
+    {
+      "file": "saved-courses.spec.ts",
+      "title": "visible account creation keeps the guest bookmarks and sign-out opens a separate empty list",
+      "project": "chromium",
+      "status": "passed",
+      "report": "saved-courses-journeys-browser-results.json"
+    },
+    {
+      "file": "saved-courses.spec.ts",
+      "title": "old and current versions remain distinct and a real published collection saves from its overview",
+      "project": "chromium",
+      "status": "passed",
+      "report": "saved-courses-journeys-browser-results.json"
+    },
+    {
+      "file": "saved-courses.spec.ts",
+      "title": "360px saved courses recover from a failed read and refuse stale-account changes until reload",
+      "project": "chromium",
+      "status": "passed",
+      "report": "saved-courses-journeys-browser-results.json"
+    },
+    {
+      "file": "saved-courses.spec.ts",
+      "title": "a failed save stays unpressed, retry saves once, and its pinned share only prepares a Club invitation",
+      "project": "chromium",
+      "status": "passed",
+      "report": "saved-courses-journeys-browser-results.json"
+    },
+    {
+      "file": "saved-courses.spec.ts",
+      "title": "a guest bookmarks without opening the card, reloads the pinned green, and removes it from the play toolbar",
+      "project": "webkit",
+      "status": "passed",
+      "report": "saved-courses-journeys-browser-results.json"
+    },
+    {
+      "file": "saved-courses.spec.ts",
+      "title": "visible account creation keeps the guest bookmarks and sign-out opens a separate empty list",
+      "project": "webkit",
+      "status": "passed",
+      "report": "saved-courses-journeys-browser-results.json"
+    },
+    {
+      "file": "saved-courses.spec.ts",
+      "title": "old and current versions remain distinct and a real published collection saves from its overview",
+      "project": "webkit",
+      "status": "passed",
+      "report": "saved-courses-journeys-browser-results.json"
+    },
+    {
+      "file": "saved-courses.spec.ts",
+      "title": "360px saved courses recover from a failed read and refuse stale-account changes until reload",
+      "project": "webkit",
+      "status": "passed",
+      "report": "saved-courses-journeys-browser-results.json"
+    },
+    {
+      "file": "saved-courses.spec.ts",
+      "title": "a failed save stays unpressed, retry saves once, and its pinned share only prepares a Club invitation",
+      "project": "webkit",
+      "status": "passed",
+      "report": "saved-courses-journeys-browser-results.json"
+    }
+  ]
+}

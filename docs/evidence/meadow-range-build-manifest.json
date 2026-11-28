@@ -1,0 +1,71 @@
+{
+  "at": "2026-09-23T22:46:24.462Z",
+  "schema": 6,
+  "files": [
+    {
+      "path": "apps/web/src/DrivingRange.tsx",
+      "bytes": 28350,
+      "sha256": "1701bc50562236e99ab1b4de8b0dd5397a7542f2a7f77a9431f93820cdcdcbf0"
+    },
+    {
+      "path": "apps/web/src/driving-range.css",
+      "bytes": 18833,
+      "sha256": "b03d5c1d2bda185e8fb495b013603b77a2b5e7d1bf178e5b1b27d2d1da23e471"
+    },
+    {
+      "path": "apps/web/src/range-model.ts",
+      "bytes": 5354,
+      "sha256": "bf8e62cdc2cb910cf9a197483c1f1097b8ad831d872a3ac42857ae73c89fd3f5"
+    },
+    {
+      "path": "apps/web/src/App.tsx",
+      "bytes": 54746,
+      "sha256": "b9b878991b00dbd3e6b4a0f20d90e2c9f9b63cf8759809aafc9eadf9735640e5"
+    },
+    {
+      "path": "apps/web/src/Discovery.tsx",
+      "bytes": 14752,
+      "sha256": "09a02bb4a4e7091e9fffba7b03e67b9eb1b8a3b1be20f1990cb323076e30fef0"
+    },
+    {
+      "path": "apps/web/src/home.css",
+      "bytes": 14147,
+      "sha256": "7a58d0e05867b84afdd6f1827508cb534b8461d56fa59abca8c9b3dc52ea32f7"
+    },
+    {
+      "path": "apps/web/src/ShareDialog.tsx",
+      "bytes": 6077,
+      "sha256": "a1c8d141c53fe08c5dd0d2d0bd5d2f63e49daafb807c5572fe943e4092d9bdf3"
+    },
+    {
+      "path": "apps/server/src/pages.ts",
+      "bytes": 20350,
+      "sha256": "68d2fc05e6459b77fad4e360567cd6e5ee280f41290058037ec5b04513c737f1"
+    },
+    {
+      "path": "dist/web/index.html",
+      "bytes": 1920,
+      "sha256": "7fd488357e6f94f2276ade52f62905911a8b291bb389da1b6517a55a68d2cba8"
+    },
+    {
+      "path": "dist/web/assets/DrivingRange-B4GkJw5O.js",
+      "bytes": 25493,
+      "sha256": "4b52632b7c5bde31d9cec4c0d4102a57f3c1cf5395057984fd5dfe6faeeb4113"
+    },
+    {
+      "path": "dist/web/assets/DrivingRange-QT0Ts6qE.css",
+      "bytes": 18399,
+      "sha256": "a4e5110286f470a3a507658dbe0789fe9d7769d06254787f6a4a005b05866500"
+    },
+    {
+      "path": "dist/web/assets/index-3a8JszZz.css",
+      "bytes": 58526,
+      "sha256": "5f9aba5e6d10e6caf9ed55c5028dcfad300d103cf498dfe7b56ef367f6510982"
+    },
+    {
+      "path": "dist/web/assets/index-BOP7EMrC.js",
+      "bytes": 406692,
+      "sha256": "c86591d00281baa8b0b528f7f994767eb3f8d0b80aee8bd822e2578610827097"
+    }
+  ]
+}

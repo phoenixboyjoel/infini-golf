@@ -1,0 +1,4587 @@
+{
+  "description": "Original version 2 range model captured before momentum retuning. Endpoint and score outputs must remain identical.",
+  "capturedAt": "2026-09-24T22:36:49.956Z",
+  "sourceSha256": "3bd7aae3b43bbdcd0887d3d286f50aab45c17f30d124f3c6e54ae9f2ccaf3d10",
+  "limits": {
+    "minAngle": -50,
+    "maxAngle": 50,
+    "minPower": 0,
+    "maxPower": 100,
+    "maxCarry": 300,
+    "maxTotalDistance": 335,
+    "loftDegrees": 32,
+    "gravity": 9.81
+  },
+  "ground": {
+    "bounces": [
+      {
+        "vertical": 0.24,
+        "horizontal": 0.25
+      },
+      {
+        "vertical": 0.4,
+        "horizontal": 0.68
+      }
+    ],
+    "rollRetention": 0.85,
+    "deceleration": 2.031177259628586
+  },
+  "targets": [
+    {
+      "id": "clover",
+      "name": "Clover",
+      "x": -30,
+      "y": 65,
+      "radius": 20,
+      "basePoints": 20
+    },
+    {
+      "id": "daisy",
+      "name": "Daisy",
+      "x": 45,
+      "y": 110,
+      "radius": 23,
+      "basePoints": 35
+    },
+    {
+      "id": "poppy",
+      "name": "Poppy",
+      "x": -66,
+      "y": 160,
+      "radius": 26,
+      "basePoints": 50
+    },
+    {
+      "id": "sunflower",
+      "name": "Sunflower",
+      "x": 72,
+      "y": 215,
+      "radius": 29,
+      "basePoints": 75
+    },
+    {
+      "id": "bluebell",
+      "name": "Bluebell",
+      "x": -20,
+      "y": 278,
+      "radius": 33,
+      "basePoints": 100
+    }
+  ],
+  "metrics": [
+    {
+      "power": 25,
+      "carry": 75,
+      "carryDuration": 3.0910479204179264,
+      "bounceDistance": 5.723999999999998,
+      "bounceDurations": [
+        0.7418515009003023,
+        0.29674060036012095
+      ],
+      "bounceHeights": [
+        0.6748589000620733,
+        0.10797742400993175
+      ],
+      "rollEntrySpeed": 3.50609252234909,
+      "rollDistance": 3.0259999999999962,
+      "rollDuration": 1.726138132813776,
+      "deceleration": 2.031177259628586,
+      "totalDuration": 5.855778154492126,
+      "totalDistance": 83.75
+    },
+    {
+      "power": 50,
+      "carry": 150,
+      "carryDuration": 4.3714018910001835,
+      "bounceDistance": 11.447999999999995,
+      "bounceDurations": [
+        1.0491364538400438,
+        0.4196545815360176
+      ],
+      "bounceHeights": [
+        1.3497178001241468,
+        0.2159548480198635
+      ],
+      "rollEntrySpeed": 4.958363596040977,
+      "rollDistance": 6.0519999999999925,
+      "rollDuration": 2.441127957954613,
+      "deceleration": 2.031177259628586,
+      "totalDuration": 8.281320884330858,
+      "totalDistance": 167.5
+    },
+    {
+      "power": 80,
+      "carry": 240,
+      "carryDuration": 5.529434617411075,
+      "bounceDistance": 18.316799999999994,
+      "bounceDurations": [
+        1.327064308178658,
+        0.5308257232714633
+      ],
+      "bounceHeights": [
+        2.1595484801986347,
+        0.3455277568317816
+      ],
+      "rollEntrySpeed": 6.271888972301012,
+      "rollDistance": 9.6832,
+      "rollDuration": 3.0878097628209304,
+      "deceleration": 2.031177259628586,
+      "totalDuration": 10.475134411682127,
+      "totalDistance": 268
+    },
+    {
+      "power": 100,
+      "carry": 300,
+      "carryDuration": 6.182095840835853,
+      "bounceDistance": 22.895999999999994,
+      "bounceDurations": [
+        1.4837030018006045,
+        0.5934812007202419
+      ],
+      "bounceHeights": [
+        2.699435600248293,
+        0.431909696039727
+      ],
+      "rollEntrySpeed": 7.01218504469818,
+      "rollDistance": 12.103999999999985,
+      "rollDuration": 3.452276265627552,
+      "deceleration": 2.031177259628586,
+      "totalDuration": 11.711556308984251,
+      "totalDistance": 335
+    }
+  ],
+  "compatibility": {
+    "grid": {
+      "angles": [
+        -50,
+        -45,
+        -40,
+        -35,
+        -30,
+        -25,
+        -20,
+        -15,
+        -10,
+        -5,
+        0,
+        5,
+        10,
+        15,
+        20,
+        25,
+        30,
+        35,
+        40,
+        45,
+        50
+      ],
+      "powers": [
+        0,
+        0.5,
+        1,
+        1.5,
+        2,
+        2.5,
+        3,
+        3.5,
+        4,
+        4.5,
+        5,
+        5.5,
+        6,
+        6.5,
+        7,
+        7.5,
+        8,
+        8.5,
+        9,
+        9.5,
+        10,
+        10.5,
+        11,
+        11.5,
+        12,
+        12.5,
+        13,
+        13.5,
+        14,
+        14.5,
+        15,
+        15.5,
+        16,
+        16.5,
+        17,
+        17.5,
+        18,
+        18.5,
+        19,
+        19.5,
+        20,
+        20.5,
+        21,
+        21.5,
+        22,
+        22.5,
+        23,
+        23.5,
+        24,
+        24.5,
+        25,
+        25.5,
+        26,
+        26.5,
+        27,
+        27.5,
+        28,
+        28.5,
+        29,
+        29.5,
+        30,
+        30.5,
+        31,
+        31.5,
+        32,
+        32.5,
+        33,
+        33.5,
+        34,
+        34.5,
+        35,
+        35.5,
+        36,
+        36.5,
+        37,
+        37.5,
+        38,
+        38.5,
+        39,
+        39.5,
+        40,
+        40.5,
+        41,
+        41.5,
+        42,
+        42.5,
+        43,
+        43.5,
+        44,
+        44.5,
+        45,
+        45.5,
+        46,
+        46.5,
+        47,
+        47.5,
+        48,
+        48.5,
+        49,
+        49.5,
+        50,
+        50.5,
+        51,
+        51.5,
+        52,
+        52.5,
+        53,
+        53.5,
+        54,
+        54.5,
+        55,
+        55.5,
+        56,
+        56.5,
+        57,
+        57.5,
+        58,
+        58.5,
+        59,
+        59.5,
+        60,
+        60.5,
+        61,
+        61.5,
+        62,
+        62.5,
+        63,
+        63.5,
+        64,
+        64.5,
+        65,
+        65.5,
+        66,
+        66.5,
+        67,
+        67.5,
+        68,
+        68.5,
+        69,
+        69.5,
+        70,
+        70.5,
+        71,
+        71.5,
+        72,
+        72.5,
+        73,
+        73.5,
+        74,
+        74.5,
+        75,
+        75.5,
+        76,
+        76.5,
+        77,
+        77.5,
+        78,
+        78.5,
+        79,
+        79.5,
+        80,
+        80.5,
+        81,
+        81.5,
+        82,
+        82.5,
+        83,
+        83.5,
+        84,
+        84.5,
+        85,
+        85.5,
+        86,
+        86.5,
+        87,
+        87.5,
+        88,
+        88.5,
+        89,
+        89.5,
+        90,
+        90.5,
+        91,
+        91.5,
+        92,
+        92.5,
+        93,
+        93.5,
+        94,
+        94.5,
+        95,
+        95.5,
+        96,
+        96.5,
+        97,
+        97.5,
+        98,
+        98.5,
+        99,
+        99.5,
+        100
+      ],
+      "cases": 4221,
+      "sha256": "d1c1ddde9f58bed6ae347a26e640adc7b23ac83ed739169ed5dd043279700e6b"
+    },
+    "ringBoundaryShots": [
+      {
+        "command": {
+          "angle": -24.775140568831922,
+          "power": 21.369882183994555
+        },
+        "valid": true,
+        "clamped": false,
+        "totalDistance": 71.58910531638176,
+        "landing": {
+          "x": -30,
+          "y": 65
+        },
+        "score": {
+          "targetId": "clover",
+          "ring": "center",
+          "distancePoints": 20,
+          "accuracyBonus": 40,
+          "points": 60,
+          "errorM": 0
+        }
+      },
+      {
+        "command": {
+          "angle": -24.775140568831922,
+          "power": 21.369882183994555
+        },
+        "valid": true,
+        "clamped": false,
+        "totalDistance": 71.58910531638176,
+        "landing": {
+          "x": -30,
+          "y": 65
+        },
+        "score": {
+          "targetId": "clover",
+          "ring": "center",
+          "distancePoints": 20,
+          "accuracyBonus": 40,
+          "points": 60,
+          "errorM": 0
+        }
+      },
+      {
+        "command": {
+          "angle": -24.775140568831922,
+          "power": 21.369882183994555
+        },
+        "valid": true,
+        "clamped": false,
+        "totalDistance": 71.58910531638176,
+        "landing": {
+          "x": -30,
+          "y": 65
+        },
+        "score": {
+          "targetId": "clover",
+          "ring": "center",
+          "distancePoints": 20,
+          "accuracyBonus": 40,
+          "points": 60,
+          "errorM": 0
+        }
+      },
+      {
+        "command": {
+          "angle": -24.775140568831922,
+          "power": 21.369882183994555
+        },
+        "valid": true,
+        "clamped": false,
+        "totalDistance": 71.58910531638176,
+        "landing": {
+          "x": -30,
+          "y": 65
+        },
+        "score": {
+          "targetId": "clover",
+          "ring": "center",
+          "distancePoints": 20,
+          "accuracyBonus": 40,
+          "points": 60,
+          "errorM": 0
+        }
+      },
+      {
+        "command": {
+          "angle": -19.74685222244545,
+          "power": 20.615275007253686
+        },
+        "valid": true,
+        "clamped": false,
+        "totalDistance": 69.06117127429985,
+        "landing": {
+          "x": -23.333353333333335,
+          "y": 65.00000000000001
+        },
+        "score": {
+          "targetId": "clover",
+          "ring": "center",
+          "distancePoints": 20,
+          "accuracyBonus": 40,
+          "points": 60,
+          "errorM": 6.666646666666665
+        }
+      },
+      {
+        "command": {
+          "angle": -22.71441804846927,
+          "power": 23.191759708425387
+        },
+        "valid": true,
+        "clamped": false,
+        "totalDistance": 77.69239502322505,
+        "landing": {
+          "x": -30,
+          "y": 71.66664666666667
+        },
+        "score": {
+          "targetId": "clover",
+          "ring": "center",
+          "distancePoints": 20,
+          "accuracyBonus": 40,
+          "points": 60,
+          "errorM": 6.666646666666665
+        }
+      },
+      {
+        "command": {
+          "angle": -29.427443029410014,
+          "power": 22.27722410876776
+        },
+        "valid": true,
+        "clamped": false,
+        "totalDistance": 74.628700764372,
+        "landing": {
+          "x": -36.666646666666665,
+          "y": 65
+        },
+        "score": {
+          "targetId": "clover",
+          "ring": "center",
+          "distancePoints": 20,
+          "accuracyBonus": 40,
+          "points": 60,
+          "errorM": 6.666646666666665
+        }
+      },
+      {
+        "command": {
+          "angle": -27.216103567710952,
+          "power": 19.580770139185503
+        },
+        "valid": true,
+        "clamped": false,
+        "totalDistance": 65.59557996627143,
+        "landing": {
+          "x": -29.999999999999996,
+          "y": 58.33335333333333
+        },
+        "score": {
+          "targetId": "clover",
+          "ring": "center",
+          "distancePoints": 20,
+          "accuracyBonus": 40,
+          "points": 60,
+          "errorM": 6.666646666666672
+        }
+      },
+      {
+        "command": {
+          "angle": -19.746836605426125,
+          "power": 20.61527299014991
+        },
+        "valid": true,
+        "clamped": false,
+        "totalDistance": 69.0611645170022,
+        "landing": {
+          "x": -23.333333333333336,
+          "y": 64.99999999999999
+        },
+        "score": {
+          "targetId": "clover",
+          "ring": "center",
+          "distancePoints": 20,
+          "accuracyBonus": 40,
+          "points": 60,
+          "errorM": 6.666666666666664
+        }
+      },
+      {
+        "command": {
+          "angle": -22.714412353167234,
+          "power": 23.191765215535654
+        },
+        "valid": true,
+        "clamped": false,
+        "totalDistance": 77.69241347204444,
+        "landing": {
+          "x": -29.999999999999996,
+          "y": 71.66666666666667
+        },
+        "score": {
+          "targetId": "clover",
+          "ring": "center",
+          "distancePoints": 20,
+          "accuracyBonus": 40,
+          "points": 60,
+          "errorM": 6.666666666666671
+        }
+      },
+      {
+        "command": {
+          "angle": -29.42745640318974,
+          "power": 22.27722704202797
+        },
+        "valid": true,
+        "clamped": false,
+        "totalDistance": 74.6287105907937,
+        "landing": {
+          "x": -36.666666666666664,
+          "y": 65
+        },
+        "score": {
+          "targetId": "clover",
+          "ring": "center",
+          "distancePoints": 20,
+          "accuracyBonus": 40,
+          "points": 60,
+          "errorM": 6.666666666666664
+        }
+      },
+      {
+        "command": {
+          "angle": -27.216111557307475,
+          "power": 19.58076483000441
+        },
+        "valid": true,
+        "clamped": false,
+        "totalDistance": 65.59556218051476,
+        "landing": {
+          "x": -30,
+          "y": 58.333333333333336
+        },
+        "score": {
+          "targetId": "clover",
+          "ring": "center",
+          "distancePoints": 20,
+          "accuracyBonus": 40,
+          "points": 60,
+          "errorM": 6.666666666666664
+        }
+      },
+      {
+        "command": {
+          "angle": -19.74682098840374,
+          "power": 20.61527097304767
+        },
+        "valid": true,
+        "clamped": false,
+        "totalDistance": 69.0611577597097,
+        "landing": {
+          "x": -23.33331333333334,
+          "y": 65
+        },
+        "score": {
+          "targetId": "clover",
+          "ring": "middle",
+          "distancePoints": 20,
+          "accuracyBonus": 20,
+          "points": 40,
+          "errorM": 6.66668666666666
+        }
+      },
+      {
+        "command": {
+          "angle": -22.71440665786791,
+          "power": 23.191770722646144
+        },
+        "valid": true,
+        "clamped": false,
+        "totalDistance": 77.69243192086458,
+        "landing": {
+          "x": -30.000000000000004,
+          "y": 71.66668666666666
+        },
+        "score": {
+          "targetId": "clover",
+          "ring": "middle",
+          "distancePoints": 20,
+          "accuracyBonus": 20,
+          "points": 40,
+          "errorM": 6.6666866666666635
+        }
+      },
+      {
+        "command": {
+          "angle": -29.427469776965935,
+          "power": 22.277229975289394
+        },
+        "valid": true,
+        "clamped": false,
+        "totalDistance": 74.62872041721947,
+        "landing": {
+          "x": -36.666686666666656,
+          "y": 65
+        },
+        "score": {
+          "targetId": "clover",
+          "ring": "middle",
+          "distancePoints": 20,
+          "accuracyBonus": 20,
+          "points": 40,
+          "errorM": 6.666686666666656
+        }
+      },
+      {
+        "command": {
+          "angle": -27.216119546908335,
+          "power": 19.58075952082369
+        },
+        "valid": true,
+        "clamped": false,
+        "totalDistance": 65.59554439475936,
+        "landing": {
+          "x": -30.000000000000007,
+          "y": 58.33331333333334
+        },
+        "score": {
+          "targetId": "clover",
+          "ring": "middle",
+          "distancePoints": 20,
+          "accuracyBonus": 20,
+          "points": 40,
+          "errorM": 6.6666866666666635
+        }
+      },
+      {
+        "command": {
+          "angle": -14.381411132992412,
+          "power": 20.030670278060036
+        },
+        "valid": true,
+        "clamped": false,
+        "totalDistance": 67.10274543150112,
+        "landing": {
+          "x": -16.66668666666667,
+          "y": 65
+        },
+        "score": {
+          "targetId": "clover",
+          "ring": "middle",
+          "distancePoints": 20,
+          "accuracyBonus": 20,
+          "points": 40,
+          "errorM": 13.33331333333333
+        }
+      },
+      {
+        "command": {
+          "angle": -20.955781616495248,
+          "power": 25.03925717530629
+        },
+        "valid": true,
+        "clamped": false,
+        "totalDistance": 83.88151153727607,
+        "landing": {
+          "x": -30.000000000000004,
+          "y": 78.33331333333334
+        },
+        "score": {
+          "targetId": "clover",
+          "ring": "middle",
+          "distancePoints": 20,
+          "accuracyBonus": 20,
+          "points": 40,
+          "errorM": 13.333313333333336
+        }
+      },
+      {
+        "command": {
+          "angle": -33.690055320959935,
+          "power": 23.31948254956745
+        },
+        "valid": true,
+        "clamped": false,
+        "totalDistance": 78.12026654105095,
+        "landing": {
+          "x": -43.33331333333334,
+          "y": 65
+        },
+        "score": {
+          "targetId": "clover",
+          "ring": "middle",
+          "distancePoints": 20,
+          "accuracyBonus": 20,
+          "points": 40,
+          "errorM": 13.333313333333336
+        }
+      },
+      {
+        "command": {
+          "angle": -30.1413759210366,
+          "power": 17.834282107133188
+        },
+        "valid": true,
+        "clamped": false,
+        "totalDistance": 59.744845058896175,
+        "landing": {
+          "x": -30.000000000000004,
+          "y": 51.66668666666666
+        },
+        "score": {
+          "targetId": "clover",
+          "ring": "middle",
+          "distancePoints": 20,
+          "accuracyBonus": 20,
+          "points": 40,
+          "errorM": 13.333313333333336
+        }
+      },
+      {
+        "command": {
+          "angle": -14.381394591090608,
+          "power": 20.030668795221292
+        },
+        "valid": true,
+        "clamped": false,
+        "totalDistance": 67.10274046399134,
+        "landing": {
+          "x": -16.666666666666675,
+          "y": 65.00000000000003
+        },
+        "score": {
+          "targetId": "clover",
+          "ring": "middle",
+          "distancePoints": 20,
+          "accuracyBonus": 20,
+          "points": 40,
+          "errorM": 13.333333333333325
+        }
+      },
+      {
+        "command": {
+          "angle": -20.955776730632184,
+          "power": 25.03926275057039
+        },
+        "valid": true,
+        "clamped": false,
+        "totalDistance": 83.8815302144108,
+        "landing": {
+          "x": -30,
+          "y": 78.33333333333334
+        },
+        "score": {
+          "targetId": "clover",
+          "ring": "middle",
+          "distancePoints": 20,
+          "accuracyBonus": 20,
+          "points": 40,
+          "errorM": 13.333333333333343
+        }
+      },
+      {
+        "command": {
+          "angle": -33.690067525979785,
+          "power": 23.31948586120988
+        },
+        "valid": true,
+        "clamped": false,
+        "totalDistance": 78.1202776350531,
+        "landing": {
+          "x": -43.33333333333333,
+          "y": 65
+        },
+        "score": {
+          "targetId": "clover",
+          "ring": "middle",
+          "distancePoints": 20,
+          "accuracyBonus": 20,
+          "points": 40,
+          "errorM": 13.333333333333329
+        }
+      },
+      {
+        "command": {
+          "angle": -30.141385552075345,
+          "power": 17.834276944213855
+        },
+        "valid": true,
+        "clamped": false,
+        "totalDistance": 59.74482776311642,
+        "landing": {
+          "x": -30.00000000000001,
+          "y": 51.66666666666668
+        },
+        "score": {
+          "targetId": "clover",
+          "ring": "middle",
+          "distancePoints": 20,
+          "accuracyBonus": 20,
+          "points": 40,
+          "errorM": 13.333333333333321
+        }
+      },
+      {
+        "command": {
+          "angle": -14.381378049186349,
+          "power": 20.03066731238421
+        },
+        "valid": true,
+        "clamped": false,
+        "totalDistance": 67.1027354964871,
+        "landing": {
+          "x": -16.666646666666665,
+          "y": 64.99999999999999
+        },
+        "score": {
+          "targetId": "clover",
+          "ring": "outer",
+          "distancePoints": 20,
+          "accuracyBonus": 0,
+          "points": 20,
+          "errorM": 13.333353333333335
+        }
+      },
+      {
+        "command": {
+          "angle": -20.9557718447713,
+          "power": 25.03926832583467
+        },
+        "valid": true,
+        "clamped": false,
+        "totalDistance": 83.88154889154613,
+        "landing": {
+          "x": -29.999999999999996,
+          "y": 78.33335333333333
+        },
+        "score": {
+          "targetId": "clover",
+          "ring": "outer",
+          "distancePoints": 20,
+          "accuracyBonus": 0,
+          "points": 20,
+          "errorM": 13.333353333333335
+        }
+      },
+      {
+        "command": {
+          "angle": -33.69007973099618,
+          "power": 23.319489172853373
+        },
+        "valid": true,
+        "clamped": false,
+        "totalDistance": 78.1202887290588,
+        "landing": {
+          "x": -43.333353333333335,
+          "y": 65
+        },
+        "score": {
+          "targetId": "clover",
+          "ring": "outer",
+          "distancePoints": 20,
+          "accuracyBonus": 0,
+          "points": 20,
+          "errorM": 13.333353333333335
+        }
+      },
+      {
+        "command": {
+          "angle": -30.14139518311967,
+          "power": 17.83427178129502
+        },
+        "valid": true,
+        "clamped": false,
+        "totalDistance": 59.74481046733831,
+        "landing": {
+          "x": -30,
+          "y": 51.66664666666666
+        },
+        "score": {
+          "targetId": "clover",
+          "ring": "outer",
+          "distancePoints": 20,
+          "accuracyBonus": 0,
+          "points": 20,
+          "errorM": 13.333353333333342
+        }
+      },
+      {
+        "command": {
+          "angle": -8.746179484407214,
+          "power": 19.631264248052595
+        },
+        "valid": true,
+        "clamped": false,
+        "totalDistance": 65.7647352309762,
+        "landing": {
+          "x": -10.000020000000003,
+          "y": 65.00000000000001
+        },
+        "score": {
+          "targetId": "clover",
+          "ring": "outer",
+          "distancePoints": 20,
+          "accuracyBonus": 0,
+          "points": 20,
+          "errorM": 19.999979999999997
+        }
+      },
+      {
+        "command": {
+          "angle": -19.44003905925003,
+          "power": 26.90709344083382
+        },
+        "valid": true,
+        "clamped": false,
+        "totalDistance": 90.13876302679328,
+        "landing": {
+          "x": -29.999999999999996,
+          "y": 84.99997999999998
+        },
+        "score": {
+          "targetId": "clover",
+          "ring": "outer",
+          "distancePoints": 20,
+          "accuracyBonus": 0,
+          "points": 20,
+          "errorM": 19.99997999999998
+        }
+      },
+      {
+        "command": {
+          "angle": -37.56858095306178,
+          "power": 24.47942840002088
+        },
+        "valid": true,
+        "clamped": false,
+        "totalDistance": 82.00608514006994,
+        "landing": {
+          "x": -49.99998000000001,
+          "y": 65
+        },
+        "score": {
+          "targetId": "clover",
+          "ring": "outer",
+          "distancePoints": 20,
+          "accuracyBonus": 0,
+          "points": 20,
+          "errorM": 19.999980000000008
+        }
+      },
+      {
+        "command": {
+          "angle": -33.690055773002996,
+          "power": 16.144264409840854
+        },
+        "valid": true,
+        "clamped": false,
+        "totalDistance": 54.08328577296687,
+        "landing": {
+          "x": -30.000000000000004,
+          "y": 45.00002
+        },
+        "score": {
+          "targetId": "clover",
+          "ring": "outer",
+          "distancePoints": 20,
+          "accuracyBonus": 0,
+          "points": 20,
+          "errorM": 19.99998
+        }
+      },
+      {
+        "command": {
+          "angle": -8.74616226255521,
+          "power": 19.631263340247617
+        },
+        "valid": true,
+        "clamped": false,
+        "totalDistance": 65.76473218982952,
+        "landing": {
+          "x": -10,
+          "y": 64.99999999999999
+        },
+        "score": {
+          "targetId": "clover",
+          "ring": "outer",
+          "distancePoints": 20,
+          "accuracyBonus": 0,
+          "points": 20,
+          "errorM": 20
+        }
+      },
+      {
+        "command": {
+          "angle": -19.44003482817619,
+          "power": 26.90709907062679
+        },
+        "valid": true,
+        "clamped": false,
+        "totalDistance": 90.13878188659974,
+        "landing": {
+          "x": -30.000000000000004,
+          "y": 85.00000000000001
+        },
+        "score": {
+          "targetId": "clover",
+          "ring": "outer",
+          "distancePoints": 20,
+          "accuracyBonus": 0,
+          "points": 20,
+          "errorM": 20.000000000000014
+        }
+      },
+      {
+        "command": {
+          "angle": -37.568592028827496,
+          "power": 24.479432040084664
+        },
+        "valid": true,
+        "clamped": false,
+        "totalDistance": 82.00609733428362,
+        "landing": {
+          "x": -50,
+          "y": 65
+        },
+        "score": {
+          "targetId": "clover",
+          "ring": "outer",
+          "distancePoints": 20,
+          "accuracyBonus": 0,
+          "points": 20,
+          "errorM": 20
+        }
+      },
+      {
+        "command": {
+          "angle": -33.69006752597979,
+          "power": 16.14425944237607
+        },
+        "valid": true,
+        "clamped": false,
+        "totalDistance": 54.08326913195984,
+        "landing": {
+          "x": -30,
+          "y": 44.99999999999999
+        },
+        "score": {
+          "targetId": "clover",
+          "ring": "outer",
+          "distancePoints": 20,
+          "accuracyBonus": 0,
+          "points": 20,
+          "errorM": 20.000000000000007
+        }
+      },
+      {
+        "command": {
+          "angle": -8.746145040701613,
+          "power": 19.631262432444423
+        },
+        "valid": true,
+        "clamped": false,
+        "totalDistance": 65.76472914868882,
+        "landing": {
+          "x": -9.999980000000003,
+          "y": 65
+        },
+        "score": {
+          "targetId": null,
+          "ring": "miss",
+          "distancePoints": 0,
+          "accuracyBonus": 0,
+          "points": 0,
+          "errorM": null
+        }
+      },
+      {
+        "command": {
+          "angle": -19.44003059710413,
+          "power": 26.907104700419893
+        },
+        "valid": true,
+        "clamped": false,
+        "totalDistance": 90.13880074640664,
+        "landing": {
+          "x": -30,
+          "y": 85.00001999999999
+        },
+        "score": {
+          "targetId": null,
+          "ring": "miss",
+          "distancePoints": 0,
+          "accuracyBonus": 0,
+          "points": 0,
+          "errorM": null
+        }
+      },
+      {
+        "command": {
+          "angle": -37.56860310458992,
+          "power": 24.47943568014937
+        },
+        "valid": true,
+        "clamped": false,
+        "totalDistance": 82.00610952850039,
+        "landing": {
+          "x": -50.000020000000006,
+          "y": 65.00000000000001
+        },
+        "score": {
+          "targetId": null,
+          "ring": "miss",
+          "distancePoints": 0,
+          "accuracyBonus": 0,
+          "points": 0,
+          "errorM": null
+        }
+      },
+      {
+        "command": {
+          "angle": -33.690079278963815,
+          "power": 16.144254474911968
+        },
+        "valid": true,
+        "clamped": false,
+        "totalDistance": 54.08325249095509,
+        "landing": {
+          "x": -30,
+          "y": 44.99998
+        },
+        "score": {
+          "targetId": null,
+          "ring": "miss",
+          "distancePoints": 0,
+          "accuracyBonus": 0,
+          "points": 0,
+          "errorM": null
+        }
+      },
+      {
+        "command": {
+          "angle": 22.24902365721237,
+          "power": 35.4772069373275
+        },
+        "valid": true,
+        "clamped": false,
+        "totalDistance": 118.84864324004712,
+        "landing": {
+          "x": 45,
+          "y": 110
+        },
+        "score": {
+          "targetId": "daisy",
+          "ring": "center",
+          "distancePoints": 35,
+          "accuracyBonus": 70,
+          "points": 105,
+          "errorM": 0
+        }
+      },
+      {
+        "command": {
+          "angle": 22.24902365721237,
+          "power": 35.4772069373275
+        },
+        "valid": true,
+        "clamped": false,
+        "totalDistance": 118.84864324004712,
+        "landing": {
+          "x": 45,
+          "y": 110
+        },
+        "score": {
+          "targetId": "daisy",
+          "ring": "center",
+          "distancePoints": 35,
+          "accuracyBonus": 70,
+          "points": 105,
+          "errorM": 0
+        }
+      },
+      {
+        "command": {
+          "angle": 22.24902365721237,
+          "power": 35.4772069373275
+        },
+        "valid": true,
+        "clamped": false,
+        "totalDistance": 118.84864324004712,
+        "landing": {
+          "x": 45,
+          "y": 110
+        },
+        "score": {
+          "targetId": "daisy",
+          "ring": "center",
+          "distancePoints": 35,
+          "accuracyBonus": 70,
+          "points": 105,
+          "errorM": 0
+        }
+      },
+      {
+        "command": {
+          "angle": 22.24902365721237,
+          "power": 35.4772069373275
+        },
+        "valid": true,
+        "clamped": false,
+        "totalDistance": 118.84864324004712,
+        "landing": {
+          "x": 45,
+          "y": 110
+        },
+        "score": {
+          "targetId": "daisy",
+          "ring": "center",
+          "distancePoints": 35,
+          "accuracyBonus": 70,
+          "points": 105,
+          "errorM": 0
+        }
+      },
+      {
+        "command": {
+          "angle": 25.584524798138137,
+          "power": 36.40539955779223
+        },
+        "valid": true,
+        "clamped": false,
+        "totalDistance": 121.95808851860397,
+        "landing": {
+          "x": 52.66664366666667,
+          "y": 110.00000000000001
+        },
+        "score": {
+          "targetId": "daisy",
+          "ring": "center",
+          "distancePoints": 35,
+          "accuracyBonus": 70,
+          "points": 105,
+          "errorM": 7.666643666666673
+        }
+      },
+      {
+        "command": {
+          "angle": 20.928670326988886,
+          "power": 37.60535245762351
+        },
+        "valid": true,
+        "clamped": false,
+        "totalDistance": 125.97793073303876,
+        "landing": {
+          "x": 45.00000000000001,
+          "y": 117.66664366666669
+        },
+        "score": {
+          "targetId": "daisy",
+          "ring": "center",
+          "distancePoints": 35,
+          "accuracyBonus": 70,
+          "points": 105,
+          "errorM": 7.666643666666687
+        }
+      },
+      {
+        "command": {
+          "angle": 18.746911725387424,
+          "power": 34.67544134655605
+        },
+        "valid": true,
+        "clamped": false,
+        "totalDistance": 116.16272851096275,
+        "landing": {
+          "x": 37.333356333333334,
+          "y": 109.99999999999999
+        },
+        "score": {
+          "targetId": "daisy",
+          "ring": "center",
+          "distancePoints": 35,
+          "accuracyBonus": 70,
+          "points": 105,
+          "errorM": 7.6666436666666655
+        }
+      },
+      {
+        "command": {
+          "angle": 23.73697975235237,
+          "power": 33.37029841159436
+        },
+        "valid": true,
+        "clamped": false,
+        "totalDistance": 111.79049967884112,
+        "landing": {
+          "x": 45.00000000000001,
+          "y": 102.33335633333334
+        },
+        "score": {
+          "targetId": "daisy",
+          "ring": "center",
+          "distancePoints": 35,
+          "accuracyBonus": 70,
+          "points": 105,
+          "errorM": 7.666643666666658
+        }
+      },
+      {
+        "command": {
+          "angle": 25.584534544037,
+          "power": 36.40540252267919
+        },
+        "valid": true,
+        "clamped": false,
+        "totalDistance": 121.95809845097527,
+        "landing": {
+          "x": 52.66666666666666,
+          "y": 110
+        },
+        "score": {
+          "targetId": "daisy",
+          "ring": "center",
+          "distancePoints": 35,
+          "accuracyBonus": 70,
+          "points": 105,
+          "errorM": 7.666666666666657
+        }
+      },
+      {
+        "command": {
+          "angle": 20.92866659041162,
+          "power": 37.60535887033837
+        },
+        "valid": true,
+        "clamped": false,
+        "totalDistance": 125.97795221563355,
+        "landing": {
+          "x": 45,
+          "y": 117.66666666666669
+        },
+        "score": {
+          "targetId": "daisy",
+          "ring": "center",
+          "distancePoints": 35,
+          "accuracyBonus": 70,
+          "points": 105,
+          "errorM": 7.666666666666686
+        }
+      },
+      {
+        "command": {
+          "angle": 18.746900982783288,
+          "power": 34.67543914000926
+        },
+        "valid": true,
+        "clamped": false,
+        "totalDistance": 116.16272111903103,
+        "landing": {
+          "x": 37.333333333333336,
+          "y": 110
+        },
+        "score": {
+          "targetId": "daisy",
+          "ring": "center",
+          "distancePoints": 35,
+          "accuracyBonus": 70,
+          "points": 105,
+          "errorM": 7.666666666666664
+        }
+      },
+      {
+        "command": {
+          "angle": 23.736984497538682,
+          "power": 33.37029212673821
+        },
+        "valid": true,
+        "clamped": false,
+        "totalDistance": 111.79047862457298,
+        "landing": {
+          "x": 45,
+          "y": 102.33333333333333
+        },
+        "score": {
+          "targetId": "daisy",
+          "ring": "center",
+          "distancePoints": 35,
+          "accuracyBonus": 70,
+          "points": 105,
+          "errorM": 7.666666666666671
+        }
+      },
+      {
+        "command": {
+          "angle": 25.58454428993428,
+          "power": 36.405405487567194
+        },
+        "valid": true,
+        "clamped": false,
+        "totalDistance": 121.9581083833501,
+        "landing": {
+          "x": 52.666689666666656,
+          "y": 109.99999999999999
+        },
+        "score": {
+          "targetId": "daisy",
+          "ring": "middle",
+          "distancePoints": 35,
+          "accuracyBonus": 35,
+          "points": 70,
+          "errorM": 7.666689666666656
+        }
+      },
+      {
+        "command": {
+          "angle": 20.928662853835633,
+          "power": 37.60536528305339
+        },
+        "valid": true,
+        "clamped": false,
+        "totalDistance": 125.97797369822885,
+        "landing": {
+          "x": 45.00000000000001,
+          "y": 117.66668966666666
+        },
+        "score": {
+          "targetId": "daisy",
+          "ring": "middle",
+          "distancePoints": 35,
+          "accuracyBonus": 35,
+          "points": 70,
+          "errorM": 7.666689666666656
+        }
+      },
+      {
+        "command": {
+          "angle": 18.746890240177784,
+          "power": 34.6754369334637
+        },
+        "valid": true,
+        "clamped": false,
+        "totalDistance": 116.1627137271034,
+        "landing": {
+          "x": 37.33331033333333,
+          "y": 110
+        },
+        "score": {
+          "targetId": "daisy",
+          "ring": "middle",
+          "distancePoints": 35,
+          "accuracyBonus": 35,
+          "points": 70,
+          "errorM": 7.66668966666667
+        }
+      },
+      {
+        "command": {
+          "angle": 23.73698924272679,
+          "power": 33.370285841882286
+        },
+        "valid": true,
+        "clamped": false,
+        "totalDistance": 111.79045757030566,
+        "landing": {
+          "x": 45.00000000000001,
+          "y": 102.33331033333334
+        },
+        "score": {
+          "targetId": "daisy",
+          "ring": "middle",
+          "distancePoints": 35,
+          "accuracyBonus": 35,
+          "points": 70,
+          "errorM": 7.666689666666656
+        }
+      },
+      {
+        "command": {
+          "angle": 28.7440917693895,
+          "power": 37.45062341997442
+        },
+        "valid": true,
+        "clamped": false,
+        "totalDistance": 125.45958845691432,
+        "landing": {
+          "x": 60.33331033333332,
+          "y": 110.00000000000001
+        },
+        "score": {
+          "targetId": "daisy",
+          "ring": "middle",
+          "distancePoints": 35,
+          "accuracyBonus": 35,
+          "points": 70,
+          "errorM": 15.333310333333323
+        }
+      },
+      {
+        "command": {
+          "angle": 19.750301093555223,
+          "power": 39.751330719523956
+        },
+        "valid": true,
+        "clamped": false,
+        "totalDistance": 133.16695791040527,
+        "landing": {
+          "x": 45.000000000000014,
+          "y": 125.33331033333336
+        },
+        "score": {
+          "targetId": "daisy",
+          "ring": "middle",
+          "distancePoints": 35,
+          "accuracyBonus": 35,
+          "points": 70,
+          "errorM": 15.333310333333358
+        }
+      },
+      {
+        "command": {
+          "angle": 15.09340241356109,
+          "power": 34.00904375125647
+        },
+        "valid": true,
+        "clamped": false,
+        "totalDistance": 113.93029656670917,
+        "landing": {
+          "x": 29.66668966666667,
+          "y": 109.99999999999999
+        },
+        "score": {
+          "targetId": "daisy",
+          "ring": "middle",
+          "distancePoints": 35,
+          "accuracyBonus": 35,
+          "points": 70,
+          "errorM": 15.33331033333333
+        }
+      },
+      {
+        "command": {
+          "angle": 25.424171103675775,
+          "power": 31.28891109397457
+        },
+        "valid": true,
+        "clamped": false,
+        "totalDistance": 104.81785216481481,
+        "landing": {
+          "x": 45,
+          "y": 94.66668966666666
+        },
+        "score": {
+          "targetId": "daisy",
+          "ring": "middle",
+          "distancePoints": 35,
+          "accuracyBonus": 35,
+          "points": 70,
+          "errorM": 15.333310333333344
+        }
+      },
+      {
+        "command": {
+          "angle": 28.74410097887563,
+          "power": 37.45062672166514
+        },
+        "valid": true,
+        "clamped": false,
+        "totalDistance": 125.45959951757821,
+        "landing": {
+          "x": 60.33333333333333,
+          "y": 110
+        },
+        "score": {
+          "targetId": "daisy",
+          "ring": "middle",
+          "distancePoints": 35,
+          "accuracyBonus": 35,
+          "points": 70,
+          "errorM": 15.333333333333329
+        }
+      },
+      {
+        "command": {
+          "angle": 19.750297749526847,
+          "power": 39.75133718131731
+        },
+        "valid": true,
+        "clamped": false,
+        "totalDistance": 133.166979557413,
+        "landing": {
+          "x": 45.00000000000001,
+          "y": 125.33333333333336
+        },
+        "score": {
+          "targetId": "daisy",
+          "ring": "middle",
+          "distancePoints": 35,
+          "accuracyBonus": 35,
+          "points": 70,
+          "errorM": 15.333333333333357
+        }
+      },
+      {
+        "command": {
+          "angle": 15.093391245835845,
+          "power": 34.009041963482
+        },
+        "valid": true,
+        "clamped": false,
+        "totalDistance": 113.9302905776647,
+        "landing": {
+          "x": 29.66666666666667,
+          "y": 110.00000000000001
+        },
+        "score": {
+          "targetId": "daisy",
+          "ring": "middle",
+          "distancePoints": 35,
+          "accuracyBonus": 35,
+          "points": 70,
+          "errorM": 15.333333333333329
+        }
+      },
+      {
+        "command": {
+          "angle": 25.424176501174593,
+          "power": 31.28890489321412
+        },
+        "valid": true,
+        "clamped": false,
+        "totalDistance": 104.81783139226731,
+        "landing": {
+          "x": 45.00000000000001,
+          "y": 94.66666666666666
+        },
+        "score": {
+          "targetId": "daisy",
+          "ring": "middle",
+          "distancePoints": 35,
+          "accuracyBonus": 35,
+          "points": 70,
+          "errorM": 15.333333333333343
+        }
+      },
+      {
+        "command": {
+          "angle": 28.744110188360136,
+          "power": 37.45063002335682
+        },
+        "valid": true,
+        "clamped": false,
+        "totalDistance": 125.45961057824536,
+        "landing": {
+          "x": 60.333356333333334,
+          "y": 110
+        },
+        "score": {
+          "targetId": "daisy",
+          "ring": "outer",
+          "distancePoints": 35,
+          "accuracyBonus": 0,
+          "points": 35,
+          "errorM": 15.333356333333334
+        }
+      },
+      {
+        "command": {
+          "angle": 19.750294405499556,
+          "power": 39.75134364311079
+        },
+        "valid": true,
+        "clamped": false,
+        "totalDistance": 133.16700120442115,
+        "landing": {
+          "x": 45,
+          "y": 125.33335633333333
+        },
+        "score": {
+          "targetId": "daisy",
+          "ring": "outer",
+          "distancePoints": 35,
+          "accuracyBonus": 0,
+          "points": 35,
+          "errorM": 15.333356333333327
+        }
+      },
+      {
+        "command": {
+          "angle": 15.093380078109423,
+          "power": 34.00904017570881
+        },
+        "valid": true,
+        "clamped": false,
+        "totalDistance": 113.93028458862452,
+        "landing": {
+          "x": 29.666643666666666,
+          "y": 110
+        },
+        "score": {
+          "targetId": "daisy",
+          "ring": "outer",
+          "distancePoints": 35,
+          "accuracyBonus": 0,
+          "points": 35,
+          "errorM": 15.333356333333334
+        }
+      },
+      {
+        "command": {
+          "angle": 25.424181898675545,
+          "power": 31.288898692453955
+        },
+        "valid": true,
+        "clamped": false,
+        "totalDistance": 104.81781061972075,
+        "landing": {
+          "x": 45.00000000000001,
+          "y": 94.66664366666669
+        },
+        "score": {
+          "targetId": "daisy",
+          "ring": "outer",
+          "distancePoints": 35,
+          "accuracyBonus": 0,
+          "points": 35,
+          "errorM": 15.333356333333313
+        }
+      },
+      {
+        "command": {
+          "angle": 31.72359429000072,
+          "power": 38.60337110110774
+        },
+        "valid": true,
+        "clamped": false,
+        "totalDistance": 129.32129318871094,
+        "landing": {
+          "x": 67.99997700000002,
+          "y": 110.00000000000001
+        },
+        "score": {
+          "targetId": "daisy",
+          "ring": "outer",
+          "distancePoints": 35,
+          "accuracyBonus": 0,
+          "points": 35,
+          "errorM": 22.999977000000015
+        }
+      },
+      {
+        "command": {
+          "angle": 18.693039182330683,
+          "power": 41.9123972438551
+        },
+        "valid": true,
+        "clamped": false,
+        "totalDistance": 140.40653076691459,
+        "landing": {
+          "x": 44.99999999999999,
+          "y": 132.99997700000003
+        },
+        "score": {
+          "targetId": "daisy",
+          "ring": "outer",
+          "distancePoints": 35,
+          "accuracyBonus": 0,
+          "points": 35,
+          "errorM": 22.99997700000003
+        }
+      },
+      {
+        "command": {
+          "angle": 11.309943993276125,
+          "power": 33.486099644690945
+        },
+        "valid": true,
+        "clamped": false,
+        "totalDistance": 112.17843380971468,
+        "landing": {
+          "x": 22.00002300000001,
+          "y": 110.00000000000003
+        },
+        "score": {
+          "targetId": "daisy",
+          "ring": "outer",
+          "distancePoints": 35,
+          "accuracyBonus": 0,
+          "points": 35,
+          "errorM": 22.99997699999999
+        }
+      },
+      {
+        "command": {
+          "angle": 27.349869599006773,
+          "power": 29.238503502356245
+        },
+        "valid": true,
+        "clamped": false,
+        "totalDistance": 97.94898673289342,
+        "landing": {
+          "x": 45,
+          "y": 87.000023
+        },
+        "score": {
+          "targetId": "daisy",
+          "ring": "outer",
+          "distancePoints": 35,
+          "accuracyBonus": 0,
+          "points": 35,
+          "errorM": 22.999977
+        }
+      },
+      {
+        "command": {
+          "angle": 31.723602957684026,
+          "power": 38.60337471122915
+        },
+        "valid": true,
+        "clamped": false,
+        "totalDistance": 129.32130528261766,
+        "landing": {
+          "x": 67.99999999999999,
+          "y": 109.99999999999997
+        },
+        "score": {
+          "targetId": "daisy",
+          "ring": "outer",
+          "distancePoints": 35,
+          "accuracyBonus": 0,
+          "points": 35,
+          "errorM": 22.999999999999986
+        }
+      },
+      {
+        "command": {
+          "angle": 18.693036174258197,
+          "power": 41.91240374735728
+        },
+        "valid": true,
+        "clamped": false,
+        "totalDistance": 140.4065525536469,
+        "landing": {
+          "x": 44.99999999999999,
+          "y": 133.00000000000003
+        },
+        "score": {
+          "targetId": "daisy",
+          "ring": "outer",
+          "distancePoints": 35,
+          "accuracyBonus": 0,
+          "points": 35,
+          "errorM": 23.00000000000003
+        }
+      },
+      {
+        "command": {
+          "angle": 11.309932474020213,
+          "power": 33.48609829822127
+        },
+        "valid": true,
+        "clamped": false,
+        "totalDistance": 112.17842929904127,
+        "landing": {
+          "x": 22,
+          "y": 110
+        },
+        "score": {
+          "targetId": "daisy",
+          "ring": "outer",
+          "distancePoints": 35,
+          "accuracyBonus": 0,
+          "points": 35,
+          "errorM": 23
+        }
+      },
+      {
+        "command": {
+          "angle": 27.349875780069876,
+          "power": 29.238497404145384
+        },
+        "valid": true,
+        "clamped": false,
+        "totalDistance": 97.94896630388705,
+        "landing": {
+          "x": 44.99999999999999,
+          "y": 87
+        },
+        "score": {
+          "targetId": "daisy",
+          "ring": "outer",
+          "distancePoints": 35,
+          "accuracyBonus": 0,
+          "points": 35,
+          "errorM": 23
+        }
+      },
+      {
+        "command": {
+          "angle": 31.723611625365724,
+          "power": 38.603378321351464
+        },
+        "valid": true,
+        "clamped": false,
+        "totalDistance": 129.3213173765274,
+        "landing": {
+          "x": 68.000023,
+          "y": 109.99999999999999
+        },
+        "score": {
+          "targetId": null,
+          "ring": "miss",
+          "distancePoints": 0,
+          "accuracyBonus": 0,
+          "points": 0,
+          "errorM": null
+        }
+      },
+      {
+        "command": {
+          "angle": 18.693033166186645,
+          "power": 41.91241025085956
+        },
+        "valid": true,
+        "clamped": false,
+        "totalDistance": 140.40657434037954,
+        "landing": {
+          "x": 44.99999999999999,
+          "y": 133.000023
+        },
+        "score": {
+          "targetId": null,
+          "ring": "miss",
+          "distancePoints": 0,
+          "accuracyBonus": 0,
+          "points": 0,
+          "errorM": null
+        }
+      },
+      {
+        "command": {
+          "angle": 11.30992095476338,
+          "power": 33.48609695175297
+        },
+        "valid": true,
+        "clamped": false,
+        "totalDistance": 112.17842478837245,
+        "landing": {
+          "x": 21.99997700000001,
+          "y": 110.00000000000001
+        },
+        "score": {
+          "targetId": null,
+          "ring": "miss",
+          "distancePoints": 0,
+          "accuracyBonus": 0,
+          "points": 0,
+          "errorM": null
+        }
+      },
+      {
+        "command": {
+          "angle": 27.34988196113556,
+          "power": 29.238491305934865
+        },
+        "valid": true,
+        "clamped": false,
+        "totalDistance": 97.9489458748818,
+        "landing": {
+          "x": 44.99999999999998,
+          "y": 86.99997699999999
+        },
+        "score": {
+          "targetId": null,
+          "ring": "miss",
+          "distancePoints": 0,
+          "accuracyBonus": 0,
+          "points": 0,
+          "errorM": null
+        }
+      },
+      {
+        "command": {
+          "angle": -22.416147479343643,
+          "power": 51.66507972852522
+        },
+        "valid": true,
+        "clamped": false,
+        "totalDistance": 173.07801709055948,
+        "landing": {
+          "x": -66,
+          "y": 160
+        },
+        "score": {
+          "targetId": "poppy",
+          "ring": "center",
+          "distancePoints": 50,
+          "accuracyBonus": 100,
+          "points": 150,
+          "errorM": 0
+        }
+      },
+      {
+        "command": {
+          "angle": -22.416147479343643,
+          "power": 51.66507972852522
+        },
+        "valid": true,
+        "clamped": false,
+        "totalDistance": 173.07801709055948,
+        "landing": {
+          "x": -66,
+          "y": 160
+        },
+        "score": {
+          "targetId": "poppy",
+          "ring": "center",
+          "distancePoints": 50,
+          "accuracyBonus": 100,
+          "points": 150,
+          "errorM": 0
+        }
+      },
+      {
+        "command": {
+          "angle": -22.416147479343643,
+          "power": 51.66507972852522
+        },
+        "valid": true,
+        "clamped": false,
+        "totalDistance": 173.07801709055948,
+        "landing": {
+          "x": -66,
+          "y": 160
+        },
+        "score": {
+          "targetId": "poppy",
+          "ring": "center",
+          "distancePoints": 50,
+          "accuracyBonus": 100,
+          "points": 150,
+          "errorM": 0
+        }
+      },
+      {
+        "command": {
+          "angle": -22.416147479343643,
+          "power": 51.66507972852522
+        },
+        "valid": true,
+        "clamped": false,
+        "totalDistance": 173.07801709055948,
+        "landing": {
+          "x": -66,
+          "y": 160
+        },
+        "score": {
+          "targetId": "poppy",
+          "ring": "center",
+          "distancePoints": 50,
+          "accuracyBonus": 100,
+          "points": 150,
+          "errorM": 0
+        }
+      },
+      {
+        "command": {
+          "angle": -19.714302766397644,
+          "power": 50.73495404366586
+        },
+        "valid": true,
+        "clamped": false,
+        "totalDistance": 169.96209604628064,
+        "landing": {
+          "x": -57.333359333333334,
+          "y": 160
+        },
+        "score": {
+          "targetId": "poppy",
+          "ring": "center",
+          "distancePoints": 50,
+          "accuracyBonus": 100,
+          "points": 150,
+          "errorM": 8.666640666666666
+        }
+      },
+      {
+        "command": {
+          "angle": -21.370625266484954,
+          "power": 54.06565621026036
+        },
+        "valid": true,
+        "clamped": false,
+        "totalDistance": 181.1199483043722,
+        "landing": {
+          "x": -66,
+          "y": 168.6666406666667
+        },
+        "score": {
+          "targetId": "poppy",
+          "ring": "center",
+          "distancePoints": 50,
+          "accuracyBonus": 100,
+          "points": 150,
+          "errorM": 8.666640666666694
+        }
+      },
+      {
+        "command": {
+          "angle": -25.016885832563275,
+          "power": 52.70589238276992
+        },
+        "valid": true,
+        "clamped": false,
+        "totalDistance": 176.5647394822792,
+        "landing": {
+          "x": -74.66664066666668,
+          "y": 160.00000000000003
+        },
+        "score": {
+          "targetId": "poppy",
+          "ring": "center",
+          "distancePoints": 50,
+          "accuracyBonus": 100,
+          "points": 150,
+          "errorM": 8.66664066666668
+        }
+      },
+      {
+        "command": {
+          "angle": -23.563136257747736,
+          "power": 49.28337926959702
+        },
+        "valid": true,
+        "clamped": false,
+        "totalDistance": 165.09932055315002,
+        "landing": {
+          "x": -65.99999999999999,
+          "y": 151.33335933333333
+        },
+        "score": {
+          "targetId": "poppy",
+          "ring": "center",
+          "distancePoints": 50,
+          "accuracyBonus": 100,
+          "points": 150,
+          "errorM": 8.666640666666666
+        }
+      },
+      {
+        "command": {
+          "angle": -19.71429451529806,
+          "power": 50.73495142558073
+        },
+        "valid": true,
+        "clamped": false,
+        "totalDistance": 169.96208727569547,
+        "landing": {
+          "x": -57.33333333333334,
+          "y": 160.00000000000003
+        },
+        "score": {
+          "targetId": "poppy",
+          "ring": "center",
+          "distancePoints": 50,
+          "accuracyBonus": 100,
+          "points": 150,
+          "errorM": 8.666666666666657
+        }
+      },
+      {
+        "command": {
+          "angle": -21.370622269343187,
+          "power": 54.06566343781617
+        },
+        "valid": true,
+        "clamped": false,
+        "totalDistance": 181.11997251668416,
+        "landing": {
+          "x": -65.99999999999999,
+          "y": 168.66666666666663
+        },
+        "score": {
+          "targetId": "poppy",
+          "ring": "center",
+          "distancePoints": 50,
+          "accuracyBonus": 100,
+          "points": 150,
+          "errorM": 8.666666666666629
+        }
+      },
+      {
+        "command": {
+          "angle": -25.016893478100023,
+          "power": 52.70589566486559
+        },
+        "valid": true,
+        "clamped": false,
+        "totalDistance": 176.56475047729973,
+        "landing": {
+          "x": -74.66666666666667,
+          "y": 160
+        },
+        "score": {
+          "targetId": "poppy",
+          "ring": "center",
+          "distancePoints": 50,
+          "accuracyBonus": 100,
+          "points": 150,
+          "errorM": 8.666666666666671
+        }
+      },
+      {
+        "command": {
+          "angle": -23.563139864774847,
+          "power": 49.2833721555305
+        },
+        "valid": true,
+        "clamped": false,
+        "totalDistance": 165.09929672102717,
+        "landing": {
+          "x": -65.99999999999999,
+          "y": 151.33333333333331
+        },
+        "score": {
+          "targetId": "poppy",
+          "ring": "center",
+          "distancePoints": 50,
+          "accuracyBonus": 100,
+          "points": 150,
+          "errorM": 8.666666666666686
+        }
+      },
+      {
+        "command": {
+          "angle": -19.71428626419763,
+          "power": 50.73494880749665
+        },
+        "valid": true,
+        "clamped": false,
+        "totalDistance": 169.96207850511377,
+        "landing": {
+          "x": -57.33330733333335,
+          "y": 159.99999999999997
+        },
+        "score": {
+          "targetId": "poppy",
+          "ring": "middle",
+          "distancePoints": 50,
+          "accuracyBonus": 50,
+          "points": 100,
+          "errorM": 8.666692666666648
+        }
+      },
+      {
+        "command": {
+          "angle": -21.370619272202212,
+          "power": 54.06567066537215
+        },
+        "valid": true,
+        "clamped": false,
+        "totalDistance": 181.1199967289967,
+        "landing": {
+          "x": -65.99999999999999,
+          "y": 168.66669266666665
+        },
+        "score": {
+          "targetId": "poppy",
+          "ring": "middle",
+          "distancePoints": 50,
+          "accuracyBonus": 50,
+          "points": 100,
+          "errorM": 8.666692666666648
+        }
+      },
+      {
+        "command": {
+          "angle": -25.01690112363582,
+          "power": 52.70589894696221
+        },
+        "valid": true,
+        "clamped": false,
+        "totalDistance": 176.5647614723234,
+        "landing": {
+          "x": -74.66669266666666,
+          "y": 160
+        },
+        "score": {
+          "targetId": "poppy",
+          "ring": "middle",
+          "distancePoints": 50,
+          "accuracyBonus": 50,
+          "points": 100,
+          "errorM": 8.666692666666663
+        }
+      },
+      {
+        "command": {
+          "angle": -23.563143471803006,
+          "power": 49.28336504146419
+        },
+        "valid": true,
+        "clamped": false,
+        "totalDistance": 165.09927288890503,
+        "landing": {
+          "x": -66.00000000000001,
+          "y": 151.33330733333335
+        },
+        "score": {
+          "targetId": "poppy",
+          "ring": "middle",
+          "distancePoints": 50,
+          "accuracyBonus": 50,
+          "points": 100,
+          "errorM": 8.666692666666648
+        }
+      },
+      {
+        "command": {
+          "angle": -16.91802137419779,
+          "power": 49.92170030897016
+        },
+        "valid": true,
+        "clamped": false,
+        "totalDistance": 167.23769603505002,
+        "landing": {
+          "x": -48.66669266666667,
+          "y": 160
+        },
+        "score": {
+          "targetId": "poppy",
+          "ring": "middle",
+          "distancePoints": 50,
+          "accuracyBonus": 50,
+          "points": 100,
+          "errorM": 17.33330733333333
+        }
+      },
+      {
+        "command": {
+          "angle": -20.414285501547035,
+          "power": 56.482709285116506
+        },
+        "valid": true,
+        "clamped": false,
+        "totalDistance": 189.2170761051403,
+        "landing": {
+          "x": -66.00000000000001,
+          "y": 177.33330733333335
+        },
+        "score": {
+          "targetId": "poppy",
+          "ring": "middle",
+          "distancePoints": 50,
+          "accuracyBonus": 50,
+          "points": 100,
+          "errorM": 17.33330733333335
+        }
+      },
+      {
+        "command": {
+          "angle": -27.511995300006696,
+          "power": 53.85097801776239
+        },
+        "valid": true,
+        "clamped": false,
+        "totalDistance": 180.400776359504,
+        "landing": {
+          "x": -83.33330733333331,
+          "y": 159.99999999999997
+        },
+        "score": {
+          "targetId": "poppy",
+          "ring": "middle",
+          "distancePoints": 50,
+          "accuracyBonus": 50,
+          "points": 100,
+          "errorM": 17.33330733333331
+        }
+      },
+      {
+        "command": {
+          "angle": -24.826051072469927,
+          "power": 46.923422158035045
+        },
+        "valid": true,
+        "clamped": false,
+        "totalDistance": 157.1934642294174,
+        "landing": {
+          "x": -66.00000000000001,
+          "y": 142.6666926666667
+        },
+        "score": {
+          "targetId": "poppy",
+          "ring": "middle",
+          "distancePoints": 50,
+          "accuracyBonus": 50,
+          "points": 100,
+          "errorM": 17.333307333333295
+        }
+      },
+      {
+        "command": {
+          "angle": -16.918012852078064,
+          "power": 49.92169805043897
+        },
+        "valid": true,
+        "clamped": false,
+        "totalDistance": 167.23768846897053,
+        "landing": {
+          "x": -48.66666666666666,
+          "y": 160
+        },
+        "score": {
+          "targetId": "poppy",
+          "ring": "middle",
+          "distancePoints": 50,
+          "accuracyBonus": 50,
+          "points": 100,
+          "errorM": 17.333333333333343
+        }
+      },
+      {
+        "command": {
+          "angle": -20.414282755428964,
+          "power": 56.48271655886921
+        },
+        "valid": true,
+        "clamped": false,
+        "totalDistance": 189.21710047221185,
+        "landing": {
+          "x": -66,
+          "y": 177.33333333333334
+        },
+        "score": {
+          "targetId": "poppy",
+          "ring": "middle",
+          "distancePoints": 50,
+          "accuracyBonus": 50,
+          "points": 100,
+          "errorM": 17.333333333333343
+        }
+      },
+      {
+        "command": {
+          "angle": -27.512002623851455,
+          "power": 53.850981602924605
+        },
+        "valid": true,
+        "clamped": false,
+        "totalDistance": 180.40078836979743,
+        "landing": {
+          "x": -83.33333333333331,
+          "y": 160
+        },
+        "score": {
+          "targetId": "poppy",
+          "ring": "middle",
+          "distancePoints": 50,
+          "accuracyBonus": 50,
+          "points": 100,
+          "errorM": 17.333333333333314
+        }
+      },
+      {
+        "command": {
+          "angle": -24.826055051443106,
+          "power": 46.92341511407891
+        },
+        "valid": true,
+        "clamped": false,
+        "totalDistance": 157.19344063216434,
+        "landing": {
+          "x": -66.00000000000001,
+          "y": 142.66666666666666
+        },
+        "score": {
+          "targetId": "poppy",
+          "ring": "middle",
+          "distancePoints": 50,
+          "accuracyBonus": 50,
+          "points": 100,
+          "errorM": 17.333333333333343
+        }
+      },
+      {
+        "command": {
+          "angle": -16.918004329957572,
+          "power": 49.921695791908874
+        },
+        "valid": true,
+        "clamped": false,
+        "totalDistance": 167.23768090289474,
+        "landing": {
+          "x": -48.66664066666665,
+          "y": 159.99999999999997
+        },
+        "score": {
+          "targetId": "poppy",
+          "ring": "outer",
+          "distancePoints": 50,
+          "accuracyBonus": 0,
+          "points": 50,
+          "errorM": 17.333359333333348
+        }
+      },
+      {
+        "command": {
+          "angle": -20.414280009311604,
+          "power": 56.48272383262204
+        },
+        "valid": true,
+        "clamped": false,
+        "totalDistance": 189.21712483928383,
+        "landing": {
+          "x": -66,
+          "y": 177.33335933333333
+        },
+        "score": {
+          "targetId": "poppy",
+          "ring": "outer",
+          "distancePoints": 50,
+          "accuracyBonus": 0,
+          "points": 50,
+          "errorM": 17.333359333333334
+        }
+      },
+      {
+        "command": {
+          "angle": -27.512009947695233,
+          "power": 53.850985188087705
+        },
+        "valid": true,
+        "clamped": false,
+        "totalDistance": 180.4008003800938,
+        "landing": {
+          "x": -83.33335933333333,
+          "y": 160
+        },
+        "score": {
+          "targetId": "poppy",
+          "ring": "outer",
+          "distancePoints": 50,
+          "accuracyBonus": 0,
+          "points": 50,
+          "errorM": 17.333359333333334
+        }
+      },
+      {
+        "command": {
+          "angle": -24.82605903041747,
+          "power": 46.92340807012301
+        },
+        "valid": true,
+        "clamped": false,
+        "totalDistance": 157.19341703491207,
+        "landing": {
+          "x": -66,
+          "y": 142.66664066666667
+        },
+        "score": {
+          "targetId": "poppy",
+          "ring": "outer",
+          "distancePoints": 50,
+          "accuracyBonus": 0,
+          "points": 50,
+          "errorM": 17.333359333333334
+        }
+      },
+      {
+        "command": {
+          "angle": -14.036252230810069,
+          "power": 49.23111383004018
+        },
+        "valid": true,
+        "clamped": false,
+        "totalDistance": 164.9242313306346,
+        "landing": {
+          "x": -40.00002599999999,
+          "y": 160
+        },
+        "score": {
+          "targetId": "poppy",
+          "ring": "outer",
+          "distancePoints": 50,
+          "accuracyBonus": 0,
+          "points": 50,
+          "errorM": 25.99997400000001
+        }
+      },
+      {
+        "command": {
+          "angle": -19.53665746224961,
+          "power": 58.91420475751079
+        },
+        "valid": true,
+        "clamped": false,
+        "totalDistance": 197.36258593766115,
+        "landing": {
+          "x": -66.00000000000001,
+          "y": 185.999974
+        },
+        "score": {
+          "targetId": "poppy",
+          "ring": "outer",
+          "distancePoints": 50,
+          "accuracyBonus": 0,
+          "points": 50,
+          "errorM": 25.99997400000001
+        }
+      },
+      {
+        "command": {
+          "angle": -29.89889484147801,
+          "power": 55.0938325255825
+        },
+        "valid": true,
+        "clamped": false,
+        "totalDistance": 184.56433896070138,
+        "landing": {
+          "x": -91.999974,
+          "y": 159.99999999999997
+        },
+        "score": {
+          "targetId": "poppy",
+          "ring": "outer",
+          "distancePoints": 50,
+          "accuracyBonus": 0,
+          "points": 50,
+          "errorM": 25.999973999999995
+        }
+      },
+      {
+        "command": {
+          "angle": -26.221962370977625,
+          "power": 44.58866929045314
+        },
+        "valid": true,
+        "clamped": false,
+        "totalDistance": 149.37204212301802,
+        "landing": {
+          "x": -65.99999999999999,
+          "y": 134.000026
+        },
+        "score": {
+          "targetId": "poppy",
+          "ring": "outer",
+          "distancePoints": 50,
+          "accuracyBonus": 0,
+          "points": 50,
+          "errorM": 25.99997400000001
+        }
+      },
+      {
+        "command": {
+          "angle": -14.036243467926477,
+          "power": 49.23111194767356
+        },
+        "valid": true,
+        "clamped": false,
+        "totalDistance": 164.92422502470643,
+        "landing": {
+          "x": -40,
+          "y": 160
+        },
+        "score": {
+          "targetId": "poppy",
+          "ring": "outer",
+          "distancePoints": 50,
+          "accuracyBonus": 0,
+          "points": 50,
+          "errorM": 26
+        }
+      },
+      {
+        "command": {
+          "angle": -19.53665493812839,
+          "power": 58.914212071875326
+        },
+        "valid": true,
+        "clamped": false,
+        "totalDistance": 197.36261044078233,
+        "landing": {
+          "x": -66.00000000000001,
+          "y": 186
+        },
+        "score": {
+          "targetId": "poppy",
+          "ring": "outer",
+          "distancePoints": 50,
+          "accuracyBonus": 0,
+          "points": 50,
+          "errorM": 26
+        }
+      },
+      {
+        "command": {
+          "angle": -29.89890183861456,
+          "power": 55.0938363943132
+        },
+        "valid": true,
+        "clamped": false,
+        "totalDistance": 184.5643519209492,
+        "landing": {
+          "x": -91.99999999999997,
+          "y": 159.99999999999997
+        },
+        "score": {
+          "targetId": "poppy",
+          "ring": "outer",
+          "distancePoints": 50,
+          "accuracyBonus": 0,
+          "points": 50,
+          "errorM": 25.99999999999997
+        }
+      },
+      {
+        "command": {
+          "angle": -26.22196677755446,
+          "power": 44.588662327970965
+        },
+        "valid": true,
+        "clamped": false,
+        "totalDistance": 149.37201879870273,
+        "landing": {
+          "x": -66,
+          "y": 134
+        },
+        "score": {
+          "targetId": "poppy",
+          "ring": "outer",
+          "distancePoints": 50,
+          "accuracyBonus": 0,
+          "points": 50,
+          "errorM": 26
+        }
+      },
+      {
+        "command": {
+          "angle": -14.036234705042219,
+          "power": 49.23111006530809
+        },
+        "valid": true,
+        "clamped": false,
+        "totalDistance": 164.9242187187821,
+        "landing": {
+          "x": -39.999974,
+          "y": 160
+        },
+        "score": {
+          "targetId": null,
+          "ring": "miss",
+          "distancePoints": 0,
+          "accuracyBonus": 0,
+          "points": 0,
+          "errorM": null
+        }
+      },
+      {
+        "command": {
+          "angle": -19.536652414007794,
+          "power": 58.91421938623998
+        },
+        "valid": true,
+        "clamped": false,
+        "totalDistance": 197.3626349439039,
+        "landing": {
+          "x": -66.00000000000001,
+          "y": 186.00002600000002
+        },
+        "score": {
+          "targetId": null,
+          "ring": "miss",
+          "distancePoints": 0,
+          "accuracyBonus": 0,
+          "points": 0,
+          "errorM": null
+        }
+      },
+      {
+        "command": {
+          "angle": -29.898908835750134,
+          "power": 55.093840263044726
+        },
+        "valid": true,
+        "clamped": false,
+        "totalDistance": 184.56436488119982,
+        "landing": {
+          "x": -92.00002599999999,
+          "y": 159.99999999999997
+        },
+        "score": {
+          "targetId": null,
+          "ring": "miss",
+          "distancePoints": 0,
+          "accuracyBonus": 0,
+          "points": 0,
+          "errorM": null
+        }
+      },
+      {
+        "command": {
+          "angle": -26.221971184132666,
+          "power": 44.58865536548904
+        },
+        "valid": true,
+        "clamped": false,
+        "totalDistance": 149.37199547438829,
+        "landing": {
+          "x": -66,
+          "y": 133.999974
+        },
+        "score": {
+          "targetId": null,
+          "ring": "miss",
+          "distancePoints": 0,
+          "accuracyBonus": 0,
+          "points": 0,
+          "errorM": null
+        }
+      },
+      {
+        "command": {
+          "angle": 18.514859202786393,
+          "power": 67.68224738967768
+        },
+        "valid": true,
+        "clamped": false,
+        "totalDistance": 226.73552875542023,
+        "landing": {
+          "x": 71.99999999999999,
+          "y": 215
+        },
+        "score": {
+          "targetId": "sunflower",
+          "ring": "center",
+          "distancePoints": 75,
+          "accuracyBonus": 150,
+          "points": 225,
+          "errorM": 1.4210854715202004e-14
+        }
+      },
+      {
+        "command": {
+          "angle": 18.514859202786393,
+          "power": 67.68224738967768
+        },
+        "valid": true,
+        "clamped": false,
+        "totalDistance": 226.73552875542023,
+        "landing": {
+          "x": 71.99999999999999,
+          "y": 215
+        },
+        "score": {
+          "targetId": "sunflower",
+          "ring": "center",
+          "distancePoints": 75,
+          "accuracyBonus": 150,
+          "points": 225,
+          "errorM": 1.4210854715202004e-14
+        }
+      },
+      {
+        "command": {
+          "angle": 18.514859202786393,
+          "power": 67.68224738967768
+        },
+        "valid": true,
+        "clamped": false,
+        "totalDistance": 226.73552875542023,
+        "landing": {
+          "x": 71.99999999999999,
+          "y": 215
+        },
+        "score": {
+          "targetId": "sunflower",
+          "ring": "center",
+          "distancePoints": 75,
+          "accuracyBonus": 150,
+          "points": 225,
+          "errorM": 1.4210854715202004e-14
+        }
+      },
+      {
+        "command": {
+          "angle": 18.514859202786393,
+          "power": 67.68224738967768
+        },
+        "valid": true,
+        "clamped": false,
+        "totalDistance": 226.73552875542023,
+        "landing": {
+          "x": 71.99999999999999,
+          "y": 215
+        },
+        "score": {
+          "targetId": "sunflower",
+          "ring": "center",
+          "distancePoints": 75,
+          "accuracyBonus": 150,
+          "points": 225,
+          "errorM": 1.4210854715202004e-14
+        }
+      },
+      {
+        "command": {
+          "angle": 20.799021655028216,
+          "power": 68.65310808673658
+        },
+        "valid": true,
+        "clamped": false,
+        "totalDistance": 229.98791209056753,
+        "landing": {
+          "x": 81.66663766666667,
+          "y": 215
+        },
+        "score": {
+          "targetId": "sunflower",
+          "ring": "center",
+          "distancePoints": 75,
+          "accuracyBonus": 150,
+          "points": 225,
+          "errorM": 9.666637666666674
+        }
+      },
+      {
+        "command": {
+          "angle": 17.76934630151809,
+          "power": 70.42441940677286
+        },
+        "valid": true,
+        "clamped": false,
+        "totalDistance": 235.92180501268905,
+        "landing": {
+          "x": 71.99999999999997,
+          "y": 224.66663766666665
+        },
+        "score": {
+          "targetId": "sunflower",
+          "ring": "center",
+          "distancePoints": 75,
+          "accuracyBonus": 150,
+          "points": 225,
+          "errorM": 9.666637666666645
+        }
+      },
+      {
+        "command": {
+          "angle": 16.168069082377535,
+          "power": 66.82197936824386
+        },
+        "valid": true,
+        "clamped": false,
+        "totalDistance": 223.85363088361692,
+        "landing": {
+          "x": 62.333362333333326,
+          "y": 214.99999999999997
+        },
+        "score": {
+          "targetId": "sunflower",
+          "ring": "center",
+          "distancePoints": 75,
+          "accuracyBonus": 150,
+          "points": 225,
+          "errorM": 9.666637666666674
+        }
+      },
+      {
+        "command": {
+          "angle": 19.323181791356266,
+          "power": 64.9525005513883
+        },
+        "valid": true,
+        "clamped": false,
+        "totalDistance": 217.59087684715078,
+        "landing": {
+          "x": 72,
+          "y": 205.3333623333333
+        },
+        "score": {
+          "targetId": "sunflower",
+          "ring": "center",
+          "distancePoints": 75,
+          "accuracyBonus": 150,
+          "points": 225,
+          "errorM": 9.666637666666702
+        }
+      },
+      {
+        "command": {
+          "angle": 20.799028408841497,
+          "power": 68.65311116065914
+        },
+        "valid": true,
+        "clamped": false,
+        "totalDistance": 229.98792238820812,
+        "landing": {
+          "x": 81.66666666666667,
+          "y": 215
+        },
+        "score": {
+          "targetId": "sunflower",
+          "ring": "center",
+          "distancePoints": 75,
+          "accuracyBonus": 150,
+          "points": 225,
+          "errorM": 9.666666666666671
+        }
+      },
+      {
+        "command": {
+          "angle": 17.769344152119743,
+          "power": 70.42442765050167
+        },
+        "valid": true,
+        "clamped": false,
+        "totalDistance": 235.9218326291806,
+        "landing": {
+          "x": 72,
+          "y": 224.66666666666666
+        },
+        "score": {
+          "targetId": "sunflower",
+          "ring": "center",
+          "distancePoints": 75,
+          "accuracyBonus": 150,
+          "points": 225,
+          "errorM": 9.666666666666657
+        }
+      },
+      {
+        "command": {
+          "angle": 16.168061953341336,
+          "power": 66.82197695773068
+        },
+        "valid": true,
+        "clamped": false,
+        "totalDistance": 223.8536228083978,
+        "landing": {
+          "x": 62.33333333333334,
+          "y": 214.99999999999997
+        },
+        "score": {
+          "targetId": "sunflower",
+          "ring": "center",
+          "distancePoints": 75,
+          "accuracyBonus": 150,
+          "points": 225,
+          "errorM": 9.666666666666657
+        }
+      },
+      {
+        "command": {
+          "angle": 19.323184318161783,
+          "power": 64.95249238232947
+        },
+        "valid": true,
+        "clamped": false,
+        "totalDistance": 217.5908494808037,
+        "landing": {
+          "x": 72,
+          "y": 205.33333333333334
+        },
+        "score": {
+          "targetId": "sunflower",
+          "ring": "center",
+          "distancePoints": 75,
+          "accuracyBonus": 150,
+          "points": 225,
+          "errorM": 9.666666666666657
+        }
+      },
+      {
+        "command": {
+          "angle": 20.799035162654167,
+          "power": 68.65311423458266
+        },
+        "valid": true,
+        "clamped": false,
+        "totalDistance": 229.9879326858519,
+        "landing": {
+          "x": 81.66669566666666,
+          "y": 214.99999999999997
+        },
+        "score": {
+          "targetId": "sunflower",
+          "ring": "middle",
+          "distancePoints": 75,
+          "accuracyBonus": 75,
+          "points": 150,
+          "errorM": 9.666695666666655
+        }
+      },
+      {
+        "command": {
+          "angle": 17.769342002721896,
+          "power": 70.42443589423058
+        },
+        "valid": true,
+        "clamped": false,
+        "totalDistance": 235.92186024567246,
+        "landing": {
+          "x": 72,
+          "y": 224.66669566666664
+        },
+        "score": {
+          "targetId": "sunflower",
+          "ring": "middle",
+          "distancePoints": 75,
+          "accuracyBonus": 75,
+          "points": 150,
+          "errorM": 9.66669566666664
+        }
+      },
+      {
+        "command": {
+          "angle": 16.168054824304622,
+          "power": 66.82197454721856
+        },
+        "valid": true,
+        "clamped": false,
+        "totalDistance": 223.85361473318216,
+        "landing": {
+          "x": 62.33330433333333,
+          "y": 215
+        },
+        "score": {
+          "targetId": "sunflower",
+          "ring": "middle",
+          "distancePoints": 75,
+          "accuracyBonus": 75,
+          "points": 150,
+          "errorM": 9.66669566666667
+        }
+      },
+      {
+        "command": {
+          "angle": 19.32318684496794,
+          "power": 64.95248421327075
+        },
+        "valid": true,
+        "clamped": false,
+        "totalDistance": 217.59082211445704,
+        "landing": {
+          "x": 72.00000000000001,
+          "y": 205.33330433333333
+        },
+        "score": {
+          "targetId": "sunflower",
+          "ring": "middle",
+          "distancePoints": 75,
+          "accuracyBonus": 75,
+          "points": 150,
+          "errorM": 9.66669566666667
+        }
+      },
+      {
+        "command": {
+          "angle": 23.01607975893121,
+          "power": 69.72994560067085
+        },
+        "valid": true,
+        "clamped": false,
+        "totalDistance": 233.59531776224736,
+        "landing": {
+          "x": 91.33330433333333,
+          "y": 215.00000000000009
+        },
+        "score": {
+          "targetId": "sunflower",
+          "ring": "middle",
+          "distancePoints": 75,
+          "accuracyBonus": 75,
+          "points": 150,
+          "errorM": 19.33330433333333
+        }
+      },
+      {
+        "command": {
+          "angle": 17.0798195226044,
+          "power": 73.17762807133987
+        },
+        "valid": true,
+        "clamped": false,
+        "totalDistance": 245.14505403898858,
+        "landing": {
+          "x": 72,
+          "y": 234.33330433333336
+        },
+        "score": {
+          "targetId": "sunflower",
+          "ring": "middle",
+          "distancePoints": 75,
+          "accuracyBonus": 75,
+          "points": 150,
+          "errorM": 19.33330433333336
+        }
+      },
+      {
+        "command": {
+          "angle": 13.764212944011726,
+          "power": 66.07662160473294
+        },
+        "valid": true,
+        "clamped": false,
+        "totalDistance": 221.3566823758553,
+        "landing": {
+          "x": 52.66669566666667,
+          "y": 215
+        },
+        "score": {
+          "targetId": "sunflower",
+          "ring": "middle",
+          "distancePoints": 75,
+          "accuracyBonus": 75,
+          "points": 150,
+          "errorM": 19.33330433333333
+        }
+      },
+      {
+        "command": {
+          "angle": 20.202236948861614,
+          "power": 62.23680571832253
+        },
+        "valid": true,
+        "clamped": false,
+        "totalDistance": 208.4932991563805,
+        "landing": {
+          "x": 72,
+          "y": 195.6666956666667
+        },
+        "score": {
+          "targetId": "sunflower",
+          "ring": "middle",
+          "distancePoints": 75,
+          "accuracyBonus": 75,
+          "points": 150,
+          "errorM": 19.333304333333302
+        }
+      },
+      {
+        "command": {
+          "angle": 23.01608630575727,
+          "power": 69.72994898535606
+        },
+        "valid": true,
+        "clamped": false,
+        "totalDistance": 233.5953291009428,
+        "landing": {
+          "x": 91.33333333333331,
+          "y": 214.99999999999997
+        },
+        "score": {
+          "targetId": "sunflower",
+          "ring": "middle",
+          "distancePoints": 75,
+          "accuracyBonus": 75,
+          "points": 150,
+          "errorM": 19.333333333333314
+        }
+      },
+      {
+        "command": {
+          "angle": 17.079817531899863,
+          "power": 73.17763634626502
+        },
+        "valid": true,
+        "clamped": false,
+        "totalDistance": 245.14508175998782,
+        "landing": {
+          "x": 72,
+          "y": 234.33333333333331
+        },
+        "score": {
+          "targetId": "sunflower",
+          "ring": "middle",
+          "distancePoints": 75,
+          "accuracyBonus": 75,
+          "points": 150,
+          "errorM": 19.333333333333314
+        }
+      },
+      {
+        "command": {
+          "angle": 13.76420565323448,
+          "power": 66.07661954506828
+        },
+        "valid": true,
+        "clamped": false,
+        "totalDistance": 221.35667547597873,
+        "landing": {
+          "x": 52.66666666666666,
+          "y": 214.99999999999997
+        },
+        "score": {
+          "targetId": "sunflower",
+          "ring": "middle",
+          "distancePoints": 75,
+          "accuracyBonus": 75,
+          "points": 150,
+          "errorM": 19.333333333333343
+        }
+      },
+      {
+        "command": {
+          "angle": 20.202239700991843,
+          "power": 62.23679759417134
+        },
+        "valid": true,
+        "clamped": false,
+        "totalDistance": 208.49327194047402,
+        "landing": {
+          "x": 72,
+          "y": 195.66666666666669
+        },
+        "score": {
+          "targetId": "sunflower",
+          "ring": "middle",
+          "distancePoints": 75,
+          "accuracyBonus": 75,
+          "points": 150,
+          "errorM": 19.333333333333314
+        }
+      },
+      {
+        "command": {
+          "angle": 23.01609285258269,
+          "power": 69.7299523700422
+        },
+        "valid": true,
+        "clamped": false,
+        "totalDistance": 233.59534043964138,
+        "landing": {
+          "x": 91.33336233333333,
+          "y": 215
+        },
+        "score": {
+          "targetId": "sunflower",
+          "ring": "outer",
+          "distancePoints": 75,
+          "accuracyBonus": 0,
+          "points": 75,
+          "errorM": 19.333362333333326
+        }
+      },
+      {
+        "command": {
+          "angle": 17.079815541195774,
+          "power": 73.17764462119027
+        },
+        "valid": true,
+        "clamped": false,
+        "totalDistance": 245.14510948098737,
+        "landing": {
+          "x": 72,
+          "y": 234.33336233333333
+        },
+        "score": {
+          "targetId": "sunflower",
+          "ring": "outer",
+          "distancePoints": 75,
+          "accuracyBonus": 0,
+          "points": 75,
+          "errorM": 19.333362333333326
+        }
+      },
+      {
+        "command": {
+          "angle": 13.764198362456781,
+          "power": 66.07661748540473
+        },
+        "valid": true,
+        "clamped": false,
+        "totalDistance": 221.35666857610582,
+        "landing": {
+          "x": 52.666637666666674,
+          "y": 215
+        },
+        "score": {
+          "targetId": "sunflower",
+          "ring": "outer",
+          "distancePoints": 75,
+          "accuracyBonus": 0,
+          "points": 75,
+          "errorM": 19.333362333333326
+        }
+      },
+      {
+        "command": {
+          "angle": 20.20224245312279,
+          "power": 62.23678947002031
+        },
+        "valid": true,
+        "clamped": false,
+        "totalDistance": 208.49324472456806,
+        "landing": {
+          "x": 72.00000000000001,
+          "y": 195.6666376666667
+        },
+        "score": {
+          "targetId": "sunflower",
+          "ring": "outer",
+          "distancePoints": 75,
+          "accuracyBonus": 0,
+          "points": 75,
+          "errorM": 19.333362333333298
+        }
+      },
+      {
+        "command": {
+          "angle": 25.162603464342716,
+          "power": 70.90792924714513
+        },
+        "valid": true,
+        "clamped": false,
+        "totalDistance": 237.5415629779362,
+        "landing": {
+          "x": 100.99997099999999,
+          "y": 214.99999999999997
+        },
+        "score": {
+          "targetId": "sunflower",
+          "ring": "outer",
+          "distancePoints": 75,
+          "accuracyBonus": 0,
+          "points": 75,
+          "errorM": 28.999970999999988
+        }
+      },
+      {
+        "command": {
+          "angle": 16.44038137015979,
+          "power": 75.94066568483515
+        },
+        "valid": true,
+        "clamped": false,
+        "totalDistance": 254.40123004419775,
+        "landing": {
+          "x": 71.99999999999999,
+          "y": 243.99997099999996
+        },
+        "score": {
+          "targetId": "sunflower",
+          "ring": "outer",
+          "distancePoints": 75,
+          "accuracyBonus": 0,
+          "points": 75,
+          "errorM": 28.99997099999996
+        }
+      },
+      {
+        "command": {
+          "angle": 11.30993990504688,
+          "power": 65.45010291697298
+        },
+        "valid": true,
+        "clamped": false,
+        "totalDistance": 219.2578447718595,
+        "landing": {
+          "x": 43.000029,
+          "y": 215
+        },
+        "score": {
+          "targetId": "sunflower",
+          "ring": "outer",
+          "distancePoints": 75,
+          "accuracyBonus": 0,
+          "points": 75,
+          "errorM": 28.999971000000002
+        }
+      },
+      {
+        "command": {
+          "angle": 21.1612568094484,
+          "power": 59.537095136600314
+        },
+        "valid": true,
+        "clamped": false,
+        "totalDistance": 199.44926870761105,
+        "landing": {
+          "x": 72,
+          "y": 186.00002899999998
+        },
+        "score": {
+          "targetId": "sunflower",
+          "ring": "outer",
+          "distancePoints": 75,
+          "accuracyBonus": 0,
+          "points": 75,
+          "errorM": 28.999971000000016
+        }
+      },
+      {
+        "command": {
+          "angle": 25.162609795452553,
+          "power": 70.90793292788294
+        },
+        "valid": true,
+        "clamped": false,
+        "totalDistance": 237.54157530840786,
+        "landing": {
+          "x": 101,
+          "y": 215
+        },
+        "score": {
+          "targetId": "sunflower",
+          "ring": "outer",
+          "distancePoints": 75,
+          "accuracyBonus": 0,
+          "points": 75,
+          "errorM": 29
+        }
+      },
+      {
+        "command": {
+          "angle": 16.44037952168017,
+          "power": 75.94067398761956
+        },
+        "valid": true,
+        "clamped": false,
+        "totalDistance": 254.40125785852555,
+        "landing": {
+          "x": 72,
+          "y": 244.00000000000003
+        },
+        "score": {
+          "targetId": "sunflower",
+          "ring": "outer",
+          "distancePoints": 75,
+          "accuracyBonus": 0,
+          "points": 75,
+          "errorM": 29.00000000000003
+        }
+      },
+      {
+        "command": {
+          "angle": 11.309932474020213,
+          "power": 65.45010121925068
+        },
+        "valid": true,
+        "clamped": false,
+        "totalDistance": 219.25783908448977,
+        "landing": {
+          "x": 43,
+          "y": 215.00000000000003
+        },
+        "score": {
+          "targetId": "sunflower",
+          "ring": "outer",
+          "distancePoints": 75,
+          "accuracyBonus": 0,
+          "points": 75,
+          "errorM": 29
+        }
+      },
+      {
+        "command": {
+          "angle": 21.161259816828277,
+          "power": 59.537087063622664
+        },
+        "valid": true,
+        "clamped": false,
+        "totalDistance": 199.44924166313592,
+        "landing": {
+          "x": 71.99999999999999,
+          "y": 185.99999999999997
+        },
+        "score": {
+          "targetId": "sunflower",
+          "ring": "outer",
+          "distancePoints": 75,
+          "accuracyBonus": 0,
+          "points": 75,
+          "errorM": 29.00000000000003
+        }
+      },
+      {
+        "command": {
+          "angle": 25.162616126561733,
+          "power": 70.90793660862161
+        },
+        "valid": true,
+        "clamped": false,
+        "totalDistance": 237.54158763888242,
+        "landing": {
+          "x": 101.000029,
+          "y": 215.00000000000006
+        },
+        "score": {
+          "targetId": null,
+          "ring": "miss",
+          "distancePoints": 0,
+          "accuracyBonus": 0,
+          "points": 0,
+          "errorM": null
+        }
+      },
+      {
+        "command": {
+          "angle": 16.440377673200963,
+          "power": 75.94068229040404
+        },
+        "valid": true,
+        "clamped": false,
+        "totalDistance": 254.40128567285353,
+        "landing": {
+          "x": 72.00000000000001,
+          "y": 244.00002899999998
+        },
+        "score": {
+          "targetId": null,
+          "ring": "miss",
+          "distancePoints": 0,
+          "accuracyBonus": 0,
+          "points": 0,
+          "errorM": null
+        }
+      },
+      {
+        "command": {
+          "angle": 11.30992504299316,
+          "power": 65.45009952152945
+        },
+        "valid": true,
+        "clamped": false,
+        "totalDistance": 219.25783339712365,
+        "landing": {
+          "x": 42.999970999999995,
+          "y": 214.99999999999997
+        },
+        "score": {
+          "targetId": null,
+          "ring": "miss",
+          "distancePoints": 0,
+          "accuracyBonus": 0,
+          "points": 0,
+          "errorM": null
+        }
+      },
+      {
+        "command": {
+          "angle": 21.16126282420897,
+          "power": 59.537078990645185
+        },
+        "valid": true,
+        "clamped": false,
+        "totalDistance": 199.4492146186614,
+        "landing": {
+          "x": 72.00000000000001,
+          "y": 185.99997100000002
+        },
+        "score": {
+          "targetId": null,
+          "ring": "miss",
+          "distancePoints": 0,
+          "accuracyBonus": 0,
+          "points": 0,
+          "errorM": null
+        }
+      },
+      {
+        "command": {
+          "angle": -4.114909098237253,
+          "power": 83.19955103808128
+        },
+        "valid": true,
+        "clamped": false,
+        "totalDistance": 278.7184959775723,
+        "landing": {
+          "x": -19.999999999999996,
+          "y": 277.99999999999994
+        },
+        "score": {
+          "targetId": "bluebell",
+          "ring": "center",
+          "distancePoints": 100,
+          "accuracyBonus": 200,
+          "points": 300,
+          "errorM": 5.695433295429594e-14
+        }
+      },
+      {
+        "command": {
+          "angle": -4.114909098237253,
+          "power": 83.19955103808128
+        },
+        "valid": true,
+        "clamped": false,
+        "totalDistance": 278.7184959775723,
+        "landing": {
+          "x": -19.999999999999996,
+          "y": 277.99999999999994
+        },
+        "score": {
+          "targetId": "bluebell",
+          "ring": "center",
+          "distancePoints": 100,
+          "accuracyBonus": 200,
+          "points": 300,
+          "errorM": 5.695433295429594e-14
+        }
+      },
+      {
+        "command": {
+          "angle": -4.114909098237253,
+          "power": 83.19955103808128
+        },
+        "valid": true,
+        "clamped": false,
+        "totalDistance": 278.7184959775723,
+        "landing": {
+          "x": -19.999999999999996,
+          "y": 277.99999999999994
+        },
+        "score": {
+          "targetId": "bluebell",
+          "ring": "center",
+          "distancePoints": 100,
+          "accuracyBonus": 200,
+          "points": 300,
+          "errorM": 5.695433295429594e-14
+        }
+      },
+      {
+        "command": {
+          "angle": -4.114909098237253,
+          "power": 83.19955103808128
+        },
+        "valid": true,
+        "clamped": false,
+        "totalDistance": 278.7184959775723,
+        "landing": {
+          "x": -19.999999999999996,
+          "y": 277.99999999999994
+        },
+        "score": {
+          "targetId": "bluebell",
+          "ring": "center",
+          "distancePoints": 100,
+          "accuracyBonus": 200,
+          "points": 300,
+          "errorM": 5.695433295429594e-14
+        }
+      },
+      {
+        "command": {
+          "angle": -1.8542585090244705,
+          "power": 83.02855115491052
+        },
+        "valid": true,
+        "clamped": false,
+        "totalDistance": 278.1456463689502,
+        "landing": {
+          "x": -9.000033000000002,
+          "y": 278.00000000000006
+        },
+        "score": {
+          "targetId": "bluebell",
+          "ring": "center",
+          "distancePoints": 100,
+          "accuracyBonus": 200,
+          "points": 300,
+          "errorM": 10.999966999999998
+        }
+      },
+      {
+        "command": {
+          "angle": -3.958794512069975,
+          "power": 86.47497970017562
+        },
+        "valid": true,
+        "clamped": false,
+        "totalDistance": 289.69118199558835,
+        "landing": {
+          "x": -20,
+          "y": 288.999967
+        },
+        "score": {
+          "targetId": "bluebell",
+          "ring": "center",
+          "distancePoints": 100,
+          "accuracyBonus": 200,
+          "points": 300,
+          "errorM": 10.999967000000026
+        }
+      },
+      {
+        "command": {
+          "angle": -6.362804758321585,
+          "power": 83.49942498178002
+        },
+        "valid": true,
+        "clamped": false,
+        "totalDistance": 279.7230736889631,
+        "landing": {
+          "x": -30.999966999999994,
+          "y": 277.99999999999994
+        },
+        "score": {
+          "targetId": "bluebell",
+          "ring": "center",
+          "distancePoints": 100,
+          "accuracyBonus": 200,
+          "points": 300,
+          "errorM": 10.999966999999994
+        }
+      },
+      {
+        "command": {
+          "angle": -4.283817998782987,
+          "power": 79.9247906786481
+        },
+        "valid": true,
+        "clamped": false,
+        "totalDistance": 267.7480487734711,
+        "landing": {
+          "x": -20.000000000000004,
+          "y": 267.000033
+        },
+        "score": {
+          "targetId": "bluebell",
+          "ring": "center",
+          "distancePoints": 100,
+          "accuracyBonus": 200,
+          "points": 300,
+          "errorM": 10.999967000000026
+        }
+      },
+      {
+        "command": {
+          "angle": -1.8542517148477853,
+          "power": 83.02855083616787
+        },
+        "valid": true,
+        "clamped": false,
+        "totalDistance": 278.14564530116235,
+        "landing": {
+          "x": -9,
+          "y": 278.00000000000006
+        },
+        "score": {
+          "targetId": "bluebell",
+          "ring": "center",
+          "distancePoints": 100,
+          "accuracyBonus": 200,
+          "points": 300,
+          "errorM": 11
+        }
+      },
+      {
+        "command": {
+          "angle": -3.958794061465016,
+          "power": 86.47498952741762
+        },
+        "valid": true,
+        "clamped": false,
+        "totalDistance": 289.69121491684905,
+        "landing": {
+          "x": -20.000000000000004,
+          "y": 289.00000000000006
+        },
+        "score": {
+          "targetId": "bluebell",
+          "ring": "center",
+          "distancePoints": 100,
+          "accuracyBonus": 200,
+          "points": 300,
+          "errorM": 11.000000000000057
+        }
+      },
+      {
+        "command": {
+          "angle": -6.362811476086148,
+          "power": 83.4994260734775
+        },
+        "valid": true,
+        "clamped": false,
+        "totalDistance": 279.7230773461496,
+        "landing": {
+          "x": -31,
+          "y": 277.99999999999994
+        },
+        "score": {
+          "targetId": "bluebell",
+          "ring": "center",
+          "distancePoints": 100,
+          "accuracyBonus": 200,
+          "points": 300,
+          "errorM": 11
+        }
+      },
+      {
+        "command": {
+          "angle": -4.283818526272697,
+          "power": 79.92478085542216
+        },
+        "valid": true,
+        "clamped": false,
+        "totalDistance": 267.74801586566423,
+        "landing": {
+          "x": -20.000000000000004,
+          "y": 266.99999999999994
+        },
+        "score": {
+          "targetId": "bluebell",
+          "ring": "center",
+          "distancePoints": 100,
+          "accuracyBonus": 200,
+          "points": 300,
+          "errorM": 11.000000000000057
+        }
+      },
+      {
+        "command": {
+          "angle": -1.8542449206710483,
+          "power": 83.02855051742638
+        },
+        "valid": true,
+        "clamped": false,
+        "totalDistance": 278.1456442333784,
+        "landing": {
+          "x": -8.999967000000002,
+          "y": 278
+        },
+        "score": {
+          "targetId": "bluebell",
+          "ring": "middle",
+          "distancePoints": 100,
+          "accuracyBonus": 100,
+          "points": 200,
+          "errorM": 11.000032999999998
+        }
+      },
+      {
+        "command": {
+          "angle": -3.958793610860159,
+          "power": 86.47499935465959
+        },
+        "valid": true,
+        "clamped": false,
+        "totalDistance": 289.69124783810963,
+        "landing": {
+          "x": -19.999999999999996,
+          "y": 289.0000329999999
+        },
+        "score": {
+          "targetId": "bluebell",
+          "ring": "middle",
+          "distancePoints": 100,
+          "accuracyBonus": 100,
+          "points": 200,
+          "errorM": 11.000032999999917
+        }
+      },
+      {
+        "command": {
+          "angle": -6.362818193850534,
+          "power": 83.4994271651761
+        },
+        "valid": true,
+        "clamped": false,
+        "totalDistance": 279.7230810033399,
+        "landing": {
+          "x": -31.000033,
+          "y": 277.99999999999994
+        },
+        "score": {
+          "targetId": "bluebell",
+          "ring": "middle",
+          "distancePoints": 100,
+          "accuracyBonus": 100,
+          "points": 200,
+          "errorM": 11.000032999999998
+        }
+      },
+      {
+        "command": {
+          "angle": -4.283819053762536,
+          "power": 79.92477103219625
+        },
+        "valid": true,
+        "clamped": false,
+        "totalDistance": 267.74798295785746,
+        "landing": {
+          "x": -20.000000000000004,
+          "y": 266.9999670000001
+        },
+        "score": {
+          "targetId": "bluebell",
+          "ring": "middle",
+          "distancePoints": 100,
+          "accuracyBonus": 100,
+          "points": 200,
+          "errorM": 11.000032999999917
+        }
+      },
+      {
+        "command": {
+          "angle": 0.4121859404567458,
+          "power": 82.98722206391533
+        },
+        "valid": true,
+        "clamped": false,
+        "totalDistance": 278.0071939141163,
+        "landing": {
+          "x": 1.9999669999999978,
+          "y": 278
+        },
+        "score": {
+          "targetId": "bluebell",
+          "ring": "middle",
+          "distancePoints": 100,
+          "accuracyBonus": 100,
+          "points": 200,
+          "errorM": 21.999966999999998
+        }
+      },
+      {
+        "command": {
+          "angle": -3.8140752526002952,
+          "power": 89.7510133255367
+        },
+        "valid": true,
+        "clamped": false,
+        "totalDistance": 300.66589464054795,
+        "landing": {
+          "x": -20.000000000000004,
+          "y": 299.99996699999997
+        },
+        "score": {
+          "targetId": "bluebell",
+          "ring": "middle",
+          "distancePoints": 100,
+          "accuracyBonus": 100,
+          "points": 200,
+          "errorM": 21.99996699999997
+        }
+      },
+      {
+        "command": {
+          "angle": -8.591218782704688,
+          "power": 83.92679305165868
+        },
+        "valid": true,
+        "clamped": false,
+        "totalDistance": 281.15475672305655,
+        "landing": {
+          "x": -41.999967,
+          "y": 278.00000000000006
+        },
+        "score": {
+          "targetId": "bluebell",
+          "ring": "middle",
+          "distancePoints": 100,
+          "accuracyBonus": 100,
+          "points": 200,
+          "errorM": 21.999966999999998
+        }
+      },
+      {
+        "command": {
+          "angle": -4.467158487875417,
+          "power": 76.65077445701945
+        },
+        "valid": true,
+        "clamped": false,
+        "totalDistance": 256.7800944310152,
+        "landing": {
+          "x": -20.000000000000004,
+          "y": 256.000033
+        },
+        "score": {
+          "targetId": "bluebell",
+          "ring": "middle",
+          "distancePoints": 100,
+          "accuracyBonus": 100,
+          "points": 200,
+          "errorM": 21.999967000000026
+        }
+      },
+      {
+        "command": {
+          "angle": 0.4121927414023225,
+          "power": 82.98722213478159
+        },
+        "valid": true,
+        "clamped": false,
+        "totalDistance": 278.0071941515183,
+        "landing": {
+          "x": 2,
+          "y": 278
+        },
+        "score": {
+          "targetId": "bluebell",
+          "ring": "middle",
+          "distancePoints": 100,
+          "accuracyBonus": 100,
+          "points": 200,
+          "errorM": 22
+        }
+      },
+      {
+        "command": {
+          "angle": -3.8140748342903548,
+          "power": 89.75102315446513
+        },
+        "valid": true,
+        "clamped": false,
+        "totalDistance": 300.6659275674582,
+        "landing": {
+          "x": -20.000000000000004,
+          "y": 300
+        },
+        "score": {
+          "targetId": "bluebell",
+          "ring": "middle",
+          "distancePoints": 100,
+          "accuracyBonus": 100,
+          "points": 200,
+          "errorM": 22
+        }
+      },
+      {
+        "command": {
+          "angle": -8.591225432227644,
+          "power": 83.92679452320117
+        },
+        "valid": true,
+        "clamped": false,
+        "totalDistance": 281.1547616527239,
+        "landing": {
+          "x": -41.99999999999999,
+          "y": 278
+        },
+        "score": {
+          "targetId": "bluebell",
+          "ring": "middle",
+          "distancePoints": 100,
+          "accuracyBonus": 100,
+          "points": 200,
+          "errorM": 21.999999999999993
+        }
+      },
+      {
+        "command": {
+          "angle": -4.467159061389273,
+          "power": 76.65076463619837
+        },
+        "valid": true,
+        "clamped": false,
+        "totalDistance": 256.78006153126455,
+        "landing": {
+          "x": -20,
+          "y": 256
+        },
+        "score": {
+          "targetId": "bluebell",
+          "ring": "middle",
+          "distancePoints": 100,
+          "accuracyBonus": 100,
+          "points": 200,
+          "errorM": 22
+        }
+      },
+      {
+        "command": {
+          "angle": 0.41219954234788686,
+          "power": 82.98722220564902
+        },
+        "valid": true,
+        "clamped": false,
+        "totalDistance": 278.0071943889242,
+        "landing": {
+          "x": 2.0000329999999984,
+          "y": 278
+        },
+        "score": {
+          "targetId": "bluebell",
+          "ring": "outer",
+          "distancePoints": 100,
+          "accuracyBonus": 0,
+          "points": 100,
+          "errorM": 22.000033
+        }
+      },
+      {
+        "command": {
+          "angle": -3.8140744159805053,
+          "power": 89.75103298339356
+        },
+        "valid": true,
+        "clamped": false,
+        "totalDistance": 300.6659604943684,
+        "landing": {
+          "x": -20,
+          "y": 300.00003300000003
+        },
+        "score": {
+          "targetId": "bluebell",
+          "ring": "outer",
+          "distancePoints": 100,
+          "accuracyBonus": 0,
+          "points": 100,
+          "errorM": 22.00003300000003
+        }
+      },
+      {
+        "command": {
+          "angle": -8.591232081750366,
+          "power": 83.92679599474481
+        },
+        "valid": true,
+        "clamped": false,
+        "totalDistance": 281.1547665823951,
+        "landing": {
+          "x": -42.000033,
+          "y": 278
+        },
+        "score": {
+          "targetId": "bluebell",
+          "ring": "outer",
+          "distancePoints": 100,
+          "accuracyBonus": 0,
+          "points": 100,
+          "errorM": 22.000033000000002
+        }
+      },
+      {
+        "command": {
+          "angle": -4.467159634903277,
+          "power": 76.65075481537727
+        },
+        "valid": true,
+        "clamped": false,
+        "totalDistance": 256.78002863151386,
+        "landing": {
+          "x": -20.000000000000004,
+          "y": 255.99996699999997
+        },
+        "score": {
+          "targetId": "bluebell",
+          "ring": "outer",
+          "distancePoints": 100,
+          "accuracyBonus": 0,
+          "points": 100,
+          "errorM": 22.00003300000003
+        }
+      },
+      {
+        "command": {
+          "angle": 2.6773418372847364,
+          "power": 83.07575800174958
+        },
+        "valid": true,
+        "clamped": false,
+        "totalDistance": 278.3037893058611,
+        "landing": {
+          "x": 12.999967000000002,
+          "y": 278.00000000000006
+        },
+        "score": {
+          "targetId": "bluebell",
+          "ring": "outer",
+          "distancePoints": 100,
+          "accuracyBonus": 0,
+          "points": 100,
+          "errorM": 32.999967
+        }
+      },
+      {
+        "command": {
+          "angle": -3.679549627812371,
+          "power": 93.02757921419436
+        },
+        "valid": true,
+        "clamped": false,
+        "totalDistance": 311.6423903675511,
+        "landing": {
+          "x": -20.000000000000004,
+          "y": 310.999967
+        },
+        "score": {
+          "targetId": "bluebell",
+          "ring": "outer",
+          "distancePoints": 100,
+          "accuracyBonus": 0,
+          "points": 100,
+          "errorM": 32.99996700000003
+        }
+      },
+      {
+        "command": {
+          "angle": -10.793761681490931,
+          "power": 84.47971966254163
+        },
+        "valid": true,
+        "clamped": false,
+        "totalDistance": 283.0070608695145,
+        "landing": {
+          "x": -52.999967,
+          "y": 278
+        },
+        "score": {
+          "targetId": "bluebell",
+          "ring": "outer",
+          "distancePoints": 100,
+          "accuracyBonus": 0,
+          "points": 100,
+          "errorM": 32.999967
+        }
+      },
+      {
+        "command": {
+          "angle": -4.666857745618403,
+          "power": 73.37761312126251
+        },
+        "valid": true,
+        "clamped": false,
+        "totalDistance": 245.8150039562294,
+        "landing": {
+          "x": -20.000000000000004,
+          "y": 245.00003299999997
+        },
+        "score": {
+          "targetId": "bluebell",
+          "ring": "outer",
+          "distancePoints": 100,
+          "accuracyBonus": 0,
+          "points": 100,
+          "errorM": 32.99996700000003
+        }
+      },
+      {
+        "command": {
+          "angle": 2.6773486237421262,
+          "power": 83.07575846189253
+        },
+        "valid": true,
+        "clamped": false,
+        "totalDistance": 278.30379084734,
+        "landing": {
+          "x": 12.999999999999996,
+          "y": 277.99999999999994
+        },
+        "score": {
+          "targetId": "bluebell",
+          "ring": "outer",
+          "distancePoints": 100,
+          "accuracyBonus": 0,
+          "points": 100,
+          "errorM": 33
+        }
+      },
+      {
+        "command": {
+          "angle": -3.6795492384504556,
+          "power": 93.02758904463418
+        },
+        "valid": true,
+        "clamped": false,
+        "totalDistance": 311.6424232995245,
+        "landing": {
+          "x": -19.999999999999996,
+          "y": 311.00000000000006
+        },
+        "score": {
+          "targetId": "bluebell",
+          "ring": "outer",
+          "distancePoints": 100,
+          "accuracyBonus": 0,
+          "points": 100,
+          "errorM": 33.00000000000006
+        }
+      },
+      {
+        "command": {
+          "angle": -10.793768244255377,
+          "power": 84.47972150733442
+        },
+        "valid": true,
+        "clamped": false,
+        "totalDistance": 283.0070670495703,
+        "landing": {
+          "x": -52.99999999999999,
+          "y": 278
+        },
+        "score": {
+          "targetId": "bluebell",
+          "ring": "outer",
+          "distancePoints": 100,
+          "accuracyBonus": 0,
+          "points": 100,
+          "errorM": 32.99999999999999
+        }
+      },
+      {
+        "command": {
+          "angle": -4.666858371438998,
+          "power": 73.37760330317525
+        },
+        "valid": true,
+        "clamped": false,
+        "totalDistance": 245.8149710656371,
+        "landing": {
+          "x": -20.00000000000001,
+          "y": 245
+        },
+        "score": {
+          "targetId": "bluebell",
+          "ring": "outer",
+          "distancePoints": 100,
+          "accuracyBonus": 0,
+          "points": 100,
+          "errorM": 33
+        }
+      },
+      {
+        "command": {
+          "angle": 2.677355410199439,
+          "power": 83.07575892203673
+        },
+        "valid": true,
+        "clamped": false,
+        "totalDistance": 278.303792388823,
+        "landing": {
+          "x": 13.000032999999993,
+          "y": 278
+        },
+        "score": {
+          "targetId": null,
+          "ring": "miss",
+          "distancePoints": 0,
+          "accuracyBonus": 0,
+          "points": 0,
+          "errorM": null
+        }
+      },
+      {
+        "command": {
+          "angle": -3.6795488490886243,
+          "power": 93.02759887507399
+        },
+        "valid": true,
+        "clamped": false,
+        "totalDistance": 311.6424562314979,
+        "landing": {
+          "x": -19.999999999999993,
+          "y": 311.000033
+        },
+        "score": {
+          "targetId": null,
+          "ring": "miss",
+          "distancePoints": 0,
+          "accuracyBonus": 0,
+          "points": 0,
+          "errorM": null
+        }
+      },
+      {
+        "command": {
+          "angle": -10.793774807019535,
+          "power": 84.47972335212832
+        },
+        "valid": true,
+        "clamped": false,
+        "totalDistance": 283.0070732296299,
+        "landing": {
+          "x": -53.00003300000001,
+          "y": 278
+        },
+        "score": {
+          "targetId": null,
+          "ring": "miss",
+          "distancePoints": 0,
+          "accuracyBonus": 0,
+          "points": 0,
+          "errorM": null
+        }
+      },
+      {
+        "command": {
+          "angle": -4.66685899725976,
+          "power": 73.377593485088
+        },
+        "valid": true,
+        "clamped": false,
+        "totalDistance": 245.8149381750448,
+        "landing": {
+          "x": -20.000000000000007,
+          "y": 244.99996700000003
+        },
+        "score": {
+          "targetId": null,
+          "ring": "miss",
+          "distancePoints": 0,
+          "accuracyBonus": 0,
+          "points": 0,
+          "errorM": null
+        }
+      }
+    ]
+  }
+}

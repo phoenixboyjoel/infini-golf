@@ -1,0 +1,47 @@
+{
+  "createdAt": "2026-09-23T00:06:13.437Z",
+  "preview": "https://infinigolf-2xju3wgss-joel-zacharys-projects.vercel.app",
+  "deploymentId": "dpl_ECJ8Sm8fVNqxzKUk2t32EopRHTDT",
+  "files": [
+    {
+      "path": "dist/web/index.html",
+      "sha256": "b9c7e2e28768ea835d15b5cf43a7da371a5f31c08343fab46a4170bda45f33b5"
+    },
+    {
+      "path": "dist/web/sw.js",
+      "sha256": "777e834e321b19160e9fd06c1723b6a069d06c3e943aa7267f1a4982771732a0"
+    },
+    {
+      "path": ".vercel/output/functions/game.func/handler.mjs",
+      "sha256": "51663897ba84ec977a5a26abf78bd4d777c6acff62c395bbf5317bb5020b0d1c"
+    },
+    {
+      "path": ".vercel/output/functions/game.func/verification-worker.mjs",
+      "sha256": "0efb98f4c5dc22e4f17bf4ca9dba07aab9597365f8bb7ece68df36cd8d7e188c"
+    },
+    {
+      "path": "dist/web/assets/AdminFeedback-C5Afwy5I.js",
+      "sha256": "00912a0d9c60eb84f451c1a03902ca80e09390dc7b3015576b8e68ea78d096b9"
+    },
+    {
+      "path": "dist/web/assets/Feedback-5yQ7R_az.js",
+      "sha256": "1931bd88c2b7028bdb21f9755523534257eaade3312fc124e9ab82051d705077"
+    },
+    {
+      "path": "dist/web/assets/feedback-B3396c_2.css",
+      "sha256": "8decf1870dd237f521e1dbf9853d969431c5808cbd9c9b3853043ee0a94b5580"
+    },
+    {
+      "path": "dist/web/assets/feedback-BwWDoOEZ.js",
+      "sha256": "2909d3f8d8d70b05c1ce1dad48e30c2ebc7fbba8405f237462e9fd0410eae020"
+    },
+    {
+      "path": "dist/web/assets/index-BEJIlARv.css",
+      "sha256": "9c77cedc14a515abd7bbb7cc91bd157f0596cf92ad09541ac5e56ca92f9ff8ce"
+    },
+    {
+      "path": "dist/web/assets/index-BLkOSgSN.js",
+      "sha256": "2572898454df1c48764f84ce4dbc68972c32cbf45d8e41c59eda5ad21f1fe278"
+    }
+  ]
+}

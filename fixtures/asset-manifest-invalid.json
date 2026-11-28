@@ -1,0 +1,12 @@
+{
+  "schemaVersion": 1,
+  "organizationId": "invalid-example",
+  "externalAssetId": "unsafe-example",
+  "displayName": "Rejected external script example",
+  "baseMechanicId": "arbitrary-script",
+  "footprint": { "width": 9000, "depth": 9000 },
+  "renderAsset": { "fileName": "https://untrusted.invalid/run.js", "mimeType": "application/javascript" },
+  "attribution": "Intentionally invalid local test fixture",
+  "sourceCampaign": "invalid-example",
+  "allowedPlacementProperties": ["executeScript"]
+}

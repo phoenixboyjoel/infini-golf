@@ -1,0 +1,265 @@
+{
+  "generatedAt": "2026-09-29T05:29:46.665Z",
+  "method": "Latest executed result for each project/file/suite/title, in report start-time order. Earlier failures remain in the source reports. Unrun fail-fast entries never replace an executed result.",
+  "counts": {
+    "passed": 28
+  },
+  "reports": [
+    {
+      "name": "animation-polish-browser-results.json",
+      "startTime": "2026-09-29T05:17:11.384Z",
+      "duration": 268719.095,
+      "expected": 20,
+      "skipped": 0,
+      "unexpected": 0,
+      "flaky": 0,
+      "runnerErrorCount": 0
+    },
+    {
+      "name": "animation-polish-regressions-results.json",
+      "startTime": "2026-09-29T05:22:15.280Z",
+      "duration": 83963.602,
+      "expected": 8,
+      "skipped": 0,
+      "unexpected": 0,
+      "flaky": 0,
+      "runnerErrorCount": 0
+    },
+    {
+      "name": "animation-polish-final-browser-results.json",
+      "startTime": "2026-09-29T05:27:07.519Z",
+      "duration": 138363.661,
+      "expected": 12,
+      "skipped": 0,
+      "unexpected": 0,
+      "flaky": 0,
+      "runnerErrorCount": 0
+    }
+  ],
+  "cases": [
+    {
+      "project": "chromium",
+      "file": "animation-polish.spec.ts",
+      "title": "animation-polish.spec.ts › Canvas actual putts emit pausable feedback, clear transients in reduced motion, and visibly settle a verified cup",
+      "status": "passed",
+      "durationMs": 11369,
+      "report": "animation-polish-final-browser-results.json"
+    },
+    {
+      "project": "chromium",
+      "file": "animation-polish.spec.ts",
+      "title": "animation-polish.spec.ts › Canvas waterfall animation changes visible pixels, freezes paused, and resets to a static reduced-motion view",
+      "status": "passed",
+      "durationMs": 3692,
+      "report": "animation-polish-final-browser-results.json"
+    },
+    {
+      "project": "chromium",
+      "file": "animation-polish.spec.ts",
+      "title": "animation-polish.spec.ts › WebGL actual putts emit pausable feedback, clear transients in reduced motion, and visibly settle a verified cup",
+      "status": "passed",
+      "durationMs": 18326,
+      "report": "animation-polish-final-browser-results.json"
+    },
+    {
+      "project": "chromium",
+      "file": "animation-polish.spec.ts",
+      "title": "animation-polish.spec.ts › WebGL waterfall animation changes visible pixels, freezes paused, and resets to a static reduced-motion view",
+      "status": "passed",
+      "durationMs": 13015,
+      "report": "animation-polish-final-browser-results.json"
+    },
+    {
+      "project": "chromium",
+      "file": "classic-gardens.spec.ts",
+      "title": "classic-gardens.spec.ts › a real waterfall lesson clear earns its part, then the builder rotates, configures and saves it",
+      "status": "passed",
+      "durationMs": 20416,
+      "report": "animation-polish-regressions-results.json"
+    },
+    {
+      "project": "chromium",
+      "file": "cup-skip.spec.ts",
+      "title": "cup-skip.spec.ts › a real fast version1 cup crossing hops, explains the miss, and freezes its feedback when paused",
+      "status": "passed",
+      "durationMs": 7009,
+      "report": "animation-polish-browser-results.json"
+    },
+    {
+      "project": "chromium",
+      "file": "cup-skip.spec.ts",
+      "title": "cup-skip.spec.ts › a real fast version2 cup crossing hops, explains the miss, and freezes its feedback when paused",
+      "status": "passed",
+      "durationMs": 7877,
+      "report": "animation-polish-browser-results.json"
+    },
+    {
+      "project": "chromium",
+      "file": "cup-skip.spec.ts",
+      "title": "cup-skip.spec.ts › reduced-motion Canvas fallback explains the same fast pass without a cosmetic jump",
+      "status": "passed",
+      "durationMs": 5551,
+      "report": "animation-polish-browser-results.json"
+    },
+    {
+      "project": "chromium",
+      "file": "graphics-compatibility.spec.ts",
+      "title": "graphics-compatibility.spec.ts › GPU context loss swaps to Canvas while preserving the current ball, strokes, and verified replay",
+      "status": "passed",
+      "durationMs": 6184,
+      "report": "animation-polish-regressions-results.json"
+    },
+    {
+      "project": "chromium",
+      "file": "portal-practice.spec.ts",
+      "title": "portal-practice.spec.ts › standalone Canvas compatibility renderer draws and clears when every WebGL context is unavailable",
+      "status": "passed",
+      "durationMs": 3759,
+      "report": "animation-polish-final-browser-results.json"
+    },
+    {
+      "project": "chromium",
+      "file": "portal-practice.spec.ts",
+      "title": "portal-practice.spec.ts › standalone clear unlocks the next green and survives reload without API, account, remote assets or service worker",
+      "status": "passed",
+      "durationMs": 11191,
+      "report": "animation-polish-final-browser-results.json"
+    },
+    {
+      "project": "chromium",
+      "file": "range-roll.spec.ts",
+      "title": "range-roll.spec.ts › Canvas shot bounces and rolls before scoring; rolling pause and reload preserve one ball",
+      "status": "passed",
+      "durationMs": 15481,
+      "report": "animation-polish-browser-results.json"
+    },
+    {
+      "project": "chromium",
+      "file": "range-roll.spec.ts",
+      "title": "range-roll.spec.ts › earlier meadow records keep their original scores and bytes; new targets are available above the green",
+      "status": "passed",
+      "durationMs": 2916,
+      "report": "animation-polish-browser-results.json"
+    },
+    {
+      "project": "chromium",
+      "file": "range-roll.spec.ts",
+      "title": "range-roll.spec.ts › WebGL shot bounces and rolls before scoring; rolling pause and reload preserve one ball",
+      "status": "passed",
+      "durationMs": 17897,
+      "report": "animation-polish-browser-results.json"
+    },
+    {
+      "project": "webkit",
+      "file": "animation-polish.spec.ts",
+      "title": "animation-polish.spec.ts › Canvas actual putts emit pausable feedback, clear transients in reduced motion, and visibly settle a verified cup",
+      "status": "passed",
+      "durationMs": 19570,
+      "report": "animation-polish-final-browser-results.json"
+    },
+    {
+      "project": "webkit",
+      "file": "animation-polish.spec.ts",
+      "title": "animation-polish.spec.ts › Canvas waterfall animation changes visible pixels, freezes paused, and resets to a static reduced-motion view",
+      "status": "passed",
+      "durationMs": 10011,
+      "report": "animation-polish-final-browser-results.json"
+    },
+    {
+      "project": "webkit",
+      "file": "animation-polish.spec.ts",
+      "title": "animation-polish.spec.ts › WebGL actual putts emit pausable feedback, clear transients in reduced motion, and visibly settle a verified cup",
+      "status": "passed",
+      "durationMs": 20350,
+      "report": "animation-polish-final-browser-results.json"
+    },
+    {
+      "project": "webkit",
+      "file": "animation-polish.spec.ts",
+      "title": "animation-polish.spec.ts › WebGL waterfall animation changes visible pixels, freezes paused, and resets to a static reduced-motion view",
+      "status": "passed",
+      "durationMs": 10330,
+      "report": "animation-polish-final-browser-results.json"
+    },
+    {
+      "project": "webkit",
+      "file": "classic-gardens.spec.ts",
+      "title": "classic-gardens.spec.ts › a real waterfall lesson clear earns its part, then the builder rotates, configures and saves it",
+      "status": "passed",
+      "durationMs": 19615,
+      "report": "animation-polish-regressions-results.json"
+    },
+    {
+      "project": "webkit",
+      "file": "cup-skip.spec.ts",
+      "title": "cup-skip.spec.ts › a real fast version1 cup crossing hops, explains the miss, and freezes its feedback when paused",
+      "status": "passed",
+      "durationMs": 7938,
+      "report": "animation-polish-browser-results.json"
+    },
+    {
+      "project": "webkit",
+      "file": "cup-skip.spec.ts",
+      "title": "cup-skip.spec.ts › a real fast version2 cup crossing hops, explains the miss, and freezes its feedback when paused",
+      "status": "passed",
+      "durationMs": 9483,
+      "report": "animation-polish-browser-results.json"
+    },
+    {
+      "project": "webkit",
+      "file": "cup-skip.spec.ts",
+      "title": "cup-skip.spec.ts › reduced-motion Canvas fallback explains the same fast pass without a cosmetic jump",
+      "status": "passed",
+      "durationMs": 6723,
+      "report": "animation-polish-browser-results.json"
+    },
+    {
+      "project": "webkit",
+      "file": "graphics-compatibility.spec.ts",
+      "title": "graphics-compatibility.spec.ts › GPU context loss swaps to Canvas while preserving the current ball, strokes, and verified replay",
+      "status": "passed",
+      "durationMs": 8430,
+      "report": "animation-polish-regressions-results.json"
+    },
+    {
+      "project": "webkit",
+      "file": "portal-practice.spec.ts",
+      "title": "portal-practice.spec.ts › standalone Canvas compatibility renderer draws and clears when every WebGL context is unavailable",
+      "status": "passed",
+      "durationMs": 4859,
+      "report": "animation-polish-final-browser-results.json"
+    },
+    {
+      "project": "webkit",
+      "file": "portal-practice.spec.ts",
+      "title": "portal-practice.spec.ts › standalone clear unlocks the next green and survives reload without API, account, remote assets or service worker",
+      "status": "passed",
+      "durationMs": 9258,
+      "report": "animation-polish-final-browser-results.json"
+    },
+    {
+      "project": "webkit",
+      "file": "range-roll.spec.ts",
+      "title": "range-roll.spec.ts › Canvas shot bounces and rolls before scoring; rolling pause and reload preserve one ball",
+      "status": "passed",
+      "durationMs": 28861,
+      "report": "animation-polish-browser-results.json"
+    },
+    {
+      "project": "webkit",
+      "file": "range-roll.spec.ts",
+      "title": "range-roll.spec.ts › earlier meadow records keep their original scores and bytes; new targets are available above the green",
+      "status": "passed",
+      "durationMs": 2425,
+      "report": "animation-polish-browser-results.json"
+    },
+    {
+      "project": "webkit",
+      "file": "range-roll.spec.ts",
+      "title": "range-roll.spec.ts › WebGL shot bounces and rolls before scoring; rolling pause and reload preserve one ball",
+      "status": "passed",
+      "durationMs": 28007,
+      "report": "animation-polish-browser-results.json"
+    }
+  ]
+}

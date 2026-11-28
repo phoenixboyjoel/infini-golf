@@ -1,0 +1,163 @@
+{
+  "capturedAt": "2026-09-22T07:29:13.525Z",
+  "browser": "chromium",
+  "viewport": {
+    "width": 1440,
+    "height": 1000
+  },
+  "url": "http://127.0.0.1:3100",
+  "conditions": "Fresh browser context; ordinary unthrottled local production server on Windows. Captured from page/navigation Resource Timing after the real playable course mounts and requested fonts finish, before the first stroke or opening lazy editor/game modes. This is not a mobile startup benchmark.",
+  "scope": "Page/navigation requests only. Resource Timing does not include service-worker background fetches, browser chrome requests, or network-protocol overhead.",
+  "definitions": {
+    "transferBytes": "PerformanceResourceTiming.transferSize: response body plus reported response-header bytes; cached or cross-origin resources without Timing-Allow-Origin may report zero.",
+    "encodedBodyBytes": "Actual reported HTTP response payload bytes before decoding content encoding.",
+    "decodedBodyBytes": "Reported response payload bytes after removing content encoding; not GPU memory or parse size."
+  },
+  "totals": {
+    "transferBytes": 3368540,
+    "encodedBodyBytes": 3393760,
+    "decodedBodyBytes": 3393760
+  },
+  "assetTotals": {
+    "transferBytes": 3362871,
+    "encodedBodyBytes": 3389291,
+    "decodedBodyBytes": 3389291
+  },
+  "zeroTransferResources": [
+    "http://127.0.0.1:3100/assets/dm-sans-latin-700-normal-DvUfVpUG.woff2",
+    "http://127.0.0.1:3100/assets/manrope-latin-600-normal-4f0koTD-.woff2"
+  ],
+  "observedAtMs": 1141.300000011921,
+  "entries": [
+    {
+      "url": "http://127.0.0.1:3100/h/hello-cup?v=2",
+      "type": "navigation",
+      "initiatorType": "navigation",
+      "transferBytes": 1613,
+      "encodedBodyBytes": 1313,
+      "decodedBodyBytes": 1313,
+      "durationMs": 46.10000002384186,
+      "responseEndMs": 3
+    },
+    {
+      "url": "http://127.0.0.1:3100/assets/index-Bea5mVUM.js",
+      "type": "resource",
+      "initiatorType": "script",
+      "transferBytes": 386892,
+      "encodedBodyBytes": 386592,
+      "decodedBodyBytes": 386592,
+      "durationMs": 7.900000035762787,
+      "responseEndMs": 13.700000047683716
+    },
+    {
+      "url": "http://127.0.0.1:3100/assets/index-DK5HMvOO.css",
+      "type": "resource",
+      "initiatorType": "link",
+      "transferBytes": 45093,
+      "encodedBodyBytes": 44793,
+      "decodedBodyBytes": 44793,
+      "durationMs": 7.300000011920929,
+      "responseEndMs": 13.200000047683716
+    },
+    {
+      "url": "http://127.0.0.1:3100/assets/jsx-runtime-D3jfb0Ew.js",
+      "type": "resource",
+      "initiatorType": "other",
+      "transferBytes": 9201,
+      "encodedBodyBytes": 8901,
+      "decodedBodyBytes": 8901,
+      "durationMs": 8,
+      "responseEndMs": 13.900000035762787
+    },
+    {
+      "url": "http://127.0.0.1:3100/assets/manrope-latin-800-normal-BfWYOv1c.woff2",
+      "type": "resource",
+      "initiatorType": "css",
+      "transferBytes": 13948,
+      "encodedBodyBytes": 13648,
+      "decodedBodyBytes": 13648,
+      "durationMs": 17.599999964237213,
+      "responseEndMs": 75.80000001192093
+    },
+    {
+      "url": "http://127.0.0.1:3100/assets/dm-sans-latin-600-normal-Aqo67rzb.woff2",
+      "type": "resource",
+      "initiatorType": "css",
+      "transferBytes": 14444,
+      "encodedBodyBytes": 14144,
+      "decodedBodyBytes": 14144,
+      "durationMs": 18.69999998807907,
+      "responseEndMs": 76.90000003576279
+    },
+    {
+      "url": "http://127.0.0.1:3100/assets/dm-sans-latin-400-normal-CW0RaeGs.woff2",
+      "type": "resource",
+      "initiatorType": "css",
+      "transferBytes": 14500,
+      "encodedBodyBytes": 14200,
+      "decodedBodyBytes": 14200,
+      "durationMs": 21.100000023841858,
+      "responseEndMs": 79.40000003576279
+    },
+    {
+      "url": "http://127.0.0.1:3100/api/session",
+      "type": "resource",
+      "initiatorType": "fetch",
+      "transferBytes": 583,
+      "encodedBodyBytes": 283,
+      "decodedBodyBytes": 283,
+      "durationMs": 11.300000011920929,
+      "responseEndMs": 84.80000001192093
+    },
+    {
+      "url": "http://127.0.0.1:3100/api/holes/hello-cup?v=2",
+      "type": "resource",
+      "initiatorType": "fetch",
+      "transferBytes": 3122,
+      "encodedBodyBytes": 2822,
+      "decodedBodyBytes": 2822,
+      "durationMs": 4.399999976158142,
+      "responseEndMs": 96.10000002384186
+    },
+    {
+      "url": "http://127.0.0.1:3100/assets/CourseScene-BaIA4pxd.js",
+      "type": "resource",
+      "initiatorType": "script",
+      "transferBytes": 2878793,
+      "encodedBodyBytes": 2878493,
+      "decodedBodyBytes": 2878493,
+      "durationMs": 11.800000011920929,
+      "responseEndMs": 119.30000001192093
+    },
+    {
+      "url": "http://127.0.0.1:3100/assets/dm-sans-latin-700-normal-DvUfVpUG.woff2",
+      "type": "resource",
+      "initiatorType": "css",
+      "transferBytes": 0,
+      "encodedBodyBytes": 14348,
+      "decodedBodyBytes": 14348,
+      "durationMs": 15.300000011920929,
+      "responseEndMs": 125.60000002384186
+    },
+    {
+      "url": "http://127.0.0.1:3100/assets/manrope-latin-600-normal-4f0koTD-.woff2",
+      "type": "resource",
+      "initiatorType": "css",
+      "transferBytes": 0,
+      "encodedBodyBytes": 14172,
+      "decodedBodyBytes": 14172,
+      "durationMs": 15.800000011920929,
+      "responseEndMs": 126.30000001192093
+    },
+    {
+      "url": "http://127.0.0.1:3100/api/attempts/start",
+      "type": "resource",
+      "initiatorType": "fetch",
+      "transferBytes": 351,
+      "encodedBodyBytes": 51,
+      "decodedBodyBytes": 51,
+      "durationMs": 6.300000011920929,
+      "responseEndMs": 126.80000001192093
+    }
+  ]
+}

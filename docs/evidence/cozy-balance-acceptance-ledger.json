@@ -1,0 +1,185 @@
+{
+  "generatedAt": "2026-09-28T22:45:47.314Z",
+  "method": "Latest executed result for each project/file/suite/title, in report start-time order. Earlier failures remain in the source reports. Unrun fail-fast entries never replace an executed result.",
+  "counts": {
+    "passed": 18
+  },
+  "reports": [
+    {
+      "name": "cozy-balance-browser-results.json",
+      "startTime": "2026-09-28T22:39:33.867Z",
+      "duration": 72640.719,
+      "expected": 6,
+      "skipped": 0,
+      "unexpected": 0,
+      "flaky": 0,
+      "runnerErrorCount": 0
+    },
+    {
+      "name": "cozy-balance-regression-results.json",
+      "startTime": "2026-09-28T22:41:01.981Z",
+      "duration": 234188.01799999998,
+      "expected": 10,
+      "skipped": 0,
+      "unexpected": 2,
+      "flaky": 0,
+      "runnerErrorCount": 0
+    },
+    {
+      "name": "cozy-balance-compatibility-results.json",
+      "startTime": "2026-09-28T22:45:20.763Z",
+      "duration": 11198.092,
+      "expected": 2,
+      "skipped": 0,
+      "unexpected": 0,
+      "flaky": 0,
+      "runnerErrorCount": 0
+    }
+  ],
+  "cases": [
+    {
+      "project": "chromium",
+      "file": "cozy-balance.spec.ts",
+      "title": "cozy-balance.spec.ts › cascade-crossing preserves its previous version, upgrades explicitly and verifies a real clear",
+      "status": "passed",
+      "durationMs": 16643,
+      "report": "cozy-balance-browser-results.json"
+    },
+    {
+      "project": "chromium",
+      "file": "cozy-balance.spec.ts",
+      "title": "cozy-balance.spec.ts › scenery stays usable across course, range, rotation and narrow views without model requests",
+      "status": "passed",
+      "durationMs": 13296,
+      "report": "cozy-balance-browser-results.json"
+    },
+    {
+      "project": "chromium",
+      "file": "cozy-balance.spec.ts",
+      "title": "cozy-balance.spec.ts › skybridge preserves its previous version, upgrades explicitly and verifies a real clear",
+      "status": "passed",
+      "durationMs": 9214,
+      "report": "cozy-balance-browser-results.json"
+    },
+    {
+      "project": "chromium",
+      "file": "graphics-compatibility.spec.ts",
+      "title": "graphics-compatibility.spec.ts › blocked WebGL still clears a real hole and opens a usable Canvas course builder",
+      "status": "passed",
+      "durationMs": 4289,
+      "report": "cozy-balance-compatibility-results.json"
+    },
+    {
+      "project": "chromium",
+      "file": "graphics-compatibility.spec.ts",
+      "title": "graphics-compatibility.spec.ts › GPU context loss swaps to Canvas while preserving the current ball, strokes, and verified replay",
+      "status": "passed",
+      "durationMs": 6121,
+      "report": "cozy-balance-regression-results.json"
+    },
+    {
+      "project": "chromium",
+      "file": "portal-practice.spec.ts",
+      "title": "portal-practice.spec.ts › standalone Canvas compatibility renderer draws and clears when every WebGL context is unavailable",
+      "status": "passed",
+      "durationMs": 3350,
+      "report": "cozy-balance-regression-results.json"
+    },
+    {
+      "project": "chromium",
+      "file": "portal-practice.spec.ts",
+      "title": "portal-practice.spec.ts › standalone clear unlocks the next green and survives reload without API, account, remote assets or service worker",
+      "status": "passed",
+      "durationMs": 9146,
+      "report": "cozy-balance-regression-results.json"
+    },
+    {
+      "project": "chromium",
+      "file": "range-alignment.spec.ts",
+      "title": "range-alignment.spec.ts › 360px pull shows high-power feedback without overflow and touch cancellation remains free",
+      "status": "passed",
+      "durationMs": 11289,
+      "report": "cozy-balance-regression-results.json"
+    },
+    {
+      "project": "chromium",
+      "file": "range-alignment.spec.ts",
+      "title": "range-alignment.spec.ts › normal and rotated camera pulls each record one real shot; camera tools keep power predictable",
+      "status": "passed",
+      "durationMs": 23276,
+      "report": "cozy-balance-regression-results.json"
+    },
+    {
+      "project": "webkit",
+      "file": "cozy-balance.spec.ts",
+      "title": "cozy-balance.spec.ts › cascade-crossing preserves its previous version, upgrades explicitly and verifies a real clear",
+      "status": "passed",
+      "durationMs": 14912,
+      "report": "cozy-balance-browser-results.json"
+    },
+    {
+      "project": "webkit",
+      "file": "cozy-balance.spec.ts",
+      "title": "cozy-balance.spec.ts › scenery stays usable across course, range, rotation and narrow views without model requests",
+      "status": "passed",
+      "durationMs": 7732,
+      "report": "cozy-balance-browser-results.json"
+    },
+    {
+      "project": "webkit",
+      "file": "cozy-balance.spec.ts",
+      "title": "cozy-balance.spec.ts › skybridge preserves its previous version, upgrades explicitly and verifies a real clear",
+      "status": "passed",
+      "durationMs": 6985,
+      "report": "cozy-balance-browser-results.json"
+    },
+    {
+      "project": "webkit",
+      "file": "graphics-compatibility.spec.ts",
+      "title": "graphics-compatibility.spec.ts › blocked WebGL still clears a real hole and opens a usable Canvas course builder",
+      "status": "passed",
+      "durationMs": 5951,
+      "report": "cozy-balance-compatibility-results.json"
+    },
+    {
+      "project": "webkit",
+      "file": "graphics-compatibility.spec.ts",
+      "title": "graphics-compatibility.spec.ts › GPU context loss swaps to Canvas while preserving the current ball, strokes, and verified replay",
+      "status": "passed",
+      "durationMs": 7520,
+      "report": "cozy-balance-regression-results.json"
+    },
+    {
+      "project": "webkit",
+      "file": "portal-practice.spec.ts",
+      "title": "portal-practice.spec.ts › standalone Canvas compatibility renderer draws and clears when every WebGL context is unavailable",
+      "status": "passed",
+      "durationMs": 3666,
+      "report": "cozy-balance-regression-results.json"
+    },
+    {
+      "project": "webkit",
+      "file": "portal-practice.spec.ts",
+      "title": "portal-practice.spec.ts › standalone clear unlocks the next green and survives reload without API, account, remote assets or service worker",
+      "status": "passed",
+      "durationMs": 8161,
+      "report": "cozy-balance-regression-results.json"
+    },
+    {
+      "project": "webkit",
+      "file": "range-alignment.spec.ts",
+      "title": "range-alignment.spec.ts › 360px pull shows high-power feedback without overflow and touch cancellation remains free",
+      "status": "passed",
+      "durationMs": 10945,
+      "report": "cozy-balance-regression-results.json"
+    },
+    {
+      "project": "webkit",
+      "file": "range-alignment.spec.ts",
+      "title": "range-alignment.spec.ts › normal and rotated camera pulls each record one real shot; camera tools keep power predictable",
+      "status": "passed",
+      "durationMs": 27510,
+      "report": "cozy-balance-regression-results.json"
+    }
+  ]
+}

@@ -1,0 +1,229 @@
+{
+  "at": "2026-09-25T02:33:06.078Z",
+  "schema": 8,
+  "preview": "https://infinigolf-klt14mue7-joel-zacharys-projects.vercel.app",
+  "previewScope": "Waterfall mechanic and builder, revised opening six, Classic Gardens, authored progression, opposite-arrow power label; immutable archives retained",
+  "production": "https://infinigolf-kziu5e4gn-joel-zacharys-projects.vercel.app",
+  "files": [
+    {
+      "path": "packages/shared/src/index.ts",
+      "bytes": 12736,
+      "sha256": "4389a63aeb9c7fd3e011aecb7f199755ebab45c26f0848b735ff54049187577d"
+    },
+    {
+      "path": "packages/sim/src/engine-v2.ts",
+      "bytes": 23738,
+      "sha256": "52e018434779c6b1eed2af4f53f7900a15d61679de6f514a6abfc2225a7ca19b"
+    },
+    {
+      "path": "packages/content/src/index.ts",
+      "bytes": 22170,
+      "sha256": "042b386cae8986d599b1c2894c84858bcc7cd04712252df18d232ebfb77cf318"
+    },
+    {
+      "path": "packages/content/src/classics.ts",
+      "bytes": 7648,
+      "sha256": "287e3186e01f15821e717ccb7761e7141333659cce8ab0f163eb4f3ae5d544ce"
+    },
+    {
+      "path": "packages/content/src/archived-holes.json",
+      "bytes": 213924,
+      "sha256": "05a12204e96c5af76d013c94ea56e0fa4021696f2f3a41a31f84ccfee6842688"
+    },
+    {
+      "path": "packages/content/src/archived-solutions.json",
+      "bytes": 8448,
+      "sha256": "5e93d4e2ea6a6a2c9d90c44e8845cd0fc1629a96b45f7c2e6ddb3e1e1839b1ec"
+    },
+    {
+      "path": "packages/content/src/solutions.json",
+      "bytes": 11523,
+      "sha256": "c4443370374878f977bf1d93d3d7900620883431c66ebd5e2840c0ed60248836"
+    },
+    {
+      "path": "apps/server/src/context.ts",
+      "bytes": 11522,
+      "sha256": "25c1246dd3a7905c56d41dc64f28d5952fe6452aa35f4ff1d8469deb371c0198"
+    },
+    {
+      "path": "apps/server/src/recommendations.ts",
+      "bytes": 4050,
+      "sha256": "8396bb1e0c3d243b1aace90b54af6fdf58cf095ff6b192e4b207eeba4c657c67"
+    },
+    {
+      "path": "apps/server/src/pages.ts",
+      "bytes": 21305,
+      "sha256": "ef745a360323be6a7835ab07177e2a2df30a2b3407b028ba15885adcd18925a1"
+    },
+    {
+      "path": "apps/web/src/Discovery.tsx",
+      "bytes": 17661,
+      "sha256": "9ad38985f7ce5cee4848093a27e19ec36c969c2ec92bb4a9a84b73f430d0f87b"
+    },
+    {
+      "path": "apps/web/src/home.css",
+      "bytes": 15766,
+      "sha256": "d0837963ba1850aae7f7b9e61e414aa268a7ff05168da1b5c0084ff5a5a62953"
+    },
+    {
+      "path": "apps/web/src/App.tsx",
+      "bytes": 59977,
+      "sha256": "851305814c2dba6515b67b3a0b76e8a16a22aefff2f91ffbb6452369e604077c"
+    },
+    {
+      "path": "apps/web/src/PortalApp.tsx",
+      "bytes": 18520,
+      "sha256": "c38be99a07f18f95ba48055dc8f4d9b229b55b00fbe1eeca8bd62046569b0e02"
+    },
+    {
+      "path": "apps/web/src/geometry.ts",
+      "bytes": 19913,
+      "sha256": "c4cd81af63cade6be4f69de4b5757de0cb2cbf53f97a7208c943a74352ba1d66"
+    },
+    {
+      "path": "apps/web/src/course-renderer.ts",
+      "bytes": 17108,
+      "sha256": "d1460c7bfac119ba12312d8abe3960061e870f38acb023f792f6348c89e00e32"
+    },
+    {
+      "path": "apps/web/src/editor-model.ts",
+      "bytes": 14093,
+      "sha256": "c4874c22e31d0bd2fdeb538e463a8f73d070c03b3a56e4f505e703360da6caf8"
+    },
+    {
+      "path": "apps/web/src/Editor.tsx",
+      "bytes": 65169,
+      "sha256": "baadcdc025bd1732a41ab9b95ffe6e497330336cb7afbd627665c051d2e04e55"
+    },
+    {
+      "path": "apps/web/src/CourseScene.tsx",
+      "bytes": 44833,
+      "sha256": "448c3a2dfbdb0a9133387b5d14d7dd573c4bab1f418cac3e6e504997b1d69e39"
+    },
+    {
+      "path": "apps/web/src/RangeScene.tsx",
+      "bytes": 24326,
+      "sha256": "4ce7b037b9ccbbb6199ee1481ffbc7e4394397a97f3a9866bc5f8bf9dff89692"
+    },
+    {
+      "path": "apps/web/src/charge-placement.ts",
+      "bytes": 5235,
+      "sha256": "2860ca3e5e84f2396fbf4d6636d2fa392975706a21c0a6ad9271abb1e267f7be"
+    },
+    {
+      "path": "apps/web/src/portal.css",
+      "bytes": 12031,
+      "sha256": "9a9bf907c738332b1392b60920732b8d026c9d4d9f45e51dc15ed0f260aa8f92"
+    },
+    {
+      "path": "tests/waterfall-presentation.test.ts",
+      "bytes": 3090,
+      "sha256": "98be7a51b37d7694b63d873a929976133960ac046390de49839965c55fe29969"
+    },
+    {
+      "path": "tests/e2e/charge-placement.spec.ts",
+      "bytes": 5123,
+      "sha256": "dbe136a42aac747eb36d8d11f5de436072edd8c01679cdf7ea1b630c39e74ccb"
+    },
+    {
+      "path": "tests/e2e/classic-gardens.spec.ts",
+      "bytes": 9904,
+      "sha256": "fd955cb7f76d32851da57917c96fb8b9b760bd562da9c3eb5be09dfc86fe0d01"
+    },
+    {
+      "path": "packages/content/src/archived.ts",
+      "bytes": 467,
+      "sha256": "365b4d2d5e13662049e892f18c8871af8f26409c89884e4c5df9a444a1081e1c"
+    },
+    {
+      "path": "packages/content/src/solutions.ts",
+      "bytes": 249,
+      "sha256": "0a7c7845a8f9cb361c3c6f3e5bf583481276fb4f004891fbee2150bb996afcd9"
+    },
+    {
+      "path": "packages/content/src/classic-safe-solutions.json",
+      "bytes": 1024,
+      "sha256": "2021578975289196f906cbda2fa4cc301e3b89c327be16f766b646387cdb5de8"
+    },
+    {
+      "path": "tests/sim-waterfall.test.ts",
+      "bytes": 6283,
+      "sha256": "5cba678b4d6c05e7cfaf885c7523504dcf98c1a84f01c023386610db7de054a9"
+    },
+    {
+      "path": "tests/content-classics.test.ts",
+      "bytes": 4927,
+      "sha256": "68e02e2b6a0d4d04fc575d95fca5600b28fdfe3e44f9447a230b5d36d303f389"
+    },
+    {
+      "path": "tests/server-official-revisions.test.ts",
+      "bytes": 13312,
+      "sha256": "bd054f15a5ee3b61f406935870c2e147546fac3a0c9a0b20b38ec3dd806461f0"
+    },
+    {
+      "path": "tests/server-recommendations.test.ts",
+      "bytes": 14167,
+      "sha256": "938448ae27f2c2393124f8301c2777b227101e63692a923334b68fe8e8df02bd"
+    },
+    {
+      "path": "dist/web/index.html",
+      "bytes": 2008,
+      "sha256": "286be4fcc17262f52229e2781f7e288ae0b2d212d34bb45ec333ae0b1a972be5"
+    },
+    {
+      "path": "dist/web/sw.js",
+      "bytes": 1705,
+      "sha256": "7855839503d69c036d4cb963d6345785f9110d62f57977f2cae280c886f2ceac"
+    },
+    {
+      "path": "dist/web/assets/CourseScene-CGQ5HikW.js",
+      "bytes": 95982,
+      "sha256": "b4a2ae57099771b2dbb46d44a72fcb462feba9aba488ce9a5c3584d9f8cc33f4"
+    },
+    {
+      "path": "dist/web/assets/DrivingRange-B5VvFzmk.js",
+      "bytes": 52955,
+      "sha256": "ac0d0c24b5aea7d065d9685411e07b7e9d34e30139a90bebc1c9dcf18aca7223"
+    },
+    {
+      "path": "dist/web/assets/DrivingRange-svx49KKY.css",
+      "bytes": 14123,
+      "sha256": "4d2caa9f3037d8a6f4638fd61f23f4f3caef491847e5f62522b2d1369d958001"
+    },
+    {
+      "path": "dist/web/assets/geometry-BSUtk55a.js",
+      "bytes": 2805070,
+      "sha256": "f3ab251e8fd928e436e253a18d99e08491852bf881e2c614f49be9414c522579"
+    },
+    {
+      "path": "dist/web/assets/index-DtpiYwer.js",
+      "bytes": 381349,
+      "sha256": "c54f491f27b5a78eef64e949c80de4507574be3603e87f5875d6f431c63eb30e"
+    },
+    {
+      "path": "dist/web/assets/index-N1wdLVyn.css",
+      "bytes": 74827,
+      "sha256": "3dfe4265aace5a0a1d6e575a589a4dad2abfa631d033d9c4cb643abce9fe1e1d"
+    },
+    {
+      "path": "dist/portal/index.html",
+      "bytes": 675,
+      "sha256": "3012807e3ac3fb8459d7e29d184793cc957c42856af0e41f77ccb6e24404174c"
+    },
+    {
+      "path": "dist/portal/assets/CourseScene-DRExD2t-.js",
+      "bytes": 2892963,
+      "sha256": "966662c8682bfa155386a08e696c8066674a2e8fbd5f535a711a4744ecf768ef"
+    },
+    {
+      "path": "dist/portal/assets/index-C-b1XLdg.js",
+      "bytes": 435036,
+      "sha256": "e2680f1ae70cae0d2174589685e00cd9c4ac5f27df1bccfdb19296729a749f5a"
+    },
+    {
+      "path": ".vercel/output/functions/game.func/handler.mjs",
+      "bytes": 2682567,
+      "sha256": "b22c0c48318411692e6e7df678a8622d0485fd54a09eeabf68615c1215043b3b"
+    }
+  ]
+}

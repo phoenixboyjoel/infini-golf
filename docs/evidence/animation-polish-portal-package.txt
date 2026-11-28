@@ -1,0 +1,10 @@
+
+
+artifact          : Infini-Golf-Portal-Practice.zip
+fileCount         : 10
+compressedBytes   : 1219866
+uncompressedBytes : 3689272
+sha256            : 2a0bb59f1783d4116bd3b214154b0ddcbf999c7a21d4d40b71c9e1a04da4dc5e
+
+
+

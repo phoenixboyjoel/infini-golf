@@ -1,0 +1,33 @@
+{
+  "checkedAt": "2026-09-22T22:39:07.959797Z",
+  "productionId": "dpl_27v8mKkoUBWV1Se1J1PevYKdJNHg",
+  "homepageStatus": 200,
+  "currentClient": true,
+  "health": {
+    "ok": true,
+    "product": "infini.golf",
+    "database": "postgres",
+    "schemaVersion": 5
+  },
+  "share": {
+    "code": "4H32ZMA",
+    "path": "/4H32ZMA",
+    "url": "https://infini.golf/4H32ZMA"
+  },
+  "shortLinkStatus": 200,
+  "shortLinkCanonical": true,
+  "oldAliasCurrentClient": true,
+  "liveChrome": {
+    "domain": "https://infini.golf",
+    "profile": "Golfer 2F4D",
+    "cameraBothDirections": true,
+    "charge82InspectedAndCancelled": true,
+    "input": "ordinary numeric aim controls",
+    "verifiedStrokes": 1,
+    "xpAwarded": 150,
+    "coinsAwarded": 25,
+    "starterKitAwarded": true,
+    "profileAndCoinsSurviveHomepageReload": true,
+    "checkedAt": "2026-09-22T22:44:03.0892800Z"
+  }
+}

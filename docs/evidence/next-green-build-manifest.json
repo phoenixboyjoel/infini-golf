@@ -1,0 +1,67 @@
+{
+  "at": "2026-09-24T07:13:32.922Z",
+  "schema": 8,
+  "preview": "https://infinigolf-rk6wq9u0t-joel-zacharys-projects.vercel.app",
+  "files": [
+    {
+      "path": "packages/shared/src/index.ts",
+      "bytes": 12688,
+      "sha256": "0ca158acd427d8be77cd9eef612ec029d2a980603dc7c6af078970dfe9fc51c0"
+    },
+    {
+      "path": "apps/web/src/NextGreen.tsx",
+      "bytes": 5253,
+      "sha256": "564dbc7d21d55c4b634f88ed2e35b36abbccd678393d5603a23500fad17ec31c"
+    },
+    {
+      "path": "apps/web/src/results.css",
+      "bytes": 5811,
+      "sha256": "771a5954a2374af1cd768219fba6831aa653c0fa518be157b754808fc06243d9"
+    },
+    {
+      "path": "apps/web/src/App.tsx",
+      "bytes": 59008,
+      "sha256": "7d2244b70cfde233e40ad710e5c6406d79d1ec43b44fb156450324c490ab47e0"
+    },
+    {
+      "path": "apps/server/src/recommendations.ts",
+      "bytes": 2981,
+      "sha256": "a37508fbe00ff2e6721821181f35f8af83e0f3f4ef955bf7013631e68a41ae89"
+    },
+    {
+      "path": "apps/server/src/app.ts",
+      "bytes": 6956,
+      "sha256": "a4ee89903927637a1918acdbce15c6b8501cfab5847715ce860f1b712c3411e9"
+    },
+    {
+      "path": "tests/server-recommendations.test.ts",
+      "bytes": 11265,
+      "sha256": "0696f67797680f613c77c7ffac3e467992b080bb3191e22500b4ea0940c66f2f"
+    },
+    {
+      "path": "tests/e2e/next-green.spec.ts",
+      "bytes": 19890,
+      "sha256": "6ec212efbb42f4cee74095135242186b98d3f936778c0c133f6fdec9079f1c8e"
+    },
+    {
+      "path": "dist/web/index.html",
+      "bytes": 1936,
+      "sha256": "075b4577e2b68e48d15b0032e3aa73fc8fa011e29efaf183ccab36067ed3f13a"
+    },
+    {
+      "path": "dist/web/assets/index-DCXQgstN.css",
+      "bytes": 73230,
+      "sha256": "5ee3b42a25af7406cd47eebaaa0a92f069bc808a1c9830c695a69b9f5436b448"
+    },
+    {
+      "path": "dist/web/assets/index-DFFmOzAe.js",
+      "bytes": 424999,
+      "sha256": "7b046a5671c772e1a6a3d79f6e7c290ee621e5016af40e9afacc8d45dba92b45"
+    },
+    {
+      "path": ".vercel/output/functions/game.func/handler.mjs",
+      "bytes": 2472513,
+      "sha256": "a5db15e5c96b7975eff6bd2792bd0de6a9aac218a58a5d8e3b4ca2af1d8f091e"
+    }
+  ]
+}

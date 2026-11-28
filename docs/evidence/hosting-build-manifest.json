@@ -1,0 +1,30 @@
+{
+  "generatedAt": "2026-09-22T20:17:51.5824152Z",
+  "files": [
+    {
+      "bytes": 720,
+      "path": "dist/web/index.html",
+      "sha256": "DB6D5E7478E657A38895F916BE7DA313E9821338D71407FA8886B1EBD16D5DEF"
+    },
+    {
+      "bytes": 1397,
+      "path": "dist/web/sw.js",
+      "sha256": "2F8BDD8571DC21DC5A07559EA59CE6C1D2697222576404A676407B02A1C09F2B"
+    },
+    {
+      "bytes": 387832,
+      "path": "dist/web/assets/index-DL2ReTgL.js",
+      "sha256": "479DFF848DE618847B7D2522AF515AA64CE5A3C0709010C50E2458AE95418197"
+    },
+    {
+      "bytes": 2397713,
+      "path": ".vercel/output/functions/game.func/handler.mjs",
+      "sha256": "86DCE50033CC5550FCB7D988239F29E9498E62B7E3810B4416A8EE7679E7FD62"
+    },
+    {
+      "bytes": 2710921,
+      "path": ".vercel/output/functions/game.func/verification-worker.mjs",
+      "sha256": "0EFB98F4C5DC22E4F17BF4CA9DBA07AAB9597365F8BB7ECE68DF36CD8D7E188C"
+    }
+  ]
+}

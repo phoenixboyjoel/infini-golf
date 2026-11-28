@@ -1,0 +1,591 @@
+CREATE GOLF — CODEX ASTRA MAX MASTER BUILD PROMPT
+Prepared from Mario Maker Golf.docx — 22 September 2026
+
+BEGIN MASTER PROMPT
+
+Build CREATE.GOLF: a polished, immediately playable, mobile-first miniature-golf creation game where playing other people's holes expands the collection of parts you can use to make your own. Make the putting satisfying, the editor approachable to someone who has never built a level, and every finished hole easy to send to a friend. Connect play, construction, asynchronous competition, collection, daily play, and branded courses into one working product.
+
+Act as the implementation team. Write the code, create the original assets, build the content, run the application, play it, inspect screenshots, fix defects, and deliver the working project. A design document, attractive landing page, static editor mockup, or disconnected collection of minigames does not satisfy this task. The central proof is a person completing a hole, receiving its construction part, building with that part, publishing a validated hole, and another person opening its link and playing it.
+
+Use the strongest reasoning setting available to this session. Work autonomously on reversible implementation decisions. Use parallel specialist agents when the environment exposes them, with the ownership and integration rules below. Maintain progress through context compaction. Finish the defined private MVP before suggesting expansions.
+
+01  SOURCE OF TRUTH AND PRODUCT DECISIONS
+
+Read source/Mario_Maker_Golf_Original.docx or its complete text in source/Original_Spec_Extracted.txt. Inspect all four images in references/ and read Reference_Guide.md before producing the first finished scene. The source notes establish the product requirements; this prompt supplies explicit implementation decisions for the gaps. If the user supplies a newer correction, follow it and record the change.
+
+The source requires:
+- A website playable across devices, with an app as a possible extension.
+- Mario Maker-style golf construction that ordinary people can understand.
+- Short, simple golf interactions, asynchronous friend play, and sharable holes/courses.
+- Developer course packs, a play-and-create level system, and a roguelike element.
+- Construction pieces obtained through play or meaningful participation.
+- Brands with their own holes, earnable assets, engagement measurement, and several onboarding routes.
+- Limited shiny parts with serial numbers and visible acquisition history.
+- Inspecting pieces in another person's hole and following their origin back to the source course.
+- Cosmetic ball/character appearances, banners, and score effects from a coin shop or loot boxes.
+- Reporting, trusted community review, and rewards for useful review work.
+- A structured third-party ingestion route for branded geometric parts.
+
+Implementation decisions made for this build:
+- CREATE.GOLF is the working product name. FRIEND.GOLF names the friend-challenge area if useful. Neither string means a domain is owned or registered.
+- Ship a responsive browser/PWA project. Target modern desktop, tablet, and phone browsers; list actual tested coverage. Native stores and consoles are later distribution work.
+- Use an angled orthographic 3D presentation over a single-plane 2D physics simulation. This keeps aiming, building, replay validation, and mobile rendering tractable.
+- Play asynchronously. No real-time networking, avatar locomotion, or simultaneous ball collisions are needed for this MVP.
+- Interpret "roguelike" as a short seeded golf expedition with branching hole choices, a stroke budget, and run-only perks. The creator/collection loop remains the main game.
+- Use an earned-coin cosmetic shop for the first version. The source allows a shop or loot boxes; the shop is the selected option. Keep randomized paid boxes out of the implementation scope.
+- A normal construction unlock is reusable indefinitely. A shiny is a limited, individually numbered edition of a part, with identical gameplay behavior. Both are ordinary database records.
+- Build a real local server and persistent database so sharing, permissions, claims, and two-user flows can be tested. External hosting, real payments, and external identity services are configuration-dependent integrations; identify their state precisely.
+
+These are build decisions, not claims that the original document contained a settled economy, architecture, art style, or content count.
+
+02  THE EXPERIENCE TO DELIVER
+
+The game should feel like someone opened a beautifully made box of miniature-golf toys on a phone. Broad green surfaces, rounded rails, chunky readable obstacles, a small white ball with a clear shadow, a cup you can immediately locate, and a few delightful moving objects. Aim, release, hear a crisp putt, watch a legible ricochet, and get a satisfying cup finish. There should be something worth playing before the user needs an account.
+
+Connect these loops:
+1. Play a short hole -> finish -> earn a clearly identified part -> see it appear in the collection -> place it in your own hole.
+2. Build -> instant test -> complete the exact edited version -> publish -> copy its link -> another session plays -> view an actual score and completion.
+3. Inspect an interesting piece -> see its source and unlock condition -> play that source -> claim the unlock -> build with it.
+4. Challenge a friend -> each plays the same immutable course version -> compare strokes and time -> offer a rematch.
+5. Play the daily hole or expedition -> receive bounded progression -> return to a growing collection and new building possibilities.
+6. Complete a clearly labeled branded course -> claim its approved part -> place that part in another hole -> retain attribution and a discoverable source link.
+
+The first five minutes, as a testable target:
+- Within roughly 15 seconds after the playable view loads, the visitor can take a shot without reading an instruction page.
+- In the first minute, a gentle hole teaches pull-back aiming and a bank shot. It awards the starter construction kit through a recorded tutorial grant.
+- By about minute three, the player has completed a second hole, earned a bumper, and tapped "Build with this".
+- By about minute five, the player has arranged a small playable hole, tested it, and found the clear publish/share action.
+
+These timing targets require observation. Do not claim user-study results from your own scripted tests. Include a skippable tutorial: choosing skip grants the same basic kit as an explicit onboarding participation grant, so immediate creators can start.
+
+03  VISUAL REFERENCES AND ART DIRECTION
+
+Open the supplied files. Do not infer their contents from filenames.
+
+references/01_Golf_Peaks_Course_Readability.png
+Use the elevated diorama framing, clear surface boundaries, restrained background, visible ball/cup relationship, and easy-to-read footprint. Treat its card system and stepped terrain as reference-specific; our core interaction is continuous putting on a single plane.
+
+references/02_Golf_Peaks_Mobile_Clarity.png
+Use the portrait readability, generous separation of interactive elements, and obvious ball and destination. Our course should occupy more of the usable viewport than this very sparse tutorial image. Our power control replaces its cards.
+
+references/03_Mario_Maker_Editor_Layout.jpg
+Use the immediately accessible parts tray, grid, selected-object feedback, contextual actions, and prominent playtest switch. Translate those functions into a simpler touch-first golf editor. Create original icons, objects, typography, and layout details.
+
+references/04_Golf_With_Your_Friends_Materials.jpg
+Use the distinguishable green/rail materials, substantial rails, physical depth, and playful themed centerpiece as secondary inspiration. This particular screenshot has a dark underwater theme, a close camera, and a vertical loop. Our MVP uses a brighter overhead composition and flat playable geometry; those other features are outside its physics scope.
+
+Reference priority: this prompt's readability and camera contract -> Golf Peaks composition -> golf material clarity -> the editor's direct manipulation. References inform particular decisions; do not blend their entire art styles indiscriminately.
+
+Create one coherent original visual language:
+- Angled orthographic camera, initially about 45 degrees azimuth and 50–55 degrees elevation above the board. Fit the playable footprint and UI safe areas; offer top-down inspection and controlled zoom.
+- Chunky beveled geometry, soft contact shadows, subtly striped turf, pale wood or cream rails, warm lighting, simple original props, and a clean sky or tabletop background.
+- Initial palette: warm cream #F4F1E7, dark ink #18342F, turf #73B76A, deeper turf #54985B, water #72C5DD, sand #E5C88E, action coral #EE765F, and accent gold #EBC765. Refine for contrast in the actual scene.
+- The cup, ball, predicted initial shot segment, and hazardous surfaces must stand out without relying only on hue. Use symbols, patterns, silhouettes, and outline/shadow support.
+- Desktop active play has a narrow HUD and a large course. Mobile has a concise top HUD and thumb-reachable controls. Collection and creator tools open as panels, never permanent dashboard clutter over the shot.
+- Give each course pack a distinct backdrop and prop set while retaining the same gameplay color language.
+- Create at least 12 reusable decorative meshes and all required UI icons. Decorations never acquire colliders by accident.
+- Use a simple original caddie bust/avatar for profile and scorecard cosmetics. Full animated human golf swings are unnecessary.
+- Add actual ball rotation, subtle motion trails, impact particles, cup drop, flag movement, a short reward reveal, and a restrained shiny material with a readable serial badge.
+- Audio should include putt, rail, bumper, sand, water, cup, unlock, and UI feedback, with sensible volume variation and master/effects toggles. Unlock audio after a user gesture.
+
+Blender may be used for original low-poly assets if available. Procedural Three.js geometry is an acceptable asset pipeline when it achieves the same visual cohesion. Keep asset generation reproducible. Do not make Blender availability a prerequisite for running the game. Third-party screenshots belong only in the reference folder and must never become shipped game textures or marketing claims.
+
+04  LOCKED IMPLEMENTATION TARGET
+
+Use TypeScript throughout. Default stack:
+- Vite + React for routing, menus, accessible controls, and editor panels.
+- Three.js for the game scene. Use one rendering approach consistently; React does not need to manage per-frame physics state.
+- Rapier 2D WASM in a shared headless simulation module. Select and pin the currently supported deterministic distribution after checking the official package documentation. Do not assume every Rapier package flavor enables deterministic behavior.
+- Node.js + Fastify for the HTTP API and authoritative verification.
+- SQLite with migrations and a small typed repository layer for a single-instance local/private MVP. Make database invariants explicit. Document the migration boundary for a future multi-instance deployment; do not build a second database implementation now.
+- IndexedDB for downloaded holes, local draft recovery, settings, and an outbox of pending submissions.
+- Vitest for meaningful simulation/domain tests and Playwright for complete browser journeys.
+- PWA manifest and a deliberately versioned service worker with update and offline behavior.
+- One package manager, workspace setup, checked-in lockfile, .env.example, and cross-platform documented commands.
+
+Resolve compatible maintained package versions at implementation time and pin them. Inspect an existing repository before adding packages or replacing files. Preserve useful existing code and user edits. Read applicable AGENTS.md and available skills. Build in the supplied workspace; if it is empty, create the project there.
+
+Suggested layout:
+apps/web          UI, Three.js presentation, input, offline cache
+apps/server       API, sessions, authorization, persistence, verification workers
+packages/shared   schemas, IDs, validation, rules, commands, result types
+packages/sim      headless fixed-step physics, replay, surface/obstacle behavior
+packages/content  part catalog, cosmetics, course packs, seeded campaign data
+tools             reproducible asset/content helpers
+tests             integration and end-to-end journeys
+docs              decisions, traceability, QA, setup, continuation state
+
+Keep physics independent of the DOM, UI independent of database internals, and account-owned data independent of presentation state. Share one versioned hole schema between editor, server, player, import/export, and thumbnails. The web client and verification service must use the exact same simulation build and content rules.
+
+Official implementation starting points:
+https://threejs.org/docs/pages/OrthographicCamera.html
+https://rapier.rs/docs/user_guides/javascript/determinism/
+https://github.com/dimforge/rapier/tree/master/typescript
+
+05  PUTTING INPUT AND CAMERA
+
+Build real putting immediately, before social menus.
+- Mouse/touch: press within a forgiving ball selection radius, pull away from the desired shot direction, and release to shoot. The shot travels opposite the drag vector projected onto the course plane.
+- Show an arrow and power meter with a dead zone, a clear cap, and a cancel action. Do not fire from tiny taps, pointer cancellation, window blur, modal clicks, or the second finger of a pinch.
+- Offer an accessible aim-and-power alternative: directional buttons/arrow keys, adjustable power, and an explicit Shoot button. Keep identical simulation inputs across control methods.
+- Desktop: pointer aims; arrows adjust alternate aim; +/- adjusts alternate power; Space shoots in alternate mode; Escape cancels or pauses; R opens restart confirmation. Do not capture these keys while editing text.
+- Mobile: one finger shoots when starting on the ball; two fingers pan/zoom. In editor mode, one finger places/selects and two fingers navigate. Provide visible buttons for every required action.
+- Lock aim during an active shot. Re-enable it only after a stable settling condition. Make the moving/resting state visible.
+- A short line may predict the initial path and first static ricochet using the same collision queries. Do not promise a perfect trajectory through moving gates, fans, conveyors, and portals. Use a distinct uncertain segment where needed.
+- Follow a moving ball smoothly only when necessary. Never rotate the camera while aiming. Let the player see the cup and planned bank shot before committing.
+- Keep the ball's screen-space indicator legible when zoomed out. Camera fit must respect portrait bottom sheets, browser safe areas, and on-screen keyboard changes.
+
+Aim for a pleasant 20–90-second authored hole, with harder exceptions clearly labeled. Make restart and retry fast. Keep the first-shot tutorial under a few short prompts.
+
+06  PHYSICS, SCORING, AND REPLAYS
+
+Represent the playable plane in 2D and map it consistently to Three.js X/Z. One tile is one world unit. Start with a ball radius around 0.14 units and tune the cup opening, rails, and speed envelope together. Store tuning in a versioned configuration rather than scattered constants.
+
+Simulation requirements:
+- Fixed 120 Hz simulation with an accumulator and interpolated rendering. Rendering speed must not change shot results.
+- Bounded work per frame, no uncontrolled catch-up after tab suspension, stable body insertion order, quantized legal shot inputs, seeded randomness, and deterministic obstacle phase schedules.
+- Use the deterministic engine flavor and test replay agreement in the browser and Node runtime. Freeze physics/catalog versions into published holes and attempt records. Do not assert cross-platform determinism merely because a library describes it.
+- Continuous collision detection for the ball and sensible speed/impulse caps. Prevent tunneling through thin rails and diagonal corners.
+- Merge adjacent floor presentation where useful; internal floor seams cannot deflect the ball. Floor material lookup and collider construction derive from the same course data.
+- Friction and deceleration should be frame-rate independent. Sand and rough stop the ball sooner; ice carries it farther. Avoid a ball that rolls imperceptibly forever.
+- Define a low-speed settling threshold sustained over several ticks. Moving hazards may wake a ball. Keep the ready-state logic consistent with that behavior.
+- Water/out-of-bounds returns the ball to its last valid shot origin and adds exactly one penalty stroke in addition to the shot already taken. Record the event in replay and result data.
+- Cup capture requires the ball to cross the capture area below a calibrated speed threshold. A fast ball should pass over rather than be magnetically swallowed. Use a small deterministic funnel only if clearly bounded and consistently simulated.
+- Portals preserve a documented transformed velocity, validate exit clearance, and have a cooldown that prevents immediate ping-pong loops.
+- Deterministic fans, conveyor forces, boost pads, and moving obstacles must share caps and cannot create unbounded acceleration or a permanent softlock.
+- Provide a visible reset option for trapped balls. Authoring validation should catch recurring traps; an unexpected runtime trap should not freeze the app.
+
+Attempt states: ready -> aiming -> rolling -> settled -> ready, with explicit transitions to penalty, holed, abandoned, or invalid. Modal/pause state is separate from simulation state. Completion and reward processing must be idempotent.
+
+Scoring contract:
+- Every hole has creator-specified par, actual strokes including penalties, elapsed time, and a result relative to par.
+- Course totals sum strokes and pars. Rank classic play by fewer strokes; display time separately and use it only as a tiebreaker where the timing class matches.
+- Casual/offline elapsed time is active session time from first ready state to cup. Pause/background behavior must be explicit. Such times are marked local/unverified until validated; they never compete in a verified speed ranking.
+- For connected timed competition, use a server-issued attempt ticket and server-recorded start/finish timestamps. Include aiming/thinking time; losing focus does not pause this clock. Clearly state that connection latency affects this casual timed metric. Do not present client-reported time as authoritative.
+- For offline uploaded replays, validate stroke outcomes and grant only allowed progression. Keep their time outside verified timed rankings. An exact replay proves simulation consistency, not that a human played at that speed.
+- Cap regular holes at 12 strokes, with a clear DNF/finish state. A DNF is not a completion and cannot award a clear reward. Allow unranked practice after the cap.
+- Challenges freeze the version, rule set, timing class, and allowed attempt count. Keep practice separate from the committed scored attempt.
+
+Replays contain version IDs, seed, quantized shot commands, required wait ticks/obstacle phases, resets, and outcome events. The server re-simulates legal commands and computes the result itself; it does not accept claimed scores, inventory additions, or completion flags from the browser. Bound replay length, CPU time, coordinates, and velocities. Reject mismatched/invented versions and duplicate tickets gracefully.
+
+07  A COURSE BUILDER FOR FIRST-TIME CREATORS
+
+Give the player a valid starter shape, a tee, and a cup. Their first task should be "add something fun," not "understand a CAD system."
+
+Create a grid-snapped canvas with a default 12x12 footprint, board presets, an editable 6x6 to 24x24 bound, and quarter-tile snapping for obstacles where useful. Keep ordinary tutorial boards small enough to read on phones. Support a course containing 1–9 ordered holes.
+
+Required tools:
+- Paint/erase floor, select/move a part, rotate in useful increments, duplicate, delete, undo, and redo.
+- At least 50 undoable editing commands; one drag operation groups into one meaningful undo action.
+- Touch-friendly parts tray organized by Ground, Rails, Obstacles, Logic, and Style, with recent/favorite parts and a simple search.
+- Owned parts are usable; locked construction parts show a preview, the acquisition condition, and "Play to unlock." The editor may preview a locked placement as a ghost, but cannot save/publish it as owned.
+- Snap previews, footprint highlight, overlap warnings, tooltips, and a readable selected-object outline. Make invalid placement visually distinct and explain how to fix it.
+- Context controls with a small safe set of values: rotation, direction, slow/medium/fast motion, and linked target. Avoid exposing arbitrary engine parameters.
+- Paint ground and rails quickly. Automatically add perimeter rails on closed-board presets, with a deliberate gap tool; do not create invisible barriers.
+- Test from tee immediately, with the same simulation and geometry used for publication. A separate test-from-cursor tool may help authors but never qualifies as a clear proof.
+- Return from test to the unchanged draft, with selections and camera state preserved.
+- Autosave drafts and recover after refresh or crash. Show Saved/Saving/Offline honestly.
+- Export and import a bounded, versioned JSON course file. Import validates data before instantiating geometry. Imported courses preserve required part IDs and source links, but never grant ownership or shiny editions.
+- Remix creates a new draft with original creator and source-version credit. Locked objects can be inspected and replaced; publishing requires the remixer's own entitlements for every placed construction part.
+- Generate the course thumbnail from the real scene/schema. Do not use an unrelated canned image.
+
+Publishing gate:
+1. Validate structure, object counts, allowed types, coordinate bounds, required ownership, exactly one tee and cup per hole, legal portal/link pairs, and safe spawn/exit positions.
+2. Check reachable candidate routes as a cheap warning, recognizing that reachability alone does not prove golf solvability.
+3. Require a complete creator clear from the tee, under normal rules, for every hole in the exact version being published. Verify its replay server-side.
+4. Bind the proof to a canonical content hash and physics/catalog version. Any saved edit creates a new draft/version and requires new proof before publication.
+5. Publish an immutable snapshot. Existing challenges keep their frozen snapshot when the creator later edits their course.
+
+Provide friendly explanations such as "This portal needs an exit" or "Move the tee out of the wall." Do not label an automatic flood-fill or generated thumbnail as a verified clear.
+
+Build limits: at most 576 floor cells, 200 placed non-floor objects, and 12 moving obstacles per hole. Keep serialized hole data under 250 KB, excluding referenced shared assets. Warn before limits are reached. Limit behavior complexity as well as object count.
+
+08  THE REQUIRED CONSTRUCTION CATALOG
+
+Implement 20 distinct functional part definitions. Colors and skins do not count as additional mechanics.
+
+Starter kit, granted by tutorial participation or deliberate tutorial skip:
+01 Tee — shot spawn with valid surrounding clearance.
+02 Cup — destination with tested capture behavior.
+03 Fairway tile — standard putting surface, paintable into shapes.
+04 Straight rail — reliable reflection and visible boundary.
+05 Corner rail — rounded outside/inside turn variants from one definition.
+06 Diagonal rail — intentional bank angles with matching collider geometry.
+
+Play-earned parts:
+07 Sand patch — strong deceleration, clear surface treatment.
+08 Ice patch — low deceleration, visible pattern.
+09 Rough patch — intermediate drag and different texture/sound.
+10 Water tile — visible penalty area and a predictable reset.
+11 Round bumper — energetic reflection with an impulse cap.
+12 Wedge bumper — readable directional ricochet.
+13 Boost arrow — accelerates along a visible fixed direction.
+14 Conveyor — applies a continuous directional surface force.
+15 Fan — affects the ball inside a clearly shown region.
+16 Spinner — a rotating collision obstacle with deterministic motion.
+17 Swing gate — a timed opening with legible phase and safe speed bounds.
+18 Portal pair — an explicitly linked entrance/exit with a previewed direction.
+19 Pressure switch — activated by the ball, with a visible on/off state.
+20 Linked gate — responds to a named switch using a simple authored connection.
+
+For each part implement: catalog ID/version, display name, category, geometry, collider/surface behavior, placement constraints, configurable safe values, icon, acquisition rule, source link, and tests appropriate to its risk. Pair switch/gate unlocks so neither is stranded in the player's collection. Each part must be demonstrated by an authored hole.
+
+Separate a part's mechanical definition from its style and from any collectible edition. Brand geometry may decorate an approved mechanical footprint. Shiny variants preserve the original collider and behavior. Base construction access cannot disappear when a cosmetic campaign ends.
+
+Choose rail handling and single-plane behavior consistently. Do not silently add vertical loops, stacked bridges, ball jumping, or slopes that the chosen physics does not implement. Those are explicit future mechanics, not fake decorative promises in the parts tray.
+
+09  PROGRESSION AND THE PLAY TO BUILD ECONOMY
+
+Make progression legible and generous enough that the editor becomes interesting quickly. The following are initial tuning values, not financial forecasts:
+- 100 XP for the first verified clear of a distinct official hole.
+- 50 bonus XP for its first par-or-better clear.
+- 150 XP for the first verified publication of each of the player's first three distinct courses; later creator progress comes from genuine other-player clears and curated milestones.
+- Level-up cost starts at 200 XP and rises by 100 XP per level. Show current progress and the next unlock. Keep thresholds data-driven.
+- A first daily completion grants 100 XP in addition to any independent first-hole bonus. Genuine other-player first clears of a creator's published course can grant 25 creator XP each, capped at 250 creator XP per day; define distinctness and guest-abuse limits in the rules.
+- 25 earned cosmetic coins for a first official-hole clear; 50 for a first daily-hole clear; bounded creator milestones may also grant coins.
+- Begin the cosmetic shop at roughly 100–300 earned coins per item. Make at least one visible choice attainable within the initial developer pack.
+
+Construction pieces come from onboarding, specified hole/pack clears, play-and-create level milestones, approved review milestones, or branded-course engagement. Cosmetics come from the cosmetic shop. A limited shiny part is the source's explicit collectible exception: it is earned through a specified campaign clear and functions like its ordinary mechanical equivalent.
+
+Implement concrete level-based alternate unlocks, earned with either play or creation XP: level 2 round bumper; level 3 sand and rough; level 4 ice and water; level 5 wedge and boost; level 6 conveyor and fan; level 7 spinner and swing gate; level 8 portal pair; level 9 pressure switch and linked gate together. A qualifying developer clear can unlock the same part earlier. Treat these as OR conditions on one entitlement, not two purchases or duplicate items. An already-owned level reward still shows progression without granting a duplicate. Approved review milestones feed the same bounded progression rules.
+
+Make all 20 ordinary mechanical definitions obtainable through the developer path. Brands can supply distinctive variants and asset sets without creating a permanent monopoly on a useful mechanic. A player must be able to create interesting holes from the starter kit. Ordinary placement is unlimited within the per-hole budget and consumes no inventory quantity.
+
+Create the actual state transitions: unlock toast -> collection item -> editor tray -> allowed placement -> server-authorized publication. A thumbnail of a locked item does not count as owning it. Never trust a boolean in localStorage for entitlements.
+
+Use a transactional reward ledger with unique claim keys. Retrying a request, refreshing the result screen, replaying the same clear, or synchronizing an offline attempt cannot award the same first-clear reward twice. Updating a published course does not reset the same campaign reward eligibility. Grant a paired switch/gate atomically.
+
+Prevent obvious self-farming: one's own holes do not generate player-clear farming rewards; self-sessions and seeded bot activity do not count as creator popularity; repeated clears are subject to transparent caps; course spam does not repeatedly mint XP. Initial guest abuse controls can be modest, but describe the limits honestly.
+
+The collection has separate tabs for Build Parts, Styles, and Limited Editions. Each entry shows how it was earned, where to get related parts, and whether it is usable now. Include 24 usable cosmetic items: 8 ball skins, 4 ball trails, 4 simple caddie/avatar appearances, 4 profile banners, and 4 cup/score effects. These must visibly change the corresponding surfaces. Do not count texture recolors as new construction mechanics.
+
+10  AUTHORED CONTENT AND ONBOARDING
+
+Create 24 hand-authored holes in total: three developer packs of six, and two clearly fictional branded sample packs of three. These are playable course data using the same catalog as the player editor. Do not implement a separate hardcoded demo scene for each hole.
+
+Developer Pack A — The Green Room: warm garden tabletop; teaches control and surface reading.
+1. Hello, Cup — forgiving straight putt and tutorial; initial par 2; starter-kit grant.
+2. Bank on It — one broad bank shot and a safe route; initial par 3; round-bumper unlock.
+3. Sand Wishes — choose between a short sandy line and a longer clean line; par 3; sand unlock.
+4. Rough Edges — learn carry distance through rough; par 3; rough unlock.
+5. Waterline — a safe bank around water with an optional direct-risk line; par 3; water unlock.
+6. Cold Feet — ice carry into a generous catching area; par 3; ice unlock.
+
+Developer Pack B — The Boardwalk: sunlit seaside miniatures; introduces controlled motion.
+7. Second Opinion — wedge/round-bumper route choice; par 3; wedge unlock.
+8. Express Lane — directional boost with a safe backstop; par 3; boost unlock.
+9. Belt and Suspenders — conveyor timing and power adjustment; par 3; conveyor unlock.
+10. Cross Breeze — a visible fan region and a sheltered route; par 4; fan unlock.
+11. Spin Class — one readable spinner with generous recovery space; par 4; spinner unlock.
+12. Opening Time — a timed gate with a longer bypass; par 4; swing-gate unlock.
+
+Developer Pack C — The Clockwork Garden: playful workshop objects; combines learned rules.
+13. Shortcut Department — one clear portal pair and a longer physical route; par 3; portal unlock.
+14. Switch Sides — hit a pressure switch to open the final lane; par 4; switch and linked-gate unlock together.
+15. Two Ways Home — combine a portal with a low-risk bank route; par 4.
+16. Timing Is Everything — a modest moving-obstacle combination; par 4.
+17. The Long Way Round — a precision shortcut versus a forgiving multi-stroke path; par 4.
+18. Box of Tricks — an authored finale combining a few mechanics with clear sightlines; par 5.
+
+Fictional sample campaign A — Cloudberry Soda: three bright soda-workshop holes built around bumpers and a visible conveyor. Complete the pack to earn a reusable cap-shaped bumper variant and its attribution. A separately configured par challenge can award its limited edition if supply remains.
+
+Fictional sample campaign B — Moss & Marble: three garden-designer holes with stone rails, rough, and a switch/door finale. Complete the pack to earn an approved stone-gate/rail variant set. Mark both campaigns "Sample brand" in development/demo data. Do not imply that these names are real partners or cleared commercial trademarks.
+
+Treat the proposed pars as tuning starting points. Play every hole, record a legal solution, and adjust layout/par when evidence shows a problem. A beautiful but frustratingly ambiguous course fails the content bar. At least six holes should support a deliberate alternate route, and every functional part needs a visible teaching example.
+
+Required data per hole: stable ID, version/hash, title, creator, pack/theme, tee, cup, surface grid, objects, rule/physics version, par, difficulty, tags, unlock definition, thumbnail, provenance references, and a verified solution replay. Seed/import tooling must validate all 24. Keep sample data clearly distinguishable from future community activity.
+
+11  DAILY PLAY AND THE ROGUELIKE EXPEDITION
+
+Daily Hole:
+- A deterministic UTC-date selection from approved versioned content, with a server-issued daily ID. Expose the reset time and an archive of at least seven prior days.
+- Visitors can play without registering. Record personal bests locally and offer an account upgrade to preserve cross-device progress.
+- Produce a compact spoiler-light share result with date, strokes, par result, and a working challenge link. Keep course solutions out of the share text.
+- Reward the first eligible daily completion once. Replays remain playable without multiplying that reward.
+- Cached daily content supports unranked offline practice. The date on a client clock cannot create authoritative reward eligibility.
+
+Pocket Tour expedition:
+- A 5-hole run with a seeded, two-choice branch before each stage, selected from compatible prevalidated authored holes.
+- Start with a configurable 20-stroke budget. Each shot and penalty consumes a stroke. Hole completion continues only if budget remains; a depleted budget ends the run cleanly.
+- After a successful stage, choose one of three offered perks from a pool of eight. Implement actual effects and UI descriptions.
+- Initial perk pool: +3 reserve strokes; refund the next water penalty; one longer static bank-preview segment; stronger shot-power capacity; improved braking on ice; reduced sand drag; a one-use preview of a timed gate phase; one mulligan restoring the pre-shot simulation state.
+- Keep perk effects within calibrated safe bounds. Never change geometry, shrink the cup, or require a perk for a hole to remain solvable.
+- Use explicit compatibility tags so an offered choice is relevant to the remaining pool. Avoid offering an ice perk if no remaining branch can contain ice.
+- Mulligans and shields consume run resources deterministically and enter the replay. They are only legal under expedition rules.
+- Preserve selected hole versions, seed, perk history, budget, and current checkpoint so a reload can resume. Finish/abandon rewards are idempotent.
+- Expedition results and personal bests are separate from ordinary hole records. Perks cannot carry into standard play or friend challenges.
+- Failed runs still show a satisfying summary; ordinary collection progress already legitimately earned remains intact. Bound failure rewards to prevent reset farming.
+
+Do not procedurally scatter walls and claim the result is a roguelike. Variation comes from tested hole choices, branch sequencing, and bounded rule combinations. Verify generated run manifests for 100 seeds and exercise each perk; do not pretend this proves every possible future combination.
+
+12  FRIENDS, SHARING, AND DISCOVERY
+
+Deliver the "Words with Friends, but golf" intent through asynchronous scorecard challenges:
+- A challenge has a creator, optional invite recipients, immutable course versions, rules, one committed attempt per participant by default, status, and scores.
+- A friend opens the link, starts a guest/account session, plays the frozen course, and submits a result. The creator can return later to see the result and start a rematch.
+- A 3-hole challenge can be resumed between holes. Persist its scorecard and next-hole index. An in-progress connected timed attempt continues according to its declared clock rules.
+- Use polling on focus/at sensible intervals or a similarly simple update mechanism. Do not add real-time networking to implement asynchronous turns.
+- Provide friend codes or invite links, a pending/accepted friend relationship, a challenge inbox, and a Block control. No open chat is needed.
+- An optional ghost replay is visual-only, uses the exact source version, never collides, and is hidden until the committed attempt is finished where it would reveal the solution.
+- Handle declined, expired, deleted/removed, already-played, and incompatible-version links with a useful screen instead of a crash.
+
+Sharing routes:
+/h/:holeId?v=:version       public playable hole snapshot
+/c/:courseId?v=:version     course overview and start
+/challenge/:token          asynchronous invitation and scorecard
+/parts/:partId             part detail and legitimate unlock route
+/edition/:editionId        public-safe edition provenance
+/embed/h/:holeId?v=:version compact click-to-play embed
+
+Use the actual configured origin in copied links. Localhost links are for local testing; do not call them globally shareable. If a public origin is configured, test an actual second browser session against it. Course JSON export/import is the fallback for transferring content without hosting.
+
+Provide a mobile share-sheet action where supported, clipboard fallback with visible success/failure, and a generated score card image from actual result data. Course pages need real metadata and a matching preview image available to non-JavaScript link crawlers; a client-only head tag is insufficient evidence that previews work.
+
+Support a sandboxed, click-to-play iframe on sites that accept embeds. Also support a normal link and preview card for Linktree or social posts. Do not promise arbitrary JavaScript gameplay inside an X/Twitter post or inside a platform that only accepts links. An embed can offer "Open full game" for sign-in or reward claims when third-party cookies are unavailable. Verify postMessage origins and avoid autoplay audio.
+
+Discovery screens: Play Now, Daily, Developer Packs, New Community Holes, Friends, and Clearly Labeled Brand Courses. Cards show an accurate thumbnail, par, creator, difficulty, completion count, and available earned part where applicable. Sorting/search/filtering must operate on persisted records. Use curated starter content when community data is empty; never fabricate live player counts, reviews, trending popularity, or completion rates.
+
+13  BRANDED COURSES AND THREE CREATION ROUTES
+
+Build the brand loop without turning the player experience into an advertising dashboard. Campaign information belongs on course details, reward provenance, and the brand studio. A person earns a part by playing the specified content; external ad clicks are optional and are never substituted for completion.
+
+Implement all three source routes:
+1. Ordinary creator: earn approved parts, build, clear, and publish from the normal editor.
+2. Managed brand: submit a persisted course brief with contact information, theme, requested parts, campaign objective, and desired dates. Staff can review it, record a quote/status, create a course using the same editor, and send it through campaign approval.
+3. Self-service brand: create an organization, request brand verification, choose a template, customize approved assets, set the eligible reward, preview, clear-test, review a price/configuration summary, and proceed through a test checkout/approval workflow.
+
+Local verification is a real staff decision stored with an audit record; a user clicking "I am verified" does not grant brand privileges. Use role-protected staff review screens and fictional sample organizations. External domain/email verification can be connected later through a provider interface; mark it unconfigured until actually implemented.
+
+Implement a campaign state machine: draft -> verification_pending -> verified -> content_review -> ready -> scheduled/live -> ended, plus rejected/suspended. Payment state is separate: not_required/test_pending/test_paid or configured-provider states. Going live requires current verification, approved content, valid clear proofs, valid reward configuration, and the applicable payment state. Only permitted actors can perform each transition.
+
+For the private MVP, deliver a real test-payment provider adapter and signed test webhook handling with idempotent event processing. Prices and budgets are configurable demo values and are labeled as such. Do not collect money or imply a provider integration is live when credentials/approval are absent. The UI must say "Test checkout" in this mode. Document the production payment adapter boundary and exact remaining integration work.
+
+Brand analytics must read actual tracked events and validated outcomes:
+- Course opened, hole started, hole completed, campaign completed, reward granted.
+- Median strokes and completion funnel from eligible attempts.
+- Unique authenticated/guest participants counted according to a documented identifier policy.
+- Reward-part placements in published courses and downstream visits back to its origin.
+- Optional outbound brand-link clicks as a separate metric.
+
+Show aggregation definitions and empty states. Exclude staff tests from normal campaign counts by default. Do not equate a course load with completion or a decorative placement with a paid impression. Brands see aggregated engagement and public creator information where appropriate; do not give them personal emails or private attempt telemetry.
+
+Provide the sample campaigns end to end: approval -> actual player completion -> grant -> collection -> placement -> published downstream hole -> Inspect Parts -> origin link -> analytics increment. This is a required completion journey.
+
+14  THIRD-PARTY ASSET INGESTION AND SERIALIZED SHINIES
+
+Third-party geometry route:
+- Provide a documented JSON asset manifest and a real import endpoint/CLI with one valid and one invalid fixture.
+- Manifest fields include schema version, organization ID, external asset ID, display name, approved base mechanic ID, footprint, render asset reference, attribution/source campaign, and allowed placement properties.
+- For this MVP, custom geometry is a bounded render mesh attached to an approved base mechanical definition. A new mechanical collider/behavior requires staff catalog work. Make that constraint visible in the importer.
+- Accept approved file types such as GLB and PNG, with explicit size, triangle, texture, material, and object limits. Starting limits: 2 MB per part GLB, 10,000 triangles, and textures up to 1024x1024. Tighten if testing requires it.
+- Reject scripts, external texture/network URIs, unsupported extensions, enormous dimensions, malformed graphs, and invalid mechanics. Never fetch arbitrary server-side URLs from an untrusted manifest.
+- Quarantine imports, run validation, generate a preview, record an approval decision, and promote only approved assets into the catalog. The initial fixture must actually pass this pipeline and be placeable in a sample branded hole.
+- Scope ingestion credentials to an organization; store only protected credential material, support revocation, and enforce request limits. Staff-only local fixture tooling cannot masquerade as a production third-party API.
+
+Part identity model:
+PartDefinition describes approved gameplay behavior and footprint.
+PartStyle describes a compatible visual appearance.
+PlayerEntitlement grants reusable construction access.
+EditionSeries describes a limited supply and qualifying campaign/rule.
+EditionInstance records one allocated serial and its owner/acquisition event.
+PlacedPart references the definition/style and an optional owned edition.
+
+Implement at least two demo edition series, each with a finite configurable supply, and actual transactional serial allocation. Every series has a unique serial constraint, every qualifying claim has a unique key, and allocation cannot exceed supply under concurrent requests. Use a server-side transaction; do not compute "next serial" in the browser.
+
+An edition records: immutable ID, series, serial, edition size/cap, part/style, acquiring account, acquisition timestamp, source campaign and course version, and verified claim/attempt reference. "Where acquired" means the in-game source course/campaign, not a person's geographic location. Public views expose display names and safe provenance, not emails or session identifiers.
+
+The owner may reuse the same edition in multiple holes; those placements are references to one collectible and do not mint new items. Show the same serial everywhere. Import/remix never transfers ownership or invents a new serial. If a remixer lacks the edition, show its source and offer their owned ordinary equivalent for replacement.
+
+After finishing a hole, offer an Inspect Parts view. The player can select a piece in the actual scene or in an accessible item list, see its name, origin course, acquisition condition, creator attribution, and edition history if applicable, then go to the source course. A limited series that has sold out remains inspectable; show the ordinary equivalent's unlock route. Removed source content gets a clear tombstone and any safe alternative, not a broken link.
+
+No blockchain, wallet, trading market, cash-out, or token speculation is part of this feature. Serialization is an inventory and provenance requirement.
+
+15  REPORTING AND TRUSTED COMMUNITY REVIEW
+
+Implement reporting for offensive course titles/content, impersonation, spam, misleading sponsorship, and exploit/broken-play reports. A report targets a specific course version/asset, records the reason and optional note, and is deduplicated/rate-limited.
+
+Trusted reviewers have a role-protected queue with safe previews, course/version context, prior relevant decisions, and bounded actions: recommend allow, request fix, or escalate/remove recommendation. Staff can resolve/remove/suspend and audit the decision. Keep removed courses out of discovery and block new ranked/reward play through direct links. Preserve existing audit and legitimate inventory history.
+
+Trust is a server-assigned status based on approved work, not a badge the browser can set. Reviewers cannot review their own content or their own report. One reviewer cannot permanently remove another creator's content without the configured decision policy. Provide staff escalation and a persisted appeal/request-review route.
+
+Reward useful completed review milestones only after a quality/consensus or staff-confirmed decision. Do not pay per report or per takedown. The same construction unlocks must have an alternate play-and-create route so players do not need to become moderators to finish their kit. Do not make unique limited-edition supply depend on a reviewer choosing more removals.
+
+Demonstrate a report -> eligible reviewer recommendation -> staff resolution -> discovery/direct-link change -> audit record journey. Use safe fictional test content and label seeded moderation examples.
+
+16  PERSISTENCE, AUTHORIZATION, AND HONEST SERVICE STATES
+
+The local/private MVP must work without purchased services. Run the web app, API, and persistent SQLite database from documented commands. A browser refresh and a server restart must not erase accounts, courses, collections, challenges, campaign state, or reward history.
+
+Implement guest sessions so Play Now needs no login. Support an actual account upgrade/sign-in path with an established authentication/session implementation and securely hashed credentials if using passwords. Attach each guest's content to a server-owned identity, and preserve it through upgrade transactionally. A guest cookie is not cross-device account recovery. State that fact in the appropriate account flow.
+
+Development fixtures may expose a role selector only when explicitly enabled on a local development build. It must be off in production builds and cannot grant roles via a client-supplied field. Store secrets server-side; use secure session cookies under HTTPS, ownership checks, CSRF/origin protections appropriate to the session design, and ordinary input/rate limits.
+
+Required persisted concepts:
+- Users, guest/account sessions, profiles, friend relationships, blocks.
+- Part definitions/styles, entitlements, cosmetics, purchases, XP/coin ledger.
+- Drafts, immutable hole/course versions, clear proofs, thumbnails, remix credit.
+- Attempts, replay commands, challenge invitations/participants/scorecards.
+- Daily manifests, expedition saves/results, reward eligibility claims.
+- Organizations, verification decisions, campaigns, brand assets/import jobs.
+- Edition series/instances, attribution relationships, grant records.
+- Reports, review decisions, appeals, audit events, aggregateable gameplay events.
+
+Use server transactions for ownership changes, purchases, grants, serial allocation, and campaign transitions. A simple monolith is sufficient. Define unique constraints for duplicate first-clear claims, serial numbers, payment events, and challenge submissions.
+
+Offline behavior:
+- Downloaded official/published snapshots and owned shared assets can be played locally; draft editing remains usable.
+- Persist pending replay submissions with stable idempotency keys and retry after reconnect.
+- Show pending verification before claiming ranked status or authoritative rewards.
+- Limited editions are allocated at successful server claim time; an offline finish does not reserve a serial. Explain availability before committing to a limited challenge.
+- Resolve concurrent draft changes with a visible conflict copy/version check instead of overwriting a newer server draft.
+- Reject attempts against revoked/removed content as required by the moderation policy, while preserving a useful local explanation.
+- Version caches so an old service worker cannot combine new course data with incompatible physics. Provide an update/reload prompt between attempts.
+
+Only expose routes/actions with implemented behavior. A service unavailable state explains the actual issue and preserves recoverable local work. Do not seed fake community testimonials, report successful uploads that stayed local, or present a test payment as real revenue.
+
+17  CROSS-SYSTEM CONTRACTS
+
+Agree on the shared schemas before parallel work, then implement them. Keep contracts small and versioned. At a minimum:
+
+HoleSnapshot: immutable ID/version/hash, schema version, physics version, catalog version, creator, dimensions, surfaces, tee/cup, placed parts, par, rules, and source/remix references.
+PlacedPart: stable instance ID, definition ID, style ID, optional edition ID, transform, and validated configuration/link targets.
+AttemptCommand: sequence/tick, legal quantized shot or allowed action, and idempotency/attempt context; never a trusted final score.
+VerifiedAttempt: identity, source snapshot, derived strokes/penalties, completion state, timing class, replay reference, and verification outcome.
+RewardGrant: unique claim key, recipient, qualifying event, entitlement/XP/coins/edition effect, and immutable audit timestamp.
+Challenge: immutable rules/version list, invitation token, participants, scorecard state, and attempt policy.
+Campaign: organization, content versions, state, approved rewards, edition-series reference, dates, and separate verification/payment states.
+
+Build the API around those contracts with bounded inputs and consistent typed errors. Required capabilities are session/account, catalog/collection, draft save/load, clear verification/publish, public snapshot fetch, attempts/rewards, challenges, daily/expedition, brand campaigns/imports, reports/reviews, and analytics. The web client calls real API routes for shared state. Local caches implement recovery, not an alternative permission system.
+
+Use one CourseLoader and one PartFactory registry for normal play, editor test, share previews, offline snapshots, and server simulation construction. Each registry entry defines rendering and simulation configuration with a shared semantic ID. Ensure the rendered obstacle and its collision/force area agree.
+
+Choose one canonical storage representation for tee/cup instances and floor cells; convenience accessors must derive from it. Do not keep independently editable duplicate tee/cup coordinates in two schema fields. All ownership and object-count validation operates on that canonical representation.
+
+Track at least these original-note requirements in docs/REQUIREMENTS.md: all-device intent; simple golf; time/par; creator editor; development packs; play/create progression; roguelike run; asynchronous friends; link/embed sharing; earned construction; cosmetic economy; brand-made courses; campaign engagement; managed/self-service routes; third-party geometry; shiny serials; origin inspection; reporting; trusted review. For each, include implementation location, proof/journey, status, and any explicitly bounded external dependency.
+
+18  PERFORMANCE, ACCESSIBILITY, AND PRESENTATION QA
+
+Optimize for the small web-game audience described by the source, not only a powerful desktop.
+- Initial playable transfer target: under 5 MB compressed for the first hole, core code, required physics, and initial assets. Lazy-load the editor's extra tools, later pack art, and brand studio.
+- Use shared geometry/materials, instancing where helpful, bounded particles, sensible shadow settings, and a device-pixel-ratio cap. Offer automatic/lower quality settings.
+- Keep play free from long blocking network calls; cached assets remain usable. Run expensive replay validation with bounded queues/timeouts so it cannot starve API traffic.
+- Target stable 60 FPS on an ordinary desktop and at least 30 FPS on a representative phone when one is available. Report actual device/browser, resolution, scene, and measurements. An emulated viewport is not a physical phone benchmark.
+- Profile a normal hole and a maximum-supported authoring stress hole. Fix avoidable allocation churn and scene-disposal leaks. Switching between play/editor/collection repeatedly must not accumulate renderers or listeners.
+- Test layouts at 360x800, 390x844, 768x1024, 1366x768, and 1920x1080, including portrait/landscape changes. No clipped Shoot/Test/Publish action, horizontal page overflow, or obstructed ball.
+- Use about 44 CSS pixels or larger for primary touch controls, readable text, visible focus, labels, keyboard navigation, and an accessible object list alongside the canvas editor.
+- Provide reduced motion, independent music/effects controls, and high-contrast aim/ball indicators. Different surfaces need visual cues beyond color.
+- Handle audio restrictions, WebGL context loss, missing WebGL, network failure, expired sessions, and storage failure gracefully. A clear unsupported-browser screen is better than a blank canvas.
+- Test at least Chromium and one other available browser engine. Do not claim universal Safari/iOS/Android support without evidence.
+
+Capture and inspect actual application screenshots for: first playable hole; mid-shot bank aiming; touch editor; desktop editor; reward-to-collection transition; part provenance; challenge scorecard; expedition choice; brand campaign reward; and a narrow-screen view. Compare the gameplay captures to the reference objectives. A title screen cannot substitute for gameplay evidence.
+
+19  PARALLEL AGENT ORGANIZATION
+
+If sub-agents are available, fan out only after the first project boots and shared interfaces are established. Use up to five specialist streams within the environment's concurrency limit:
+A. Putting and simulation: input, fixed-step physics, obstacle registry, replay agreement, shot feel.
+B. Builder and course pipeline: editing commands, touch tools, validation, serialization, clear proof, publish.
+C. Visuals and content: camera, original assets, UI/game cohesion, 24 authored holes, audio, thumbnails.
+D. Social and economy: identity, persistence, inventory, rewards, challenges, daily/expedition state, provenance.
+E. Brand and review systems: campaign workflows, ingestion, test checkout, analytics, reports, trusted review.
+
+The lead owns architecture, shared contracts, dependency changes, root wiring, integration, and final acceptance. Give each agent explicit files/directories, acceptance criteria, and dependencies. Prevent multiple agents from rewriting the same scene, schema, lockfile, or root config. Integrate working increments, not five incompatible final code dumps.
+
+Once systems connect, assign an independent review pass to a capable available agent or perform it yourself with a fresh acceptance checklist. Ask it to try the core journey and identify contradictions between UI claims and persisted outcomes. Do not accept a specialist's "done" report without running the integrated behavior.
+
+If delegation is unavailable, complete the same workstreams sequentially. Do not invent agent work, queue imaginary jobs, or stop because parallelism is unavailable. Use tools that are actually exposed.
+
+20  IMPLEMENTATION ORDER AND CONTINUATION
+
+Work through these gates in order. They are an execution sequence, not a request for repeated approval. Allocate the largest share of effort to putting, the builder, content readability, and their connected loop. Do not spend the first implementation session constructing brand dashboards while the ball is still a placeholder.
+
+Gate 0 — Orientation and boot
+Read the source, references, repository instructions, and relevant skills. Write a concise plan, schema sketch, and initial requirement checklist. Install only necessary dependencies. Start the real application and preserve exact run commands. Keep orientation brief enough to build the first hole promptly.
+
+Gate 1 — One excellent playable hole
+Create a finished-looking garden board with turf, substantial rails, a readable cup, ball shadow, precise aiming, good collision response, fair cup capture, sound, strokes/par/time, reset, and results. Play several shots at desktop and phone sizes. Tune this before duplicating content. Pass a browser/Node replay comparison for this hole.
+
+Gate 2 — One complete creator loop
+Add guest identity, starter grant, one earned bumper, collection, editor, draft save, test, verified clear, publication, and a link. Use a second independent browser session to open and complete that published snapshot. Prove the unlock is usable in the editor and survives server restart. This gate is the product's central milestone.
+
+Gate 3 — Full ordinary game
+Finish the 20 functional parts, 24 authored holes, pack progression, 24 usable cosmetics, profile, discovery, earned-coin shop, asynchronous multi-hole challenge, daily/archive, expedition, and offline recovery. Verify content and tune pacing. Integrate the reference-informed art consistently across the actual screens.
+
+Gate 4 — The signature brand and provenance loop
+Complete two sample campaign journeys, managed/self-service forms and state transitions, the working ingestion fixture, test checkout, real aggregate analytics, shiny issuance, piece inspection, and origin navigation. Test simultaneous claims near a limited supply cap and ensure a remix cannot counterfeit an edition.
+
+Gate 5 — Community and reliability
+Complete reporting/review/staff resolution/appeals, permissions, import limits, outbox recovery, version conflicts, cache updates, and removal states. Exercise end-to-end journeys and fix observed defects.
+
+Gate 6 — Play, inspect, package
+Play the opening experience from a clean profile. Inspect screenshots at required viewports. Run the meaningful automated gates, profile the stated scenarios, and repair concrete failures. Finish the README, setup, requirement status, test report, and working build. Produce a concise demonstration path someone else can follow.
+
+After each gate, update docs/BUILD_STATE.md with completed work, exact commands, outstanding defects, current branch/working tree context, and the next concrete action. Keep docs/DECISIONS.md for important defaults and changes. If context is compacted, read these and continue; do not restart or duplicate systems.
+
+Do not use an endless /loop or an unbounded mandate to "polish forever." Run targeted implement -> test -> inspect -> fix cycles tied to acceptance criteria. Once an area passes its gates, move on. If a hard dependency blocks external integration, complete the local/test workflow and record the precise blocked action, evidence, and activation instructions. Do not silently drop a core requirement.
+
+Routine design and engineering choices are authorized. Do not buy services, charge money, contact brands/users, send invitations externally, register domains, or publish publicly unless the user has separately authorized that action. Local two-session tests, fixture campaigns, draft records, and test checkout are part of the build. Respect actual tool and repository permissions; never route around an access control.
+
+21  REQUIRED ACCEPTANCE JOURNEYS
+
+The following must have real evidence. Use focused tests for the risky domain behavior and browser journeys for the user experience. Avoid hundreds of shallow tests that merely repeat constants.
+
+1. Fresh visitor -> complete tutorial -> earn starter kit -> complete Bank on It -> bumper appears in collection -> place it in editor. Refresh and verify ownership.
+2. Build a valid hole with an earned part -> save -> complete from tee -> publish -> copy link -> open in a second separate session -> finish -> persist the other player's result.
+3. Alter a cleared draft -> previous clear no longer qualifies -> publishing is blocked until the new exact version is cleared. Existing published links/challenges still resolve their original version.
+4. Place/import a locked construction part or somebody else's edition -> server rejects unauthorized publication and offers a comprehensible repair path. Import never grants inventory.
+5. Putts at different render frame rates yield equivalent simulation results. Browser and server agree on a golden set of straight shots, ricochets, water penalties, portals, moving obstacles, and switch/gate events for the pinned versions.
+6. Ball cannot tunnel through supported rails at maximum legal speed, get falsely cupped at excessive speed, or become permanently stuck after water/portal reset. Add regressions for actual defects found.
+7. Re-submit the same clear/reward/purchase/payment webhook -> exactly one corresponding grant or transaction. Reconnect an offline outbox twice without duplicating rewards.
+8. Simultaneously claim the last few items of a limited edition -> unique serials, no oversupply, honest sold-out result. Existing placements retain correct provenance.
+9. Inspect an earned branded part in another course -> follow origin -> complete eligible campaign -> receive base unlock -> build and publish with it -> verify attribution and real analytics.
+10. Remix a course containing a limited edition -> creator credit survives; the remixer cannot use the edition without ownership; substituting an owned equivalent enables a new clear/publish.
+11. Create a 3-hole friend challenge -> second session accepts -> each completes under frozen rules -> partial scorecard resumes -> totals and winner are consistent -> rematch works.
+12. Daily UTC boundary, archive selection, first-clear claim, and client clock manipulation behave as specified. Shared results point to the correct immutable daily content.
+13. Expedition: finish a run, lose a run, apply every perk, resume after refresh, consume a mulligan, and verify that perks/rewards never contaminate ordinary play.
+14. Every authored hole loads and has a valid replay proof. Every required functional part appears in playable content and in the editor. Test 100 expedition seeds for manifest validity and compatible branching.
+15. Narrow-screen editing supports place, select, rotate, delete, undo, test, and publish without a mouse. Pinching the course never fires a shot or stamps accidental objects.
+16. Managed and self-service brand flows persist distinct requests. Unverified organizations cannot launch a campaign. Test checkout is clearly labeled and webhook retries do not double-count payment.
+17. A valid external asset fixture goes through import, review, catalog approval, and placement. Invalid format, oversized content, external URI, or unsupported mechanic produces a useful rejection.
+18. Report -> permitted reviewer action -> staff resolution -> removed content disappears from discovery and new direct-link reward play -> appeal and audit records persist. Unauthorized/self-review actions fail.
+19. A user cannot read another user's private draft or mutate another user's course, inventory, campaign, role, or score through direct API calls. A private invitation remains protected by its intended token/participant policy.
+20. Service restart, browser reload, failed upload, expired session, concurrent draft revision, offline/online transition, and a service-worker update do not silently erase or duplicate user work.
+21. Deep links work on reload. Share metadata is obtainable without executing the app. The iframe works on a test host and offers full-page sign-in when embedded identity is unavailable.
+22. Real screenshots show playable golf and a functioning editor at desktop and phone sizes, with no clipped essential controls, placeholder icons, unexplained disabled buttons, or scene/UI collisions.
+
+Track each result as passed, failed, blocked, or not run, with the environment and evidence. Distinguish manual inspection, automated checks, and measurements. Do not mark a criterion passed just because a component exists or a test fixture says the desired result.
+
+22  QUALITY BAR AND SCOPE BOUNDARIES
+
+The deliverable is a complete private MVP of the specified play/build/share ecosystem, with authentic local multi-user data and test-mode commercial workflows. It should feel good enough to put in front of a player or collaborator. Its production launch readiness must be reported separately.
+
+Required before calling the MVP complete:
+- A real ball, readable camera, dependable putting, and enjoyable authored holes.
+- An approachable editor that produces the same playable data the game consumes.
+- Verified creation/publication, working two-user asynchronous play, and persistent progress.
+- Connected construction rewards, cosmetics, source inspection, and limited editions.
+- Working daily/expedition modes, sample brand routes, import/review, analytics, and moderation.
+- A clean documented launch path, meaningful test evidence, visual inspection, and honest integration status.
+
+Defer these expansions explicitly: native app-store packages, real-time multiplayer, open chat, trading, real-money loot boxes, arbitrary scripted/physical custom mechanics, elevated multi-plane tracks, large-world avatar movement, enterprise ad bidding, and mass public scaling. They are not required to express the original product's central loop.
+
+Do not replace the task with an easier adjacent product. Do not make a golf-themed landing page, a generic social feed, a fixed set of holes with a fake editor, an editor with no fun game, or a cosmetic store with no legitimate earnings. Do not fill the discovery page with fabricated activity to hide empty data. Keep every major promise connected to observable behavior.
+
+If the available session truly cannot complete the full scope, preserve a running project and an exact status matrix; say which gates remain. Never call an incomplete subset the complete requested game. Continue as far as the available environment permits, rather than stopping after the plan or first screenshot.
+
+23  FINAL DELIVERABLES AND RESPONSE
+
+Deliver:
+- The full runnable project and original asset/content sources.
+- Exact prerequisites and commands for install, development, database migration/seed, tests, production build, and private local serving.
+- .env.example without secrets; clear default/test/provider configuration.
+- All 24 authored holes and their solution/verification data; the 20-part catalog and 24 usable cosmetics.
+- The two fictional campaign fixtures, third-party import examples, limited-series fixtures, and reproducible two-user demo setup.
+- docs/REQUIREMENTS.md, docs/DECISIONS.md, docs/BUILD_STATE.md, and docs/QA_REPORT.md.
+- Actual inspected gameplay/editor screenshots plus a short demo recording if the tools make it practical.
+- A five-minute walkthrough of the core unlock -> create -> publish -> friend -> inspect-origin journey.
+
+The final report should lead with how to launch and what is playable. State tested environments, the most important verified journeys, and any unresolved defects or configuration-dependent integrations. Separate real production services from local/test modes. Include the exact next deployment/activation steps only if relevant; do not claim a URL is live without testing it.
+
+Start implementing now. First inspect the attached visual references and source, then boot the project and build the first satisfying playable hole. Carry the work through the connected creation, collection, friend, and provenance loops. Use Three.js for presentation, shared deterministic 2D physics for putting and verification, and a real persistent web backend. Deliver the game, not another pitch for it.
+
+END MASTER PROMPT

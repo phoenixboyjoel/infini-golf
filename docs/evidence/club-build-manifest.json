@@ -1,0 +1,126 @@
+{
+  "at": "2026-09-24T03:30:40.259Z",
+  "schema": 7,
+  "files": [
+    {
+      "path": "apps/web/src/Club.tsx",
+      "bytes": 23906,
+      "sha256": "50c0caeb924ab65a8bcee039d564cf7c45a79f2861fe1de2eaed4eada8a4de15"
+    },
+    {
+      "path": "apps/web/src/AdminClub.tsx",
+      "bytes": 14924,
+      "sha256": "9d7ced05775e0281059277632608e6ac4b20bcb4ffe9855aa2e3f25542bb9a19"
+    },
+    {
+      "path": "apps/web/src/club.css",
+      "bytes": 17345,
+      "sha256": "27a5f65bd6c7e3a47d951421c2532d718ea459734036a718c4fffeb6e5a9c1d9"
+    },
+    {
+      "path": "apps/web/src/club-shell.css",
+      "bytes": 3374,
+      "sha256": "0557173d74bd72a1505f05116b5f76c938a6b72bbe2bbe11b587d8acfd42545e"
+    },
+    {
+      "path": "apps/web/src/App.tsx",
+      "bytes": 56465,
+      "sha256": "047d9bee81e7b98d57ebc06735f1f9eaabd00d44a6cb1d72b8696aad78f54632"
+    },
+    {
+      "path": "apps/web/src/Discovery.tsx",
+      "bytes": 15044,
+      "sha256": "0305f5b211e5243ee25d1b5b2a371ff3d622663cddee064ec819e1f8cc8e7e63"
+    },
+    {
+      "path": "apps/web/src/ShareDialog.tsx",
+      "bytes": 6683,
+      "sha256": "64404eb851815f9883a7cd0312913e7dc50700824b432c2ba95d78f10b6bcde2"
+    },
+    {
+      "path": "apps/web/src/main.tsx",
+      "bytes": 454,
+      "sha256": "64a0f2174697ba4e5e977930a0c741791675663b46db9ed223fd066f41e343b7"
+    },
+    {
+      "path": "apps/web/index.html",
+      "bytes": 1672,
+      "sha256": "9fc6a1b938b3a4898ec6577dec0ea60235d88b34226e6293de369542b2c3615b"
+    },
+    {
+      "path": "apps/server/src/club.ts",
+      "bytes": 12232,
+      "sha256": "89cbd7a88fe6afb244cdb4cfa7f85feb67402da08bf1562c86d40509faa71b0f"
+    },
+    {
+      "path": "apps/server/src/app.ts",
+      "bytes": 6758,
+      "sha256": "63d333c558886db85138e819250adee72b8a55dce2a969f4cfc3a35f61edb78d"
+    },
+    {
+      "path": "apps/server/src/pages.ts",
+      "bytes": 21026,
+      "sha256": "fa1dad5c671095e929c0701b57a24e86beca71136a5f75aecb285e37d281baf9"
+    },
+    {
+      "path": "apps/server/src/sqlite-schema.ts",
+      "bytes": 14230,
+      "sha256": "9294097eaec75d89c8b398ee8fa5cfc0fedc4e4e26cf04ecc8a445507ed74b9f"
+    },
+    {
+      "path": "apps/server/src/postgres.ts",
+      "bytes": 4911,
+      "sha256": "42e17b3775d578540714cc36c66a4285a293cc35402b406147994b3502f18a0b"
+    },
+    {
+      "path": "apps/server/src/postgres-schema.ts",
+      "bytes": 26372,
+      "sha256": "65aed154b603c93a6896e915340c02550425ab9d15891e8a10da683695d176fe"
+    },
+    {
+      "path": "packages/shared/src/index.ts",
+      "bytes": 12159,
+      "sha256": "187160811284f26b4a4161a588c4301363f4d68c19534bc66388f2fdb5eae625"
+    },
+    {
+      "path": "apps/web/public/art/infini-golf-landscape.png",
+      "bytes": 1725190,
+      "sha256": "43bc6b8bbd72dbe65b91b67158829ac46994e44ea9dcb19010a2681e0fbd5e33"
+    },
+    {
+      "path": "apps/web/public/art/infini-golf-portrait.png",
+      "bytes": 2209322,
+      "sha256": "ac6d9958226a7d7889346642a4cf660437287185beba6969a74da8d94a83b38c"
+    },
+    {
+      "path": "apps/web/public/art/infini-golf-square.png",
+      "bytes": 1853410,
+      "sha256": "8eb562a8eeca34e2df5ee5d3b74eaac055ee7408c7659952ac54cea018cc48db"
+    },
+    {
+      "path": "dist/web/index.html",
+      "bytes": 1936,
+      "sha256": "a01977e1b10f0d270ec29ea6a29f961a26b7885b66bc562c2784911a3c475935"
+    },
+    {
+      "path": "dist/web/assets/AdminClub-_PE9MhaP.js",
+      "bytes": 12463,
+      "sha256": "f59ae401aa38569d49d8d3e31fb66d270c1f775ff6012e206b25fbb1ea50c011"
+    },
+    {
+      "path": "dist/web/assets/Club-BuhI8oJq.js",
+      "bytes": 17874,
+      "sha256": "9e0e8365aed1e35c3357388a233f201db7c523b3bbbd1a34bbcbd7bf4717e3a9"
+    },
+    {
+      "path": "dist/web/assets/index-BNXi3wEz.js",
+      "bytes": 409518,
+      "sha256": "4498c8c44904d41f62fde6fb4af9c2e7edf1e1e4e2fb7eec576b8a510c49503a"
+    },
+    {
+      "path": "dist/web/assets/index-Dr9BpT75.css",
+      "bytes": 61796,
+      "sha256": "b4b7fe9b5e32ac8216d798084e99c553f7d86661edfef1d908244eab7615b4aa"
+    }
+  ]
+}

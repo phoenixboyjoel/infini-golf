@@ -1,0 +1,154 @@
+{
+  "method": "Direct tee-to-cup bearing, quantized shot, 20–100% power by 2%; each settled at up to 3000 fixed ticks. Finite samples, not a global minimum-stroke proof.",
+  "before": [
+    {
+      "id": "hello-cup",
+      "version": 2,
+      "powers": [
+        40,
+        42,
+        44,
+        46,
+        48,
+        50,
+        52,
+        54,
+        56,
+        58,
+        60,
+        62,
+        64,
+        66
+      ]
+    },
+    {
+      "id": "bank-on-it",
+      "version": 2,
+      "powers": []
+    },
+    {
+      "id": "sand-wishes",
+      "version": 2,
+      "powers": [
+        58,
+        60,
+        62,
+        64,
+        66,
+        68,
+        70,
+        72,
+        74,
+        76,
+        78
+      ]
+    },
+    {
+      "id": "rough-edges",
+      "version": 2,
+      "powers": [
+        52,
+        54,
+        56,
+        58
+      ]
+    },
+    {
+      "id": "waterline",
+      "version": 2,
+      "powers": []
+    },
+    {
+      "id": "cold-feet",
+      "version": 2,
+      "powers": [
+        28,
+        30,
+        32,
+        34,
+        36,
+        38,
+        40,
+        42,
+        44,
+        46,
+        48,
+        50,
+        52,
+        54,
+        56,
+        88,
+        90,
+        92,
+        94,
+        96,
+        98,
+        100
+      ]
+    }
+  ],
+  "after": [
+    {
+      "id": "hello-cup",
+      "version": 3,
+      "powers": []
+    },
+    {
+      "id": "bank-on-it",
+      "version": 3,
+      "powers": []
+    },
+    {
+      "id": "sand-wishes",
+      "version": 3,
+      "powers": []
+    },
+    {
+      "id": "rough-edges",
+      "version": 3,
+      "powers": []
+    },
+    {
+      "id": "waterline",
+      "version": 3,
+      "powers": []
+    },
+    {
+      "id": "cold-feet",
+      "version": 3,
+      "powers": []
+    }
+  ],
+  "classic": [
+    {
+      "id": "windmill-welcome",
+      "version": 1,
+      "powers": []
+    },
+    {
+      "id": "waterfall-walk",
+      "version": 1,
+      "powers": []
+    },
+    {
+      "id": "crooked-mill",
+      "version": 1,
+      "powers": []
+    },
+    {
+      "id": "cascade-crossing",
+      "version": 1,
+      "powers": []
+    },
+    {
+      "id": "millpond-steps",
+      "version": 1,
+      "powers": []
+    },
+    {
+      "id": "waterfall-finale",
+      "version": 1,
+      "powers": []
+    }
+  ]
+}

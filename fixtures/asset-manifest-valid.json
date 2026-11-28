@@ -1,0 +1,12 @@
+{
+  "schemaVersion": 1,
+  "organizationId": "replace-with-your-verified-organization-id",
+  "externalAssetId": "original-cap-v1",
+  "displayName": "Original workshop cap",
+  "baseMechanicId": "bumper",
+  "footprint": { "width": 1, "depth": 1 },
+  "renderAsset": { "fileName": "original-cap.glb", "mimeType": "model/gltf-binary" },
+  "attribution": "infini.golf original sample geometry",
+  "sourceCampaign": "replace-with-your-campaign-id",
+  "allowedPlacementProperties": ["rotation"]
+}

@@ -1,0 +1,151 @@
+{
+  "rows": [
+    {
+      "id": "cascade-crossing",
+      "label": "dry-near-pool-row",
+      "proof": true,
+      "stages": [
+        {
+          "shot": 1,
+          "recoveries": 1,
+          "clears": 0,
+          "penalties": 0,
+          "of": 25
+        },
+        {
+          "shot": 2,
+          "recoveries": 21,
+          "clears": 14,
+          "penalties": 0,
+          "of": 25
+        }
+      ]
+    },
+    {
+      "id": "waterfall-finale",
+      "label": "dry-right-pool-column",
+      "proof": true,
+      "stages": [
+        {
+          "shot": 1,
+          "recoveries": 23,
+          "clears": 0,
+          "penalties": 0,
+          "of": 25
+        },
+        {
+          "shot": 2,
+          "recoveries": 13,
+          "clears": 0,
+          "penalties": 10,
+          "of": 25
+        },
+        {
+          "shot": 3,
+          "recoveries": 13,
+          "clears": 0,
+          "penalties": 2,
+          "of": 25
+        },
+        {
+          "shot": 4,
+          "recoveries": 25,
+          "clears": 20,
+          "penalties": 0,
+          "of": 25
+        }
+      ]
+    },
+    {
+      "id": "waterfall-finale",
+      "label": "dry-upper-pool-row",
+      "proof": true,
+      "stages": [
+        {
+          "shot": 1,
+          "recoveries": 23,
+          "clears": 0,
+          "penalties": 0,
+          "of": 25
+        },
+        {
+          "shot": 2,
+          "recoveries": 13,
+          "clears": 0,
+          "penalties": 0,
+          "of": 25
+        },
+        {
+          "shot": 3,
+          "recoveries": 13,
+          "clears": 0,
+          "penalties": 2,
+          "of": 25
+        },
+        {
+          "shot": 4,
+          "recoveries": 25,
+          "clears": 20,
+          "penalties": 0,
+          "of": 25
+        }
+      ]
+    },
+    {
+      "id": "skybridge",
+      "label": "far-terrace-rail",
+      "proof": true,
+      "stages": [
+        {
+          "shot": 1,
+          "recoveries": 20,
+          "clears": 9,
+          "penalties": 5,
+          "of": 25
+        }
+      ]
+    },
+    {
+      "id": "crooked-mill",
+      "label": "wider-only",
+      "proof": true,
+      "stages": [
+        {
+          "shot": 1,
+          "recoveries": 25,
+          "clears": 0,
+          "penalties": 0,
+          "of": 25
+        },
+        {
+          "shot": 2,
+          "recoveries": 1,
+          "clears": 1,
+          "penalties": 0,
+          "of": 25
+        }
+      ]
+    },
+    {
+      "id": "crooked-mill",
+      "label": "wider-slower",
+      "proof": true,
+      "stages": [
+        {
+          "shot": 1,
+          "recoveries": 25,
+          "clears": 0,
+          "penalties": 0,
+          "of": 25
+        },
+        {
+          "shot": 2,
+          "recoveries": 1,
+          "clears": 1,
+          "penalties": 0,
+          "of": 25
+        }
+      ]
+    }
+  ]
+}

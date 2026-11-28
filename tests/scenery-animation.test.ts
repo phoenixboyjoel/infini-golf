@@ -1,0 +1,43 @@
+import {describe,expect,it,vi} from 'vitest';
+import * as THREE from 'three';
+import type {PlacedPart,SimState} from '@infini-golf/shared';
+import {decoration,isSharedMaterial,partMesh} from '../apps/web/src/geometry';
+import {createSceneryAnimator,sampleScenerySway} from '../apps/web/src/scenery-animation';
+
+const part=(partId:PlacedPart['partId'],id=partId):PlacedPart=>({id,partId,x:0,y:0,rotation:0,config:{}});
+const nodes=(root:THREE.Object3D)=>{const result:THREE.Object3D[]=[];root.traverse(node=>result.push(node));return result;};
+const poses=(root:THREE.Object3D)=>nodes(root).map(node=>({position:node.position.toArray(),quaternion:node.quaternion.toArray(),scale:node.scale.toArray(),visible:node.visible}));
+const behavior=(state:'sleeping'|'chasing'|'swatting'|'returning'):SimState['movingObjects']=>({cat:{x:7,y:9,rotation:45,elevation:2,behavior:state}});
+function dispose(root:THREE.Object3D){const materials=new Set<THREE.Material>();root.traverse(node=>{const mesh=node as THREE.Mesh;mesh.geometry?.dispose();for(const material of Array.isArray(mesh.material)?mesh.material:mesh.material?[mesh.material]:[])if(!isSharedMaterial(material))materials.add(material);});materials.forEach(material=>material.dispose());root.clear();}
+
+describe('cached cosmetic scenery animation',()=>{
+ it('moves licensed foliage around its planted base, with distinct calm phases and exact reduced-motion reset',()=>{
+  const root=new THREE.Group().add(decoration('tree',-1,3),decoration('flower',4,2),decoration('planter',3,4)),rest=poses(root),animator=createSceneryAnimator(root),planted=nodes(root).filter(node=>node.userData.scenerySway),bases=planted.map(node=>node.position.clone());
+  try{expect(animator.animatedCount).toBe(7);animator.update(1.3,false);expect(poses(root)).not.toEqual(rest);planted.forEach((node,index)=>{expect(node.position.equals(bases[index])).toBe(true);expect(node.rotation.toArray().slice(0,3).every(Number.isFinite)).toBe(true);});const angles=planted.map(node=>node.quaternion.toArray());expect(new Set(angles.map(a=>a.join(','))).size).toBe(7);animator.update(9,true);expect(poses(root)).toEqual(rest);animator.update(10,false);expect(poses(root)).not.toEqual(rest);animator.reset();expect(poses(root)).toEqual(rest);}finally{animator.dispose();dispose(root);}
+ });
+ it('holds the exact pose when the supplied clock stops and never traverses the scene on update',()=>{
+  const root=new THREE.Group().add(decoration('flower',1,2),partMesh(part('waterfall')),partMesh(part('cat'))),animator=createSceneryAnimator(root);try{animator.update(1,false,behavior('chasing'));animator.update(1.2,false,behavior('chasing'));const first=poses(root),spy=vi.spyOn(root,'traverse');for(let i=0;i<12;i++)animator.update(1.2,false,behavior('chasing'));expect(spy).not.toHaveBeenCalled();spy.mockRestore();expect(poses(root)).toEqual(first);}finally{animator.dispose();dispose(root);}
+ });
+ it('blends real cat behavior into eyes, head, diagonal gait and paw swats without moving the simulation root',()=>{
+  const cat=partMesh(part('cat')),animator=createSceneryAnimator(cat),all=nodes(cat),eyes=all.find(n=>n.userData.catEyes)!,head=all.find(n=>n.userData.catHead)!,body=all.find(n=>n.userData.catBody)!,paws=all.filter(n=>n.userData.catPaw!==undefined),pawRest=paws.map(p=>p.position.clone()),rootPose={position:cat.position.clone(),quaternion:cat.quaternion.clone()};
+  try{expect(paws).toHaveLength(4);expect(all.filter(n=>n.userData.catEar!==undefined)).toHaveLength(2);animator.update(0,false,behavior('sleeping'));const start=body.scale.y;animator.update(.6,false,behavior('sleeping'));expect(body.scale.y).not.toBe(start);animator.update(1,false,behavior('chasing'));expect(eyes.scale.y).toBe(1);animator.update(1.14,false,behavior('chasing'));expect(eyes.scale.y).toBeGreaterThan(1);expect(eyes.scale.y).toBeLessThan(4.8);animator.update(1.4,false,behavior('chasing'));expect(head.position.y).toBeGreaterThan(.28);expect(paws.some((p,i)=>p.position.distanceTo(pawRest[i])>.025)).toBe(true);expect(paws[0].position.x-pawRest[0].x).toBeCloseTo(-(paws[1].position.x-pawRest[1].x));animator.update(2,false,behavior('swatting'));animator.update(2.4,false,behavior('swatting'));expect(paws[0].position.x).toBeGreaterThan(pawRest[0].x+.08);expect(paws[0].position.y).toBeGreaterThan(pawRest[0].y+.05);animator.update(3,false,behavior('sleeping'));animator.update(3.4,false,behavior('sleeping'));expect(eyes.scale.y).toBe(1);paws.forEach((p,i)=>expect(p.position.equals(pawRest[i])).toBe(true));expect(cat.position.equals(rootPose.position)).toBe(true);expect(cat.quaternion.equals(rootPose.quaternion)).toBe(true);}finally{animator.dispose();dispose(cat);}
+ });
+ it('keeps real awake/swat states legible but still under reduced motion, then restores sleeping rest',()=>{
+  const cat=partMesh(part('cat')),rest=poses(cat),animator=createSceneryAnimator(cat),all=nodes(cat),eyes=all.find(n=>n.userData.catEyes)!,paw=all.find(n=>n.userData.catPaw!==undefined&&!n.userData.catRearPaw)!;
+  try{animator.update(0,false,behavior('swatting'));animator.update(.4,false,behavior('swatting'));expect(poses(cat)).not.toEqual(rest);animator.update(10,true,behavior('swatting'));const swat=poses(cat);expect(eyes.scale.y).toBe(4.8);expect(paw.position.x).toBeCloseTo(.42);animator.update(20,true,behavior('swatting'));expect(poses(cat)).toEqual(swat);animator.update(20,true,behavior('returning'));const alert=poses(cat);expect(eyes.scale.y).toBe(4.8);expect(paw.position.x).toBe(.25);animator.update(200,true,behavior('returning'));expect(poses(cat)).toEqual(alert);animator.update(201,true,behavior('sleeping'));expect(poses(cat)).toEqual(rest);}finally{animator.dispose();dispose(cat);}
+ });
+ it('animates decorative windmill sails but leaves the functional rotor phase and gate completely untouched',()=>{
+  const mill=partMesh(part('windmill')),scenery=decoration('windmill',2,3),root=new THREE.Group().add(mill,scenery),rotor=nodes(mill).find(n=>n.userData.windmillRotor)!,gate=nodes(mill).find(n=>n.userData.windmillGate)!,sails=nodes(scenery).find(n=>n.userData.windmill)!,animator=createSceneryAnimator(root),rest=sails.quaternion.clone();
+  try{rotor.rotation.x=-1.234;gate.visible=false;animator.update(4,false,{windmill:{x:0,y:0,rotation:250,open:true}});expect(rotor.rotation.x).toBe(-1.234);expect(gate.visible).toBe(false);expect(sails.quaternion.equals(rest)).toBe(false);animator.update(9,true);expect(rotor.rotation.x).toBe(-1.234);expect(gate.visible).toBe(false);expect(sails.quaternion.equals(rest)).toBe(true);}finally{animator.dispose();dispose(root);}
+ });
+ it('resets a backward clock and releases handles without touching geometry, shared materials or external visibility',()=>{
+  const root=new THREE.Group().add(decoration('tree',1,2),partMesh(part('waterfall'))),rest=poses(root),animator=createSceneryAnimator(root),mesh=nodes(root).find(n=>n instanceof THREE.Mesh) as THREE.Mesh,geometry=vi.spyOn(mesh.geometry,'dispose'),material=vi.spyOn(mesh.material as THREE.Material,'dispose');
+  try{animator.update(30,false);animator.update(0,false);const zero=poses(root);animator.reset();animator.update(0,false);expect(poses(root)).toEqual(zero);mesh.visible=false;animator.update(2,false);expect(mesh.visible).toBe(false);mesh.visible=true;animator.dispose();expect(animator.animatedCount).toBe(0);expect(poses(root)).toEqual(rest);expect(geometry).not.toHaveBeenCalled();expect(material).not.toHaveBeenCalled();animator.update(100,false);expect(poses(root)).toEqual(rest);animator.dispose();}finally{geometry.mockRestore();material.mockRestore();dispose(root);}
+ });
+ it('keeps flag and fan motion finite and resets their original, nonzero rotations',()=>{
+  const root=new THREE.Group().add(partMesh(part('cup')),partMesh(part('fan'))),flag=nodes(root).find(n=>n.userData.flag)!,fan=nodes(root).find(n=>n.userData.fan)!;flag.rotation.set(.2,.3,.1);fan.rotation.x=.4;const rest=poses(root),animator=createSceneryAnimator(root);try{animator.update(3,false);expect(poses(root)).not.toEqual(rest);animator.update(Infinity,false);expect(poses(root).flatMap(p=>[...p.position,...p.quaternion,...p.scale]).every(Number.isFinite)).toBe(true);animator.update(4,true);expect(poses(root)).toEqual(rest);}finally{animator.dispose();dispose(root);}
+ });
+ it('shares the same bounded sway sample with the compatibility renderer',()=>{
+  const sway={amplitude:.14,speed:1.85,phase:1.3};for(let t=0;t<100;t+=.11){const pose=sampleScenerySway(t,sway);expect(Math.abs(pose.x)).toBeLessThanOrEqual(.14*.42);expect(Math.abs(pose.z)).toBeLessThanOrEqual(.14);}expect(sampleScenerySway(100,sway,true)).toEqual({x:0,z:0});
+ });
+});

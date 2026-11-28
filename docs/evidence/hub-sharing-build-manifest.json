@@ -1,0 +1,63 @@
+{
+  "at": "2026-09-23T21:34:44.366Z",
+  "preview": "dpl_38hhSB5D3NabdjGbjgoW63c3PwXc",
+  "files": [
+    {
+      "path": "dist/web/index.html",
+      "bytes": 1907,
+      "sha256": "dcaf37e1302663613cab82a071b2b53257d0fb1e9785e5d5dcf54f3bbc9e0e44"
+    },
+    {
+      "path": "dist/web/sw.js",
+      "bytes": 1456,
+      "sha256": "52947ac3e87433c142434925dbc2dd83b61a79062080f48eb8054b5217789b56"
+    },
+    {
+      "path": ".vercel/output/functions/game.func/handler.mjs",
+      "bytes": 2444439,
+      "sha256": "331669663ae58fc64cf007361e505255ba5b9ff6263b36bff98dd0040fce1b09"
+    },
+    {
+      "path": ".vercel/output/functions/game.func/verification-worker.mjs",
+      "bytes": 2710921,
+      "sha256": "0efb98f4c5dc22e4f17bf4ca9dba07aab9597365f8bb7ece68df36cd8d7e188c"
+    },
+    {
+      "path": "dist/portal/index.html",
+      "bytes": 675,
+      "sha256": "c3a3fcafd948527e4311deba7a283e6a0562b2a3ed9a5369384dcdfae7370edc"
+    },
+    {
+      "path": "dist/web/assets/CourseScene-LjAhRwDh.js",
+      "bytes": 2889815,
+      "sha256": "f2e61c81cd18ad26b47c1cf7e8a395a334fd66895fe3eb210371e1907219d6f7"
+    },
+    {
+      "path": "dist/web/assets/index-Ce-swNud.css",
+      "bytes": 57098,
+      "sha256": "67cb916df98f4f23f5da88bcf4fd82aa9e8d272d812b0ee0738900cceaf06276"
+    },
+    {
+      "path": "dist/web/assets/index-DCXZREsp.js",
+      "bytes": 399127,
+      "sha256": "ff581cfebd0946c1aebed9fcbbbd781b11adb139e480f143f3529cae6e502f25"
+    },
+    {
+      "path": "dist/portal/assets/CourseScene-B2IqW-rB.js",
+      "bytes": 2884088,
+      "sha256": "f9d5d223cbc01f3f4aabea5c48a8769be6cb6444010d69d16e7080080c6e4148"
+    },
+    {
+      "path": "dist/portal/assets/index-DFNPaExl.css",
+      "bytes": 12487,
+      "sha256": "d370b1122da938dba0661d0b2c8a14cc8c7082bb50bd73c6e1cf197f4419fa99"
+    },
+    {
+      "path": "dist/portal/assets/index-LorrUDIJ.js",
+      "bytes": 327454,
+      "sha256": "480e5de53ca61d6d104cc86a361f4b88b2162fecb62ea14c64fab33860f36ce7"
+    }
+  ],
+  "production": "dpl_BdG7WPoj5nPjANdNzZgyje5Q4NZg",
+  "productionURL": "https://infini.golf"
+}

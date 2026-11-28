@@ -1,0 +1,14 @@
+/* Primary destinations share the responsive header; club-shell adds the sixth. */
+.site-header nav button{white-space:nowrap}
+@media(min-width:761px) and (max-width:980px){
+ .site-header{height:auto;min-height:126px;flex-wrap:wrap;padding:12px 22px 10px;gap:6px}
+ .site-header nav{order:3;width:100%;justify-content:space-between}
+ .site-header nav button{flex:1}
+}
+@media(max-width:760px){
+ .site-header{height:auto;min-height:126px;padding-bottom:10px}
+ .site-header nav{align-items:stretch;gap:2px}
+ .site-header nav button{flex:1;flex-direction:column;gap:4px;min-height:51px;padding:5px 2px;font-size:10px}
+ .site-header nav button:last-child{flex:1.3;white-space:normal;line-height:1.1}
+ .site-header nav button svg{width:16px;height:16px}
+}

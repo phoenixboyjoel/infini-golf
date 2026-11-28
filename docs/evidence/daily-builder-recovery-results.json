@@ -1,0 +1,380 @@
+{
+  "config": {
+    "argv": [
+      "C:\\Program Files\\nodejs\\node.exe",
+      "Q:\\Projects\\Infini-Golf\\node_modules\\@playwright\\test\\cli.js",
+      "test",
+      "tests/e2e/daily-recovery.spec.ts",
+      "--project=chromium",
+      "--project=webkit",
+      "--output=test-results-daily-builder-recovery",
+      "--max-failures=2"
+    ],
+    "configFile": "Q:\\Projects\\Infini-Golf\\playwright.config.ts",
+    "rootDir": "Q:/Projects/Infini-Golf/tests/e2e",
+    "failOnFlakyTests": false,
+    "forbidOnly": false,
+    "fullyParallel": false,
+    "globalSetup": null,
+    "globalTeardown": null,
+    "globalTimeout": 0,
+    "grep": {},
+    "grepInvert": null,
+    "maxFailures": 2,
+    "metadata": {
+      "actualWorkers": 1
+    },
+    "preserveOutput": "always",
+    "projects": [
+      {
+        "outputDir": "Q:/Projects/Infini-Golf/test-results-daily-builder-recovery",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "id": "chromium",
+        "name": "chromium",
+        "testDir": "Q:/Projects/Infini-Golf/tests/e2e",
+        "testIgnore": [],
+        "testMatch": [
+          "**/*.@(spec|test).?(c|m)[jt]s?(x)"
+        ],
+        "timeout": 60000
+      },
+      {
+        "outputDir": "Q:/Projects/Infini-Golf/test-results-daily-builder-recovery",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "id": "firefox",
+        "name": "firefox",
+        "testDir": "Q:/Projects/Infini-Golf/tests/e2e",
+        "testIgnore": [],
+        "testMatch": [
+          "**/*.@(spec|test).?(c|m)[jt]s?(x)"
+        ],
+        "timeout": 60000
+      },
+      {
+        "outputDir": "Q:/Projects/Infini-Golf/test-results-daily-builder-recovery",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "id": "webkit",
+        "name": "webkit",
+        "testDir": "Q:/Projects/Infini-Golf/tests/e2e",
+        "testIgnore": [],
+        "testMatch": [
+          "**/*.@(spec|test).?(c|m)[jt]s?(x)"
+        ],
+        "timeout": 60000
+      }
+    ],
+    "quiet": false,
+    "reporter": [
+      [
+        "list",
+        null
+      ],
+      [
+        "json",
+        {
+          "outputFile": "docs/evidence/playwright-results.json"
+        }
+      ]
+    ],
+    "reportSlowTests": {
+      "max": 5,
+      "threshold": 300000
+    },
+    "shard": null,
+    "tags": [],
+    "updateSnapshots": "missing",
+    "updateSourceMethod": "patch",
+    "version": "1.63.0",
+    "workers": 1,
+    "webServer": null
+  },
+  "suites": [
+    {
+      "title": "daily-recovery.spec.ts",
+      "file": "daily-recovery.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [
+        {
+          "title": "a late save from an abandoned run cannot freeze the new daily round",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 60000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "chromium",
+              "projectName": "chromium",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 6438,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-09-22T07:19:21.948Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "6d15b8b9b50287e82730-3a4290406bb28b5a741c",
+          "file": "daily-recovery.spec.ts",
+          "line": 20,
+          "column": 1
+        },
+        {
+          "title": "a failed putt save blocks more input and retries the retained shot",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 60000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "chromium",
+              "projectName": "chromium",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 5034,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-09-22T07:19:28.489Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "6d15b8b9b50287e82730-65748ede27333316ecdd",
+          "file": "daily-recovery.spec.ts",
+          "line": 40,
+          "column": 1
+        },
+        {
+          "title": "a delayed finish response cannot replace the next hole after returning through the scorecard",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 90000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "chromium",
+              "projectName": "chromium",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 11141,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-09-22T07:19:33.534Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "6d15b8b9b50287e82730-f61498c6b220d4336219",
+          "file": "daily-recovery.spec.ts",
+          "line": 50,
+          "column": 1
+        },
+        {
+          "title": "a late save from an abandoned run cannot freeze the new daily round",
+          "ok": false,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 60000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "webkit",
+              "projectName": "webkit",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 0,
+                  "status": "timedOut",
+                  "duration": 60927,
+                  "error": {
+                    "message": "\u001b[31mTest timeout of 60000ms exceeded.\u001b[39m",
+                    "stack": "\u001b[31mTest timeout of 60000ms exceeded.\u001b[39m"
+                  },
+                  "errors": [
+                    {
+                      "message": "\u001b[31mTest timeout of 60000ms exceeded.\u001b[39m"
+                    }
+                  ],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-09-22T07:19:45.605Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "screenshot",
+                      "contentType": "image/png",
+                      "path": "Q:\\Projects\\Infini-Golf\\test-results-daily-builder-recovery\\daily-recovery-a-late-save-8cd39--freeze-the-new-daily-round-webkit\\test-failed-1.png"
+                    },
+                    {
+                      "name": "error-context",
+                      "contentType": "text/markdown",
+                      "path": "Q:\\Projects\\Infini-Golf\\test-results-daily-builder-recovery\\daily-recovery-a-late-save-8cd39--freeze-the-new-daily-round-webkit\\error-context.md"
+                    },
+                    {
+                      "name": "trace",
+                      "contentType": "application/zip",
+                      "path": "Q:\\Projects\\Infini-Golf\\test-results-daily-builder-recovery\\daily-recovery-a-late-save-8cd39--freeze-the-new-daily-round-webkit\\trace.zip"
+                    }
+                  ]
+                }
+              ],
+              "status": "unexpected"
+            }
+          ],
+          "id": "6d15b8b9b50287e82730-5d73560bfab8114e9003",
+          "file": "daily-recovery.spec.ts",
+          "line": 20,
+          "column": 1
+        },
+        {
+          "title": "a failed putt save blocks more input and retries the retained shot",
+          "ok": false,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 60000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "webkit",
+              "projectName": "webkit",
+              "results": [
+                {
+                  "workerIndex": 2,
+                  "parallelIndex": 0,
+                  "status": "failed",
+                  "duration": 19321,
+                  "error": {
+                    "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoContainText\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator: locator('.daily-error')\nExpected substring: \u001b[32m\"Your ball is kept here\"\u001b[39m\nTimeout: 15000ms\nError: element(s) not found\n\nCall log:\n\u001b[2m  - Expect \"toContainText\" locator('.daily-error') with timeout 15000ms\u001b[22m\n\u001b[2m  - waiting for locator('.daily-error')\u001b[22m\n",
+                    "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoContainText\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator: locator('.daily-error')\nExpected substring: \u001b[32m\"Your ball is kept here\"\u001b[39m\nTimeout: 15000ms\nError: element(s) not found\n\nCall log:\n\u001b[2m  - Expect \"toContainText\" locator('.daily-error') with timeout 15000ms\u001b[22m\n\u001b[2m  - waiting for locator('.daily-error')\u001b[22m\n\n    at Q:\\Projects\\Infini-Golf\\tests\\e2e\\daily-recovery.spec.ts:43:75",
+                    "location": {
+                      "file": "Q:\\Projects\\Infini-Golf\\tests\\e2e\\daily-recovery.spec.ts",
+                      "column": 75,
+                      "line": 43
+                    },
+                    "snippet": "  41 |  const {commands,run}=await start(page);let first=true;\n  42 |  await page.route('**/api/daily/runs/*/checkpoint',async route=>{if(first){first=false;await route.fulfill({status:503,contentType:'application/json',body:JSON.stringify({error:'Temporary connection failure'})});}else await route.continue();});\n> 43 |  await shoot(page,commands[0]);await expect(page.locator('.daily-error')).toContainText('Your ball is kept here');\n     |                                                                           ^\n  44 |  await expect(page.getByRole('button',{name:'Shoot',exact:true})).toBeDisabled();await expect(page.getByRole('button',{name:'Reset ball +1',exact:true})).toBeDisabled();\n  45 |  const saved=page.waitForResponse(r=>r.url().includes(run+'/checkpoint'));await page.getByRole('button',{name:'Retry saving putt',exact:true}).click();expect((await saved).ok()).toBe(true);\n  46 |  await expect(page.locator('.daily-error')).toHaveCount(0);await expect(page.locator('.daily-saving')).toHaveCount(0);await expect(page.getByTestId('strokes')).toHaveText('1 / 12');"
+                  },
+                  "errors": [
+                    {
+                      "location": {
+                        "file": "Q:\\Projects\\Infini-Golf\\tests\\e2e\\daily-recovery.spec.ts",
+                        "column": 75,
+                        "line": 43
+                      },
+                      "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoContainText\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator: locator('.daily-error')\nExpected substring: \u001b[32m\"Your ball is kept here\"\u001b[39m\nTimeout: 15000ms\nError: element(s) not found\n\nCall log:\n\u001b[2m  - Expect \"toContainText\" locator('.daily-error') with timeout 15000ms\u001b[22m\n\u001b[2m  - waiting for locator('.daily-error')\u001b[22m\n\n\n  41 |  const {commands,run}=await start(page);let first=true;\n  42 |  await page.route('**/api/daily/runs/*/checkpoint',async route=>{if(first){first=false;await route.fulfill({status:503,contentType:'application/json',body:JSON.stringify({error:'Temporary connection failure'})});}else await route.continue();});\n> 43 |  await shoot(page,commands[0]);await expect(page.locator('.daily-error')).toContainText('Your ball is kept here');\n     |                                                                           ^\n  44 |  await expect(page.getByRole('button',{name:'Shoot',exact:true})).toBeDisabled();await expect(page.getByRole('button',{name:'Reset ball +1',exact:true})).toBeDisabled();\n  45 |  const saved=page.waitForResponse(r=>r.url().includes(run+'/checkpoint'));await page.getByRole('button',{name:'Retry saving putt',exact:true}).click();expect((await saved).ok()).toBe(true);\n  46 |  await expect(page.locator('.daily-error')).toHaveCount(0);await expect(page.locator('.daily-saving')).toHaveCount(0);await expect(page.getByTestId('strokes')).toHaveText('1 / 12');\n    at Q:\\Projects\\Infini-Golf\\tests\\e2e\\daily-recovery.spec.ts:43:75"
+                    }
+                  ],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-09-22T07:20:47.632Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "screenshot",
+                      "contentType": "image/png",
+                      "path": "Q:\\Projects\\Infini-Golf\\test-results-daily-builder-recovery\\daily-recovery-a-failed-pu-dac74-d-retries-the-retained-shot-webkit\\test-failed-1.png"
+                    },
+                    {
+                      "name": "error-context",
+                      "contentType": "text/markdown",
+                      "path": "Q:\\Projects\\Infini-Golf\\test-results-daily-builder-recovery\\daily-recovery-a-failed-pu-dac74-d-retries-the-retained-shot-webkit\\error-context.md"
+                    },
+                    {
+                      "name": "trace",
+                      "contentType": "application/zip",
+                      "path": "Q:\\Projects\\Infini-Golf\\test-results-daily-builder-recovery\\daily-recovery-a-failed-pu-dac74-d-retries-the-retained-shot-webkit\\trace.zip"
+                    }
+                  ],
+                  "errorLocation": {
+                    "file": "Q:\\Projects\\Infini-Golf\\tests\\e2e\\daily-recovery.spec.ts",
+                    "column": 75,
+                    "line": 43
+                  }
+                }
+              ],
+              "status": "unexpected"
+            }
+          ],
+          "id": "6d15b8b9b50287e82730-41ac3f6797edbb2a3852",
+          "file": "daily-recovery.spec.ts",
+          "line": 40,
+          "column": 1
+        },
+        {
+          "title": "a delayed finish response cannot replace the next hole after returning through the scorecard",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 60000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "webkit",
+              "projectName": "webkit",
+              "results": [],
+              "status": "skipped"
+            }
+          ],
+          "id": "6d15b8b9b50287e82730-5f0271ad9d5e2a300f8d",
+          "file": "daily-recovery.spec.ts",
+          "line": 50,
+          "column": 1
+        }
+      ]
+    }
+  ],
+  "errors": [
+    {
+      "message": "\u001b[31mTesting stopped early after 2 maximum allowed failures.\u001b[39m"
+    }
+  ],
+  "stats": {
+    "startTime": "2026-09-22T07:19:21.349Z",
+    "duration": 105993.61099999999,
+    "expected": 3,
+    "skipped": 1,
+    "unexpected": 2,
+    "flaky": 0
+  }
+}

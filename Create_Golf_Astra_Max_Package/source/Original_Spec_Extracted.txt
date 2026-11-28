@@ -1,0 +1,37 @@
+Create.golf - create golf
+Friend.golf - friend golf
+
+Playable on all devices
+Mario Maker esque
+Roguelike
+Dev course/hole packs
+Level system to get new obstacles (based on how much you play and make)
+Like Mario Maker but for Golf
+Brands can make holes (or courses)
+Brand spread into other things - if you beat a course by a brand, you get their assets (or select assets)
+You have to engage with the holes for the brands to get their assets
+GamePigeon style golf game
+When you engage with the brand - then the brands are seeing that you engaged with it, and you are 
+Like discord orbs - but minus the currency aspect of things
+What does Words with Friends but with golf look like?
+Something that is extremely simplistic, you are engaging with this on a small level - people only need to connect (and/or download the maps/courses)
+How to make a mini golf course builder but for idiots
+Time and par are your score metrics
+Ball skins - character skins - 
+
+Three ways to make a hole
+Just a user - as you beat a hole, you get more parts added 
+Come to Golf company - ask us to make a hole
+Authenticate yourself/verification process - Roll your own, google ads style option, totally hands off, basically ends up paying us money
+Reporting system for problematic holes
+High level/trusted users review reports for more hole parts
+
+Direct ingestion process for if a brand wants to go through this from a 3rd Party angle
+Geometric angle - people are ingesting things from a specific way - special pieces
+You can get shiny parts - THESE ARE SERIALIZED PARTS and LIMITED
+Once you beat a course, you can click through all the pieces, see the map they got it from, go play that course, and if its a shiny, you see the serial number and when/where they got it
+Holes should be sharable via a link, embed in a linktree or in a tweet or something
+All of the parts to MAKE a map have to be obtained from playing maps and interacting with things and interacting with the game in one way or another
+All of the things to make things pretty, like ball skins, character skins, banners, hole score effects, things like that, should be from lootboxes or from the a “coin” based shop
+Utilize this in the form of a website, maybe also an app, something almost like Wordle
+

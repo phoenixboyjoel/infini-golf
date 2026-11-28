@@ -1,0 +1,542 @@
+{
+  "generatedAt": "2026-09-22T20:18:59.762Z",
+  "method": "Latest executed result for each project/file/suite/title, in report start-time order. Earlier failures remain in the source reports. Unrun fail-fast entries never replace an executed result.",
+  "counts": {
+    "passed": 58,
+    "skipped": 2
+  },
+  "reports": [
+    {
+      "name": "hosting-preview-chromium-first-results.json",
+      "startTime": "2026-09-22T19:55:49.148Z",
+      "duration": 412136.226,
+      "expected": 31,
+      "skipped": 0,
+      "unexpected": 1,
+      "flaky": 0,
+      "runnerErrorCount": 0
+    },
+    {
+      "name": "hosting-preview-chromium-restart-results.json",
+      "startTime": "2026-09-22T20:03:11.327Z",
+      "duration": 9406.229000000001,
+      "expected": 1,
+      "skipped": 0,
+      "unexpected": 0,
+      "flaky": 0,
+      "runnerErrorCount": 0
+    },
+    {
+      "name": "hosting-preview-webkit-results.json",
+      "startTime": "2026-09-22T20:04:22.093Z",
+      "duration": 366962.246,
+      "expected": 21,
+      "skipped": 2,
+      "unexpected": 2,
+      "flaky": 0,
+      "runnerErrorCount": 1
+    },
+    {
+      "name": "hosting-code-investigation-results.json",
+      "startTime": "2026-09-22T20:12:53.058Z",
+      "duration": 21034.061,
+      "expected": 2,
+      "skipped": 0,
+      "unexpected": 0,
+      "flaky": 0,
+      "runnerErrorCount": 0
+    },
+    {
+      "name": "hosting-final-preview-results.json",
+      "startTime": "2026-09-22T20:16:39.420Z",
+      "duration": 121851.814,
+      "expected": 8,
+      "skipped": 0,
+      "unexpected": 0,
+      "flaky": 0,
+      "runnerErrorCount": 0
+    }
+  ],
+  "cases": [
+    {
+      "project": "chromium",
+      "file": "aiming.spec.ts",
+      "title": "aiming.spec.ts › 1366px equal screen pulls keep power across zoom and camera changes",
+      "status": "passed",
+      "durationMs": 14862,
+      "report": "hosting-preview-chromium-first-results.json"
+    },
+    {
+      "project": "chromium",
+      "file": "aiming.spec.ts",
+      "title": "aiming.spec.ts › 1366px pointer aiming: off-center grab, dead zone, warning, clamp, cancel and real shot",
+      "status": "passed",
+      "durationMs": 17861,
+      "report": "hosting-preview-chromium-first-results.json"
+    },
+    {
+      "project": "chromium",
+      "file": "aiming.spec.ts",
+      "title": "aiming.spec.ts › 1366px release over Cancel shot and numeric cancel preserve stroke count",
+      "status": "passed",
+      "durationMs": 8895,
+      "report": "hosting-preview-chromium-first-results.json"
+    },
+    {
+      "project": "chromium",
+      "file": "aiming.spec.ts",
+      "title": "aiming.spec.ts › 360px equal screen pulls keep power across zoom and camera changes",
+      "status": "passed",
+      "durationMs": 9390,
+      "report": "hosting-preview-chromium-first-results.json"
+    },
+    {
+      "project": "chromium",
+      "file": "aiming.spec.ts",
+      "title": "aiming.spec.ts › 360px native touch drag shows separate warning and touch cancel never shoots",
+      "status": "passed",
+      "durationMs": 5308,
+      "report": "hosting-preview-chromium-first-results.json"
+    },
+    {
+      "project": "chromium",
+      "file": "aiming.spec.ts",
+      "title": "aiming.spec.ts › 360px pointer aiming: off-center grab, dead zone, warning, clamp, cancel and real shot",
+      "status": "passed",
+      "durationMs": 7836,
+      "report": "hosting-preview-chromium-first-results.json"
+    },
+    {
+      "project": "chromium",
+      "file": "aiming.spec.ts",
+      "title": "aiming.spec.ts › 360px release over Cancel shot and numeric cancel preserve stroke count",
+      "status": "passed",
+      "durationMs": 6170,
+      "report": "hosting-preview-chromium-first-results.json"
+    },
+    {
+      "project": "chromium",
+      "file": "aiming.spec.ts",
+      "title": "aiming.spec.ts › large course pans with empty-green drag, zooms, and Find ball restores the tee",
+      "status": "passed",
+      "durationMs": 11679,
+      "report": "hosting-preview-chromium-first-results.json"
+    },
+    {
+      "project": "chromium",
+      "file": "cancel-modal.spec.ts",
+      "title": "cancel-modal.spec.ts › Escape closes settings during numeric aiming, then cancels the resumed aim without pausing",
+      "status": "passed",
+      "durationMs": 3207,
+      "report": "hosting-preview-chromium-first-results.json"
+    },
+    {
+      "project": "chromium",
+      "file": "daily-course.spec.ts",
+      "title": "daily-course.spec.ts › all four daily holes verify through visible controls, preserve a putt on reload, and publish a complete score",
+      "status": "passed",
+      "durationMs": 59959,
+      "report": "hosting-preview-chromium-first-results.json"
+    },
+    {
+      "project": "chromium",
+      "file": "daily-course.spec.ts",
+      "title": "daily-course.spec.ts › home exposes daily and creation, stays narrow, and defers the 3D engine until play",
+      "status": "passed",
+      "durationMs": 1861,
+      "report": "hosting-preview-chromium-first-results.json"
+    },
+    {
+      "project": "chromium",
+      "file": "daily-course.spec.ts",
+      "title": "daily-course.spec.ts › restart retires a run and archive scorecards cannot start yesterday’s competition",
+      "status": "passed",
+      "durationMs": 7815,
+      "report": "hosting-preview-chromium-restart-results.json"
+    },
+    {
+      "project": "chromium",
+      "file": "daily-recovery.spec.ts",
+      "title": "daily-recovery.spec.ts › a delayed finish response cannot replace the next hole after returning through the scorecard",
+      "status": "passed",
+      "durationMs": 13348,
+      "report": "hosting-preview-chromium-first-results.json"
+    },
+    {
+      "project": "chromium",
+      "file": "daily-recovery.spec.ts",
+      "title": "daily-recovery.spec.ts › a failed putt save blocks more input and retries the retained shot",
+      "status": "passed",
+      "durationMs": 7495,
+      "report": "hosting-preview-chromium-first-results.json"
+    },
+    {
+      "project": "chromium",
+      "file": "daily-recovery.spec.ts",
+      "title": "daily-recovery.spec.ts › a late save from an abandoned run cannot freeze the new daily round",
+      "status": "passed",
+      "durationMs": 9446,
+      "report": "hosting-preview-chromium-first-results.json"
+    },
+    {
+      "project": "chromium",
+      "file": "daily-recovery.spec.ts",
+      "title": "daily-recovery.spec.ts › a successful final checkpoint clears an earlier queued save failure after the ball holes",
+      "status": "passed",
+      "durationMs": 14144,
+      "report": "hosting-preview-chromium-first-results.json"
+    },
+    {
+      "project": "chromium",
+      "file": "daily-recovery.spec.ts",
+      "title": "daily-recovery.spec.ts › the ball keeps rolling while a slow checkpoint blocks only the next shot",
+      "status": "passed",
+      "durationMs": 6133,
+      "report": "hosting-preview-chromium-first-results.json"
+    },
+    {
+      "project": "chromium",
+      "file": "editor-placement.spec.ts",
+      "title": "editor-placement.spec.ts › a painted drag is one undo step and Escape cancels an unfinished stroke",
+      "status": "passed",
+      "durationMs": 16130,
+      "report": "hosting-preview-chromium-first-results.json"
+    },
+    {
+      "project": "chromium",
+      "file": "editor-placement.spec.ts",
+      "title": "editor-placement.spec.ts › a saved draft can leave the builder when browser recovery is unavailable",
+      "status": "passed",
+      "durationMs": 5594,
+      "report": "hosting-preview-chromium-first-results.json"
+    },
+    {
+      "project": "chromium",
+      "file": "editor-placement.spec.ts",
+      "title": "editor-placement.spec.ts › import opens a separate draft without an old placement tool or cross-draft undo",
+      "status": "passed",
+      "durationMs": 7164,
+      "report": "hosting-preview-chromium-first-results.json"
+    },
+    {
+      "project": "chromium",
+      "file": "editor-placement.spec.ts",
+      "title": "editor-placement.spec.ts › pick, rotate ghost, place, drag and duplicate without accidental extra parts",
+      "status": "passed",
+      "durationMs": 30292,
+      "report": "hosting-preview-chromium-first-results.json"
+    },
+    {
+      "project": "chromium",
+      "file": "editor-placement.spec.ts",
+      "title": "editor-placement.spec.ts › touch pinch cancels a pending brush stroke without stamping its first tile",
+      "status": "passed",
+      "durationMs": 7726,
+      "report": "hosting-preview-chromium-first-results.json"
+    },
+    {
+      "project": "chromium",
+      "file": "mode-reload.spec.ts",
+      "title": "mode-reload.spec.ts › reload of an active challenge preserves its ticket context and scorecard",
+      "status": "passed",
+      "durationMs": 9674,
+      "report": "hosting-preview-chromium-first-results.json"
+    },
+    {
+      "project": "chromium",
+      "file": "mode-reload.spec.ts",
+      "title": "mode-reload.spec.ts › reload of an active expedition preserves budget, mode and reward isolation",
+      "status": "passed",
+      "durationMs": 8653,
+      "report": "hosting-preview-chromium-first-results.json"
+    },
+    {
+      "project": "chromium",
+      "file": "shop.spec.ts",
+      "title": "shop.spec.ts › earned coins buy Coral Pop once and equipped ownership survives reload",
+      "status": "passed",
+      "durationMs": 40053,
+      "report": "hosting-preview-chromium-first-results.json"
+    },
+    {
+      "project": "chromium",
+      "file": "short-codes.spec.ts",
+      "title": "short-codes.spec.ts › an immutable two-hole course opens from discovery and keeps its code, stage and verified scorecard",
+      "status": "passed",
+      "durationMs": 25437,
+      "report": "hosting-final-preview-results.json"
+    },
+    {
+      "project": "chromium",
+      "file": "short-codes.spec.ts",
+      "title": "short-codes.spec.ts › course-code entry and lowercase short links preserve old and updated versions on reload",
+      "status": "passed",
+      "durationMs": 12264,
+      "report": "hosting-final-preview-results.json"
+    },
+    {
+      "project": "chromium",
+      "file": "toybox-play.spec.ts",
+      "title": "toybox-play.spec.ts › catnap-meadows renders and clears through visible putting controls with server verification",
+      "status": "passed",
+      "durationMs": 17974,
+      "report": "hosting-preview-chromium-first-results.json"
+    },
+    {
+      "project": "chromium",
+      "file": "toybox-play.spec.ts",
+      "title": "toybox-play.spec.ts › loop-the-loop renders and clears through visible putting controls with server verification",
+      "status": "passed",
+      "durationMs": 7914,
+      "report": "hosting-preview-chromium-first-results.json"
+    },
+    {
+      "project": "chromium",
+      "file": "toybox-play.spec.ts",
+      "title": "toybox-play.spec.ts › skybridge renders and clears through visible putting controls with server verification",
+      "status": "passed",
+      "durationMs": 8243,
+      "report": "hosting-preview-chromium-first-results.json"
+    },
+    {
+      "project": "chromium",
+      "file": "toybox-play.spec.ts",
+      "title": "toybox-play.spec.ts › uphill-garden renders and clears through visible putting controls with server verification",
+      "status": "passed",
+      "durationMs": 7249,
+      "report": "hosting-preview-chromium-first-results.json"
+    },
+    {
+      "project": "chromium",
+      "file": "toybox-play.spec.ts",
+      "title": "toybox-play.spec.ts › windmill renders and accepts a real putt without errors",
+      "status": "passed",
+      "durationMs": 7284,
+      "report": "hosting-preview-chromium-first-results.json"
+    },
+    {
+      "project": "chromium",
+      "file": "verification-recovery.spec.ts",
+      "title": "verification-recovery.spec.ts › a course clear retries failed verification before advancing its saved scorecard",
+      "status": "passed",
+      "durationMs": 11916,
+      "report": "hosting-final-preview-results.json"
+    },
+    {
+      "project": "chromium",
+      "file": "verification-recovery.spec.ts",
+      "title": "verification-recovery.spec.ts › a failed stroke-limit result stays recoverable and retries without a clear reward",
+      "status": "passed",
+      "durationMs": 9200,
+      "report": "hosting-final-preview-results.json"
+    },
+    {
+      "project": "webkit",
+      "file": "aiming.spec.ts",
+      "title": "aiming.spec.ts › 1366px equal screen pulls keep power across zoom and camera changes",
+      "status": "passed",
+      "durationMs": 17485,
+      "report": "hosting-preview-webkit-results.json"
+    },
+    {
+      "project": "webkit",
+      "file": "aiming.spec.ts",
+      "title": "aiming.spec.ts › 1366px pointer aiming: off-center grab, dead zone, warning, clamp, cancel and real shot",
+      "status": "passed",
+      "durationMs": 17348,
+      "report": "hosting-preview-webkit-results.json"
+    },
+    {
+      "project": "webkit",
+      "file": "aiming.spec.ts",
+      "title": "aiming.spec.ts › 1366px release over Cancel shot and numeric cancel preserve stroke count",
+      "status": "passed",
+      "durationMs": 9320,
+      "report": "hosting-preview-webkit-results.json"
+    },
+    {
+      "project": "webkit",
+      "file": "aiming.spec.ts",
+      "title": "aiming.spec.ts › 360px equal screen pulls keep power across zoom and camera changes",
+      "status": "passed",
+      "durationMs": 7540,
+      "report": "hosting-preview-webkit-results.json"
+    },
+    {
+      "project": "webkit",
+      "file": "aiming.spec.ts",
+      "title": "aiming.spec.ts › 360px native touch drag shows separate warning and touch cancel never shoots",
+      "status": "skipped",
+      "durationMs": 1,
+      "report": "hosting-preview-webkit-results.json"
+    },
+    {
+      "project": "webkit",
+      "file": "aiming.spec.ts",
+      "title": "aiming.spec.ts › 360px pointer aiming: off-center grab, dead zone, warning, clamp, cancel and real shot",
+      "status": "passed",
+      "durationMs": 7592,
+      "report": "hosting-preview-webkit-results.json"
+    },
+    {
+      "project": "webkit",
+      "file": "aiming.spec.ts",
+      "title": "aiming.spec.ts › 360px release over Cancel shot and numeric cancel preserve stroke count",
+      "status": "passed",
+      "durationMs": 4526,
+      "report": "hosting-preview-webkit-results.json"
+    },
+    {
+      "project": "webkit",
+      "file": "aiming.spec.ts",
+      "title": "aiming.spec.ts › large course pans with empty-green drag, zooms, and Find ball restores the tee",
+      "status": "passed",
+      "durationMs": 10344,
+      "report": "hosting-preview-webkit-results.json"
+    },
+    {
+      "project": "webkit",
+      "file": "cancel-modal.spec.ts",
+      "title": "cancel-modal.spec.ts › Escape closes settings during numeric aiming, then cancels the resumed aim without pausing",
+      "status": "passed",
+      "durationMs": 4608,
+      "report": "hosting-preview-webkit-results.json"
+    },
+    {
+      "project": "webkit",
+      "file": "daily-course.spec.ts",
+      "title": "daily-course.spec.ts › all four daily holes verify through visible controls, preserve a putt on reload, and publish a complete score",
+      "status": "passed",
+      "durationMs": 58130,
+      "report": "hosting-preview-webkit-results.json"
+    },
+    {
+      "project": "webkit",
+      "file": "daily-course.spec.ts",
+      "title": "daily-course.spec.ts › home exposes daily and creation, stays narrow, and defers the 3D engine until play",
+      "status": "passed",
+      "durationMs": 2800,
+      "report": "hosting-preview-webkit-results.json"
+    },
+    {
+      "project": "webkit",
+      "file": "daily-course.spec.ts",
+      "title": "daily-course.spec.ts › restart retires a run and archive scorecards cannot start yesterday’s competition",
+      "status": "passed",
+      "durationMs": 13127,
+      "report": "hosting-preview-webkit-results.json"
+    },
+    {
+      "project": "webkit",
+      "file": "daily-recovery.spec.ts",
+      "title": "daily-recovery.spec.ts › a delayed finish response cannot replace the next hole after returning through the scorecard",
+      "status": "passed",
+      "durationMs": 18485,
+      "report": "hosting-preview-webkit-results.json"
+    },
+    {
+      "project": "webkit",
+      "file": "daily-recovery.spec.ts",
+      "title": "daily-recovery.spec.ts › a failed putt save blocks more input and retries the retained shot",
+      "status": "passed",
+      "durationMs": 16914,
+      "report": "hosting-preview-webkit-results.json"
+    },
+    {
+      "project": "webkit",
+      "file": "daily-recovery.spec.ts",
+      "title": "daily-recovery.spec.ts › a late save from an abandoned run cannot freeze the new daily round",
+      "status": "passed",
+      "durationMs": 21438,
+      "report": "hosting-preview-webkit-results.json"
+    },
+    {
+      "project": "webkit",
+      "file": "daily-recovery.spec.ts",
+      "title": "daily-recovery.spec.ts › a successful final checkpoint clears an earlier queued save failure after the ball holes",
+      "status": "passed",
+      "durationMs": 15940,
+      "report": "hosting-preview-webkit-results.json"
+    },
+    {
+      "project": "webkit",
+      "file": "daily-recovery.spec.ts",
+      "title": "daily-recovery.spec.ts › the ball keeps rolling while a slow checkpoint blocks only the next shot",
+      "status": "passed",
+      "durationMs": 8973,
+      "report": "hosting-preview-webkit-results.json"
+    },
+    {
+      "project": "webkit",
+      "file": "editor-placement.spec.ts",
+      "title": "editor-placement.spec.ts › a painted drag is one undo step and Escape cancels an unfinished stroke",
+      "status": "passed",
+      "durationMs": 17110,
+      "report": "hosting-preview-webkit-results.json"
+    },
+    {
+      "project": "webkit",
+      "file": "editor-placement.spec.ts",
+      "title": "editor-placement.spec.ts › a saved draft can leave the builder when browser recovery is unavailable",
+      "status": "passed",
+      "durationMs": 5605,
+      "report": "hosting-preview-webkit-results.json"
+    },
+    {
+      "project": "webkit",
+      "file": "editor-placement.spec.ts",
+      "title": "editor-placement.spec.ts › import opens a separate draft without an old placement tool or cross-draft undo",
+      "status": "passed",
+      "durationMs": 7058,
+      "report": "hosting-preview-webkit-results.json"
+    },
+    {
+      "project": "webkit",
+      "file": "editor-placement.spec.ts",
+      "title": "editor-placement.spec.ts › pick, rotate ghost, place, drag and duplicate without accidental extra parts",
+      "status": "passed",
+      "durationMs": 41408,
+      "report": "hosting-preview-webkit-results.json"
+    },
+    {
+      "project": "webkit",
+      "file": "editor-placement.spec.ts",
+      "title": "editor-placement.spec.ts › touch pinch cancels a pending brush stroke without stamping its first tile",
+      "status": "skipped",
+      "durationMs": 1,
+      "report": "hosting-preview-webkit-results.json"
+    },
+    {
+      "project": "webkit",
+      "file": "short-codes.spec.ts",
+      "title": "short-codes.spec.ts › an immutable two-hole course opens from discovery and keeps its code, stage and verified scorecard",
+      "status": "passed",
+      "durationMs": 26115,
+      "report": "hosting-final-preview-results.json"
+    },
+    {
+      "project": "webkit",
+      "file": "short-codes.spec.ts",
+      "title": "short-codes.spec.ts › course-code entry and lowercase short links preserve old and updated versions on reload",
+      "status": "passed",
+      "durationMs": 10150,
+      "report": "hosting-final-preview-results.json"
+    },
+    {
+      "project": "webkit",
+      "file": "verification-recovery.spec.ts",
+      "title": "verification-recovery.spec.ts › a course clear retries failed verification before advancing its saved scorecard",
+      "status": "passed",
+      "durationMs": 12843,
+      "report": "hosting-final-preview-results.json"
+    },
+    {
+      "project": "webkit",
+      "file": "verification-recovery.spec.ts",
+      "title": "verification-recovery.spec.ts › a failed stroke-limit result stays recoverable and retries without a clear reward",
+      "status": "passed",
+      "durationMs": 12458,
+      "report": "hosting-final-preview-results.json"
+    }
+  ]
+}

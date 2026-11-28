@@ -1,0 +1,210 @@
+{
+  "at": "2026-09-24T03:30:40.307Z",
+  "reports": [
+    "club-chromium-browser-results.json",
+    "club-chromium-acceptance-browser-results.json",
+    "club-chromium-fixed-browser-results.json",
+    "club-hub-regression-browser-results.json",
+    "club-chromium-final-browser-results.json",
+    "club-range-regression-browser-results.json",
+    "club-webkit-browser-results.json"
+  ],
+  "cases": [
+    {
+      "file": "club.spec.ts",
+      "title": "360px guests read Club, cannot mutate or moderate, and enter separate account forms after Feedback",
+      "project": "chromium",
+      "status": "passed",
+      "report": "club-chromium-fixed-browser-results.json"
+    },
+    {
+      "file": "club.spec.ts",
+      "title": "two UI-registered people exchange real safely rendered messages, reload, and remove an own message",
+      "project": "chromium",
+      "status": "passed",
+      "report": "club-chromium-fixed-browser-results.json"
+    },
+    {
+      "file": "club.spec.ts",
+      "title": "Club displays approved responsive artwork and an invitation with its own deep link",
+      "project": "chromium",
+      "status": "passed",
+      "report": "club-chromium-final-browser-results.json"
+    },
+    {
+      "file": "club.spec.ts",
+      "title": "composer validates bounds and a pending lost-response retry retains one idempotent message",
+      "project": "chromium",
+      "status": "passed",
+      "report": "club-chromium-fixed-browser-results.json"
+    },
+    {
+      "file": "club.spec.ts",
+      "title": "reporting and mute/unmute work through controls and mute affects only its reader",
+      "project": "chromium",
+      "status": "passed",
+      "report": "club-chromium-fixed-browser-results.json"
+    },
+    {
+      "file": "club.spec.ts",
+      "title": "offline drafts remain unsent and a real cookie change refuses the old identity until explicit reload",
+      "project": "chromium",
+      "status": "passed",
+      "report": "club-chromium-fixed-browser-results.json"
+    },
+    {
+      "file": "club.spec.ts",
+      "title": "hidden Club pauses feed polling and refreshes when visible again",
+      "project": "chromium",
+      "status": "passed",
+      "report": "club-chromium-fixed-browser-results.json"
+    },
+    {
+      "file": "club.spec.ts",
+      "title": "staff remove a reported message, restrict and restore its author, resolve it, then lose access on sign-out",
+      "project": "chromium",
+      "status": "passed",
+      "report": "club-chromium-final-browser-results.json"
+    },
+    {
+      "file": "feedback-navigation.spec.ts",
+      "title": "all six navigation tabs fit phone, tablet and desktop widths and feedback survives browser history",
+      "project": "chromium",
+      "status": "passed",
+      "report": "club-hub-regression-browser-results.json"
+    },
+    {
+      "file": "feedback-navigation.spec.ts",
+      "title": "all six navigation tabs fit phone, tablet and desktop widths and feedback survives browser history",
+      "project": "webkit",
+      "status": "passed",
+      "report": "club-hub-regression-browser-results.json"
+    },
+    {
+      "file": "hub-sharing.spec.ts",
+      "title": "desktop and 360px hub filters, searches and pages real courses without loading the game renderer",
+      "project": "chromium",
+      "status": "passed",
+      "report": "club-hub-regression-browser-results.json"
+    },
+    {
+      "file": "hub-sharing.spec.ts",
+      "title": "a failed catalogue request has an inline retry that restores courses and clears the error",
+      "project": "chromium",
+      "status": "passed",
+      "report": "club-hub-regression-browser-results.json"
+    },
+    {
+      "file": "hub-sharing.spec.ts",
+      "title": "course and home sharing preserve canonical exact versions, copy messages, and handle native cancellation and blocked clipboard at 360px",
+      "project": "chromium",
+      "status": "passed",
+      "report": "club-hub-regression-browser-results.json"
+    },
+    {
+      "file": "hub-sharing.spec.ts",
+      "title": "desktop and 360px hub filters, searches and pages real courses without loading the game renderer",
+      "project": "webkit",
+      "status": "passed",
+      "report": "club-hub-regression-browser-results.json"
+    },
+    {
+      "file": "hub-sharing.spec.ts",
+      "title": "a failed catalogue request has an inline retry that restores courses and clears the error",
+      "project": "webkit",
+      "status": "passed",
+      "report": "club-hub-regression-browser-results.json"
+    },
+    {
+      "file": "hub-sharing.spec.ts",
+      "title": "course and home sharing preserve canonical exact versions, copy messages, and handle native cancellation and blocked clipboard at 360px",
+      "project": "webkit",
+      "status": "passed",
+      "report": "club-hub-regression-browser-results.json"
+    },
+    {
+      "file": "meadow-range.spec.ts",
+      "title": "hub entry, genuine driver scoring, reload recovery and no competitive reward writes",
+      "project": "chromium",
+      "status": "passed",
+      "report": "club-range-regression-browser-results.json"
+    },
+    {
+      "file": "meadow-range.spec.ts",
+      "title": "360px target and power controls fit; session outage and denied save do not block practice",
+      "project": "chromium",
+      "status": "passed",
+      "report": "club-range-regression-browser-results.json"
+    },
+    {
+      "file": "meadow-range.spec.ts",
+      "title": "hub entry, genuine driver scoring, reload recovery and no competitive reward writes",
+      "project": "webkit",
+      "status": "passed",
+      "report": "club-range-regression-browser-results.json"
+    },
+    {
+      "file": "meadow-range.spec.ts",
+      "title": "360px target and power controls fit; session outage and denied save do not block practice",
+      "project": "webkit",
+      "status": "passed",
+      "report": "club-range-regression-browser-results.json"
+    },
+    {
+      "file": "club.spec.ts",
+      "title": "360px guests read Club, cannot mutate or moderate, and enter separate account forms after Feedback",
+      "project": "webkit",
+      "status": "passed",
+      "report": "club-webkit-browser-results.json"
+    },
+    {
+      "file": "club.spec.ts",
+      "title": "Club displays approved responsive artwork and an invitation with its own deep link",
+      "project": "webkit",
+      "status": "passed",
+      "report": "club-webkit-browser-results.json"
+    },
+    {
+      "file": "club.spec.ts",
+      "title": "two UI-registered people exchange real safely rendered messages, reload, and remove an own message",
+      "project": "webkit",
+      "status": "passed",
+      "report": "club-webkit-browser-results.json"
+    },
+    {
+      "file": "club.spec.ts",
+      "title": "composer validates bounds and a pending lost-response retry retains one idempotent message",
+      "project": "webkit",
+      "status": "passed",
+      "report": "club-webkit-browser-results.json"
+    },
+    {
+      "file": "club.spec.ts",
+      "title": "reporting and mute/unmute work through controls and mute affects only its reader",
+      "project": "webkit",
+      "status": "passed",
+      "report": "club-webkit-browser-results.json"
+    },
+    {
+      "file": "club.spec.ts",
+      "title": "offline drafts remain unsent and a real cookie change refuses the old identity until explicit reload",
+      "project": "webkit",
+      "status": "passed",
+      "report": "club-webkit-browser-results.json"
+    },
+    {
+      "file": "club.spec.ts",
+      "title": "hidden Club pauses feed polling and refreshes when visible again",
+      "project": "webkit",
+      "status": "passed",
+      "report": "club-webkit-browser-results.json"
+    },
+    {
+      "file": "club.spec.ts",
+      "title": "staff remove a reported message, restrict and restore its author, resolve it, then lose access on sign-out",
+      "project": "webkit",
+      "status": "passed",
+      "report": "club-webkit-browser-results.json"
+    }
+  ]
+}

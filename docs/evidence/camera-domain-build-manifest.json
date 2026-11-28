@@ -1,0 +1,40 @@
+{
+  "files": [
+    {
+      "bytes": 720,
+      "path": "dist/web/index.html",
+      "sha256": "0A68243B7C2A09C997AC9A1B10F6B95068CC6E3215C58C7C995BCBC1983485A2"
+    },
+    {
+      "bytes": 1397,
+      "path": "dist/web/sw.js",
+      "sha256": "A8F5A3EEC8F94F8B54CF433F0945B21843B4F772E479C4DAF8C6850A0634A187"
+    },
+    {
+      "bytes": 388393,
+      "path": "dist/web/assets/index-D8gfcYFj.js",
+      "sha256": "67DC88BDEEB12891BFE557F042B4B9FFB9C349C816BEEF7C04ED0ACC5FC37901"
+    },
+    {
+      "bytes": 2889815,
+      "path": "dist/web/assets/CourseScene--93JRLDr.js",
+      "sha256": "20A66C9D998246800825A2DE065D7368A499CD20DEA4C9E9E92F9D025CF5935D"
+    },
+    {
+      "bytes": 46087,
+      "path": "dist/web/assets/index-DwQemrBS.css",
+      "sha256": "4562142563A75EF9432D9D788C3413FCEB9BCBD1155F13E37C2C17AF3986CCF3"
+    },
+    {
+      "bytes": 2397814,
+      "path": ".vercel/output/functions/game.func/handler.mjs",
+      "sha256": "2BE74ACAEA8417D725478640E92B26FF11442BBC2C4395B2EBDF6A9AC2D9F5C5"
+    },
+    {
+      "bytes": 2710921,
+      "path": ".vercel/output/functions/game.func/verification-worker.mjs",
+      "sha256": "0EFB98F4C5DC22E4F17BF4CA9DBA07AAB9597365F8BB7ECE68DF36CD8D7E188C"
+    }
+  ],
+  "generatedAt": "2026-09-22T22:38:07.2810467Z"
+}

@@ -1,0 +1,66 @@
+{
+  "at": "2026-09-24T04:01:52.456Z",
+  "schema": 7,
+  "files": [
+    {
+      "path": "apps/web/src/club-links.ts",
+      "bytes": 2200,
+      "sha256": "8abb20dc7388e48eb7daabca53d9f384fed23c3473170cbcc6e437577c69b054"
+    },
+    {
+      "path": "apps/web/src/Club.tsx",
+      "bytes": 26785,
+      "sha256": "0553f666a76f0026fd02c958f594e8e3a62ecf739a0aba3f732e4af5599dddcb"
+    },
+    {
+      "path": "apps/web/src/club.css",
+      "bytes": 18585,
+      "sha256": "8a8d2f8572a736c43433dc5292ed3a8c5b3bd57d6917bfea49dd7fd7f72e75ad"
+    },
+    {
+      "path": "apps/web/src/ShareDialog.tsx",
+      "bytes": 7096,
+      "sha256": "e81299e1816b4fb7254ced0894611d327c39b647263016417e094c7b032781f1"
+    },
+    {
+      "path": "apps/web/src/sharing.css",
+      "bytes": 2036,
+      "sha256": "f8a16492e914b38f25d9bf427b15d0f6758d5608a2d60030e10373461601540f"
+    },
+    {
+      "path": "apps/web/src/App.tsx",
+      "bytes": 56851,
+      "sha256": "af7172c4ae408c5b53424146d09aed645dd280b24080a601fba6e29e5e338ee9"
+    },
+    {
+      "path": "tests/club-links.test.ts",
+      "bytes": 2866,
+      "sha256": "5680032709020b40a6584fa6dce371a236becc538c4fb1b180c3d7c6c5351ebf"
+    },
+    {
+      "path": "tests/e2e/club-course-sharing.spec.ts",
+      "bytes": 11686,
+      "sha256": "1183eff397809a840c2fc62212871eec20bde20bb2d7e84d3e3c96b05b829e96"
+    },
+    {
+      "path": "dist/web/index.html",
+      "bytes": 1936,
+      "sha256": "ed8166e2ea4dfb2bccf17d8f7358d1eb464433b2939699494422c6d6e449967d"
+    },
+    {
+      "path": "dist/web/assets/Club-B6sP9oPE.js",
+      "bytes": 21481,
+      "sha256": "93ff84d5c7e7ccfff9aa5e200d2dea46d1a174ca1262e4126ae0dadee34951c8"
+    },
+    {
+      "path": "dist/web/assets/index-BqYDT3PI.js",
+      "bytes": 410211,
+      "sha256": "0dc646ee227cc00ae66421409964d1f865317ae4523b7089706dc5d115a87a11"
+    },
+    {
+      "path": "dist/web/assets/index-B_HbYyY5.css",
+      "bytes": 62243,
+      "sha256": "108ec5f2937e40085c8a04257e8aea81461a8ce4441d238a4bcbd5f040d43d79"
+    }
+  ]
+}

@@ -1,0 +1,374 @@
+{
+  "config": {
+    "argv": [
+      "C:\\Program Files\\nodejs\\node.exe",
+      "Q:\\Projects\\Create-Golf\\node_modules\\@playwright\\test\\cli.js",
+      "test",
+      "tests/e2e/game.spec.ts",
+      "--project=chromium",
+      "--project=webkit",
+      "--output=test-results-game",
+      "--reporter=list,json"
+    ],
+    "configFile": "Q:\\Projects\\Create-Golf\\playwright.config.ts",
+    "rootDir": "Q:/Projects/Create-Golf/tests/e2e",
+    "failOnFlakyTests": false,
+    "forbidOnly": false,
+    "fullyParallel": false,
+    "globalSetup": null,
+    "globalTeardown": null,
+    "globalTimeout": 0,
+    "grep": {},
+    "grepInvert": null,
+    "maxFailures": 0,
+    "metadata": {
+      "actualWorkers": 1
+    },
+    "preserveOutput": "always",
+    "projects": [
+      {
+        "outputDir": "Q:/Projects/Create-Golf/test-results-game",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "id": "chromium",
+        "name": "chromium",
+        "testDir": "Q:/Projects/Create-Golf/tests/e2e",
+        "testIgnore": [],
+        "testMatch": [
+          "**/*.@(spec|test).?(c|m)[jt]s?(x)"
+        ],
+        "timeout": 60000
+      },
+      {
+        "outputDir": "Q:/Projects/Create-Golf/test-results-game",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "id": "firefox",
+        "name": "firefox",
+        "testDir": "Q:/Projects/Create-Golf/tests/e2e",
+        "testIgnore": [],
+        "testMatch": [
+          "**/*.@(spec|test).?(c|m)[jt]s?(x)"
+        ],
+        "timeout": 60000
+      },
+      {
+        "outputDir": "Q:/Projects/Create-Golf/test-results-game",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "id": "webkit",
+        "name": "webkit",
+        "testDir": "Q:/Projects/Create-Golf/tests/e2e",
+        "testIgnore": [],
+        "testMatch": [
+          "**/*.@(spec|test).?(c|m)[jt]s?(x)"
+        ],
+        "timeout": 60000
+      }
+    ],
+    "quiet": false,
+    "reporter": [
+      [
+        "list"
+      ],
+      [
+        "json"
+      ]
+    ],
+    "reportSlowTests": {
+      "max": 5,
+      "threshold": 300000
+    },
+    "shard": null,
+    "tags": [],
+    "updateSnapshots": "missing",
+    "updateSourceMethod": "patch",
+    "version": "1.63.0",
+    "workers": 1,
+    "webServer": null
+  },
+  "suites": [
+    {
+      "title": "game.spec.ts",
+      "file": "game.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [
+        {
+          "title": "browser agrees exactly with six saved Node simulation traces",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 60000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "chromium",
+              "projectName": "chromium",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 550,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-09-22T03:51:17.277Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "replay-agreement",
+                      "contentType": "application/json",
+                      "body": "ewogICJicm93c2VyIjogIk1vemlsbGEvNS4wIChXaW5kb3dzIE5UIDEwLjA7IFdpbjY0OyB4NjQpIEFwcGxlV2ViS2l0LzUzNy4zNiAoS0hUTUwsIGxpa2UgR2Vja28pIENocm9tZS8xNTMuMC44MDEwLjEyIFNhZmFyaS81MzcuMzYiLAogICJwYXNzZWQiOiB0cnVlLAogICJyZXN1bHRzIjogWwogICAgewogICAgICAiaWQiOiAic3RyYWlnaHQtY3VwIiwKICAgICAgInBhc3NlZCI6IHRydWUsCiAgICAgICJwb3NpdGlvbiI6IHsKICAgICAgICAieCI6IDQsCiAgICAgICAgInkiOiAyLjUKICAgICAgfSwKICAgICAgInN0cm9rZXMiOiAxCiAgICB9LAogICAgewogICAgICAiaWQiOiAicmFpbC1yaWNvY2hldCIsCiAgICAgICJwYXNzZWQiOiB0cnVlLAogICAgICAicG9zaXRpb24iOiB7CiAgICAgICAgIngiOiA1LjE5OTE0MDU0ODcwNjA1NSwKICAgICAgICAieSI6IDcuOTgyNjI4MzQ1NDg5NTAyCiAgICAgIH0sCiAgICAgICJzdHJva2VzIjogMQogICAgfSwKICAgIHsKICAgICAgImlkIjogIndhdGVyLXJlc2V0IiwKICAgICAgInBhc3NlZCI6IHRydWUsCiAgICAgICJwb3NpdGlvbiI6IHsKICAgICAgICAieCI6IDMsCiAgICAgICAgInkiOiA3LjUKICAgICAgfSwKICAgICAgInN0cm9rZXMiOiAyCiAgICB9LAogICAgewogICAgICAiaWQiOiAicG9ydGFsLXRyYW5zZmVyIiwKICAgICAgInBhc3NlZCI6IHRydWUsCiAgICAgICJwb3NpdGlvbiI6IHsKICAgICAgICAieCI6IDYsCiAgICAgICAgInkiOiAxLjMyNTEyNjY0Nzk0OTIxODgKICAgICAgfSwKICAgICAgInN0cm9rZXMiOiAxCiAgICB9LAogICAgewogICAgICAiaWQiOiAibW92aW5nLXNwaW5uZXIiLAogICAgICAicGFzc2VkIjogdHJ1ZSwKICAgICAgInBvc2l0aW9uIjogewogICAgICAgICJ4IjogMi41OTkzNDk5NzU1ODU5Mzc1LAogICAgICAgICJ5IjogNy45ODUxNDk4NjAzODIwOAogICAgICB9LAogICAgICAic3Ryb2tlcyI6IDEKICAgIH0sCiAgICB7CiAgICAgICJpZCI6ICJzd2l0Y2gtZ2F0ZSIsCiAgICAgICJwYXNzZWQiOiB0cnVlLAogICAgICAicG9zaXRpb24iOiB7CiAgICAgICAgIngiOiA0LAogICAgICAgICJ5IjogMi41CiAgICAgIH0sCiAgICAgICJzdHJva2VzIjogMQogICAgfQogIF0KfQ=="
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "8b1bb1493a64c9fc3ab6-c2497f97dca60f64c951",
+          "file": "game.spec.ts",
+          "line": 5,
+          "column": 1
+        },
+        {
+          "title": "tutorial and bumper reward connect to a usable persistent editor",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 60000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "chromium",
+              "projectName": "chromium",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 23231,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-09-22T03:51:17.957Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "8b1bb1493a64c9fc3ab6-79109980106cc472c5bd",
+          "file": "game.spec.ts",
+          "line": 6,
+          "column": 1
+        },
+        {
+          "title": "responsive gameplay and touch editor have no horizontal page overflow",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 60000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "chromium",
+              "projectName": "chromium",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 17612,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-09-22T03:51:41.199Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "8b1bb1493a64c9fc3ab6-308933b190de04e264e7",
+          "file": "game.spec.ts",
+          "line": 7,
+          "column": 1
+        },
+        {
+          "title": "browser agrees exactly with six saved Node simulation traces",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 60000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "webkit",
+              "projectName": "webkit",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 1001,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-09-22T03:51:59.319Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "replay-agreement",
+                      "contentType": "application/json",
+                      "body": "ewogICJicm93c2VyIjogIk1vemlsbGEvNS4wIChNYWNpbnRvc2g7IEludGVsIE1hYyBPUyBYIDEwXzE1XzcpIEFwcGxlV2ViS2l0LzYwNS4xLjE1IChLSFRNTCwgbGlrZSBHZWNrbykgVmVyc2lvbi8yNi42IFNhZmFyaS82MDUuMS4xNSIsCiAgInBhc3NlZCI6IHRydWUsCiAgInJlc3VsdHMiOiBbCiAgICB7CiAgICAgICJpZCI6ICJzdHJhaWdodC1jdXAiLAogICAgICAicGFzc2VkIjogdHJ1ZSwKICAgICAgInBvc2l0aW9uIjogewogICAgICAgICJ4IjogNCwKICAgICAgICAieSI6IDIuNQogICAgICB9LAogICAgICAic3Ryb2tlcyI6IDEKICAgIH0sCiAgICB7CiAgICAgICJpZCI6ICJyYWlsLXJpY29jaGV0IiwKICAgICAgInBhc3NlZCI6IHRydWUsCiAgICAgICJwb3NpdGlvbiI6IHsKICAgICAgICAieCI6IDUuMTk5MTQwNTQ4NzA2MDU1LAogICAgICAgICJ5IjogNy45ODI2MjgzNDU0ODk1MDIKICAgICAgfSwKICAgICAgInN0cm9rZXMiOiAxCiAgICB9LAogICAgewogICAgICAiaWQiOiAid2F0ZXItcmVzZXQiLAogICAgICAicGFzc2VkIjogdHJ1ZSwKICAgICAgInBvc2l0aW9uIjogewogICAgICAgICJ4IjogMywKICAgICAgICAieSI6IDcuNQogICAgICB9LAogICAgICAic3Ryb2tlcyI6IDIKICAgIH0sCiAgICB7CiAgICAgICJpZCI6ICJwb3J0YWwtdHJhbnNmZXIiLAogICAgICAicGFzc2VkIjogdHJ1ZSwKICAgICAgInBvc2l0aW9uIjogewogICAgICAgICJ4IjogNiwKICAgICAgICAieSI6IDEuMzI1MTI2NjQ3OTQ5MjE4OAogICAgICB9LAogICAgICAic3Ryb2tlcyI6IDEKICAgIH0sCiAgICB7CiAgICAgICJpZCI6ICJtb3Zpbmctc3Bpbm5lciIsCiAgICAgICJwYXNzZWQiOiB0cnVlLAogICAgICAicG9zaXRpb24iOiB7CiAgICAgICAgIngiOiAyLjU5OTM0OTk3NTU4NTkzNzUsCiAgICAgICAgInkiOiA3Ljk4NTE0OTg2MDM4MjA4CiAgICAgIH0sCiAgICAgICJzdHJva2VzIjogMQogICAgfSwKICAgIHsKICAgICAgImlkIjogInN3aXRjaC1nYXRlIiwKICAgICAgInBhc3NlZCI6IHRydWUsCiAgICAgICJwb3NpdGlvbiI6IHsKICAgICAgICAieCI6IDQsCiAgICAgICAgInkiOiAyLjUKICAgICAgfSwKICAgICAgInN0cm9rZXMiOiAxCiAgICB9CiAgXQp9"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "8b1bb1493a64c9fc3ab6-434566b10285a7ae5bee",
+          "file": "game.spec.ts",
+          "line": 5,
+          "column": 1
+        },
+        {
+          "title": "tutorial and bumper reward connect to a usable persistent editor",
+          "ok": false,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 60000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "webkit",
+              "projectName": "webkit",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 0,
+                  "status": "failed",
+                  "duration": 18438,
+                  "error": {
+                    "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator: getByText('The starter kit', { exact: true })\nExpected: visible\nTimeout: 15000ms\nError: element(s) not found\n\nCall log:\n\u001b[2m  - Expect \"toBeVisible\" getByText('The starter kit', { exact: true }) with timeout 15000ms\u001b[22m\n\u001b[2m  - waiting for getByText('The starter kit', { exact: true })\u001b[22m\n",
+                    "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator: getByText('The starter kit', { exact: true })\nExpected: visible\nTimeout: 15000ms\nError: element(s) not found\n\nCall log:\n\u001b[2m  - Expect \"toBeVisible\" getByText('The starter kit', { exact: true }) with timeout 15000ms\u001b[22m\n\u001b[2m  - waiting for getByText('The starter kit', { exact: true })\u001b[22m\n\n    at Q:\\Projects\\Create-Golf\\tests\\e2e\\game.spec.ts:6:314",
+                    "location": {
+                      "file": "Q:\\Projects\\Create-Golf\\tests\\e2e\\game.spec.ts",
+                      "column": 314,
+                      "line": 6
+                    },
+                    "snippet": "  4 | async function ready(page:Page){await expect(page.getByRole('img',{name:/Miniature golf course/})).toBeVisible();await expect(page.getByRole('button',{name:/Golfer.*LEVEL/})).toBeVisible();}\n  5 | test('browser agrees exactly with six saved Node simulation traces',async({page},info)=>{await page.goto('http://127.0.0.1:5173/qa.html');await page.getByRole('button',{name:'Run replay comparison'}).click();await expect(page.locator('body')).toHaveAttribute('data-complete','true');const result=JSON.parse(await page.locator('#results').innerText());expect(result.passed,JSON.stringify(result)).toBe(true);await info.attach('replay-agreement',{body:JSON.stringify(result,null,2),contentType:'application/json'});});\n> 6 | test('tutorial and bumper reward connect to a usable persistent editor',async({page},info)=>{await page.goto('/');await ready(page);await page.screenshot({path:`docs/evidence/${info.project.name}-first-play.png`,fullPage:true});await shot(page,-90,42);await expect(page.getByText('The starter kit',{exact:true})).toBeVisible();await expect(page.locator('.reward-row')).toBeVisible();await page.screenshot({path:`docs/evidence/${info.project.name}-tutorial-reward.png`,fullPage:true});await page.getByRole('button',{name:'Next hole',exact:true}).click();await expect(page.getByRole('heading',{name:'Bank on It gentle'})).toBeVisible();await page.getByRole('button',{name:'Aim controls',exact:true}).click();await page.getByLabel('Aim degrees',{exact:true}).fill('-50');await page.getByLabel('Power percent',{exact:true}).fill('75');await page.screenshot({path:`docs/evidence/${info.project.name}-bank-aim.png`,fullPage:true});await shot(page,-90,41.2);await expect(page.getByRole('button',{name:'Shoot',exact:true})).toBeEnabled();await shot(page,-.31,36.9);await expect(page.getByText('Round bumper',{exact:true})).toBeVisible();await page.getByRole('button',{name:'Build with this',exact:true}).click();await expect(page.getByRole('region',{name:'Course builder'})).toBeVisible();await page.getByRole('button',{name:'Round bumper, owned',exact:true}).click();await page.getByText('Place without the canvas',{exact:true}).click();await page.getByLabel('Placement X').fill('3');await page.getByLabel('Placement Y').fill('5');await page.locator('.editor-coordinate-place').getByRole('button',{name:'Place',exact:true}).click();await expect(page.getByLabel('Selected part X')).toHaveValue('3');await page.getByLabel('Hole title').fill('Browser garden');await page.getByTitle('Save draft now').click();await page.screenshot({path:`docs/evidence/${info.project.name}-desktop-editor.png`,fullPage:true});await page.reload();await page.getByRole('button',{name:'Create',exact:true}).click();await expect(page.getByLabel('Hole title')).toHaveValue('Browser garden');await expect(page.getByRole('button',{name:'Round bumper, owned',exact:true})).toBeVisible();});\n    |                                                                                                                                                                                                                                                                                                                          ^\n  7 | test('responsive gameplay and touch editor have no horizontal page overflow',async({page},info)=>{await mkdir('docs/evidence',{recursive:true});for(const [width,height] of [[360,800],[390,844],[768,1024],[1366,768],[1920,1080]]){await page.setViewportSize({width,height});await page.goto('/');await expect(page.getByRole('img',{name:/Miniature golf course/})).toBeVisible();expect(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth)).toBe(true);await page.getByRole('button',{name:'Aim controls',exact:true}).click();await expect(page.getByRole('button',{name:'Shoot',exact:true})).toBeVisible();await page.screenshot({path:`docs/evidence/${info.project.name}-play-${width}.png`,fullPage:true});await page.getByRole('button',{name:'Create',exact:true}).click();await expect(page.getByRole('button',{name:'Test from tee'})).toBeVisible();await expect(page.getByRole('button',{name:'Publish',exact:true})).toBeVisible();expect(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth)).toBe(true);await page.screenshot({path:`docs/evidence/${info.project.name}-editor-${width}.png`,fullPage:true});}});\n  8 |"
+                  },
+                  "errors": [
+                    {
+                      "location": {
+                        "file": "Q:\\Projects\\Create-Golf\\tests\\e2e\\game.spec.ts",
+                        "column": 314,
+                        "line": 6
+                      },
+                      "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator: getByText('The starter kit', { exact: true })\nExpected: visible\nTimeout: 15000ms\nError: element(s) not found\n\nCall log:\n\u001b[2m  - Expect \"toBeVisible\" getByText('The starter kit', { exact: true }) with timeout 15000ms\u001b[22m\n\u001b[2m  - waiting for getByText('The starter kit', { exact: true })\u001b[22m\n\n\n  4 | async function ready(page:Page){await expect(page.getByRole('img',{name:/Miniature golf course/})).toBeVisible();await expect(page.getByRole('button',{name:/Golfer.*LEVEL/})).toBeVisible();}\n  5 | test('browser agrees exactly with six saved Node simulation traces',async({page},info)=>{await page.goto('http://127.0.0.1:5173/qa.html');await page.getByRole('button',{name:'Run replay comparison'}).click();await expect(page.locator('body')).toHaveAttribute('data-complete','true');const result=JSON.parse(await page.locator('#results').innerText());expect(result.passed,JSON.stringify(result)).toBe(true);await info.attach('replay-agreement',{body:JSON.stringify(result,null,2),contentType:'application/json'});});\n> 6 | test('tutorial and bumper reward connect to a usable persistent editor',async({page},info)=>{await page.goto('/');await ready(page);await page.screenshot({path:`docs/evidence/${info.project.name}-first-play.png`,fullPage:true});await shot(page,-90,42);await expect(page.getByText('The starter kit',{exact:true})).toBeVisible();await expect(page.locator('.reward-row')).toBeVisible();await page.screenshot({path:`docs/evidence/${info.project.name}-tutorial-reward.png`,fullPage:true});await page.getByRole('button',{name:'Next hole',exact:true}).click();await expect(page.getByRole('heading',{name:'Bank on It gentle'})).toBeVisible();await page.getByRole('button',{name:'Aim controls',exact:true}).click();await page.getByLabel('Aim degrees',{exact:true}).fill('-50');await page.getByLabel('Power percent',{exact:true}).fill('75');await page.screenshot({path:`docs/evidence/${info.project.name}-bank-aim.png`,fullPage:true});await shot(page,-90,41.2);await expect(page.getByRole('button',{name:'Shoot',exact:true})).toBeEnabled();await shot(page,-.31,36.9);await expect(page.getByText('Round bumper',{exact:true})).toBeVisible();await page.getByRole('button',{name:'Build with this',exact:true}).click();await expect(page.getByRole('region',{name:'Course builder'})).toBeVisible();await page.getByRole('button',{name:'Round bumper, owned',exact:true}).click();await page.getByText('Place without the canvas',{exact:true}).click();await page.getByLabel('Placement X').fill('3');await page.getByLabel('Placement Y').fill('5');await page.locator('.editor-coordinate-place').getByRole('button',{name:'Place',exact:true}).click();await expect(page.getByLabel('Selected part X')).toHaveValue('3');await page.getByLabel('Hole title').fill('Browser garden');await page.getByTitle('Save draft now').click();await page.screenshot({path:`docs/evidence/${info.project.name}-desktop-editor.png`,fullPage:true});await page.reload();await page.getByRole('button',{name:'Create',exact:true}).click();await expect(page.getByLabel('Hole title')).toHaveValue('Browser garden');await expect(page.getByRole('button',{name:'Round bumper, owned',exact:true})).toBeVisible();});\n    |                                                                                                                                                                                                                                                                                                                          ^\n  7 | test('responsive gameplay and touch editor have no horizontal page overflow',async({page},info)=>{await mkdir('docs/evidence',{recursive:true});for(const [width,height] of [[360,800],[390,844],[768,1024],[1366,768],[1920,1080]]){await page.setViewportSize({width,height});await page.goto('/');await expect(page.getByRole('img',{name:/Miniature golf course/})).toBeVisible();expect(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth)).toBe(true);await page.getByRole('button',{name:'Aim controls',exact:true}).click();await expect(page.getByRole('button',{name:'Shoot',exact:true})).toBeVisible();await page.screenshot({path:`docs/evidence/${info.project.name}-play-${width}.png`,fullPage:true});await page.getByRole('button',{name:'Create',exact:true}).click();await expect(page.getByRole('button',{name:'Test from tee'})).toBeVisible();await expect(page.getByRole('button',{name:'Publish',exact:true})).toBeVisible();expect(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth)).toBe(true);await page.screenshot({path:`docs/evidence/${info.project.name}-editor-${width}.png`,fullPage:true});}});\n  8 |\n    at Q:\\Projects\\Create-Golf\\tests\\e2e\\game.spec.ts:6:314"
+                    }
+                  ],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-09-22T03:52:00.407Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "screenshot",
+                      "contentType": "image/png",
+                      "path": "Q:\\Projects\\Create-Golf\\test-results-game\\game-tutorial-and-bumper-r-cb274--a-usable-persistent-editor-webkit\\test-failed-1.png"
+                    },
+                    {
+                      "name": "error-context",
+                      "contentType": "text/markdown",
+                      "path": "Q:\\Projects\\Create-Golf\\test-results-game\\game-tutorial-and-bumper-r-cb274--a-usable-persistent-editor-webkit\\error-context.md"
+                    },
+                    {
+                      "name": "trace",
+                      "contentType": "application/zip",
+                      "path": "Q:\\Projects\\Create-Golf\\test-results-game\\game-tutorial-and-bumper-r-cb274--a-usable-persistent-editor-webkit\\trace.zip"
+                    }
+                  ],
+                  "errorLocation": {
+                    "file": "Q:\\Projects\\Create-Golf\\tests\\e2e\\game.spec.ts",
+                    "column": 314,
+                    "line": 6
+                  }
+                }
+              ],
+              "status": "unexpected"
+            }
+          ],
+          "id": "8b1bb1493a64c9fc3ab6-0866185bb6dd6b2cfd6e",
+          "file": "game.spec.ts",
+          "line": 6,
+          "column": 1
+        },
+        {
+          "title": "responsive gameplay and touch editor have no horizontal page overflow",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 60000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "webkit",
+              "projectName": "webkit",
+              "results": [
+                {
+                  "workerIndex": 2,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 16285,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-09-22T03:52:19.499Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "8b1bb1493a64c9fc3ab6-9382b9cfed66df32f00d",
+          "file": "game.spec.ts",
+          "line": 7,
+          "column": 1
+        }
+      ]
+    }
+  ],
+  "errors": [],
+  "stats": {
+    "startTime": "2026-09-22T03:51:16.790Z",
+    "duration": 79221.893,
+    "expected": 5,
+    "skipped": 0,
+    "unexpected": 1,
+    "flaky": 0
+  }
+}

@@ -1,0 +1,206 @@
+{
+  "at": "2026-09-24T19:49:56.298Z",
+  "reports": [
+    "range-alignment-initial-browser-results.json",
+    "range-alignment-putting-browser-results.json",
+    "range-alignment-final-browser-results.json"
+  ],
+  "cases": [
+    {
+      "file": "meadow-range.spec.ts",
+      "title": "hub entry, genuine driver scoring, reload recovery and no competitive reward writes",
+      "project": "chromium",
+      "status": "passed",
+      "report": "range-alignment-final-browser-results.json"
+    },
+    {
+      "file": "meadow-range.spec.ts",
+      "title": "ten real shots complete exactly once, preserve best, share a fresh public round and restart",
+      "project": "chromium",
+      "status": "passed",
+      "report": "range-alignment-final-browser-results.json"
+    },
+    {
+      "file": "meadow-range.spec.ts",
+      "title": "invalid values, cancel, pause and in-flight reload never add an accidental ball",
+      "project": "chromium",
+      "status": "passed",
+      "report": "range-alignment-final-browser-results.json"
+    },
+    {
+      "file": "meadow-range.spec.ts",
+      "title": "360px target and power controls fit; session outage and denied save do not block practice",
+      "project": "chromium",
+      "status": "passed",
+      "report": "range-alignment-final-browser-results.json"
+    },
+    {
+      "file": "meadow-range.spec.ts",
+      "title": "malformed local score cannot invent points; keyboard field controls and modal blocking work",
+      "project": "chromium",
+      "status": "passed",
+      "report": "range-alignment-final-browser-results.json"
+    },
+    {
+      "file": "meadow-range.spec.ts",
+      "title": "hub entry, genuine driver scoring, reload recovery and no competitive reward writes",
+      "project": "webkit",
+      "status": "passed",
+      "report": "range-alignment-final-browser-results.json"
+    },
+    {
+      "file": "meadow-range.spec.ts",
+      "title": "ten real shots complete exactly once, preserve best, share a fresh public round and restart",
+      "project": "webkit",
+      "status": "passed",
+      "report": "range-alignment-final-browser-results.json"
+    },
+    {
+      "file": "meadow-range.spec.ts",
+      "title": "invalid values, cancel, pause and in-flight reload never add an accidental ball",
+      "project": "webkit",
+      "status": "passed",
+      "report": "range-alignment-final-browser-results.json"
+    },
+    {
+      "file": "meadow-range.spec.ts",
+      "title": "360px target and power controls fit; session outage and denied save do not block practice",
+      "project": "webkit",
+      "status": "passed",
+      "report": "range-alignment-final-browser-results.json"
+    },
+    {
+      "file": "meadow-range.spec.ts",
+      "title": "malformed local score cannot invent points; keyboard field controls and modal blocking work",
+      "project": "webkit",
+      "status": "passed",
+      "report": "range-alignment-final-browser-results.json"
+    },
+    {
+      "file": "range-alignment.spec.ts",
+      "title": "normal and rotated camera pulls each record one real shot; camera tools keep power predictable",
+      "project": "chromium",
+      "status": "passed",
+      "report": "range-alignment-final-browser-results.json"
+    },
+    {
+      "file": "range-alignment.spec.ts",
+      "title": "dead zone, Escape, Cancel aim, blur and sharing interrupt held pulls without spending a ball",
+      "project": "chromium",
+      "status": "passed",
+      "report": "range-alignment-final-browser-results.json"
+    },
+    {
+      "file": "range-alignment.spec.ts",
+      "title": "360px pull shows high-power feedback without overflow and touch cancellation remains free",
+      "project": "chromium",
+      "status": "passed",
+      "report": "range-alignment-final-browser-results.json"
+    },
+    {
+      "file": "range-alignment.spec.ts",
+      "title": "denied WebGL retains real fallback aiming, camera controls and target scoring",
+      "project": "chromium",
+      "status": "passed",
+      "report": "range-alignment-final-browser-results.json"
+    },
+    {
+      "file": "range-alignment.spec.ts",
+      "title": "the original version-one basket survives renderer context loss and appends only the next shot",
+      "project": "chromium",
+      "status": "passed",
+      "report": "range-alignment-final-browser-results.json"
+    },
+    {
+      "file": "range-alignment.spec.ts",
+      "title": "normal and rotated camera pulls each record one real shot; camera tools keep power predictable",
+      "project": "webkit",
+      "status": "passed",
+      "report": "range-alignment-final-browser-results.json"
+    },
+    {
+      "file": "range-alignment.spec.ts",
+      "title": "dead zone, Escape, Cancel aim, blur and sharing interrupt held pulls without spending a ball",
+      "project": "webkit",
+      "status": "passed",
+      "report": "range-alignment-final-browser-results.json"
+    },
+    {
+      "file": "range-alignment.spec.ts",
+      "title": "360px pull shows high-power feedback without overflow and touch cancellation remains free",
+      "project": "webkit",
+      "status": "passed",
+      "report": "range-alignment-final-browser-results.json"
+    },
+    {
+      "file": "range-alignment.spec.ts",
+      "title": "denied WebGL retains real fallback aiming, camera controls and target scoring",
+      "project": "webkit",
+      "status": "passed",
+      "report": "range-alignment-final-browser-results.json"
+    },
+    {
+      "file": "range-alignment.spec.ts",
+      "title": "the original version-one basket survives renderer context loss and appends only the next shot",
+      "project": "webkit",
+      "status": "passed",
+      "report": "range-alignment-final-browser-results.json"
+    },
+    {
+      "file": "camera-charge.spec.ts",
+      "title": "1366px camera rotation preserves a putt and cancels numeric and pointer aim",
+      "project": "chromium",
+      "status": "passed",
+      "report": "range-alignment-putting-browser-results.json"
+    },
+    {
+      "file": "camera-charge.spec.ts",
+      "title": "1366px charging shows readable above-ball power and a growing arrow without cancel misfires",
+      "project": "chromium",
+      "status": "passed",
+      "report": "range-alignment-putting-browser-results.json"
+    },
+    {
+      "file": "camera-charge.spec.ts",
+      "title": "360px camera rotation preserves a putt and cancels numeric and pointer aim",
+      "project": "chromium",
+      "status": "passed",
+      "report": "range-alignment-putting-browser-results.json"
+    },
+    {
+      "file": "camera-charge.spec.ts",
+      "title": "360px charging shows readable above-ball power and a growing arrow without cancel misfires",
+      "project": "chromium",
+      "status": "passed",
+      "report": "range-alignment-putting-browser-results.json"
+    },
+    {
+      "file": "camera-charge.spec.ts",
+      "title": "1366px camera rotation preserves a putt and cancels numeric and pointer aim",
+      "project": "webkit",
+      "status": "passed",
+      "report": "range-alignment-putting-browser-results.json"
+    },
+    {
+      "file": "camera-charge.spec.ts",
+      "title": "1366px charging shows readable above-ball power and a growing arrow without cancel misfires",
+      "project": "webkit",
+      "status": "passed",
+      "report": "range-alignment-putting-browser-results.json"
+    },
+    {
+      "file": "camera-charge.spec.ts",
+      "title": "360px camera rotation preserves a putt and cancels numeric and pointer aim",
+      "project": "webkit",
+      "status": "passed",
+      "report": "range-alignment-putting-browser-results.json"
+    },
+    {
+      "file": "camera-charge.spec.ts",
+      "title": "360px charging shows readable above-ball power and a growing arrow without cancel misfires",
+      "project": "webkit",
+      "status": "passed",
+      "report": "range-alignment-putting-browser-results.json"
+    }
+  ]
+}

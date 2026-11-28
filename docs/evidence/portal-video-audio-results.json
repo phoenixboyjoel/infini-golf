@@ -1,0 +1,460 @@
+{
+  "config": {
+    "argv": [
+      "C:\\Program Files\\nodejs\\node.exe",
+      "Q:\\Projects\\Infini-Golf\\node_modules\\@playwright\\test\\cli.js",
+      "test",
+      "tests/e2e/portal-video.spec.ts",
+      "tests/e2e/portal-recovery-extra.spec.ts",
+      "--grep",
+      "sound mute|record silent",
+      "--project=chromium",
+      "--project=webkit",
+      "--output=test-results-portal-video-audio",
+      "--max-failures=2"
+    ],
+    "configFile": "Q:\\Projects\\Infini-Golf\\playwright.config.ts",
+    "rootDir": "Q:/Projects/Infini-Golf/tests/e2e",
+    "failOnFlakyTests": false,
+    "forbidOnly": false,
+    "fullyParallel": false,
+    "globalSetup": null,
+    "globalTeardown": null,
+    "globalTimeout": 0,
+    "grep": {},
+    "grepInvert": null,
+    "maxFailures": 2,
+    "metadata": {
+      "actualWorkers": 1
+    },
+    "preserveOutput": "always",
+    "projects": [
+      {
+        "outputDir": "Q:/Projects/Infini-Golf/test-results-portal-video-audio",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "id": "chromium",
+        "name": "chromium",
+        "testDir": "Q:/Projects/Infini-Golf/tests/e2e",
+        "testIgnore": [],
+        "testMatch": [
+          "**/*.@(spec|test).?(c|m)[jt]s?(x)"
+        ],
+        "timeout": 60000
+      },
+      {
+        "outputDir": "Q:/Projects/Infini-Golf/test-results-portal-video-audio",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "id": "firefox",
+        "name": "firefox",
+        "testDir": "Q:/Projects/Infini-Golf/tests/e2e",
+        "testIgnore": [],
+        "testMatch": [
+          "**/*.@(spec|test).?(c|m)[jt]s?(x)"
+        ],
+        "timeout": 60000
+      },
+      {
+        "outputDir": "Q:/Projects/Infini-Golf/test-results-portal-video-audio",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "id": "webkit",
+        "name": "webkit",
+        "testDir": "Q:/Projects/Infini-Golf/tests/e2e",
+        "testIgnore": [],
+        "testMatch": [
+          "**/*.@(spec|test).?(c|m)[jt]s?(x)"
+        ],
+        "timeout": 60000
+      }
+    ],
+    "quiet": false,
+    "reporter": [
+      [
+        "list",
+        null
+      ],
+      [
+        "json",
+        {
+          "outputFile": "docs/evidence/playwright-results.json"
+        }
+      ]
+    ],
+    "reportSlowTests": {
+      "max": 5,
+      "threshold": 300000
+    },
+    "shard": null,
+    "tags": [],
+    "updateSnapshots": "missing",
+    "updateSourceMethod": "patch",
+    "version": "1.63.0",
+    "workers": 1,
+    "webServer": null
+  },
+  "suites": [
+    {
+      "title": "portal-recovery-extra.spec.ts",
+      "file": "portal-recovery-extra.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [
+        {
+          "title": "sound mute and a suspended AudioContext recover through ordinary controls",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 60000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "chromium",
+              "projectName": "chromium",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 9950,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-09-23T22:31:44.690Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "audio-capability",
+                      "contentType": "application/json",
+                      "body": "eyJzdGFuZGFyZCI6ImZ1bmN0aW9uIiwicHJlZml4ZWQiOiJ1bmRlZmluZWQifQ=="
+                    },
+                    {
+                      "name": "audio-recovery",
+                      "contentType": "application/json",
+                      "body": "eyJtdXRlZE9zY2lsbGF0b3JzIjowLCJyZXN1bWVkQ29udGV4dCI6InJ1bm5pbmciLCJhdWRpYmlsaXR5Ijoibm90IGV2YWx1YXRlZDsgYnJvd3NlciBjb250ZXh0IGFuZCBvc2NpbGxhdG9yIGNhbGxzIGluc3BlY3RlZCJ9"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "12eba857d06bc08a34aa-52831250b125d8c9a72d",
+          "file": "portal-recovery-extra.spec.ts",
+          "line": 19,
+          "column": 1
+        },
+        {
+          "title": "sound mute and a suspended AudioContext recover through ordinary controls",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 60000,
+              "annotations": [
+                {
+                  "type": "skip",
+                  "description": "This browser build exposes neither AudioContext nor webkitAudioContext; audible recovery needs another environment.",
+                  "location": {
+                    "file": "Q:\\Projects\\Infini-Golf\\tests\\e2e\\portal-recovery-extra.spec.ts",
+                    "line": 24,
+                    "column": 193
+                  }
+                }
+              ],
+              "expectedStatus": "skipped",
+              "projectId": "webkit",
+              "projectName": "webkit",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 0,
+                  "status": "skipped",
+                  "duration": 1760,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-09-23T22:33:10.454Z",
+                  "annotations": [
+                    {
+                      "type": "skip",
+                      "description": "This browser build exposes neither AudioContext nor webkitAudioContext; audible recovery needs another environment.",
+                      "location": {
+                        "file": "Q:\\Projects\\Infini-Golf\\tests\\e2e\\portal-recovery-extra.spec.ts",
+                        "line": 24,
+                        "column": 193
+                      }
+                    }
+                  ],
+                  "attachments": [
+                    {
+                      "name": "audio-capability",
+                      "contentType": "application/json",
+                      "body": "eyJzdGFuZGFyZCI6InVuZGVmaW5lZCIsInByZWZpeGVkIjoidW5kZWZpbmVkIn0="
+                    }
+                  ]
+                }
+              ],
+              "status": "skipped"
+            }
+          ],
+          "id": "12eba857d06bc08a34aa-a7236dd812f43bc06b3a",
+          "file": "portal-recovery-extra.spec.ts",
+          "line": 19,
+          "column": 1
+        }
+      ]
+    },
+    {
+      "title": "portal-video.spec.ts",
+      "file": "portal-video.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [
+        {
+          "title": "record silent real landscape practice gameplay",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 90000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "chromium",
+              "projectName": "chromium",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 32004,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-09-23T22:31:54.753Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "video-capture-metadata",
+                      "contentType": "application/json",
+                      "body": "ewogICJzb3VyY2UiOiAicG9ydGFsLWxhbmRzY2FwZS1zb3VyY2Uud2VibSIsCiAgIndpZHRoIjogMTkyMCwKICAiaGVpZ2h0IjogMTA4MCwKICAiZ2FtZXBsYXlTdGFydFNlY29uZHMiOiAyLjIwMywKICAicmVjb3JkZWRTZWNvbmRzIjogMzEuOTg4LAogICJzb3VyY2VPcmlnaW4iOiAiaHR0cHM6Ly9pbmZpbmlnb2xmLWdld3ZwaXdnay1qb2VsLXphY2hhcnlzLXByb2plY3RzLnZlcmNlbC5hcHAiLAogICJwYXRoIjogIi9wcmFjdGljZS9uZXN0ZWQvIiwKICAic3BlZWQiOiAxLAogICJhdWRpbyI6ICJQbGF5d3JpZ2h0IHJlY29yZGluZyBjb250YWlucyBubyBhdWRpbyB0cmFjayIsCiAgIm1ldGhvZCI6ICJvcmRpbmFyeSBwb2ludGVyIGRyYWdzIGluIHRoZSByZWFsIGV4dHJhY3RlZCBwYWNrYWdlOyBubyBzY29yZSBvciBwb3NpdGlvbiBpbmplY3Rpb24iCn0="
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "25161c289c26d156f20a-8c817cf3aa2c24a0c11c",
+          "file": "portal-video.spec.ts",
+          "line": 8,
+          "column": 2
+        },
+        {
+          "title": "record silent real portrait practice gameplay",
+          "ok": false,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 90000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "chromium",
+              "projectName": "chromium",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "failed",
+                  "duration": 43259,
+                  "error": {
+                    "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator: getByRole('heading', { name: 'Nicely done.', exact: true })\nExpected: visible\nTimeout: 15000ms\nError: element(s) not found\n\nCall log:\n\u001b[2m  - Expect \"toBeVisible\" getByRole('heading', { name: 'Nicely done.', exact: true }) with timeout 15000ms\u001b[22m\n\u001b[2m  - waiting for getByRole('heading', { name: 'Nicely done.', exact: true })\u001b[22m\n",
+                    "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator: getByRole('heading', { name: 'Nicely done.', exact: true })\nExpected: visible\nTimeout: 15000ms\nError: element(s) not found\n\nCall log:\n\u001b[2m  - Expect \"toBeVisible\" getByRole('heading', { name: 'Nicely done.', exact: true }) with timeout 15000ms\u001b[22m\n\u001b[2m  - waiting for getByRole('heading', { name: 'Nicely done.', exact: true })\u001b[22m\n\n    at Q:\\Projects\\Infini-Golf\\tests\\e2e\\portal-video.spec.ts:19:361",
+                    "location": {
+                      "file": "Q:\\Projects\\Infini-Golf\\tests\\e2e\\portal-video.spec.ts",
+                      "column": 361,
+                      "line": 19
+                    },
+                    "snippet": "  17 |    await page.goto(process.env.PORTAL_QA_PATH||'/portal/');await page.getByRole('button',{name:'Play now',exact:true}).click();await ready(page);await page.getByRole('button',{name:'Top-down',exact:true}).click();await page.waitForTimeout(200);gameplayStartSeconds=(Date.now()-began)/1000;const gameplayStart=Date.now();\n  18 |    await pull(page,0,-412);await expect(page.getByRole('heading',{name:'Hole in one!',exact:true})).toBeVisible();await page.waitForTimeout(800);\n> 19 |    await page.getByRole('button',{name:'Next green',exact:true}).click();await ready(page);await page.waitForTimeout(600);await pull(page,0,-412);await expect(page.getByRole('button',{name:'Aim controls',exact:true})).toBeEnabled();await page.waitForTimeout(500);await pull(page,369,-2);await expect(page.getByRole('heading',{name:'Nicely done.',exact:true})).toBeVisible();\n     |                                                                                                                                                                                                                                                                                                                                                                         ^\n  20 |    await page.waitForTimeout(800);await page.getByRole('button',{name:'Next green',exact:true}).click();await ready(page);await page.waitForTimeout(Math.max(0,20500-(Date.now()-gameplayStart)));\n  21 |   }finally{\n  22 |    await context.close();const source=await page.video()!.path(),filename=`portal-${size.name}-source.webm`;await copyFile(source,path.join(directory,filename));"
+                  },
+                  "errors": [
+                    {
+                      "location": {
+                        "file": "Q:\\Projects\\Infini-Golf\\tests\\e2e\\portal-video.spec.ts",
+                        "column": 361,
+                        "line": 19
+                      },
+                      "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator: getByRole('heading', { name: 'Nicely done.', exact: true })\nExpected: visible\nTimeout: 15000ms\nError: element(s) not found\n\nCall log:\n\u001b[2m  - Expect \"toBeVisible\" getByRole('heading', { name: 'Nicely done.', exact: true }) with timeout 15000ms\u001b[22m\n\u001b[2m  - waiting for getByRole('heading', { name: 'Nicely done.', exact: true })\u001b[22m\n\n\n  17 |    await page.goto(process.env.PORTAL_QA_PATH||'/portal/');await page.getByRole('button',{name:'Play now',exact:true}).click();await ready(page);await page.getByRole('button',{name:'Top-down',exact:true}).click();await page.waitForTimeout(200);gameplayStartSeconds=(Date.now()-began)/1000;const gameplayStart=Date.now();\n  18 |    await pull(page,0,-412);await expect(page.getByRole('heading',{name:'Hole in one!',exact:true})).toBeVisible();await page.waitForTimeout(800);\n> 19 |    await page.getByRole('button',{name:'Next green',exact:true}).click();await ready(page);await page.waitForTimeout(600);await pull(page,0,-412);await expect(page.getByRole('button',{name:'Aim controls',exact:true})).toBeEnabled();await page.waitForTimeout(500);await pull(page,369,-2);await expect(page.getByRole('heading',{name:'Nicely done.',exact:true})).toBeVisible();\n     |                                                                                                                                                                                                                                                                                                                                                                         ^\n  20 |    await page.waitForTimeout(800);await page.getByRole('button',{name:'Next green',exact:true}).click();await ready(page);await page.waitForTimeout(Math.max(0,20500-(Date.now()-gameplayStart)));\n  21 |   }finally{\n  22 |    await context.close();const source=await page.video()!.path(),filename=`portal-${size.name}-source.webm`;await copyFile(source,path.join(directory,filename));\n    at Q:\\Projects\\Infini-Golf\\tests\\e2e\\portal-video.spec.ts:19:361"
+                    }
+                  ],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-09-23T22:32:26.767Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "video-capture-metadata",
+                      "contentType": "application/json",
+                      "body": "ewogICJzb3VyY2UiOiAicG9ydGFsLXBvcnRyYWl0LXNvdXJjZS53ZWJtIiwKICAid2lkdGgiOiAxMDgwLAogICJoZWlnaHQiOiAxNjIwLAogICJnYW1lcGxheVN0YXJ0U2Vjb25kcyI6IDIuMDM0LAogICJyZWNvcmRlZFNlY29uZHMiOiA0My4yNDUsCiAgInNvdXJjZU9yaWdpbiI6ICJodHRwczovL2luZmluaWdvbGYtZ2V3dnBpd2drLWpvZWwtemFjaGFyeXMtcHJvamVjdHMudmVyY2VsLmFwcCIsCiAgInBhdGgiOiAiL3ByYWN0aWNlL25lc3RlZC8iLAogICJzcGVlZCI6IDEsCiAgImF1ZGlvIjogIlBsYXl3cmlnaHQgcmVjb3JkaW5nIGNvbnRhaW5zIG5vIGF1ZGlvIHRyYWNrIiwKICAibWV0aG9kIjogIm9yZGluYXJ5IHBvaW50ZXIgZHJhZ3MgaW4gdGhlIHJlYWwgZXh0cmFjdGVkIHBhY2thZ2U7IG5vIHNjb3JlIG9yIHBvc2l0aW9uIGluamVjdGlvbiIKfQ=="
+                    },
+                    {
+                      "name": "screenshot",
+                      "contentType": "image/png",
+                      "path": "Q:\\Projects\\Infini-Golf\\test-results-portal-video-audio\\portal-video-record-silent-real-portrait-practice-gameplay-chromium\\test-failed-1.png"
+                    },
+                    {
+                      "name": "error-context",
+                      "contentType": "text/markdown",
+                      "path": "Q:\\Projects\\Infini-Golf\\test-results-portal-video-audio\\portal-video-record-silent-real-portrait-practice-gameplay-chromium\\error-context.md"
+                    }
+                  ],
+                  "errorLocation": {
+                    "file": "Q:\\Projects\\Infini-Golf\\tests\\e2e\\portal-video.spec.ts",
+                    "column": 361,
+                    "line": 19
+                  }
+                }
+              ],
+              "status": "unexpected"
+            }
+          ],
+          "id": "25161c289c26d156f20a-9a49883887e970579171",
+          "file": "portal-video.spec.ts",
+          "line": 8,
+          "column": 2
+        },
+        {
+          "title": "record silent real landscape practice gameplay",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 60000,
+              "annotations": [
+                {
+                  "type": "skip",
+                  "description": "Opt-in Chromium footage capture, not a publisher-preview check.",
+                  "location": {
+                    "file": "Q:\\Projects\\Infini-Golf\\tests\\e2e\\portal-video.spec.ts",
+                    "line": 9,
+                    "column": 8
+                  }
+                }
+              ],
+              "expectedStatus": "skipped",
+              "projectId": "webkit",
+              "projectName": "webkit",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 0,
+                  "status": "skipped",
+                  "duration": 1,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-09-23T22:33:12.320Z",
+                  "annotations": [
+                    {
+                      "type": "skip",
+                      "description": "Opt-in Chromium footage capture, not a publisher-preview check.",
+                      "location": {
+                        "file": "Q:\\Projects\\Infini-Golf\\tests\\e2e\\portal-video.spec.ts",
+                        "line": 9,
+                        "column": 8
+                      }
+                    }
+                  ],
+                  "attachments": []
+                }
+              ],
+              "status": "skipped"
+            }
+          ],
+          "id": "25161c289c26d156f20a-231c6ff9b11f4b06ed3a",
+          "file": "portal-video.spec.ts",
+          "line": 8,
+          "column": 2
+        },
+        {
+          "title": "record silent real portrait practice gameplay",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 60000,
+              "annotations": [
+                {
+                  "type": "skip",
+                  "description": "Opt-in Chromium footage capture, not a publisher-preview check.",
+                  "location": {
+                    "file": "Q:\\Projects\\Infini-Golf\\tests\\e2e\\portal-video.spec.ts",
+                    "line": 9,
+                    "column": 8
+                  }
+                }
+              ],
+              "expectedStatus": "skipped",
+              "projectId": "webkit",
+              "projectName": "webkit",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 0,
+                  "status": "skipped",
+                  "duration": 0,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-09-23T22:33:12.329Z",
+                  "annotations": [
+                    {
+                      "type": "skip",
+                      "description": "Opt-in Chromium footage capture, not a publisher-preview check.",
+                      "location": {
+                        "file": "Q:\\Projects\\Infini-Golf\\tests\\e2e\\portal-video.spec.ts",
+                        "line": 9,
+                        "column": 8
+                      }
+                    }
+                  ],
+                  "attachments": []
+                }
+              ],
+              "status": "skipped"
+            }
+          ],
+          "id": "25161c289c26d156f20a-fab700e0b171639e9fb8",
+          "file": "portal-video.spec.ts",
+          "line": 8,
+          "column": 2
+        }
+      ]
+    }
+  ],
+  "errors": [],
+  "stats": {
+    "startTime": "2026-09-23T22:31:44.211Z",
+    "duration": 88193.664,
+    "expected": 2,
+    "skipped": 3,
+    "unexpected": 1,
+    "flaky": 0
+  }
+}

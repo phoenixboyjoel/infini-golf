@@ -1,0 +1,135 @@
+{
+  "at": "2026-09-24T04:01:52.476Z",
+  "reports": [
+    "club-sharing-journeys-browser-results.json",
+    "club-sharing-regression-browser-results.json"
+  ],
+  "cases": [
+    {
+      "file": "club-course-sharing.spec.ts",
+      "title": "a guest shares from the homepage, signs up, reviews before posting, and another reader opens the exact course",
+      "project": "chromium",
+      "status": "passed",
+      "report": "club-sharing-journeys-browser-results.json"
+    },
+    {
+      "file": "club-course-sharing.spec.ts",
+      "title": "an invitation preserves an overflowing draft, then appends to a shorter draft without sending",
+      "project": "chromium",
+      "status": "passed",
+      "report": "club-sharing-journeys-browser-results.json"
+    },
+    {
+      "file": "club-course-sharing.spec.ts",
+      "title": "typed hostile URLs stay plain text while a canonical course link opens locally and preserves the source draft",
+      "project": "chromium",
+      "status": "passed",
+      "report": "club-sharing-journeys-browser-results.json"
+    },
+    {
+      "file": "club-course-sharing.spec.ts",
+      "title": "a guest shares from the homepage, signs up, reviews before posting, and another reader opens the exact course",
+      "project": "webkit",
+      "status": "passed",
+      "report": "club-sharing-journeys-browser-results.json"
+    },
+    {
+      "file": "club-course-sharing.spec.ts",
+      "title": "an invitation preserves an overflowing draft, then appends to a shorter draft without sending",
+      "project": "webkit",
+      "status": "passed",
+      "report": "club-sharing-journeys-browser-results.json"
+    },
+    {
+      "file": "club-course-sharing.spec.ts",
+      "title": "typed hostile URLs stay plain text while a canonical course link opens locally and preserves the source draft",
+      "project": "webkit",
+      "status": "passed",
+      "report": "club-sharing-journeys-browser-results.json"
+    },
+    {
+      "file": "club.spec.ts",
+      "title": "360px guests read Club, cannot mutate or moderate, and enter separate account forms after Feedback",
+      "project": "chromium",
+      "status": "passed",
+      "report": "club-sharing-regression-browser-results.json"
+    },
+    {
+      "file": "club.spec.ts",
+      "title": "Club displays approved responsive artwork and an invitation with its own deep link",
+      "project": "chromium",
+      "status": "passed",
+      "report": "club-sharing-regression-browser-results.json"
+    },
+    {
+      "file": "club.spec.ts",
+      "title": "composer validates bounds and a pending lost-response retry retains one idempotent message",
+      "project": "chromium",
+      "status": "passed",
+      "report": "club-sharing-regression-browser-results.json"
+    },
+    {
+      "file": "club.spec.ts",
+      "title": "offline drafts remain unsent and a real cookie change refuses the old identity until explicit reload",
+      "project": "chromium",
+      "status": "passed",
+      "report": "club-sharing-regression-browser-results.json"
+    },
+    {
+      "file": "club.spec.ts",
+      "title": "360px guests read Club, cannot mutate or moderate, and enter separate account forms after Feedback",
+      "project": "webkit",
+      "status": "passed",
+      "report": "club-sharing-regression-browser-results.json"
+    },
+    {
+      "file": "club.spec.ts",
+      "title": "Club displays approved responsive artwork and an invitation with its own deep link",
+      "project": "webkit",
+      "status": "passed",
+      "report": "club-sharing-regression-browser-results.json"
+    },
+    {
+      "file": "club.spec.ts",
+      "title": "composer validates bounds and a pending lost-response retry retains one idempotent message",
+      "project": "webkit",
+      "status": "passed",
+      "report": "club-sharing-regression-browser-results.json"
+    },
+    {
+      "file": "club.spec.ts",
+      "title": "offline drafts remain unsent and a real cookie change refuses the old identity until explicit reload",
+      "project": "webkit",
+      "status": "passed",
+      "report": "club-sharing-regression-browser-results.json"
+    },
+    {
+      "file": "feedback-navigation.spec.ts",
+      "title": "all six navigation tabs fit phone, tablet and desktop widths and feedback survives browser history",
+      "project": "chromium",
+      "status": "passed",
+      "report": "club-sharing-regression-browser-results.json"
+    },
+    {
+      "file": "feedback-navigation.spec.ts",
+      "title": "all six navigation tabs fit phone, tablet and desktop widths and feedback survives browser history",
+      "project": "webkit",
+      "status": "passed",
+      "report": "club-sharing-regression-browser-results.json"
+    },
+    {
+      "file": "hub-sharing.spec.ts",
+      "title": "course and home sharing preserve canonical exact versions, copy messages, and handle native cancellation and blocked clipboard at 360px",
+      "project": "chromium",
+      "status": "passed",
+      "report": "club-sharing-regression-browser-results.json"
+    },
+    {
+      "file": "hub-sharing.spec.ts",
+      "title": "course and home sharing preserve canonical exact versions, copy messages, and handle native cancellation and blocked clipboard at 360px",
+      "project": "webkit",
+      "status": "passed",
+      "report": "club-sharing-regression-browser-results.json"
+    }
+  ]
+}

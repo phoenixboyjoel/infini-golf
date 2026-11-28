@@ -1,0 +1,329 @@
+{
+  "checkedAt": "2026-09-22T22:28:18.932Z",
+  "project": "infinigolf",
+  "team": "joel-zacharys-projects",
+  "environment": {
+    "target": "production",
+    "PUBLIC_ORIGIN": {
+      "value": "https://infini.golf",
+      "updated": true,
+      "type": "sensitive"
+    },
+    "ADDITIONAL_ORIGINS": {
+      "value": "https://infinigolf.vercel.app",
+      "added": true
+    },
+    "deployed": false
+  },
+  "domains": [
+    {
+      "name": "infini.golf",
+      "verified": true,
+      "redirect": null,
+      "redirectStatusCode": null,
+      "misconfigured": false,
+      "observedNameservers": [
+        "ns21.domaincontrol.com",
+        "ns22.domaincontrol.com"
+      ],
+      "observedA": [
+        "216.150.1.1",
+        "216.150.16.1"
+      ],
+      "observedCNAME": [],
+      "recommendedIPv4": [
+        {
+          "rank": 1,
+          "value": [
+            "216.150.1.1",
+            "216.150.16.1"
+          ]
+        },
+        {
+          "rank": 2,
+          "value": [
+            "76.76.21.21"
+          ]
+        }
+      ],
+      "recommendedCNAME": [
+        {
+          "rank": 1,
+          "value": "38f33e3d871349b3.vercel-dns-016.com."
+        },
+        {
+          "rank": 2,
+          "value": "cname.vercel-dns.com."
+        }
+      ]
+    },
+    {
+      "name": "www.infini.golf",
+      "verified": true,
+      "redirect": "infini.golf",
+      "redirectStatusCode": 308,
+      "misconfigured": false,
+      "observedNameservers": [
+        "ns21.domaincontrol.com",
+        "ns22.domaincontrol.com"
+      ],
+      "observedA": [
+        "216.150.16.129",
+        "216.150.1.129"
+      ],
+      "observedCNAME": [
+        "38f33e3d871349b3.vercel-dns-016.com."
+      ],
+      "recommendedIPv4": [
+        {
+          "rank": 1,
+          "value": [
+            "216.150.1.1",
+            "216.150.16.1"
+          ]
+        },
+        {
+          "rank": 2,
+          "value": [
+            "76.76.21.21"
+          ]
+        }
+      ],
+      "recommendedCNAME": [
+        {
+          "rank": 1,
+          "value": "38f33e3d871349b3.vercel-dns-016.com."
+        },
+        {
+          "rank": 2,
+          "value": "cname.vercel-dns.com."
+        }
+      ]
+    }
+  ],
+  "dns": [
+    {
+      "source": "1.1.1.1",
+      "host": "infini.golf",
+      "type": "A",
+      "answers": [
+        "216.150.1.1",
+        "216.150.16.1"
+      ]
+    },
+    {
+      "source": "1.1.1.1",
+      "host": "www.infini.golf",
+      "type": "CNAME",
+      "answers": [
+        "38f33e3d871349b3.vercel-dns-016.com"
+      ]
+    },
+    {
+      "source": "1.1.1.1",
+      "host": "infini.golf",
+      "type": "NS",
+      "answers": [
+        "ns21.domaincontrol.com",
+        "ns22.domaincontrol.com"
+      ]
+    },
+    {
+      "source": "8.8.8.8",
+      "host": "infini.golf",
+      "type": "A",
+      "answers": [
+        "216.150.1.1",
+        "216.150.16.1"
+      ]
+    },
+    {
+      "source": "8.8.8.8",
+      "host": "www.infini.golf",
+      "type": "CNAME",
+      "answers": [
+        "38f33e3d871349b3.vercel-dns-016.com"
+      ]
+    },
+    {
+      "source": "8.8.8.8",
+      "host": "infini.golf",
+      "type": "NS",
+      "answers": [
+        "ns22.domaincontrol.com",
+        "ns21.domaincontrol.com"
+      ]
+    },
+    {
+      "source": "ns21.domaincontrol.com",
+      "host": "infini.golf",
+      "type": "A",
+      "answers": [
+        "216.150.1.1",
+        "216.150.16.1"
+      ]
+    },
+    {
+      "source": "ns21.domaincontrol.com",
+      "host": "www.infini.golf",
+      "type": "CNAME",
+      "answers": [
+        "38f33e3d871349b3.vercel-dns-016.com"
+      ]
+    },
+    {
+      "source": "ns21.domaincontrol.com",
+      "host": "infini.golf",
+      "type": "NS",
+      "answers": [
+        "ns21.domaincontrol.com",
+        "ns22.domaincontrol.com"
+      ]
+    },
+    {
+      "source": "ns22.domaincontrol.com",
+      "host": "infini.golf",
+      "type": "A",
+      "answers": [
+        "216.150.1.1",
+        "216.150.16.1"
+      ]
+    },
+    {
+      "source": "ns22.domaincontrol.com",
+      "host": "www.infini.golf",
+      "type": "CNAME",
+      "answers": [
+        "38f33e3d871349b3.vercel-dns-016.com"
+      ]
+    },
+    {
+      "source": "ns22.domaincontrol.com",
+      "host": "infini.golf",
+      "type": "NS",
+      "answers": [
+        "ns21.domaincontrol.com",
+        "ns22.domaincontrol.com"
+      ]
+    }
+  ],
+  "https": [
+    {
+      "host": "infini.golf",
+      "error": "fetch failed",
+      "cause": "ERR_TLS_CERT_ALTNAME_INVALID"
+    },
+    {
+      "host": "www.infini.golf",
+      "status": 308,
+      "location": "https://infini.golf/",
+      "server": "Vercel"
+    }
+  ],
+  "tls": [
+    {
+      "host": "infini.golf",
+      "edgeIp": "216.150.1.1",
+      "error": "ERR_TLS_CERT_ALTNAME_INVALID"
+    },
+    {
+      "host": "www.infini.golf",
+      "edgeIp": "216.150.1.1",
+      "authorized": true,
+      "subject": {
+        "CN": "www.infini.golf"
+      },
+      "subjectAltName": "DNS:www.infini.golf",
+      "validFrom": "Sep 22 21:28:48 2026 GMT",
+      "validTo": "Dec 21 21:28:47 2026 GMT"
+    }
+  ],
+  "notes": [
+    "Only public domain/origin configuration recorded; no secrets.",
+    "GoDaddy DNS records were saved by the lead agent.",
+    "Production environment changes require a later deployment."
+  ],
+  "tlsRefresh": {
+    "checkedAt": "2026-09-22T22:30:30.943Z",
+    "https": [
+      {
+        "host": "infini.golf",
+        "error": "fetch failed",
+        "cause": "ERR_TLS_CERT_ALTNAME_INVALID"
+      },
+      {
+        "host": "www.infini.golf",
+        "status": 308,
+        "location": "https://infini.golf/",
+        "server": "Vercel"
+      }
+    ],
+    "tls": [
+      {
+        "host": "infini.golf",
+        "error": "ERR_TLS_CERT_ALTNAME_INVALID"
+      },
+      {
+        "host": "www.infini.golf",
+        "authorized": true,
+        "subject": {
+          "CN": "www.infini.golf"
+        },
+        "subjectAltName": "DNS:www.infini.golf",
+        "validFrom": "Sep 22 21:28:48 2026 GMT",
+        "validTo": "Dec 21 21:28:47 2026 GMT"
+      }
+    ]
+  },
+  "apexCertificateIssuance": {
+    "checkedAt": "2026-09-22T22:32:04.478Z",
+    "command": "vercel certs issue infini.golf --scope joel-zacharys-projects",
+    "issuance": "Success: Certificate entry for infini.golf created",
+    "https": [
+      {
+        "host": "infini.golf",
+        "status": 200,
+        "location": null,
+        "server": "Vercel"
+      },
+      {
+        "host": "www.infini.golf",
+        "status": 308,
+        "location": "https://infini.golf/",
+        "server": "Vercel"
+      }
+    ],
+    "tls": [
+      {
+        "host": "infini.golf",
+        "authorized": true,
+        "issuer": {
+          "C": "US",
+          "O": "Let's Encrypt",
+          "CN": "YR2"
+        },
+        "subject": {
+          "CN": "infini.golf"
+        },
+        "subjectAltName": "DNS:infini.golf",
+        "validFrom": "Sep 22 21:33:12 2026 GMT",
+        "validTo": "Dec 21 21:33:11 2026 GMT"
+      },
+      {
+        "host": "www.infini.golf",
+        "authorized": true,
+        "issuer": {
+          "C": "US",
+          "O": "Let's Encrypt",
+          "CN": "YR2"
+        },
+        "subject": {
+          "CN": "www.infini.golf"
+        },
+        "subjectAltName": "DNS:www.infini.golf",
+        "validFrom": "Sep 22 21:28:48 2026 GMT",
+        "validTo": "Dec 21 21:28:47 2026 GMT"
+      }
+    ]
+  }
+}

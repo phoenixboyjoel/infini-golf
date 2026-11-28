@@ -1,0 +1,480 @@
+{
+  "method": "Normal rules with current fixed-tick deterministic simulation; authored routes are reachable proofs, not minimum-stroke or enjoyment measurements.",
+  "counts": {
+    "currentHoles": 35,
+    "archivedIg2": 29,
+    "legacyCg1": 24,
+    "parts": 25
+  },
+  "holes": [
+    {
+      "id": "hello-cup",
+      "title": "Hello, Cup",
+      "version": 3,
+      "par": 2,
+      "strokes": 2,
+      "penalties": 0,
+      "completed": true,
+      "events": [
+        "shot",
+        "cup"
+      ],
+      "shots": [
+        {
+          "x": 431,
+          "y": -136,
+          "tick": 0,
+          "power": 45.19480058590811,
+          "angle": -17.512843048110213
+        },
+        {
+          "x": -116,
+          "y": -383,
+          "tick": 338,
+          "power": 40.01812089541437,
+          "angle": -106.8500944298715
+        }
+      ]
+    },
+    {
+      "id": "bank-on-it",
+      "title": "Bank on It",
+      "version": 3,
+      "par": 3,
+      "strokes": 2,
+      "penalties": 0,
+      "completed": true,
+      "events": [
+        "shot",
+        "rail",
+        "bumper",
+        "cup"
+      ],
+      "shots": [
+        {
+          "x": 494,
+          "y": -55,
+          "tick": 0,
+          "power": 49.70523111303277,
+          "angle": -6.352921312355224
+        },
+        {
+          "x": 156,
+          "y": -886,
+          "tick": 370,
+          "power": 89.96288123442913,
+          "angle": -80.01415636468705
+        }
+      ]
+    },
+    {
+      "id": "sand-wishes",
+      "title": "Sand Wishes",
+      "version": 3,
+      "par": 3,
+      "strokes": 2,
+      "penalties": 0,
+      "completed": true,
+      "events": [
+        "shot",
+        "sand",
+        "cup"
+      ],
+      "shots": [
+        {
+          "x": 749,
+          "y": -168,
+          "tick": 0,
+          "power": 76.76099269811458,
+          "angle": -12.642152327889852
+        },
+        {
+          "x": -23,
+          "y": -550,
+          "tick": 211,
+          "power": 55.04806990258605,
+          "angle": -92.39461010905119
+        }
+      ]
+    },
+    {
+      "id": "rough-edges",
+      "title": "Rough Edges",
+      "version": 3,
+      "par": 3,
+      "strokes": 3,
+      "penalties": 0,
+      "completed": true,
+      "events": [
+        "shot",
+        "rail",
+        "cup"
+      ],
+      "shots": [
+        {
+          "x": 408,
+          "y": -208,
+          "tick": 0,
+          "power": 45.79606970035748,
+          "angle": -27.01266534793854
+        },
+        {
+          "x": -282,
+          "y": -276,
+          "tick": 342,
+          "power": 39.45883931389772,
+          "angle": -135.61605990839925
+        },
+        {
+          "x": 394,
+          "y": -69,
+          "tick": 639,
+          "power": 39.99962499824217,
+          "angle": -9.933300333866324
+        }
+      ]
+    },
+    {
+      "id": "waterline",
+      "title": "Waterline",
+      "version": 3,
+      "par": 4,
+      "strokes": 3,
+      "penalties": 0,
+      "completed": true,
+      "events": [
+        "shot",
+        "rail",
+        "cup"
+      ],
+      "shots": [
+        {
+          "x": 0,
+          "y": -562,
+          "tick": 0,
+          "power": 56.2,
+          "angle": -90
+        },
+        {
+          "x": 642,
+          "y": 2,
+          "tick": 378,
+          "power": 64.20031152572392,
+          "angle": 0.17849094755360373
+        },
+        {
+          "x": -24,
+          "y": 499,
+          "tick": 809,
+          "power": 49.95768209194657,
+          "angle": 92.75358690325827
+        }
+      ]
+    },
+    {
+      "id": "cold-feet",
+      "title": "Cold Feet",
+      "version": 3,
+      "par": 3,
+      "strokes": 1,
+      "penalties": 0,
+      "completed": true,
+      "events": [
+        "shot",
+        "rail",
+        "cup"
+      ],
+      "shots": [
+        {
+          "x": 646,
+          "y": -270,
+          "tick": 0,
+          "power": 70.01542687151168,
+          "angle": -22.68281348293395
+        }
+      ]
+    },
+    {
+      "id": "windmill-welcome",
+      "title": "Windmill Welcome",
+      "version": 1,
+      "par": 3,
+      "strokes": 2,
+      "penalties": 0,
+      "completed": true,
+      "events": [
+        "shot",
+        "windmill",
+        "rail",
+        "cup"
+      ],
+      "shots": [
+        {
+          "x": 204,
+          "y": -247,
+          "tick": 0,
+          "power": 32.035136959282696,
+          "angle": -50.446327194686994
+        },
+        {
+          "x": 650,
+          "y": 2,
+          "tick": 245,
+          "power": 65.00030769157944,
+          "angle": 0.1762941498431574
+        }
+      ]
+    },
+    {
+      "id": "waterfall-walk",
+      "title": "Waterfall Walk",
+      "version": 1,
+      "par": 3,
+      "strokes": 2,
+      "penalties": 0,
+      "completed": true,
+      "events": [
+        "shot",
+        "waterfall",
+        "rail",
+        "cup"
+      ],
+      "shots": [
+        {
+          "x": 567,
+          "y": -759,
+          "tick": 0,
+          "power": 94.74017099414587,
+          "angle": -53.23896057563522
+        },
+        {
+          "x": -375,
+          "y": -140,
+          "tick": 510,
+          "power": 40.02811511925087,
+          "angle": -159.52772048025807
+        }
+      ]
+    },
+    {
+      "id": "crooked-mill",
+      "title": "Crooked Mill",
+      "version": 1,
+      "par": 4,
+      "strokes": 2,
+      "penalties": 0,
+      "completed": true,
+      "events": [
+        "shot",
+        "rail",
+        "windmill",
+        "bumper",
+        "sand",
+        "cup"
+      ],
+      "shots": [
+        {
+          "x": 319,
+          "y": -681,
+          "tick": 0,
+          "power": 75.20119679898718,
+          "angle": -64.90025599873022
+        },
+        {
+          "x": 969,
+          "y": -46,
+          "tick": 464,
+          "power": 97.00912328229754,
+          "angle": -2.717883078373069
+        }
+      ]
+    },
+    {
+      "id": "cascade-crossing",
+      "title": "Cascade Crossing",
+      "version": 1,
+      "par": 4,
+      "strokes": 2,
+      "penalties": 0,
+      "completed": true,
+      "events": [
+        "shot",
+        "waterfall",
+        "rail",
+        "cup"
+      ],
+      "shots": [
+        {
+          "x": 834,
+          "y": -411,
+          "tick": 0,
+          "power": 92.97725528321429,
+          "angle": -26.2343432796113
+        },
+        {
+          "x": -682,
+          "y": -311,
+          "tick": 792,
+          "power": 74.95632061407495,
+          "angle": -155.48645779938343
+        }
+      ]
+    },
+    {
+      "id": "millpond-steps",
+      "title": "Millpond Steps",
+      "version": 1,
+      "par": 4,
+      "strokes": 3,
+      "penalties": 0,
+      "completed": true,
+      "events": [
+        "shot",
+        "ramp",
+        "rail",
+        "windmill",
+        "cup"
+      ],
+      "shots": [
+        {
+          "x": 256,
+          "y": -274,
+          "tick": 0,
+          "power": 37.49826662660555,
+          "angle": -46.94514676141429
+        },
+        {
+          "x": 952,
+          "y": 1,
+          "tick": 364,
+          "power": 95.20005252099392,
+          "angle": 0.06018462021012839
+        },
+        {
+          "x": 71,
+          "y": -291,
+          "tick": 805,
+          "power": 29.953630831670473,
+          "angle": -76.28850646056749
+        }
+      ]
+    },
+    {
+      "id": "waterfall-finale",
+      "title": "Waterfall Finale",
+      "version": 1,
+      "par": 5,
+      "strokes": 4,
+      "penalties": 0,
+      "completed": true,
+      "events": [
+        "shot",
+        "waterfall",
+        "rail",
+        "sand",
+        "cup"
+      ],
+      "shots": [
+        {
+          "x": 766,
+          "y": -212,
+          "tick": 0,
+          "power": 79.47955712005447,
+          "angle": -15.470087513761793
+        },
+        {
+          "x": -747,
+          "y": -484,
+          "tick": 408,
+          "power": 89.00926918023762,
+          "angle": -147.05978767700176
+        },
+        {
+          "x": 840,
+          "y": 59,
+          "tick": 860,
+          "power": 84.20694745684588,
+          "angle": 4.017748048439468
+        },
+        {
+          "x": 40,
+          "y": -418,
+          "tick": 1332,
+          "power": 41.990951406225605,
+          "angle": -84.53379496126426
+        }
+      ]
+    }
+  ],
+  "dryAlternatives": [
+    {
+      "id": "waterfall-walk",
+      "par": 3,
+      "strokes": 3,
+      "penalties": 0,
+      "completed": true,
+      "events": [
+        "shot",
+        "cup"
+      ],
+      "shots": [
+        {
+          "type": "shot",
+          "tick": 0,
+          "x": 93,
+          "y": -350
+        },
+        {
+          "type": "shot",
+          "tick": 275,
+          "x": 255,
+          "y": 2
+        },
+        {
+          "type": "shot",
+          "tick": 474,
+          "x": -225,
+          "y": -268
+        }
+      ]
+    },
+    {
+      "id": "cascade-crossing",
+      "par": 4,
+      "strokes": 4,
+      "penalties": 0,
+      "completed": true,
+      "events": [
+        "shot",
+        "rail",
+        "cup"
+      ],
+      "shots": [
+        {
+          "type": "shot",
+          "tick": 0,
+          "x": 0,
+          "y": -340
+        },
+        {
+          "type": "shot",
+          "tick": 234,
+          "x": 625,
+          "y": 0
+        },
+        {
+          "type": "shot",
+          "tick": 661,
+          "x": -536,
+          "y": -153
+        },
+        {
+          "type": "shot",
+          "tick": 1073,
+          "x": -41,
+          "y": -348
+        }
+      ]
+    }
+  ]
+}

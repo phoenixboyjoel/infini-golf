@@ -1,0 +1,15 @@
+{
+  "date": "2026-09-22",
+  "productionOrigin": "https://infini.golf",
+  "accountName": "PhoenixBoyJoel",
+  "identityCheck": "Exact registered email supplied by the owner and exact display name matched one existing password-backed account.",
+  "previousRole": "player",
+  "newRole": "staff",
+  "grantAudited": true,
+  "roleConfirmedBySeparateRead": true,
+  "productionOwnerPasswordOrSessionCreated": false,
+  "productionOwnerInteractiveSignInTested": false,
+  "equivalentPreviewStaffJourney": "Passed in Chromium and WebKit, including sign-in, reply, status update, sign-out and player-visible response.",
+  "liveBrowserSmoke": "Existing Golfer2F4D retained25coins after Play > Save & reload. Player Feedback navigation, form and empty private history loaded.",
+  "physicalDevicesTested": false
+}

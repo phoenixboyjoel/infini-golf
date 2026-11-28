@@ -1,0 +1,290 @@
+
+> infini-golf@0.1.0 test
+> vitest run --reporter=default --reporter=json --outputFile=docs/evidence/animation-polish-full-tests.json
+
+
+ RUN  v5.0.1 Q:/Projects/Infini-Golf
+
+(node:79112) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:79176) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:79312) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:78576) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:79548) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:78888) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:48048) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:79220) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:78988) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:50224) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:79044) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:79580) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:78832) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:79128) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:79348) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:78936) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:79000) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+(Use `node --trace-warnings ...` to show where the warning was created)
+ ✓ tests/range-camera.test.ts (13 tests) 2496ms
+   ✓ driving range perspective camera (13)
+     ✓ keeps legal flights visible while following from 0° 415ms
+     ✓ keeps legal flights visible while following from 90° 384ms
+     ✓ keeps legal flights visible while following from 135° 373ms
+     ✓ keeps legal flights visible while following from 315° 309ms
+ ✓ tests/sim.test.ts (22 tests) 2759ms
+   ✓ authoritative commands and fixed ticks (7)
+     ✓ quantizes every max-power angle inside the legal circle, including the former -37-degree rejection 538ms
+     ✓ all current authored legal solutions complete under par without penalties 1399ms
+ ✓ tests/server-recommendations.test.ts (10 tests | 1 skipped) 2966ms
+   ✓ public completed-hole recommendations (9)
+     ✓ follows authored studio order, advances at a collection end and returns current stored versions 724ms
+     ✓ does not treat community copies of a studio pack as authored collection members 315ms
+     ✓ excludes private drafts and generated Daily holes, returns fewer results honestly, and makes no player or snapshot mutations 510ms
+ ✓ tests/sim-golden.test.ts (2 tests) 1326ms
+   ✓ the six committed Node traces retain their full events, state, phases and scores 532ms
+   ✓ eleven ig2 traces retain elevation, airborne state, cat behavior, windmill gates and full replay state 792ms
+ ✓ tests/discovery-filtering.test.ts (4 tests) 3544ms
+   ✓ finds title, description, creator and pack matches older than the historical 200-hole window 1455ms
+   ✓ sorts before stable pagination, excludes removed latest versions, and leaves immutable snapshots unchanged 333ms
+   ✓ uses independent current-version clears and existing confidence rankings before pagination 1605ms
+ ✓ tests/server-hosting-regressions.test.ts (5 tests) 4563ms
+   ✓ preserves both owned cosmetic slots when two profile requests overlap 1258ms
+   ✓ creates one open attempt ticket for concurrent daily starts 408ms
+   ✓ creates one open attempt ticket for concurrent challenge starts 385ms
+   ✓ creates one open attempt ticket for concurrent expedition starts 475ms
+   ✓ commits a current expedition clear after a future branch is removed, refuses that branch, and preserves the eventual win reward 2036ms
+ ✓ tests/sim-expansion.test.ts (11 tests) 1527ms
+   ✓ version boundaries and forgiving cup (2)
+     ✓ all 24 legacy proofs remain valid and a new replay cannot verify against an old link 605ms
+ ✓ tests/server-saved-courses.test.ts (10 tests | 2 skipped) 4854ms
+   ✓ Saved courses exact versions, ownership and migration (8)
+     ✓ requires a real session, binds optional viewer identity and rejects malformed or cross-origin mutations 1183ms
+     ✓ retains guest bookmarks through account upgrade/sign-in and isolates each user including deletion 529ms
+     ✓ pins separate hole and collection versions with exact public codes and untouched snapshots 367ms
+     ✓ refuses private drafts, daily-exclusive holes, missing versions and removed course constituents 607ms
+     ✓ batches visibility checks for a full library of nine-hole collections 798ms
+     ✓ upgrades populated SQLite schema seven, preserves earlier rows, and reopens saved versions 981ms
+ ✓ tests/feedback.test.ts (10 tests | 2 skipped) 4981ms
+   ✓ private feedback APIs and SQLite migration (8)
+     ✓ returns a trimmed private receipt, hides other players, and preserves history during account upgrade 1334ms
+     ✓ requires a password-backed staff account on every admin route and denies unauthenticated access 621ms
+     ✓ stores concurrent matching submissions once, rejects changed retries, and checks retries before quota 410ms
+     ✓ enforces strict lengths, enums, safe course text, pagination and literal search bounds 541ms
+     ✓ applies ownership and filters before pagination with stable literal case-insensitive search 350ms
+     ✓ commits replies and status with audits once and rolls back a reply when its audit fails 312ms
+     ✓ keeps feedback responses private and rejects cross-origin writes 341ms
+     ✓ upgrades a populated version-five SQLite database without changing old rows and reopens feedback 1069ms
+ ✓ tests/charge-placement.test.ts (20 tests) 622ms
+   ✓ screen-space shot power placement (20)
+     ✓ keeps edge fallbacks inside the viewport and clear in every direction 518ms
+ ✓ tests/content-windmill-welcome.test.ts (3 tests) 7179ms
+   ✓ the relaxed three-putt route ignores varied waiting phases and the old two-putt proof remains valid 5906ms
+   ✓ both relaxed setup putts tolerate small aim and power errors without hitting the mill or rails 1185ms
+ ✓ tests/server-reset-attempt.test.ts (3 tests) 5763ms
+   ✓ records a twelve-reset Daily DNF with zero reward and exact idempotent retries 2624ms
+   ✓ allows a verified reset-only incomplete attempt but refuses empty and mulligan-only tapes 1260ms
+   ✓ refuses a simulated shotless completion even when its reset penalty counts as a stroke 1876ms
+ ✓ tests/server-share-images.test.ts (10 tests) 5926ms
+   ✓ public share metadata and actual PNG rendering (6)
+     ✓ serves real fixed-size PNGs for home, hole, course and Daily without creating anonymous state 2994ms
+     ✓ provides public range metadata without copying a claimed score into the preview 315ms
+     ✓ shares approved artwork and Club entry without leaking conversation text or indexing moderation 314ms
+     ✓ freezes canonical/OG/Twitter metadata per version and escapes user text without duplicate tags 532ms
+     ✓ rechecks removal before cached PNG/304 and blocks private drafts and all members of a removed course 722ms
+     ✓ uses dated Daily metadata with no run identity and preserves private noindex pages 393ms
+   ✓ bounded share image rendering (4)
+     ✓ renders a maximum-size board with distinct cell heights while bounding social-only elevation labels 476ms
+ ✓ tests/cup-skip.test.ts (17 tests) 632ms
+   ✓ observes an actual fast modern and legacy cup pass without changing simulation or replay 507ms
+ ✓ tests/sim-waterfall.test.ts (8 tests) 815ms
+ ✓ tests/range-world.test.ts (6 tests) 571ms
+ ✓ tests/range-model-v1.test.ts (6 tests) 326ms
+ ✓ tests/server-club.test.ts (13 tests | 2 skipped) 7419ms
+   ✓ Infinigolf Club durable permissions and moderation (11)
+     ✓ lets guest sessions read but requires registered accounts for all participation and registered staff for moderation 1344ms
+     ✓ validates plain text and derives identity from the session without exposing private account fields 360ms
+     ✓ rejects stale tab identities before reading personalized data or posting under another account 730ms
+     ✓ serializes matching and different retries, enforces durable rate boundaries, and never bypasses limits by deleting 635ms
+     ✓ filters removals and personal mutes before the latest-eighty limit, returning chronological public messages 652ms
+     ✓ bounds personal mutes transactionally at one hundred while keeping retries and unmute usable 452ms
+     ✓ deduplicates reports before durable minute/day quotas and bounds staff pagination 589ms
+     ✓ enforces owner/staff removals and preserves only staff-visible report snapshots with transactional audits 548ms
+     ✓ restricts posting/presence until the exact deadline while retaining safety tools and audited lifting 576ms
+     ✓ migrates a populated SQLite schema six without changing old rows and durably reopens Club messages 1342ms
+ ✓ tests/server-workflow-fixes.test.ts (10 tests) 7544ms
+   ✓ resumes an expired challenge ticket once, retaining original elapsed time and frozen hole 1954ms
+   ✓ does not renew a blocked challenge or commit a round after the invitation expires during verification 1335ms
+   ✓ renews an expedition without resetting its budget or consumed perks, and refuses abandoned runs 1393ms
+   ✓ keeps independent hole removals through unrelated allow/fix decisions and releases only the appealed holds 370ms
+   ✓ independent asset removals apply across report versions and restore only after the last hold is released 456ms
+   ✓ allowing or reinstating an unapproved imported asset cannot bypass geometry quarantine 314ms
+   ✓ a staff member cannot reinstate their own content through another reporter’s appeal 1053ms
+ ✓ tests/range-model.test.ts (13 tests) 655ms
+   ✓ Meadow Range driver model (13)
+     ✓ keeps full targets separate and inside the reachable cone and meadow 302ms
+(node:79652) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+(Use `node --trace-warnings ...` to show where the warning was created)
+ ✓ tests/server-official-revisions.test.ts (7 tests) 8701ms
+   ✓ official content archives and revisions (7)
+     ✓ seeds every frozen identity once and serves only latest versions in public catalog/discovery 1321ms
+     ✓ adds revisions to an old SQLite installation without changing snapshots, inventory, balances, saved refs or share codes 686ms
+     ✓ reconciles only server-earned level parts once under concurrent profile reads and preserves source dates 827ms
+     ✓ persists a verified new waterfall lesson unlock across retries, replays and server restart 3530ms
+     ✓ grants the level-two waterfall alternative from verified old-version play without duplicating first-clear currency 1866ms
+ ✓ tests/editor-domain.test.ts (12 tests) 403ms
+ ✓ tests/ball-feedback.test.ts (16 tests) 2166ms
+   ✓ observes a real authored launch and cup while preserving every simulation state and replay command 2109ms
+(node:82860) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+(Use `node --trace-warnings ...` to show where the warning was created)
+ ✓ tests/scene-resume.test.ts (5 tests) 950ms
+   ✓ server checkpoint reconstruction in the course scene (5)
+     ✓ restores a rolling checkpoint exactly, then follows the same remaining trajectory 417ms
+ ✓ tests/server.test.ts (10 tests) 9819ms
+   ✓ persistent authoritative creator loop (6)
+     ✓ grants tutorial and earned bumper once, verifies publication, and records an independent player 2302ms
+     ✓ invalidates exact clear proofs on save, rejects concurrent revisions, and keeps old snapshots 1449ms
+     ✓ uses worker simulation and rejects score claims, forged commands, perks, and replay retries with changed payloads 1148ms
+     ✓ upgrades the same identity and recovers the account while rejecting CSRF and client role mutation 671ms
+     ✓ retains guests, immutable courses, and inventory after closing and reopening SQLite 538ms
+   ✓ frozen scorecards, server UTC daily, and expedition persistence (4)
+     ✓ resumes a three-hole two-player challenge and commits one attempt per stage 1313ms
+     ✓ preserves legacy daily snapshots as ordinary rewards with server UTC archive bounds 894ms
+     ✓ creates 100 valid deterministic branching manifests and persists choices without touching classic scores 957ms
+ ✓ tests/server-origin.test.ts (1 test) 1307ms
+   ✓ accepts only the canonical domain and explicit old-host aliases for writes 1305ms
+ ✓ tests/scenery-animation.test.ts (8 tests) 334ms
+ ✓ tests/server-versioned-content.test.ts (7 tests) 10454ms
+   ✓ adds the complete starter kit after direct Uphill Garden play without losing toys or duplicating rewards 2142ms
+   ✓ seeds distinct legacy and current versions while catalog, daily and new expeditions select current content 606ms
+   ✓ awards a sample pack after all three actual current clears and retains the exact current edition proof 1957ms
+   ✓ combines approved legacy and current sample clears without carrying unrelated versions into commercial reviews 1600ms
+   ✓ verifies each replay with its frozen physics version and never awards a mismatched stream 1149ms
+   ✓ excludes real expedition clears from ratings while allowing independently verified ordinary offline play 2592ms
+   ✓ accepts a 64-cell board draft above the old request cap and renders new mechanics and height markers in its thumbnail 406ms
+(node:83224) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:79176) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+(Use `node --trace-warnings ...` to show where the warning was created)
+ ✓ tests/sw-registration.test.ts (10 tests) 20ms
+ ✓ tests/feedback-pages.test.ts (1 test) 1018ms
+   ✓ marks the feedback portal as private and unindexable without embedding account data 1016ms
+ ✓ tests/server-database.test.ts (7 tests | 3 skipped) 180ms
+ ✓ tests/shared-expansion.test.ts (1 test) 69ms
+ ✓ tests/range-route.test.ts (8 tests) 128ms
+ ✓ tests/branding.test.ts (6 tests) 504ms
+   ✓ display compatibility for published studio credits (4)
+     ✓ renders current branding in share metadata while retaining the original snapshot 409ms
+ ✓ tests/server-postgres-disconnect.test.ts (10 tests) 19ms
+ ✓ tests/camera-drag.test.ts (6 tests) 10ms
+ ✓ tests/club-links.test.ts (24 tests) 13ms
+ ✓ tests/range-save.test.ts (7 tests) 8ms
+ ✓ tests/aim.test.ts (3 tests) 6ms
+ ✓ tests/range-scene-renderer.test.ts (3 tests) 794ms
+   ✓ Canvas follows the scene ball pose and does not resurrect a ball in a restored completed basket 562ms
+ ✓ tests/editor-geometry.test.ts (5 tests) 479ms
+   ✓ raised terrain and feature rendering contracts (5)
+     ✓ renders 4096 elevated tiles with a bounded batch count and matching terrain heights 339ms
+ ✓ tests/animation-clock.test.ts (2 tests) 6ms
+ ✓ tests/course-renderer.test.ts (11 tests) 965ms
+   ✓ Canvas fallback presents the same shallow waterfall and moving current as the authored scene 397ms
+ ✓ tests/sim-render-contracts.test.ts (3 tests) 239ms
+ ✓ tests/editor-placement.test.ts (4 tests) 58ms
+ ✓ tests/licensed-props.test.ts (2 tests) 144ms
+(node:83108) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+(Use `node --trace-warnings ...` to show where the warning was created)
+ ✓ tests/content-classics.test.ts (5 tests) 13884ms
+   ✓ publishes six new revisions without losing any previous ig2 snapshot or proof 1346ms
+   ✓ removes the old wide direct-shot windows with route decisions, retaining the same cup tuning 12047ms
+ ✓ tests/server-links-ratings.test.ts (8 tests) 12319ms
+   ✓ backfills every snapshot code without changing snapshots or creating anonymous users 1074ms
+   ✓ gives published hole and course versions permanent distinct codes with frozen metadata and legacy access 1733ms
+   ✓ short links enforce removal and unknown-code handling without exposing removed metadata 1330ms
+   ✓ migrates an existing database and persists short links, ratings and session identity through restart 1785ms
+   ✓ rejects unauthenticated, unplayed, unfinished, creator and staff ratings 1248ms
+   ✓ upserts one rating per verified player and version without rewarding votes or repeat clears 2537ms
+   ✓ sorts top-rated discovery by real confidence while removing staff influence and repeat-clear inflation 2503ms
+ ✓ tests/waterfall-presentation.test.ts (4 tests) 346ms
+ ↓ tests/server-cloud.test.ts (6 tests | 6 skipped)
+(node:83724) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+(Use `node --trace-warnings ...` to show where the warning was created)
+ ✓ tests/server-brand.test.ts (13 tests) 13791ms
+   ✓ campaign provenance and bounded editions (4)
+     ✓ actual three-hole clears grant styles, permit publication and record downstream origin visits 2597ms
+     ✓ two simultaneous final-supply allocations get unique serials; excess players keep the ordinary part 2287ms
+     ✓ the second fictional campaign grants a paired ordinary gate and stone rail with its own edition series 1232ms
+     ✓ a foreign style or edition cannot be laundered through a draft or remix 2541ms
+   ✓ real local approval, ingestion and test payment (5)
+     ✓ an external cap goes through quarantine, approval, paid-test launch, player grant and published placement 2365ms
+   ✓ trusted moderation and appeals (4)
+     ✓ returns an older visible report even after more than 300 unrelated reports 911ms
+     ✓ an independent recommendation cannot remove content; staff removal blocks new play and creator appeal is audited 779ms
+ ✓ tests/content-daily.test.ts (10 tests) 15386ms
+   ✓ exclusive UTC Daily Course generation (10)
+     ✓ returns four coherent, valid daily-only holes, with no authored unlock or campaign leakage 2490ms
+     ✓ is repeatable and mutation-isolated, and every date in a leap year has different actual geometry 2605ms
+     ✓ proves all four holes for the complete week of 2026-09-21, with replay verification 3730ms
+     ✓ proves all four holes for the complete week of 2026-12-28, with replay verification 2130ms
+     ✓ proves all four holes for the complete week of 2024-02-26, with replay verification 2443ms
+     ✓ proves all four holes for the complete week of 2027-03-08, with replay verification 1879ms
+ ✓ tests/server-reliability.test.ts (11 tests) 14032ms
+   ✓ restores published holes, earned rewards, draft proofs, and another player’s verified score after SQLite restart 2918ms
+   ✓ awards a first offline clear once when the reconnect outbox is delivered twice concurrently 1394ms
+   ✓ expires connected tickets while allowing a valid replay to recover as separately timed offline play 1146ms
+   ✓ does not grant yesterday’s daily bonus after UTC midnight and rejects client-supplied timing claims 1623ms
+   ✓ persists a used mulligan resource, rejects re-use next stage, and rejects its replay in ordinary play 1911ms
+   ✓ consumes the shield once across expedition stages and derives the next water penalty on the server 2031ms
+   ✓ accepts actual authorized power, ice, and sand replays and isolates preview perks from ordinary scores 1972ms
+   ✓ does not resurrect an expedition abandoned while its replay is being verified 458ms
+ ✓ tests/server-domain.test.ts (12 tests) 14596ms
+   ✓ publishes a three-hole immutable manifest, rejects borrowed holes, and freezes old ordering 2431ms
+   ✓ caps publication XP at three distinct holes, grants alternate level unlocks, and never rewards testing as public play 1787ms
+   ✓ deducts coins atomically once and applies purchased appearances through ownership 1698ms
+   ✓ does not duplicate a reward when simultaneous requests submit one ticket with different keys 1504ms
+   ✓ accepts an exact replay retry under a new key but rejects a different replay on a committed ticket 1785ms
+   ✓ commits only one of two different legal replays racing for the same ticket 2061ms
+   ✓ rechecks removals after the replay worker returns and refuses zero-shot outcomes 1137ms
+   ✓ finishes all five real expedition stages, applies offered perks, and bounds repeated win rewards 1163ms
+   ✓ records a lost run and prevents a consumed or unoffered perk from becoming a free retry 445ms
+   ✓ bounds concurrent replay verification and keeps the health route responsive 442ms
+ ✓ tests/content-difficulty.test.ts (6 tests) 17176ms
+   ✓ changes only the selected constraints and preserves routes, rewards, pars, physics and pack order 1117ms
+   ✓ cascade-crossing gives an errant approach a dry recovery instead of the sampled water penalties 963ms
+   ✓ waterfall-finale gives an errant approach a dry recovery instead of the sampled water penalties 3514ms
+   ✓ a terrace-height boundary catches moderate overshoots while preserving the jump 1584ms
+   ✓ the wider slow mill offers a longer real launch window and the proof crosses its open gate cleanly 9931ms
+ ✓ tests/server-daily-course.test.ts (16 tests) 18275ms
+   ✓ freezes four exclusive dated holes and advances the UTC day with real weekday difficulty 1413ms
+   ✓ resumes one current run and its original ticket across reload and a long pause, with ownership and ordered-stage checks 2196ms
+   ✓ accepts an exact concurrent stage retry only once, rejects changed replay identity, and forbids ordinary/offline/creator paths 1266ms
+   ✓ scores the full run including gaps and reloads and grants the course reward once per UTC date 1720ms
+   ✓ keeps one best complete run per player and never combines the best individual holes from separate runs 3401ms
+   ✓ ranks lowest complete strokes then whole-run time with equal ranks and stable rows for exact ties 2651ms
+   ✓ excludes DNF, partial runs and privileged identities and restarts from hole one without carrying scores 1056ms
+   ✓ rejects an in-flight result if its run was restarted while verification was running 446ms
+   ✓ closes submissions exactly at midnight and prevents archived or expired runs earning scores 428ms
+   ✓ accepts a fourth request received before midnight even if verification finishes afterward, without moving its day or elapsed time 454ms
+   ✓ preserves a manifest, partial run and original ticket across service restart without changing legacy daily history 857ms
+   ✓ enforces simulated-time minimums including gaps and prevents a previously granted legacy bonus being duplicated 623ms
+   ✓ persists a bad current-hole shot and reset across service restart and requires the final replay to keep both 902ms
+   ✓ validates checkpoint simulation and authority and rejects command mutation, time rewind and retroactive insertion 325ms
+
+ Test Files  55 passed | 1 skipped (56)
+      Tests  450 passed | 16 skipped (466)
+   Start at  22:15:54
+   Duration  21.55s (tests 69%, import 20%, transform 11%)
+
+JSON report written to Q:/Projects/Infini-Golf/docs/evidence/animation-polish-full-tests.json

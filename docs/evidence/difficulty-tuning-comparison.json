@@ -1,0 +1,235 @@
+{
+  "methods": {
+    "recovery": "Independent ±2° angle by1°, ±4percentage-point power by2point grid from exact original replay prefix; nearby means within1.25m of original nominal stop without penalty.25shots each.",
+    "timing": "Second authored Crooked Mill shot, delayed0..<720fixedticks by6ticks (50ms).120actual launches. Longest sampled contiguous successful passage window; not a continuous analytic bound."
+  },
+  "rows": [
+    {
+      "id": "cascade-crossing",
+      "shot": 1,
+      "fromVersion": 1,
+      "toVersion": 2,
+      "target": {
+        "x": 11.960551261901855,
+        "y": 8.964385986328125
+      },
+      "before": {
+        "samples": 25,
+        "nearby": 1,
+        "clears": 0,
+        "penalties": 11,
+        "ready": 14
+      },
+      "after": {
+        "samples": 25,
+        "nearby": 1,
+        "clears": 0,
+        "penalties": 0,
+        "ready": 25
+      }
+    },
+    {
+      "id": "waterfall-finale",
+      "shot": 2,
+      "fromVersion": 1,
+      "toVersion": 2,
+      "target": {
+        "x": 4.864492893218994,
+        "y": 6.919612884521484
+      },
+      "before": {
+        "samples": 25,
+        "nearby": 13,
+        "clears": 0,
+        "penalties": 10,
+        "ready": 15
+      },
+      "after": {
+        "samples": 25,
+        "nearby": 13,
+        "clears": 0,
+        "penalties": 0,
+        "ready": 25
+      }
+    },
+    {
+      "id": "skybridge",
+      "shot": 1,
+      "fromVersion": 1,
+      "toVersion": 2,
+      "target": {
+        "x": 13.5,
+        "y": 5
+      },
+      "before": {
+        "samples": 25,
+        "nearby": 13,
+        "clears": 6,
+        "penalties": 12,
+        "ready": 7
+      },
+      "after": {
+        "samples": 25,
+        "nearby": 20,
+        "clears": 9,
+        "penalties": 5,
+        "ready": 11
+      }
+    }
+  ],
+  "mill": {
+    "id": "crooked-mill",
+    "fromVersion": 1,
+    "toVersion": 2,
+    "before": {
+      "samples": 120,
+      "passed": 31,
+      "clears": 31,
+      "longestContiguousWindowMs": 400
+    },
+    "after": {
+      "samples": 120,
+      "passed": 39,
+      "clears": 39,
+      "longestContiguousWindowMs": 650
+    }
+  },
+  "proofs": [
+    {
+      "id": "skybridge",
+      "label": "before",
+      "version": 1,
+      "par": 4,
+      "valid": true,
+      "completed": true,
+      "strokes": 1,
+      "penalties": 0,
+      "events": [
+        "shot",
+        "ramp",
+        "fall",
+        "land",
+        "cup"
+      ]
+    },
+    {
+      "id": "skybridge",
+      "label": "after",
+      "version": 2,
+      "par": 4,
+      "valid": true,
+      "completed": true,
+      "strokes": 1,
+      "penalties": 0,
+      "events": [
+        "shot",
+        "ramp",
+        "fall",
+        "land",
+        "cup"
+      ]
+    },
+    {
+      "id": "crooked-mill",
+      "label": "before",
+      "version": 1,
+      "par": 4,
+      "valid": true,
+      "completed": true,
+      "strokes": 2,
+      "penalties": 0,
+      "events": [
+        "shot",
+        "rail",
+        "windmill",
+        "bumper",
+        "sand",
+        "cup"
+      ]
+    },
+    {
+      "id": "crooked-mill",
+      "label": "after",
+      "version": 2,
+      "par": 4,
+      "valid": true,
+      "completed": true,
+      "strokes": 2,
+      "penalties": 0,
+      "events": [
+        "shot",
+        "rail",
+        "bumper",
+        "sand",
+        "cup"
+      ]
+    },
+    {
+      "id": "cascade-crossing",
+      "label": "before",
+      "version": 1,
+      "par": 4,
+      "valid": true,
+      "completed": true,
+      "strokes": 2,
+      "penalties": 0,
+      "events": [
+        "shot",
+        "waterfall",
+        "rail",
+        "cup"
+      ]
+    },
+    {
+      "id": "cascade-crossing",
+      "label": "after",
+      "version": 2,
+      "par": 4,
+      "valid": true,
+      "completed": true,
+      "strokes": 2,
+      "penalties": 0,
+      "events": [
+        "shot",
+        "waterfall",
+        "rail",
+        "cup"
+      ]
+    },
+    {
+      "id": "waterfall-finale",
+      "label": "before",
+      "version": 1,
+      "par": 5,
+      "valid": true,
+      "completed": true,
+      "strokes": 4,
+      "penalties": 0,
+      "events": [
+        "shot",
+        "waterfall",
+        "rail",
+        "sand",
+        "cup"
+      ]
+    },
+    {
+      "id": "waterfall-finale",
+      "label": "after",
+      "version": 2,
+      "par": 5,
+      "valid": true,
+      "completed": true,
+      "strokes": 4,
+      "penalties": 0,
+      "events": [
+        "shot",
+        "waterfall",
+        "rail",
+        "sand",
+        "cup"
+      ]
+    }
+  ],
+  "limits": "Finite local sensitivity samples, not population difficulty or a minimum-stroke proof. Human retest and browser checks are separate."
+}

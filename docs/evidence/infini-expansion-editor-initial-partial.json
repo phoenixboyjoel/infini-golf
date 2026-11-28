@@ -1,0 +1,36 @@
+{
+  "status": "interrupted-after-known-failures",
+  "build": "index-B2wWY-3j",
+  "note": "Playwright was stopped by the lead after 13 completed cases; the final JSON reporter did not flush. These counts preserve the observed list reporter and trace/error artifacts, not a completed acceptance run.",
+  "completed": {
+    "passed": 9,
+    "failed": 3,
+    "skipped": 1
+  },
+  "interrupted": 1,
+  "failures": [
+    {
+      "project": "chromium",
+      "test": "creator full journey",
+      "cause": "Stale single reward label assertion; new level reward grants multiple parts. Test now checks actual earned bumper."
+    },
+    {
+      "project": "webkit",
+      "test": "creator full journey",
+      "cause": "Same stale reward label assertion."
+    },
+    {
+      "project": "chromium",
+      "test": "new toys construction",
+      "cause": "Actual onboarding gap: direct Uphill clear grants nonstarter entitlements, then Build skipped starter enrollment because inventory was nonempty. Root is fixing."
+    }
+  ],
+  "passedCoverage": [
+    "Chromium/WebKit slow identity startup",
+    "Chromium/WebKit 360px touch exact clear and publication",
+    "Chromium native pinch places no part",
+    "Chromium/WebKit 64x64 resize, raised floor/part, camera persistence, safe shrink rejection and reload",
+    "Chromium/WebKit full64x64 template and undo"
+  ],
+  "artifacts": "test-results-expansion-editor"
+}

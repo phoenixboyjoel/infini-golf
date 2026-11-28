@@ -1,0 +1,26 @@
+{
+  "physicsVersion": "rapier-deterministic-0.20.0-ig2",
+  "catalogVersion": "ig2",
+  "seed": 1,
+  "commands": [
+    {
+      "type": "shot",
+      "tick": 0,
+      "x": 208,
+      "y": 184
+    },
+    {
+      "type": "shot",
+      "tick": 215,
+      "x": 392,
+      "y": 0
+    },
+    {
+      "type": "shot",
+      "tick": 511,
+      "x": 45,
+      "y": -360
+    }
+  ],
+  "endTick": 694
+}

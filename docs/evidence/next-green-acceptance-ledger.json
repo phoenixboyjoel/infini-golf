@@ -1,0 +1,137 @@
+{
+  "at": "2026-09-24T07:13:32.941Z",
+  "reports": [
+    "next-green-regression-browser-results.json",
+    "next-green-initial-browser-results.json",
+    "next-green-race-before-fix-browser-results.json",
+    "next-green-final-browser-results.json"
+  ],
+  "cases": [
+    {
+      "file": "feedback-navigation.spec.ts",
+      "title": "all six navigation tabs fit phone, tablet and desktop widths and feedback survives browser history",
+      "project": "chromium",
+      "status": "passed",
+      "report": "next-green-final-browser-results.json"
+    },
+    {
+      "file": "feedback-navigation.spec.ts",
+      "title": "all six navigation tabs fit phone, tablet and desktop widths and feedback survives browser history",
+      "project": "webkit",
+      "status": "passed",
+      "report": "next-green-final-browser-results.json"
+    },
+    {
+      "file": "saved-courses.spec.ts",
+      "title": "a guest bookmarks without opening the card, reloads the pinned green, and removes it from the play toolbar",
+      "project": "chromium",
+      "status": "passed",
+      "report": "next-green-final-browser-results.json"
+    },
+    {
+      "file": "saved-courses.spec.ts",
+      "title": "a guest bookmarks without opening the card, reloads the pinned green, and removes it from the play toolbar",
+      "project": "webkit",
+      "status": "passed",
+      "report": "next-green-final-browser-results.json"
+    },
+    {
+      "file": "share-result-publish.spec.ts",
+      "title": "a real one-stroke result shares the exact published version and Escape preserves the verified result",
+      "project": "chromium",
+      "status": "passed",
+      "report": "next-green-final-browser-results.json"
+    },
+    {
+      "file": "share-result-publish.spec.ts",
+      "title": "a real one-stroke result shares the exact published version and Escape preserves the verified result",
+      "project": "webkit",
+      "status": "passed",
+      "report": "next-green-final-browser-results.json"
+    },
+    {
+      "file": "next-green.spec.ts",
+      "title": "an actual verified clear recommends Bank on It and starts that exact public version only when chosen",
+      "project": "chromium",
+      "status": "passed",
+      "report": "next-green-final-browser-results.json"
+    },
+    {
+      "file": "next-green.spec.ts",
+      "title": "recommendation and stale-green failures preserve the verified reward; replay starts a fresh attempt on the same version",
+      "project": "chromium",
+      "status": "passed",
+      "report": "next-green-final-browser-results.json"
+    },
+    {
+      "file": "next-green.spec.ts",
+      "title": "360px and short landscape result cards retain rewards and expose every action to keyboard focus and scrolling",
+      "project": "chromium",
+      "status": "passed",
+      "report": "next-green-final-browser-results.json"
+    },
+    {
+      "file": "next-green.spec.ts",
+      "title": "a real creator playtest clear keeps its editor return flow and never requests public next-green suggestions",
+      "project": "chromium",
+      "status": "passed",
+      "report": "next-green-final-browser-results.json"
+    },
+    {
+      "file": "next-green.spec.ts",
+      "title": "a verified first Daily hole keeps its ordered continuation and advances the same run without recommendations",
+      "project": "chromium",
+      "status": "passed",
+      "report": "next-green-final-browser-results.json"
+    },
+    {
+      "file": "next-green.spec.ts",
+      "title": "an actual verified clear recommends Bank on It and starts that exact public version only when chosen",
+      "project": "webkit",
+      "status": "passed",
+      "report": "next-green-final-browser-results.json"
+    },
+    {
+      "file": "next-green.spec.ts",
+      "title": "recommendation and stale-green failures preserve the verified reward; replay starts a fresh attempt on the same version",
+      "project": "webkit",
+      "status": "passed",
+      "report": "next-green-final-browser-results.json"
+    },
+    {
+      "file": "next-green.spec.ts",
+      "title": "360px and short landscape result cards retain rewards and expose every action to keyboard focus and scrolling",
+      "project": "webkit",
+      "status": "passed",
+      "report": "next-green-final-browser-results.json"
+    },
+    {
+      "file": "next-green.spec.ts",
+      "title": "a real creator playtest clear keeps its editor return flow and never requests public next-green suggestions",
+      "project": "webkit",
+      "status": "passed",
+      "report": "next-green-final-browser-results.json"
+    },
+    {
+      "file": "next-green.spec.ts",
+      "title": "a verified first Daily hole keeps its ordered continuation and advances the same run without recommendations",
+      "project": "webkit",
+      "status": "passed",
+      "report": "next-green-final-browser-results.json"
+    },
+    {
+      "file": "next-green.spec.ts",
+      "title": "opening result sharing cancels a pending next-green read and keeps the verified round until an explicit retry",
+      "project": "chromium",
+      "status": "passed",
+      "report": "next-green-final-browser-results.json"
+    },
+    {
+      "file": "next-green.spec.ts",
+      "title": "opening result sharing cancels a pending next-green read and keeps the verified round until an explicit retry",
+      "project": "webkit",
+      "status": "passed",
+      "report": "next-green-final-browser-results.json"
+    }
+  ]
+}

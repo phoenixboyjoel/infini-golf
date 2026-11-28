@@ -1,0 +1,96 @@
+{
+  "run": {
+    "id": "5df05060-7ba5-4b28-b4b5-0f7d05f7c58a",
+    "seed": 2,
+    "stage": 1,
+    "budget": 19,
+    "status": "choosing",
+    "manifest": [
+      [
+        {
+          "holeId": "sand-wishes",
+          "version": 2
+        },
+        {
+          "holeId": "shortcut-department",
+          "version": 2
+        }
+      ],
+      [
+        {
+          "holeId": "hello-cup",
+          "version": 2
+        },
+        {
+          "holeId": "cold-feet",
+          "version": 2
+        }
+      ],
+      [
+        {
+          "holeId": "switch-sides",
+          "version": 2
+        },
+        {
+          "holeId": "rough-edges",
+          "version": 2
+        }
+      ],
+      [
+        {
+          "holeId": "waterline",
+          "version": 2
+        },
+        {
+          "holeId": "spin-class",
+          "version": 2
+        }
+      ],
+      [
+        {
+          "holeId": "two-ways-home",
+          "version": 2
+        },
+        {
+          "holeId": "windmill-way",
+          "version": 1
+        }
+      ]
+    ],
+    "perks": [
+      "power"
+    ],
+    "offers": [],
+    "history": [
+      {
+        "holeId": "sand-wishes",
+        "version": 2,
+        "strokes": 1,
+        "penalties": 0,
+        "completed": true
+      }
+    ],
+    "rewarded": false,
+    "consumed": []
+  },
+  "profile": {
+    "id": "e31909c6-ba66-4295-9104-f1ddc4b976c3",
+    "name": "Golfer E319",
+    "isGuest": true,
+    "role": "player",
+    "xp": 0,
+    "coins": 0,
+    "level": 1,
+    "entitlements": [],
+    "cosmetics": [
+      "ball-porcelain",
+      "banner-meadow",
+      "caddie-gardener",
+      "effect-petals",
+      "trail-ribbon"
+    ],
+    "equipped": {},
+    "editions": [],
+    "firstClears": []
+  }
+}

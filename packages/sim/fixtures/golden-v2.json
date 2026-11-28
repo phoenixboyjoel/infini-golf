@@ -1,0 +1,8156 @@
+[
+  {
+    "id": "straight-cup",
+    "hole": {
+      "schemaVersion": 1,
+      "id": "hello-cup",
+      "version": 2,
+      "physicsVersion": "rapier-deterministic-0.20.0-ig2",
+      "catalogVersion": "ig2",
+      "title": "Hello, Cup",
+      "description": "Pull back from the ball and release. A gentle garden putt, with plenty of room to find your touch.",
+      "creatorId": "studio",
+      "creatorName": "infini.golf Studio",
+      "width": 8,
+      "height": 10,
+      "par": 2,
+      "theme": "garden",
+      "packId": "green-room",
+      "difficulty": "gentle",
+      "tags": [
+        "official"
+      ],
+      "surfaces": [
+        {
+          "x": 1,
+          "y": 1,
+          "kind": "fairway"
+        },
+        {
+          "x": 2,
+          "y": 1,
+          "kind": "fairway"
+        },
+        {
+          "x": 3,
+          "y": 1,
+          "kind": "fairway"
+        },
+        {
+          "x": 4,
+          "y": 1,
+          "kind": "fairway"
+        },
+        {
+          "x": 5,
+          "y": 1,
+          "kind": "fairway"
+        },
+        {
+          "x": 6,
+          "y": 1,
+          "kind": "fairway"
+        },
+        {
+          "x": 1,
+          "y": 2,
+          "kind": "fairway"
+        },
+        {
+          "x": 2,
+          "y": 2,
+          "kind": "fairway"
+        },
+        {
+          "x": 3,
+          "y": 2,
+          "kind": "fairway"
+        },
+        {
+          "x": 4,
+          "y": 2,
+          "kind": "fairway"
+        },
+        {
+          "x": 5,
+          "y": 2,
+          "kind": "fairway"
+        },
+        {
+          "x": 6,
+          "y": 2,
+          "kind": "fairway"
+        },
+        {
+          "x": 1,
+          "y": 3,
+          "kind": "fairway"
+        },
+        {
+          "x": 2,
+          "y": 3,
+          "kind": "fairway"
+        },
+        {
+          "x": 3,
+          "y": 3,
+          "kind": "fairway"
+        },
+        {
+          "x": 4,
+          "y": 3,
+          "kind": "fairway"
+        },
+        {
+          "x": 5,
+          "y": 3,
+          "kind": "fairway"
+        },
+        {
+          "x": 6,
+          "y": 3,
+          "kind": "fairway"
+        },
+        {
+          "x": 1,
+          "y": 4,
+          "kind": "fairway"
+        },
+        {
+          "x": 2,
+          "y": 4,
+          "kind": "fairway"
+        },
+        {
+          "x": 3,
+          "y": 4,
+          "kind": "fairway"
+        },
+        {
+          "x": 4,
+          "y": 4,
+          "kind": "fairway"
+        },
+        {
+          "x": 5,
+          "y": 4,
+          "kind": "fairway"
+        },
+        {
+          "x": 6,
+          "y": 4,
+          "kind": "fairway"
+        },
+        {
+          "x": 1,
+          "y": 5,
+          "kind": "fairway"
+        },
+        {
+          "x": 2,
+          "y": 5,
+          "kind": "fairway"
+        },
+        {
+          "x": 3,
+          "y": 5,
+          "kind": "fairway"
+        },
+        {
+          "x": 4,
+          "y": 5,
+          "kind": "fairway"
+        },
+        {
+          "x": 5,
+          "y": 5,
+          "kind": "fairway"
+        },
+        {
+          "x": 6,
+          "y": 5,
+          "kind": "fairway"
+        },
+        {
+          "x": 1,
+          "y": 6,
+          "kind": "fairway"
+        },
+        {
+          "x": 2,
+          "y": 6,
+          "kind": "fairway"
+        },
+        {
+          "x": 3,
+          "y": 6,
+          "kind": "fairway"
+        },
+        {
+          "x": 4,
+          "y": 6,
+          "kind": "fairway"
+        },
+        {
+          "x": 5,
+          "y": 6,
+          "kind": "fairway"
+        },
+        {
+          "x": 6,
+          "y": 6,
+          "kind": "fairway"
+        },
+        {
+          "x": 1,
+          "y": 7,
+          "kind": "fairway"
+        },
+        {
+          "x": 2,
+          "y": 7,
+          "kind": "fairway"
+        },
+        {
+          "x": 3,
+          "y": 7,
+          "kind": "fairway"
+        },
+        {
+          "x": 4,
+          "y": 7,
+          "kind": "fairway"
+        },
+        {
+          "x": 5,
+          "y": 7,
+          "kind": "fairway"
+        },
+        {
+          "x": 6,
+          "y": 7,
+          "kind": "fairway"
+        },
+        {
+          "x": 1,
+          "y": 8,
+          "kind": "fairway"
+        },
+        {
+          "x": 2,
+          "y": 8,
+          "kind": "fairway"
+        },
+        {
+          "x": 3,
+          "y": 8,
+          "kind": "fairway"
+        },
+        {
+          "x": 4,
+          "y": 8,
+          "kind": "fairway"
+        },
+        {
+          "x": 5,
+          "y": 8,
+          "kind": "fairway"
+        },
+        {
+          "x": 6,
+          "y": 8,
+          "kind": "fairway"
+        }
+      ],
+      "objects": [
+        {
+          "id": "tee",
+          "partId": "tee",
+          "x": 4,
+          "y": 7.5,
+          "rotation": 0,
+          "config": {}
+        },
+        {
+          "id": "cup",
+          "partId": "cup",
+          "x": 4,
+          "y": 2.5,
+          "rotation": 0,
+          "config": {}
+        },
+        {
+          "id": "edge-0",
+          "partId": "rail",
+          "x": 4,
+          "y": 0.92,
+          "rotation": 0,
+          "config": {
+            "length": 6.16
+          }
+        },
+        {
+          "id": "edge-1",
+          "partId": "rail",
+          "x": 4,
+          "y": 9.08,
+          "rotation": 0,
+          "config": {
+            "length": 6.16
+          }
+        },
+        {
+          "id": "edge-2",
+          "partId": "rail",
+          "x": 0.92,
+          "y": 2.96,
+          "rotation": 90,
+          "config": {
+            "length": 4.08
+          }
+        },
+        {
+          "id": "edge-3",
+          "partId": "rail",
+          "x": 0.92,
+          "y": 7.04,
+          "rotation": 90,
+          "config": {
+            "length": 4.08
+          }
+        },
+        {
+          "id": "edge-4",
+          "partId": "rail",
+          "x": 7.08,
+          "y": 2.96,
+          "rotation": 90,
+          "config": {
+            "length": 4.08
+          }
+        },
+        {
+          "id": "edge-5",
+          "partId": "rail",
+          "x": 7.08,
+          "y": 7.04,
+          "rotation": 90,
+          "config": {
+            "length": 4.08
+          }
+        },
+        {
+          "id": "garden-corner",
+          "partId": "corner",
+          "x": 1.4,
+          "y": 1.4,
+          "rotation": 90,
+          "config": {}
+        }
+      ],
+      "rewardPartIds": [
+        "tee",
+        "cup",
+        "fairway",
+        "rail",
+        "corner",
+        "diagonal"
+      ]
+    },
+    "replay": {
+      "physicsVersion": "rapier-deterministic-0.20.0-ig2",
+      "catalogVersion": "ig2",
+      "seed": 1,
+      "commands": [
+        {
+          "type": "shot",
+          "tick": 0,
+          "x": 0,
+          "y": -420
+        }
+      ],
+      "endTick": 205
+    },
+    "state": {
+      "tick": 205,
+      "position": {
+        "x": 4,
+        "y": 2.5
+      },
+      "velocity": {
+        "x": 0,
+        "y": 0
+      },
+      "elevation": 0,
+      "verticalVelocity": 0,
+      "grounded": true,
+      "strokes": 1,
+      "penalties": 0,
+      "status": "holed",
+      "events": [
+        {
+          "tick": 0,
+          "type": "shot"
+        },
+        {
+          "tick": 205,
+          "type": "cup",
+          "objectId": "cup"
+        }
+      ],
+      "switches": [],
+      "consumedPerks": [],
+      "movingObjects": {}
+    }
+  },
+  {
+    "id": "rail-ricochet",
+    "hole": {
+      "schemaVersion": 1,
+      "id": "hello-cup",
+      "version": 2,
+      "physicsVersion": "rapier-deterministic-0.20.0-ig2",
+      "catalogVersion": "ig2",
+      "title": "Hello, Cup",
+      "description": "Pull back from the ball and release. A gentle garden putt, with plenty of room to find your touch.",
+      "creatorId": "studio",
+      "creatorName": "infini.golf Studio",
+      "width": 8,
+      "height": 10,
+      "par": 2,
+      "theme": "garden",
+      "packId": "green-room",
+      "difficulty": "gentle",
+      "tags": [
+        "official"
+      ],
+      "surfaces": [
+        {
+          "x": 1,
+          "y": 1,
+          "kind": "fairway"
+        },
+        {
+          "x": 2,
+          "y": 1,
+          "kind": "fairway"
+        },
+        {
+          "x": 3,
+          "y": 1,
+          "kind": "fairway"
+        },
+        {
+          "x": 4,
+          "y": 1,
+          "kind": "fairway"
+        },
+        {
+          "x": 5,
+          "y": 1,
+          "kind": "fairway"
+        },
+        {
+          "x": 6,
+          "y": 1,
+          "kind": "fairway"
+        },
+        {
+          "x": 1,
+          "y": 2,
+          "kind": "fairway"
+        },
+        {
+          "x": 2,
+          "y": 2,
+          "kind": "fairway"
+        },
+        {
+          "x": 3,
+          "y": 2,
+          "kind": "fairway"
+        },
+        {
+          "x": 4,
+          "y": 2,
+          "kind": "fairway"
+        },
+        {
+          "x": 5,
+          "y": 2,
+          "kind": "fairway"
+        },
+        {
+          "x": 6,
+          "y": 2,
+          "kind": "fairway"
+        },
+        {
+          "x": 1,
+          "y": 3,
+          "kind": "fairway"
+        },
+        {
+          "x": 2,
+          "y": 3,
+          "kind": "fairway"
+        },
+        {
+          "x": 3,
+          "y": 3,
+          "kind": "fairway"
+        },
+        {
+          "x": 4,
+          "y": 3,
+          "kind": "fairway"
+        },
+        {
+          "x": 5,
+          "y": 3,
+          "kind": "fairway"
+        },
+        {
+          "x": 6,
+          "y": 3,
+          "kind": "fairway"
+        },
+        {
+          "x": 1,
+          "y": 4,
+          "kind": "fairway"
+        },
+        {
+          "x": 2,
+          "y": 4,
+          "kind": "fairway"
+        },
+        {
+          "x": 3,
+          "y": 4,
+          "kind": "fairway"
+        },
+        {
+          "x": 4,
+          "y": 4,
+          "kind": "fairway"
+        },
+        {
+          "x": 5,
+          "y": 4,
+          "kind": "fairway"
+        },
+        {
+          "x": 6,
+          "y": 4,
+          "kind": "fairway"
+        },
+        {
+          "x": 1,
+          "y": 5,
+          "kind": "fairway"
+        },
+        {
+          "x": 2,
+          "y": 5,
+          "kind": "fairway"
+        },
+        {
+          "x": 3,
+          "y": 5,
+          "kind": "fairway"
+        },
+        {
+          "x": 4,
+          "y": 5,
+          "kind": "fairway"
+        },
+        {
+          "x": 5,
+          "y": 5,
+          "kind": "fairway"
+        },
+        {
+          "x": 6,
+          "y": 5,
+          "kind": "fairway"
+        },
+        {
+          "x": 1,
+          "y": 6,
+          "kind": "fairway"
+        },
+        {
+          "x": 2,
+          "y": 6,
+          "kind": "fairway"
+        },
+        {
+          "x": 3,
+          "y": 6,
+          "kind": "fairway"
+        },
+        {
+          "x": 4,
+          "y": 6,
+          "kind": "fairway"
+        },
+        {
+          "x": 5,
+          "y": 6,
+          "kind": "fairway"
+        },
+        {
+          "x": 6,
+          "y": 6,
+          "kind": "fairway"
+        },
+        {
+          "x": 1,
+          "y": 7,
+          "kind": "fairway"
+        },
+        {
+          "x": 2,
+          "y": 7,
+          "kind": "fairway"
+        },
+        {
+          "x": 3,
+          "y": 7,
+          "kind": "fairway"
+        },
+        {
+          "x": 4,
+          "y": 7,
+          "kind": "fairway"
+        },
+        {
+          "x": 5,
+          "y": 7,
+          "kind": "fairway"
+        },
+        {
+          "x": 6,
+          "y": 7,
+          "kind": "fairway"
+        },
+        {
+          "x": 1,
+          "y": 8,
+          "kind": "fairway"
+        },
+        {
+          "x": 2,
+          "y": 8,
+          "kind": "fairway"
+        },
+        {
+          "x": 3,
+          "y": 8,
+          "kind": "fairway"
+        },
+        {
+          "x": 4,
+          "y": 8,
+          "kind": "fairway"
+        },
+        {
+          "x": 5,
+          "y": 8,
+          "kind": "fairway"
+        },
+        {
+          "x": 6,
+          "y": 8,
+          "kind": "fairway"
+        }
+      ],
+      "objects": [
+        {
+          "id": "tee",
+          "partId": "tee",
+          "x": 4,
+          "y": 7.5,
+          "rotation": 0,
+          "config": {}
+        },
+        {
+          "id": "cup",
+          "partId": "cup",
+          "x": 4,
+          "y": 2.5,
+          "rotation": 0,
+          "config": {}
+        },
+        {
+          "id": "edge-0",
+          "partId": "rail",
+          "x": 4,
+          "y": 0.92,
+          "rotation": 0,
+          "config": {
+            "length": 6.16
+          }
+        },
+        {
+          "id": "edge-1",
+          "partId": "rail",
+          "x": 4,
+          "y": 9.08,
+          "rotation": 0,
+          "config": {
+            "length": 6.16
+          }
+        },
+        {
+          "id": "edge-2",
+          "partId": "rail",
+          "x": 0.92,
+          "y": 2.96,
+          "rotation": 90,
+          "config": {
+            "length": 4.08
+          }
+        },
+        {
+          "id": "edge-3",
+          "partId": "rail",
+          "x": 0.92,
+          "y": 7.04,
+          "rotation": 90,
+          "config": {
+            "length": 4.08
+          }
+        },
+        {
+          "id": "edge-4",
+          "partId": "rail",
+          "x": 7.08,
+          "y": 2.96,
+          "rotation": 90,
+          "config": {
+            "length": 4.08
+          }
+        },
+        {
+          "id": "edge-5",
+          "partId": "rail",
+          "x": 7.08,
+          "y": 7.04,
+          "rotation": 90,
+          "config": {
+            "length": 4.08
+          }
+        },
+        {
+          "id": "garden-corner",
+          "partId": "corner",
+          "x": 1.4,
+          "y": 1.4,
+          "rotation": 90,
+          "config": {}
+        }
+      ],
+      "rewardPartIds": [
+        "tee",
+        "cup",
+        "fairway",
+        "rail",
+        "corner",
+        "diagonal"
+      ]
+    },
+    "replay": {
+      "physicsVersion": "rapier-deterministic-0.20.0-ig2",
+      "catalogVersion": "ig2",
+      "seed": 1,
+      "commands": [
+        {
+          "type": "shot",
+          "tick": 0,
+          "x": -600,
+          "y": -700
+        }
+      ],
+      "endTick": 1200
+    },
+    "state": {
+      "tick": 1200,
+      "position": {
+        "x": 5.199140548706055,
+        "y": 7.982628345489502
+      },
+      "velocity": {
+        "x": 0,
+        "y": 0
+      },
+      "elevation": 0,
+      "verticalVelocity": 0,
+      "grounded": true,
+      "strokes": 1,
+      "penalties": 0,
+      "status": "ready",
+      "events": [
+        {
+          "tick": 0,
+          "type": "shot"
+        },
+        {
+          "tick": 60,
+          "type": "rail",
+          "objectId": "edge-2"
+        },
+        {
+          "tick": 121,
+          "type": "rail",
+          "objectId": "edge-0"
+        },
+        {
+          "tick": 270,
+          "type": "rail",
+          "objectId": "edge-5"
+        }
+      ],
+      "switches": [],
+      "consumedPerks": [],
+      "movingObjects": {}
+    }
+  },
+  {
+    "id": "water-reset",
+    "hole": {
+      "schemaVersion": 1,
+      "id": "waterline",
+      "version": 2,
+      "physicsVersion": "rapier-deterministic-0.20.0-ig2",
+      "catalogVersion": "ig2",
+      "title": "Waterline",
+      "description": "The pond leaves a broad left bank and a narrow right passage. Choose your line before you pull.",
+      "creatorId": "studio",
+      "creatorName": "infini.golf Studio",
+      "width": 8,
+      "height": 10,
+      "par": 3,
+      "theme": "garden",
+      "packId": "green-room",
+      "difficulty": "gentle",
+      "tags": [
+        "official",
+        "alternate-route",
+        "water"
+      ],
+      "surfaces": [
+        {
+          "x": 1,
+          "y": 1,
+          "kind": "fairway"
+        },
+        {
+          "x": 2,
+          "y": 1,
+          "kind": "fairway"
+        },
+        {
+          "x": 3,
+          "y": 1,
+          "kind": "fairway"
+        },
+        {
+          "x": 4,
+          "y": 1,
+          "kind": "fairway"
+        },
+        {
+          "x": 5,
+          "y": 1,
+          "kind": "fairway"
+        },
+        {
+          "x": 6,
+          "y": 1,
+          "kind": "fairway"
+        },
+        {
+          "x": 1,
+          "y": 2,
+          "kind": "fairway"
+        },
+        {
+          "x": 2,
+          "y": 2,
+          "kind": "fairway"
+        },
+        {
+          "x": 3,
+          "y": 2,
+          "kind": "fairway"
+        },
+        {
+          "x": 4,
+          "y": 2,
+          "kind": "fairway"
+        },
+        {
+          "x": 5,
+          "y": 2,
+          "kind": "fairway"
+        },
+        {
+          "x": 6,
+          "y": 2,
+          "kind": "fairway"
+        },
+        {
+          "x": 1,
+          "y": 3,
+          "kind": "fairway"
+        },
+        {
+          "x": 2,
+          "y": 3,
+          "kind": "fairway"
+        },
+        {
+          "x": 3,
+          "y": 3,
+          "kind": "fairway"
+        },
+        {
+          "x": 4,
+          "y": 3,
+          "kind": "fairway"
+        },
+        {
+          "x": 5,
+          "y": 3,
+          "kind": "fairway"
+        },
+        {
+          "x": 6,
+          "y": 3,
+          "kind": "fairway"
+        },
+        {
+          "x": 1,
+          "y": 4,
+          "kind": "fairway"
+        },
+        {
+          "x": 2,
+          "y": 4,
+          "kind": "fairway"
+        },
+        {
+          "x": 3,
+          "y": 4,
+          "kind": "water"
+        },
+        {
+          "x": 4,
+          "y": 4,
+          "kind": "water"
+        },
+        {
+          "x": 5,
+          "y": 4,
+          "kind": "water"
+        },
+        {
+          "x": 6,
+          "y": 4,
+          "kind": "fairway"
+        },
+        {
+          "x": 1,
+          "y": 5,
+          "kind": "fairway"
+        },
+        {
+          "x": 2,
+          "y": 5,
+          "kind": "fairway"
+        },
+        {
+          "x": 3,
+          "y": 5,
+          "kind": "water"
+        },
+        {
+          "x": 4,
+          "y": 5,
+          "kind": "water"
+        },
+        {
+          "x": 5,
+          "y": 5,
+          "kind": "water"
+        },
+        {
+          "x": 6,
+          "y": 5,
+          "kind": "fairway"
+        },
+        {
+          "x": 1,
+          "y": 6,
+          "kind": "fairway"
+        },
+        {
+          "x": 2,
+          "y": 6,
+          "kind": "fairway"
+        },
+        {
+          "x": 3,
+          "y": 6,
+          "kind": "fairway"
+        },
+        {
+          "x": 4,
+          "y": 6,
+          "kind": "fairway"
+        },
+        {
+          "x": 5,
+          "y": 6,
+          "kind": "fairway"
+        },
+        {
+          "x": 6,
+          "y": 6,
+          "kind": "fairway"
+        },
+        {
+          "x": 1,
+          "y": 7,
+          "kind": "fairway"
+        },
+        {
+          "x": 2,
+          "y": 7,
+          "kind": "fairway"
+        },
+        {
+          "x": 3,
+          "y": 7,
+          "kind": "fairway"
+        },
+        {
+          "x": 4,
+          "y": 7,
+          "kind": "fairway"
+        },
+        {
+          "x": 5,
+          "y": 7,
+          "kind": "fairway"
+        },
+        {
+          "x": 6,
+          "y": 7,
+          "kind": "fairway"
+        },
+        {
+          "x": 1,
+          "y": 8,
+          "kind": "fairway"
+        },
+        {
+          "x": 2,
+          "y": 8,
+          "kind": "fairway"
+        },
+        {
+          "x": 3,
+          "y": 8,
+          "kind": "fairway"
+        },
+        {
+          "x": 4,
+          "y": 8,
+          "kind": "fairway"
+        },
+        {
+          "x": 5,
+          "y": 8,
+          "kind": "fairway"
+        },
+        {
+          "x": 6,
+          "y": 8,
+          "kind": "fairway"
+        }
+      ],
+      "objects": [
+        {
+          "id": "tee",
+          "partId": "tee",
+          "x": 3,
+          "y": 7.5,
+          "rotation": 0,
+          "config": {}
+        },
+        {
+          "id": "cup",
+          "partId": "cup",
+          "x": 5.5,
+          "y": 2.5,
+          "rotation": 0,
+          "config": {}
+        },
+        {
+          "id": "edge-0",
+          "partId": "rail",
+          "x": 4,
+          "y": 0.92,
+          "rotation": 0,
+          "config": {
+            "length": 6.16
+          }
+        },
+        {
+          "id": "edge-1",
+          "partId": "rail",
+          "x": 4,
+          "y": 9.08,
+          "rotation": 0,
+          "config": {
+            "length": 6.16
+          }
+        },
+        {
+          "id": "edge-2",
+          "partId": "rail",
+          "x": 0.92,
+          "y": 2.96,
+          "rotation": 90,
+          "config": {
+            "length": 4.08
+          }
+        },
+        {
+          "id": "edge-3",
+          "partId": "rail",
+          "x": 0.92,
+          "y": 7.04,
+          "rotation": 90,
+          "config": {
+            "length": 4.08
+          }
+        },
+        {
+          "id": "edge-4",
+          "partId": "rail",
+          "x": 7.08,
+          "y": 2.96,
+          "rotation": 90,
+          "config": {
+            "length": 4.08
+          }
+        },
+        {
+          "id": "edge-5",
+          "partId": "rail",
+          "x": 7.08,
+          "y": 7.04,
+          "rotation": 90,
+          "config": {
+            "length": 4.08
+          }
+        },
+        {
+          "id": "water-bank",
+          "partId": "diagonal",
+          "x": 1.6,
+          "y": 2,
+          "rotation": 45,
+          "config": {
+            "length": 1.2
+          }
+        }
+      ],
+      "rewardPartIds": [
+        "water"
+      ]
+    },
+    "replay": {
+      "physicsVersion": "rapier-deterministic-0.20.0-ig2",
+      "catalogVersion": "ig2",
+      "seed": 1,
+      "commands": [
+        {
+          "type": "shot",
+          "tick": 0,
+          "x": 100,
+          "y": -400
+        }
+      ],
+      "endTick": 600
+    },
+    "state": {
+      "tick": 600,
+      "position": {
+        "x": 3,
+        "y": 7.5
+      },
+      "velocity": {
+        "x": 0,
+        "y": 0
+      },
+      "elevation": 0,
+      "verticalVelocity": 0,
+      "grounded": true,
+      "strokes": 2,
+      "penalties": 1,
+      "status": "ready",
+      "events": [
+        {
+          "tick": 0,
+          "type": "shot"
+        },
+        {
+          "tick": 50,
+          "type": "penalty"
+        },
+        {
+          "tick": 50,
+          "type": "water"
+        }
+      ],
+      "switches": [],
+      "consumedPerks": [],
+      "movingObjects": {}
+    }
+  },
+  {
+    "id": "portal-transfer",
+    "hole": {
+      "schemaVersion": 1,
+      "id": "shortcut-department",
+      "version": 2,
+      "physicsVersion": "rapier-deterministic-0.20.0-ig2",
+      "catalogVersion": "ig2",
+      "title": "Shortcut Department",
+      "description": "Enter the violet ring and leave heading along the exit arrow. Walk the ball around for a longer route.",
+      "creatorId": "studio",
+      "creatorName": "infini.golf Studio",
+      "width": 8,
+      "height": 10,
+      "par": 3,
+      "theme": "clockwork",
+      "packId": "clockwork-garden",
+      "difficulty": "medium",
+      "tags": [
+        "official",
+        "alternate-route",
+        "portal"
+      ],
+      "surfaces": [
+        {
+          "x": 1,
+          "y": 1,
+          "kind": "fairway"
+        },
+        {
+          "x": 2,
+          "y": 1,
+          "kind": "fairway"
+        },
+        {
+          "x": 3,
+          "y": 1,
+          "kind": "fairway"
+        },
+        {
+          "x": 4,
+          "y": 1,
+          "kind": "fairway"
+        },
+        {
+          "x": 5,
+          "y": 1,
+          "kind": "fairway"
+        },
+        {
+          "x": 6,
+          "y": 1,
+          "kind": "fairway"
+        },
+        {
+          "x": 1,
+          "y": 2,
+          "kind": "fairway"
+        },
+        {
+          "x": 2,
+          "y": 2,
+          "kind": "fairway"
+        },
+        {
+          "x": 3,
+          "y": 2,
+          "kind": "fairway"
+        },
+        {
+          "x": 4,
+          "y": 2,
+          "kind": "fairway"
+        },
+        {
+          "x": 5,
+          "y": 2,
+          "kind": "fairway"
+        },
+        {
+          "x": 6,
+          "y": 2,
+          "kind": "fairway"
+        },
+        {
+          "x": 1,
+          "y": 3,
+          "kind": "fairway"
+        },
+        {
+          "x": 2,
+          "y": 3,
+          "kind": "fairway"
+        },
+        {
+          "x": 3,
+          "y": 3,
+          "kind": "fairway"
+        },
+        {
+          "x": 4,
+          "y": 3,
+          "kind": "fairway"
+        },
+        {
+          "x": 5,
+          "y": 3,
+          "kind": "fairway"
+        },
+        {
+          "x": 6,
+          "y": 3,
+          "kind": "fairway"
+        },
+        {
+          "x": 1,
+          "y": 4,
+          "kind": "fairway"
+        },
+        {
+          "x": 2,
+          "y": 4,
+          "kind": "fairway"
+        },
+        {
+          "x": 3,
+          "y": 4,
+          "kind": "fairway"
+        },
+        {
+          "x": 4,
+          "y": 4,
+          "kind": "fairway"
+        },
+        {
+          "x": 5,
+          "y": 4,
+          "kind": "fairway"
+        },
+        {
+          "x": 6,
+          "y": 4,
+          "kind": "fairway"
+        },
+        {
+          "x": 1,
+          "y": 5,
+          "kind": "fairway"
+        },
+        {
+          "x": 2,
+          "y": 5,
+          "kind": "fairway"
+        },
+        {
+          "x": 3,
+          "y": 5,
+          "kind": "fairway"
+        },
+        {
+          "x": 4,
+          "y": 5,
+          "kind": "fairway"
+        },
+        {
+          "x": 5,
+          "y": 5,
+          "kind": "fairway"
+        },
+        {
+          "x": 6,
+          "y": 5,
+          "kind": "fairway"
+        },
+        {
+          "x": 1,
+          "y": 6,
+          "kind": "fairway"
+        },
+        {
+          "x": 2,
+          "y": 6,
+          "kind": "fairway"
+        },
+        {
+          "x": 3,
+          "y": 6,
+          "kind": "fairway"
+        },
+        {
+          "x": 4,
+          "y": 6,
+          "kind": "fairway"
+        },
+        {
+          "x": 5,
+          "y": 6,
+          "kind": "fairway"
+        },
+        {
+          "x": 6,
+          "y": 6,
+          "kind": "fairway"
+        },
+        {
+          "x": 1,
+          "y": 7,
+          "kind": "fairway"
+        },
+        {
+          "x": 2,
+          "y": 7,
+          "kind": "fairway"
+        },
+        {
+          "x": 3,
+          "y": 7,
+          "kind": "fairway"
+        },
+        {
+          "x": 4,
+          "y": 7,
+          "kind": "fairway"
+        },
+        {
+          "x": 5,
+          "y": 7,
+          "kind": "fairway"
+        },
+        {
+          "x": 6,
+          "y": 7,
+          "kind": "fairway"
+        },
+        {
+          "x": 1,
+          "y": 8,
+          "kind": "fairway"
+        },
+        {
+          "x": 2,
+          "y": 8,
+          "kind": "fairway"
+        },
+        {
+          "x": 3,
+          "y": 8,
+          "kind": "fairway"
+        },
+        {
+          "x": 4,
+          "y": 8,
+          "kind": "fairway"
+        },
+        {
+          "x": 5,
+          "y": 8,
+          "kind": "fairway"
+        },
+        {
+          "x": 6,
+          "y": 8,
+          "kind": "fairway"
+        }
+      ],
+      "objects": [
+        {
+          "id": "tee",
+          "partId": "tee",
+          "x": 2,
+          "y": 7.5,
+          "rotation": 0,
+          "config": {}
+        },
+        {
+          "id": "cup",
+          "partId": "cup",
+          "x": 6,
+          "y": 2.5,
+          "rotation": 0,
+          "config": {}
+        },
+        {
+          "id": "edge-0",
+          "partId": "rail",
+          "x": 4,
+          "y": 0.92,
+          "rotation": 0,
+          "config": {
+            "length": 6.16
+          }
+        },
+        {
+          "id": "edge-1",
+          "partId": "rail",
+          "x": 4,
+          "y": 9.08,
+          "rotation": 0,
+          "config": {
+            "length": 6.16
+          }
+        },
+        {
+          "id": "edge-2",
+          "partId": "rail",
+          "x": 0.92,
+          "y": 2.96,
+          "rotation": 90,
+          "config": {
+            "length": 4.08
+          }
+        },
+        {
+          "id": "edge-3",
+          "partId": "rail",
+          "x": 0.92,
+          "y": 7.04,
+          "rotation": 90,
+          "config": {
+            "length": 4.08
+          }
+        },
+        {
+          "id": "edge-4",
+          "partId": "rail",
+          "x": 7.08,
+          "y": 2.96,
+          "rotation": 90,
+          "config": {
+            "length": 4.08
+          }
+        },
+        {
+          "id": "edge-5",
+          "partId": "rail",
+          "x": 7.08,
+          "y": 7.04,
+          "rotation": 90,
+          "config": {
+            "length": 4.08
+          }
+        },
+        {
+          "id": "shortcut-in",
+          "partId": "portal",
+          "x": 2,
+          "y": 5.5,
+          "rotation": 270,
+          "config": {
+            "linkId": "shortcut-out"
+          }
+        },
+        {
+          "id": "shortcut-out",
+          "partId": "portal",
+          "x": 6,
+          "y": 4.5,
+          "rotation": 270,
+          "config": {
+            "linkId": "shortcut-in"
+          }
+        },
+        {
+          "id": "shortcut-divider",
+          "partId": "rail",
+          "x": 4,
+          "y": 5,
+          "rotation": 90,
+          "config": {
+            "length": 3
+          }
+        }
+      ],
+      "rewardPartIds": [
+        "portal"
+      ]
+    },
+    "replay": {
+      "physicsVersion": "rapier-deterministic-0.20.0-ig2",
+      "catalogVersion": "ig2",
+      "seed": 1,
+      "commands": [
+        {
+          "type": "shot",
+          "tick": 0,
+          "x": 0,
+          "y": -400
+        }
+      ],
+      "endTick": 102
+    },
+    "state": {
+      "tick": 102,
+      "position": {
+        "x": 6,
+        "y": 2.5
+      },
+      "velocity": {
+        "x": 0,
+        "y": 0
+      },
+      "elevation": 0,
+      "verticalVelocity": 0,
+      "grounded": true,
+      "strokes": 1,
+      "penalties": 0,
+      "status": "holed",
+      "events": [
+        {
+          "tick": 0,
+          "type": "shot"
+        },
+        {
+          "tick": 56,
+          "type": "portal",
+          "objectId": "shortcut-in"
+        },
+        {
+          "tick": 102,
+          "type": "cup",
+          "objectId": "cup"
+        }
+      ],
+      "switches": [],
+      "consumedPerks": [],
+      "movingObjects": {}
+    }
+  },
+  {
+    "id": "moving-spinner",
+    "hole": {
+      "schemaVersion": 1,
+      "id": "spin-class",
+      "version": 2,
+      "physicsVersion": "rapier-deterministic-0.20.0-ig2",
+      "catalogVersion": "ig2",
+      "title": "Spin Class",
+      "description": "Watch the golden bar rotate. There is room to recover on either side.",
+      "creatorId": "studio",
+      "creatorName": "infini.golf Studio",
+      "width": 8,
+      "height": 10,
+      "par": 4,
+      "theme": "boardwalk",
+      "packId": "boardwalk",
+      "difficulty": "medium",
+      "tags": [
+        "official"
+      ],
+      "surfaces": [
+        {
+          "x": 1,
+          "y": 1,
+          "kind": "fairway"
+        },
+        {
+          "x": 2,
+          "y": 1,
+          "kind": "fairway"
+        },
+        {
+          "x": 3,
+          "y": 1,
+          "kind": "fairway"
+        },
+        {
+          "x": 4,
+          "y": 1,
+          "kind": "fairway"
+        },
+        {
+          "x": 5,
+          "y": 1,
+          "kind": "fairway"
+        },
+        {
+          "x": 6,
+          "y": 1,
+          "kind": "fairway"
+        },
+        {
+          "x": 1,
+          "y": 2,
+          "kind": "fairway"
+        },
+        {
+          "x": 2,
+          "y": 2,
+          "kind": "fairway"
+        },
+        {
+          "x": 3,
+          "y": 2,
+          "kind": "fairway"
+        },
+        {
+          "x": 4,
+          "y": 2,
+          "kind": "fairway"
+        },
+        {
+          "x": 5,
+          "y": 2,
+          "kind": "fairway"
+        },
+        {
+          "x": 6,
+          "y": 2,
+          "kind": "fairway"
+        },
+        {
+          "x": 1,
+          "y": 3,
+          "kind": "fairway"
+        },
+        {
+          "x": 2,
+          "y": 3,
+          "kind": "fairway"
+        },
+        {
+          "x": 3,
+          "y": 3,
+          "kind": "fairway"
+        },
+        {
+          "x": 4,
+          "y": 3,
+          "kind": "fairway"
+        },
+        {
+          "x": 5,
+          "y": 3,
+          "kind": "fairway"
+        },
+        {
+          "x": 6,
+          "y": 3,
+          "kind": "fairway"
+        },
+        {
+          "x": 1,
+          "y": 4,
+          "kind": "fairway"
+        },
+        {
+          "x": 2,
+          "y": 4,
+          "kind": "fairway"
+        },
+        {
+          "x": 3,
+          "y": 4,
+          "kind": "fairway"
+        },
+        {
+          "x": 4,
+          "y": 4,
+          "kind": "fairway"
+        },
+        {
+          "x": 5,
+          "y": 4,
+          "kind": "fairway"
+        },
+        {
+          "x": 6,
+          "y": 4,
+          "kind": "fairway"
+        },
+        {
+          "x": 1,
+          "y": 5,
+          "kind": "fairway"
+        },
+        {
+          "x": 2,
+          "y": 5,
+          "kind": "fairway"
+        },
+        {
+          "x": 3,
+          "y": 5,
+          "kind": "fairway"
+        },
+        {
+          "x": 4,
+          "y": 5,
+          "kind": "fairway"
+        },
+        {
+          "x": 5,
+          "y": 5,
+          "kind": "fairway"
+        },
+        {
+          "x": 6,
+          "y": 5,
+          "kind": "fairway"
+        },
+        {
+          "x": 1,
+          "y": 6,
+          "kind": "fairway"
+        },
+        {
+          "x": 2,
+          "y": 6,
+          "kind": "fairway"
+        },
+        {
+          "x": 3,
+          "y": 6,
+          "kind": "fairway"
+        },
+        {
+          "x": 4,
+          "y": 6,
+          "kind": "fairway"
+        },
+        {
+          "x": 5,
+          "y": 6,
+          "kind": "fairway"
+        },
+        {
+          "x": 6,
+          "y": 6,
+          "kind": "fairway"
+        },
+        {
+          "x": 1,
+          "y": 7,
+          "kind": "fairway"
+        },
+        {
+          "x": 2,
+          "y": 7,
+          "kind": "fairway"
+        },
+        {
+          "x": 3,
+          "y": 7,
+          "kind": "fairway"
+        },
+        {
+          "x": 4,
+          "y": 7,
+          "kind": "fairway"
+        },
+        {
+          "x": 5,
+          "y": 7,
+          "kind": "fairway"
+        },
+        {
+          "x": 6,
+          "y": 7,
+          "kind": "fairway"
+        },
+        {
+          "x": 1,
+          "y": 8,
+          "kind": "fairway"
+        },
+        {
+          "x": 2,
+          "y": 8,
+          "kind": "fairway"
+        },
+        {
+          "x": 3,
+          "y": 8,
+          "kind": "fairway"
+        },
+        {
+          "x": 4,
+          "y": 8,
+          "kind": "fairway"
+        },
+        {
+          "x": 5,
+          "y": 8,
+          "kind": "fairway"
+        },
+        {
+          "x": 6,
+          "y": 8,
+          "kind": "fairway"
+        }
+      ],
+      "objects": [
+        {
+          "id": "tee",
+          "partId": "tee",
+          "x": 4,
+          "y": 7.5,
+          "rotation": 0,
+          "config": {}
+        },
+        {
+          "id": "cup",
+          "partId": "cup",
+          "x": 4,
+          "y": 2.5,
+          "rotation": 0,
+          "config": {}
+        },
+        {
+          "id": "edge-0",
+          "partId": "rail",
+          "x": 4,
+          "y": 0.92,
+          "rotation": 0,
+          "config": {
+            "length": 6.16
+          }
+        },
+        {
+          "id": "edge-1",
+          "partId": "rail",
+          "x": 4,
+          "y": 9.08,
+          "rotation": 0,
+          "config": {
+            "length": 6.16
+          }
+        },
+        {
+          "id": "edge-2",
+          "partId": "rail",
+          "x": 0.92,
+          "y": 2.96,
+          "rotation": 90,
+          "config": {
+            "length": 4.08
+          }
+        },
+        {
+          "id": "edge-3",
+          "partId": "rail",
+          "x": 0.92,
+          "y": 7.04,
+          "rotation": 90,
+          "config": {
+            "length": 4.08
+          }
+        },
+        {
+          "id": "edge-4",
+          "partId": "rail",
+          "x": 7.08,
+          "y": 2.96,
+          "rotation": 90,
+          "config": {
+            "length": 4.08
+          }
+        },
+        {
+          "id": "edge-5",
+          "partId": "rail",
+          "x": 7.08,
+          "y": 7.04,
+          "rotation": 90,
+          "config": {
+            "length": 4.08
+          }
+        },
+        {
+          "id": "class-spinner",
+          "partId": "spinner",
+          "x": 4,
+          "y": 5,
+          "rotation": 0,
+          "config": {
+            "speed": "slow",
+            "length": 2.4
+          }
+        }
+      ],
+      "rewardPartIds": [
+        "spinner"
+      ]
+    },
+    "replay": {
+      "physicsVersion": "rapier-deterministic-0.20.0-ig2",
+      "catalogVersion": "ig2",
+      "seed": 1,
+      "commands": [
+        {
+          "type": "shot",
+          "tick": 0,
+          "x": 0,
+          "y": -500
+        }
+      ],
+      "endTick": 1200
+    },
+    "state": {
+      "tick": 1200,
+      "position": {
+        "x": 2.5993499755859375,
+        "y": 7.98514986038208
+      },
+      "velocity": {
+        "x": 0,
+        "y": 0
+      },
+      "elevation": 0,
+      "verticalVelocity": 0,
+      "grounded": true,
+      "strokes": 1,
+      "penalties": 0,
+      "status": "ready",
+      "events": [
+        {
+          "tick": 0,
+          "type": "shot"
+        },
+        {
+          "tick": 60,
+          "type": "rail",
+          "objectId": "class-spinner"
+        }
+      ],
+      "switches": [],
+      "consumedPerks": [],
+      "movingObjects": {
+        "class-spinner": {
+          "x": 4,
+          "y": 5,
+          "rotation": 240,
+          "elevation": 0
+        }
+      }
+    }
+  },
+  {
+    "id": "switch-gate",
+    "hole": {
+      "schemaVersion": 1,
+      "id": "switch-sides",
+      "version": 2,
+      "physicsVersion": "rapier-deterministic-0.20.0-ig2",
+      "catalogVersion": "ig2",
+      "title": "Switch Sides",
+      "description": "Touch the gold pressure plate. Its matching door stays open for the rest of this attempt.",
+      "creatorId": "studio",
+      "creatorName": "infini.golf Studio",
+      "width": 8,
+      "height": 10,
+      "par": 4,
+      "theme": "clockwork",
+      "packId": "clockwork-garden",
+      "difficulty": "medium",
+      "tags": [
+        "official"
+      ],
+      "surfaces": [
+        {
+          "x": 1,
+          "y": 1,
+          "kind": "fairway"
+        },
+        {
+          "x": 2,
+          "y": 1,
+          "kind": "fairway"
+        },
+        {
+          "x": 3,
+          "y": 1,
+          "kind": "fairway"
+        },
+        {
+          "x": 4,
+          "y": 1,
+          "kind": "fairway"
+        },
+        {
+          "x": 5,
+          "y": 1,
+          "kind": "fairway"
+        },
+        {
+          "x": 6,
+          "y": 1,
+          "kind": "fairway"
+        },
+        {
+          "x": 1,
+          "y": 2,
+          "kind": "fairway"
+        },
+        {
+          "x": 2,
+          "y": 2,
+          "kind": "fairway"
+        },
+        {
+          "x": 3,
+          "y": 2,
+          "kind": "fairway"
+        },
+        {
+          "x": 4,
+          "y": 2,
+          "kind": "fairway"
+        },
+        {
+          "x": 5,
+          "y": 2,
+          "kind": "fairway"
+        },
+        {
+          "x": 6,
+          "y": 2,
+          "kind": "fairway"
+        },
+        {
+          "x": 1,
+          "y": 3,
+          "kind": "fairway"
+        },
+        {
+          "x": 2,
+          "y": 3,
+          "kind": "fairway"
+        },
+        {
+          "x": 3,
+          "y": 3,
+          "kind": "fairway"
+        },
+        {
+          "x": 4,
+          "y": 3,
+          "kind": "fairway"
+        },
+        {
+          "x": 5,
+          "y": 3,
+          "kind": "fairway"
+        },
+        {
+          "x": 6,
+          "y": 3,
+          "kind": "fairway"
+        },
+        {
+          "x": 1,
+          "y": 4,
+          "kind": "fairway"
+        },
+        {
+          "x": 2,
+          "y": 4,
+          "kind": "fairway"
+        },
+        {
+          "x": 3,
+          "y": 4,
+          "kind": "fairway"
+        },
+        {
+          "x": 4,
+          "y": 4,
+          "kind": "fairway"
+        },
+        {
+          "x": 5,
+          "y": 4,
+          "kind": "fairway"
+        },
+        {
+          "x": 6,
+          "y": 4,
+          "kind": "fairway"
+        },
+        {
+          "x": 1,
+          "y": 5,
+          "kind": "fairway"
+        },
+        {
+          "x": 2,
+          "y": 5,
+          "kind": "fairway"
+        },
+        {
+          "x": 3,
+          "y": 5,
+          "kind": "fairway"
+        },
+        {
+          "x": 4,
+          "y": 5,
+          "kind": "fairway"
+        },
+        {
+          "x": 5,
+          "y": 5,
+          "kind": "fairway"
+        },
+        {
+          "x": 6,
+          "y": 5,
+          "kind": "fairway"
+        },
+        {
+          "x": 1,
+          "y": 6,
+          "kind": "fairway"
+        },
+        {
+          "x": 2,
+          "y": 6,
+          "kind": "fairway"
+        },
+        {
+          "x": 3,
+          "y": 6,
+          "kind": "fairway"
+        },
+        {
+          "x": 4,
+          "y": 6,
+          "kind": "fairway"
+        },
+        {
+          "x": 5,
+          "y": 6,
+          "kind": "fairway"
+        },
+        {
+          "x": 6,
+          "y": 6,
+          "kind": "fairway"
+        },
+        {
+          "x": 1,
+          "y": 7,
+          "kind": "fairway"
+        },
+        {
+          "x": 2,
+          "y": 7,
+          "kind": "fairway"
+        },
+        {
+          "x": 3,
+          "y": 7,
+          "kind": "fairway"
+        },
+        {
+          "x": 4,
+          "y": 7,
+          "kind": "fairway"
+        },
+        {
+          "x": 5,
+          "y": 7,
+          "kind": "fairway"
+        },
+        {
+          "x": 6,
+          "y": 7,
+          "kind": "fairway"
+        },
+        {
+          "x": 1,
+          "y": 8,
+          "kind": "fairway"
+        },
+        {
+          "x": 2,
+          "y": 8,
+          "kind": "fairway"
+        },
+        {
+          "x": 3,
+          "y": 8,
+          "kind": "fairway"
+        },
+        {
+          "x": 4,
+          "y": 8,
+          "kind": "fairway"
+        },
+        {
+          "x": 5,
+          "y": 8,
+          "kind": "fairway"
+        },
+        {
+          "x": 6,
+          "y": 8,
+          "kind": "fairway"
+        }
+      ],
+      "objects": [
+        {
+          "id": "tee",
+          "partId": "tee",
+          "x": 4,
+          "y": 7.5,
+          "rotation": 0,
+          "config": {}
+        },
+        {
+          "id": "cup",
+          "partId": "cup",
+          "x": 4,
+          "y": 2.5,
+          "rotation": 0,
+          "config": {}
+        },
+        {
+          "id": "edge-0",
+          "partId": "rail",
+          "x": 4,
+          "y": 0.92,
+          "rotation": 0,
+          "config": {
+            "length": 6.16
+          }
+        },
+        {
+          "id": "edge-1",
+          "partId": "rail",
+          "x": 4,
+          "y": 9.08,
+          "rotation": 0,
+          "config": {
+            "length": 6.16
+          }
+        },
+        {
+          "id": "edge-2",
+          "partId": "rail",
+          "x": 0.92,
+          "y": 2.96,
+          "rotation": 90,
+          "config": {
+            "length": 4.08
+          }
+        },
+        {
+          "id": "edge-3",
+          "partId": "rail",
+          "x": 0.92,
+          "y": 7.04,
+          "rotation": 90,
+          "config": {
+            "length": 4.08
+          }
+        },
+        {
+          "id": "edge-4",
+          "partId": "rail",
+          "x": 7.08,
+          "y": 2.96,
+          "rotation": 90,
+          "config": {
+            "length": 4.08
+          }
+        },
+        {
+          "id": "edge-5",
+          "partId": "rail",
+          "x": 7.08,
+          "y": 7.04,
+          "rotation": 90,
+          "config": {
+            "length": 4.08
+          }
+        },
+        {
+          "id": "first-switch",
+          "partId": "switch",
+          "x": 4,
+          "y": 6.3,
+          "rotation": 0,
+          "config": {}
+        },
+        {
+          "id": "first-gate",
+          "partId": "gate",
+          "x": 4,
+          "y": 4.4,
+          "rotation": 0,
+          "config": {
+            "length": 6,
+            "linkId": "first-switch"
+          }
+        }
+      ],
+      "rewardPartIds": [
+        "switch",
+        "gate"
+      ]
+    },
+    "replay": {
+      "physicsVersion": "rapier-deterministic-0.20.0-ig2",
+      "catalogVersion": "ig2",
+      "seed": 1,
+      "commands": [
+        {
+          "type": "shot",
+          "tick": 0,
+          "x": 0,
+          "y": -420
+        }
+      ],
+      "endTick": 205
+    },
+    "state": {
+      "tick": 205,
+      "position": {
+        "x": 4,
+        "y": 2.5
+      },
+      "velocity": {
+        "x": 0,
+        "y": 0
+      },
+      "elevation": 0,
+      "verticalVelocity": 0,
+      "grounded": true,
+      "strokes": 1,
+      "penalties": 0,
+      "status": "holed",
+      "events": [
+        {
+          "tick": 0,
+          "type": "shot"
+        },
+        {
+          "tick": 24,
+          "type": "switch",
+          "objectId": "first-switch"
+        },
+        {
+          "tick": 205,
+          "type": "cup",
+          "objectId": "cup"
+        }
+      ],
+      "switches": [
+        "first-switch"
+      ],
+      "consumedPerks": [],
+      "movingObjects": {}
+    }
+  },
+  {
+    "id": "ramp-ascent",
+    "hole": {
+      "schemaVersion": 1,
+      "id": "uphill-garden",
+      "version": 1,
+      "physicsVersion": "rapier-deterministic-0.20.0-ig2",
+      "catalogVersion": "ig2",
+      "title": "Uphill Garden",
+      "description": "A broad ramp leads to a raised cup. Clear this gentle lesson to add all four new toys to your toolbox.",
+      "creatorId": "studio",
+      "creatorName": "infini.golf Studio",
+      "width": 10,
+      "height": 10,
+      "par": 3,
+      "theme": "garden",
+      "packId": "up-and-away",
+      "difficulty": "gentle",
+      "tags": [
+        "official",
+        "elevation",
+        "ramp"
+      ],
+      "surfaces": [
+        {
+          "x": 1,
+          "y": 1,
+          "kind": "fairway",
+          "elevation": 1
+        },
+        {
+          "x": 2,
+          "y": 1,
+          "kind": "fairway",
+          "elevation": 1
+        },
+        {
+          "x": 3,
+          "y": 1,
+          "kind": "fairway",
+          "elevation": 1
+        },
+        {
+          "x": 4,
+          "y": 1,
+          "kind": "fairway",
+          "elevation": 1
+        },
+        {
+          "x": 5,
+          "y": 1,
+          "kind": "fairway",
+          "elevation": 1
+        },
+        {
+          "x": 6,
+          "y": 1,
+          "kind": "fairway",
+          "elevation": 1
+        },
+        {
+          "x": 7,
+          "y": 1,
+          "kind": "fairway",
+          "elevation": 1
+        },
+        {
+          "x": 8,
+          "y": 1,
+          "kind": "fairway",
+          "elevation": 1
+        },
+        {
+          "x": 1,
+          "y": 2,
+          "kind": "fairway",
+          "elevation": 1
+        },
+        {
+          "x": 2,
+          "y": 2,
+          "kind": "fairway",
+          "elevation": 1
+        },
+        {
+          "x": 3,
+          "y": 2,
+          "kind": "fairway",
+          "elevation": 1
+        },
+        {
+          "x": 4,
+          "y": 2,
+          "kind": "fairway",
+          "elevation": 1
+        },
+        {
+          "x": 5,
+          "y": 2,
+          "kind": "fairway",
+          "elevation": 1
+        },
+        {
+          "x": 6,
+          "y": 2,
+          "kind": "fairway",
+          "elevation": 1
+        },
+        {
+          "x": 7,
+          "y": 2,
+          "kind": "fairway",
+          "elevation": 1
+        },
+        {
+          "x": 8,
+          "y": 2,
+          "kind": "fairway",
+          "elevation": 1
+        },
+        {
+          "x": 1,
+          "y": 3,
+          "kind": "fairway",
+          "elevation": 1
+        },
+        {
+          "x": 2,
+          "y": 3,
+          "kind": "fairway",
+          "elevation": 1
+        },
+        {
+          "x": 3,
+          "y": 3,
+          "kind": "fairway",
+          "elevation": 1
+        },
+        {
+          "x": 4,
+          "y": 3,
+          "kind": "fairway",
+          "elevation": 1
+        },
+        {
+          "x": 5,
+          "y": 3,
+          "kind": "fairway",
+          "elevation": 1
+        },
+        {
+          "x": 6,
+          "y": 3,
+          "kind": "fairway",
+          "elevation": 1
+        },
+        {
+          "x": 7,
+          "y": 3,
+          "kind": "fairway",
+          "elevation": 1
+        },
+        {
+          "x": 8,
+          "y": 3,
+          "kind": "fairway",
+          "elevation": 1
+        },
+        {
+          "x": 1,
+          "y": 4,
+          "kind": "fairway"
+        },
+        {
+          "x": 2,
+          "y": 4,
+          "kind": "fairway"
+        },
+        {
+          "x": 3,
+          "y": 4,
+          "kind": "fairway"
+        },
+        {
+          "x": 4,
+          "y": 4,
+          "kind": "fairway"
+        },
+        {
+          "x": 5,
+          "y": 4,
+          "kind": "fairway"
+        },
+        {
+          "x": 6,
+          "y": 4,
+          "kind": "fairway"
+        },
+        {
+          "x": 7,
+          "y": 4,
+          "kind": "fairway"
+        },
+        {
+          "x": 8,
+          "y": 4,
+          "kind": "fairway"
+        },
+        {
+          "x": 1,
+          "y": 5,
+          "kind": "fairway"
+        },
+        {
+          "x": 2,
+          "y": 5,
+          "kind": "fairway"
+        },
+        {
+          "x": 3,
+          "y": 5,
+          "kind": "fairway"
+        },
+        {
+          "x": 4,
+          "y": 5,
+          "kind": "fairway"
+        },
+        {
+          "x": 5,
+          "y": 5,
+          "kind": "fairway"
+        },
+        {
+          "x": 6,
+          "y": 5,
+          "kind": "fairway"
+        },
+        {
+          "x": 7,
+          "y": 5,
+          "kind": "fairway"
+        },
+        {
+          "x": 8,
+          "y": 5,
+          "kind": "fairway"
+        },
+        {
+          "x": 1,
+          "y": 6,
+          "kind": "fairway"
+        },
+        {
+          "x": 2,
+          "y": 6,
+          "kind": "fairway"
+        },
+        {
+          "x": 3,
+          "y": 6,
+          "kind": "fairway"
+        },
+        {
+          "x": 4,
+          "y": 6,
+          "kind": "fairway"
+        },
+        {
+          "x": 5,
+          "y": 6,
+          "kind": "fairway"
+        },
+        {
+          "x": 6,
+          "y": 6,
+          "kind": "fairway"
+        },
+        {
+          "x": 7,
+          "y": 6,
+          "kind": "fairway"
+        },
+        {
+          "x": 8,
+          "y": 6,
+          "kind": "fairway"
+        },
+        {
+          "x": 1,
+          "y": 7,
+          "kind": "fairway"
+        },
+        {
+          "x": 2,
+          "y": 7,
+          "kind": "fairway"
+        },
+        {
+          "x": 3,
+          "y": 7,
+          "kind": "fairway"
+        },
+        {
+          "x": 4,
+          "y": 7,
+          "kind": "fairway"
+        },
+        {
+          "x": 5,
+          "y": 7,
+          "kind": "fairway"
+        },
+        {
+          "x": 6,
+          "y": 7,
+          "kind": "fairway"
+        },
+        {
+          "x": 7,
+          "y": 7,
+          "kind": "fairway"
+        },
+        {
+          "x": 8,
+          "y": 7,
+          "kind": "fairway"
+        },
+        {
+          "x": 1,
+          "y": 8,
+          "kind": "fairway"
+        },
+        {
+          "x": 2,
+          "y": 8,
+          "kind": "fairway"
+        },
+        {
+          "x": 3,
+          "y": 8,
+          "kind": "fairway"
+        },
+        {
+          "x": 4,
+          "y": 8,
+          "kind": "fairway"
+        },
+        {
+          "x": 5,
+          "y": 8,
+          "kind": "fairway"
+        },
+        {
+          "x": 6,
+          "y": 8,
+          "kind": "fairway"
+        },
+        {
+          "x": 7,
+          "y": 8,
+          "kind": "fairway"
+        },
+        {
+          "x": 8,
+          "y": 8,
+          "kind": "fairway"
+        }
+      ],
+      "objects": [
+        {
+          "id": "tee",
+          "partId": "tee",
+          "x": 5,
+          "y": 8,
+          "rotation": 0,
+          "config": {}
+        },
+        {
+          "id": "cup",
+          "partId": "cup",
+          "x": 5,
+          "y": 2.5,
+          "rotation": 0,
+          "config": {}
+        },
+        {
+          "id": "edge-0",
+          "partId": "rail",
+          "x": 2.96,
+          "y": 0.92,
+          "rotation": 0,
+          "config": {
+            "length": 4.08
+          },
+          "elevation": 1
+        },
+        {
+          "id": "edge-1",
+          "partId": "rail",
+          "x": 7.04,
+          "y": 0.92,
+          "rotation": 0,
+          "config": {
+            "length": 4.08
+          },
+          "elevation": 1
+        },
+        {
+          "id": "edge-2",
+          "partId": "rail",
+          "x": 2.96,
+          "y": 9.08,
+          "rotation": 0,
+          "config": {
+            "length": 4.08
+          }
+        },
+        {
+          "id": "edge-3",
+          "partId": "rail",
+          "x": 7.04,
+          "y": 9.08,
+          "rotation": 0,
+          "config": {
+            "length": 4.08
+          }
+        },
+        {
+          "id": "edge-4",
+          "partId": "rail",
+          "x": 0.92,
+          "y": 2.96,
+          "rotation": 90,
+          "config": {
+            "length": 4.08
+          }
+        },
+        {
+          "id": "edge-5",
+          "partId": "rail",
+          "x": 0.92,
+          "y": 7.04,
+          "rotation": 90,
+          "config": {
+            "length": 4.08
+          }
+        },
+        {
+          "id": "edge-6",
+          "partId": "rail",
+          "x": 9.08,
+          "y": 2.96,
+          "rotation": 90,
+          "config": {
+            "length": 4.08
+          }
+        },
+        {
+          "id": "edge-7",
+          "partId": "rail",
+          "x": 9.08,
+          "y": 7.04,
+          "rotation": 90,
+          "config": {
+            "length": 4.08
+          }
+        },
+        {
+          "id": "first-ramp",
+          "partId": "ramp",
+          "x": 5,
+          "y": 5.5,
+          "rotation": 270,
+          "config": {
+            "length": 3,
+            "width": 2.4,
+            "rise": 1
+          }
+        }
+      ],
+      "rewardPartIds": [
+        "ramp",
+        "windmill",
+        "loop",
+        "cat"
+      ]
+    },
+    "replay": {
+      "physicsVersion": "rapier-deterministic-0.20.0-ig2",
+      "catalogVersion": "ig2",
+      "seed": 1,
+      "commands": [
+        {
+          "type": "shot",
+          "tick": 0,
+          "x": 0,
+          "y": -670
+        }
+      ],
+      "endTick": 146
+    },
+    "state": {
+      "tick": 146,
+      "position": {
+        "x": 5,
+        "y": 2.5
+      },
+      "velocity": {
+        "x": 0,
+        "y": 0
+      },
+      "elevation": 1,
+      "verticalVelocity": 0,
+      "grounded": true,
+      "strokes": 1,
+      "penalties": 0,
+      "status": "holed",
+      "events": [
+        {
+          "tick": 0,
+          "type": "shot"
+        },
+        {
+          "tick": 19,
+          "type": "ramp",
+          "objectId": "first-ramp"
+        },
+        {
+          "tick": 146,
+          "type": "cup",
+          "objectId": "cup"
+        }
+      ],
+      "switches": [],
+      "consumedPerks": [],
+      "movingObjects": {}
+    },
+    "checkpoints": [
+      {
+        "tick": 5,
+        "position": {
+          "x": 5,
+          "y": 7.722602844238281
+        },
+        "velocity": {
+          "x": 0,
+          "y": -6.6291656494140625
+        },
+        "elevation": 0,
+        "verticalVelocity": 0,
+        "grounded": true,
+        "strokes": 1,
+        "penalties": 0,
+        "status": "rolling",
+        "events": [
+          {
+            "tick": 0,
+            "type": "shot"
+          }
+        ],
+        "switches": [],
+        "consumedPerks": [],
+        "movingObjects": {}
+      },
+      {
+        "tick": 30,
+        "position": {
+          "x": 5,
+          "y": 6.396400451660156
+        },
+        "velocity": {
+          "x": 0,
+          "y": -5.944997787475586
+        },
+        "elevation": 0.2011998492485758,
+        "verticalVelocity": 1.9816658965582148,
+        "grounded": true,
+        "strokes": 1,
+        "penalties": 0,
+        "status": "rolling",
+        "events": [
+          {
+            "tick": 0,
+            "type": "shot"
+          },
+          {
+            "tick": 19,
+            "type": "ramp",
+            "objectId": "first-ramp"
+          }
+        ],
+        "switches": [],
+        "consumedPerks": [],
+        "movingObjects": {}
+      },
+      {
+        "tick": 60,
+        "position": {
+          "x": 5,
+          "y": 5.081295013427734
+        },
+        "velocity": {
+          "x": 0,
+          "y": -4.620000839233398
+        },
+        "elevation": 0.639568328949925,
+        "verticalVelocity": 1.5400002468514251,
+        "grounded": true,
+        "strokes": 1,
+        "penalties": 0,
+        "status": "rolling",
+        "events": [
+          {
+            "tick": 0,
+            "type": "shot"
+          },
+          {
+            "tick": 19,
+            "type": "ramp",
+            "objectId": "first-ramp"
+          }
+        ],
+        "switches": [],
+        "consumedPerks": [],
+        "movingObjects": {}
+      },
+      {
+        "tick": 90,
+        "position": {
+          "x": 5,
+          "y": 4.097442626953125
+        },
+        "velocity": {
+          "x": 0,
+          "y": -3.295003890991211
+        },
+        "elevation": 0.9675191246588206,
+        "verticalVelocity": 1.0983345971446357,
+        "grounded": true,
+        "strokes": 1,
+        "penalties": 0,
+        "status": "rolling",
+        "events": [
+          {
+            "tick": 0,
+            "type": "shot"
+          },
+          {
+            "tick": 19,
+            "type": "ramp",
+            "objectId": "first-ramp"
+          }
+        ],
+        "switches": [],
+        "consumedPerks": [],
+        "movingObjects": {}
+      },
+      {
+        "tick": 120,
+        "position": {
+          "x": 5,
+          "y": 3.357084274291992
+        },
+        "velocity": {
+          "x": 0,
+          "y": -2.7500061988830566
+        },
+        "elevation": 1,
+        "verticalVelocity": 0,
+        "grounded": true,
+        "strokes": 1,
+        "penalties": 0,
+        "status": "rolling",
+        "events": [
+          {
+            "tick": 0,
+            "type": "shot"
+          },
+          {
+            "tick": 19,
+            "type": "ramp",
+            "objectId": "first-ramp"
+          }
+        ],
+        "switches": [],
+        "consumedPerks": [],
+        "movingObjects": {}
+      },
+      {
+        "tick": 146,
+        "position": {
+          "x": 5,
+          "y": 2.5
+        },
+        "velocity": {
+          "x": 0,
+          "y": 0
+        },
+        "elevation": 1,
+        "verticalVelocity": 0,
+        "grounded": true,
+        "strokes": 1,
+        "penalties": 0,
+        "status": "holed",
+        "events": [
+          {
+            "tick": 0,
+            "type": "shot"
+          },
+          {
+            "tick": 19,
+            "type": "ramp",
+            "objectId": "first-ramp"
+          },
+          {
+            "tick": 146,
+            "type": "cup",
+            "objectId": "cup"
+          }
+        ],
+        "switches": [],
+        "consumedPerks": [],
+        "movingObjects": {}
+      }
+    ]
+  },
+  {
+    "id": "terrace-flight",
+    "hole": {
+      "schemaVersion": 1,
+      "id": "skybridge",
+      "version": 1,
+      "physicsVersion": "rapier-deterministic-0.20.0-ig2",
+      "catalogVersion": "ig2",
+      "title": "Skybridge",
+      "description": "Launch from the first balcony, land in the lower garden, then climb to the far cup. Overshooting an unguarded terrace really drops.",
+      "creatorId": "studio",
+      "creatorName": "infini.golf Studio",
+      "width": 16,
+      "height": 10,
+      "par": 4,
+      "theme": "garden",
+      "packId": "up-and-away",
+      "difficulty": "gentle",
+      "tags": [
+        "official",
+        "elevation",
+        "jump",
+        "ramp"
+      ],
+      "surfaces": [
+        {
+          "x": 1,
+          "y": 1,
+          "kind": "fairway",
+          "elevation": 1.5
+        },
+        {
+          "x": 2,
+          "y": 1,
+          "kind": "fairway",
+          "elevation": 1.5
+        },
+        {
+          "x": 3,
+          "y": 1,
+          "kind": "fairway",
+          "elevation": 1.5
+        },
+        {
+          "x": 4,
+          "y": 1,
+          "kind": "fairway"
+        },
+        {
+          "x": 5,
+          "y": 1,
+          "kind": "fairway"
+        },
+        {
+          "x": 6,
+          "y": 1,
+          "kind": "fairway"
+        },
+        {
+          "x": 7,
+          "y": 1,
+          "kind": "fairway"
+        },
+        {
+          "x": 8,
+          "y": 1,
+          "kind": "fairway"
+        },
+        {
+          "x": 9,
+          "y": 1,
+          "kind": "fairway"
+        },
+        {
+          "x": 10,
+          "y": 1,
+          "kind": "fairway"
+        },
+        {
+          "x": 11,
+          "y": 1,
+          "kind": "fairway"
+        },
+        {
+          "x": 12,
+          "y": 1,
+          "kind": "fairway",
+          "elevation": 1.5
+        },
+        {
+          "x": 13,
+          "y": 1,
+          "kind": "fairway",
+          "elevation": 1.5
+        },
+        {
+          "x": 14,
+          "y": 1,
+          "kind": "fairway",
+          "elevation": 1.5
+        },
+        {
+          "x": 1,
+          "y": 2,
+          "kind": "fairway",
+          "elevation": 1.5
+        },
+        {
+          "x": 2,
+          "y": 2,
+          "kind": "fairway",
+          "elevation": 1.5
+        },
+        {
+          "x": 3,
+          "y": 2,
+          "kind": "fairway",
+          "elevation": 1.5
+        },
+        {
+          "x": 4,
+          "y": 2,
+          "kind": "fairway"
+        },
+        {
+          "x": 5,
+          "y": 2,
+          "kind": "fairway"
+        },
+        {
+          "x": 6,
+          "y": 2,
+          "kind": "fairway"
+        },
+        {
+          "x": 7,
+          "y": 2,
+          "kind": "fairway"
+        },
+        {
+          "x": 8,
+          "y": 2,
+          "kind": "fairway"
+        },
+        {
+          "x": 9,
+          "y": 2,
+          "kind": "fairway"
+        },
+        {
+          "x": 10,
+          "y": 2,
+          "kind": "fairway"
+        },
+        {
+          "x": 11,
+          "y": 2,
+          "kind": "fairway"
+        },
+        {
+          "x": 12,
+          "y": 2,
+          "kind": "fairway",
+          "elevation": 1.5
+        },
+        {
+          "x": 13,
+          "y": 2,
+          "kind": "fairway",
+          "elevation": 1.5
+        },
+        {
+          "x": 14,
+          "y": 2,
+          "kind": "fairway",
+          "elevation": 1.5
+        },
+        {
+          "x": 1,
+          "y": 3,
+          "kind": "fairway",
+          "elevation": 1.5
+        },
+        {
+          "x": 2,
+          "y": 3,
+          "kind": "fairway",
+          "elevation": 1.5
+        },
+        {
+          "x": 3,
+          "y": 3,
+          "kind": "fairway",
+          "elevation": 1.5
+        },
+        {
+          "x": 4,
+          "y": 3,
+          "kind": "fairway"
+        },
+        {
+          "x": 5,
+          "y": 3,
+          "kind": "fairway"
+        },
+        {
+          "x": 6,
+          "y": 3,
+          "kind": "fairway"
+        },
+        {
+          "x": 7,
+          "y": 3,
+          "kind": "fairway"
+        },
+        {
+          "x": 8,
+          "y": 3,
+          "kind": "fairway"
+        },
+        {
+          "x": 9,
+          "y": 3,
+          "kind": "fairway"
+        },
+        {
+          "x": 10,
+          "y": 3,
+          "kind": "fairway"
+        },
+        {
+          "x": 11,
+          "y": 3,
+          "kind": "fairway"
+        },
+        {
+          "x": 12,
+          "y": 3,
+          "kind": "fairway",
+          "elevation": 1.5
+        },
+        {
+          "x": 13,
+          "y": 3,
+          "kind": "fairway",
+          "elevation": 1.5
+        },
+        {
+          "x": 14,
+          "y": 3,
+          "kind": "fairway",
+          "elevation": 1.5
+        },
+        {
+          "x": 1,
+          "y": 4,
+          "kind": "fairway",
+          "elevation": 1.5
+        },
+        {
+          "x": 2,
+          "y": 4,
+          "kind": "fairway",
+          "elevation": 1.5
+        },
+        {
+          "x": 3,
+          "y": 4,
+          "kind": "fairway",
+          "elevation": 1.5
+        },
+        {
+          "x": 4,
+          "y": 4,
+          "kind": "fairway"
+        },
+        {
+          "x": 5,
+          "y": 4,
+          "kind": "fairway"
+        },
+        {
+          "x": 6,
+          "y": 4,
+          "kind": "fairway"
+        },
+        {
+          "x": 7,
+          "y": 4,
+          "kind": "fairway"
+        },
+        {
+          "x": 8,
+          "y": 4,
+          "kind": "fairway"
+        },
+        {
+          "x": 9,
+          "y": 4,
+          "kind": "fairway"
+        },
+        {
+          "x": 10,
+          "y": 4,
+          "kind": "fairway"
+        },
+        {
+          "x": 11,
+          "y": 4,
+          "kind": "fairway"
+        },
+        {
+          "x": 12,
+          "y": 4,
+          "kind": "fairway",
+          "elevation": 1.5
+        },
+        {
+          "x": 13,
+          "y": 4,
+          "kind": "fairway",
+          "elevation": 1.5
+        },
+        {
+          "x": 14,
+          "y": 4,
+          "kind": "fairway",
+          "elevation": 1.5
+        },
+        {
+          "x": 1,
+          "y": 5,
+          "kind": "fairway",
+          "elevation": 1.5
+        },
+        {
+          "x": 2,
+          "y": 5,
+          "kind": "fairway",
+          "elevation": 1.5
+        },
+        {
+          "x": 3,
+          "y": 5,
+          "kind": "fairway",
+          "elevation": 1.5
+        },
+        {
+          "x": 4,
+          "y": 5,
+          "kind": "fairway"
+        },
+        {
+          "x": 5,
+          "y": 5,
+          "kind": "fairway"
+        },
+        {
+          "x": 6,
+          "y": 5,
+          "kind": "fairway"
+        },
+        {
+          "x": 7,
+          "y": 5,
+          "kind": "fairway"
+        },
+        {
+          "x": 8,
+          "y": 5,
+          "kind": "fairway"
+        },
+        {
+          "x": 9,
+          "y": 5,
+          "kind": "fairway"
+        },
+        {
+          "x": 10,
+          "y": 5,
+          "kind": "fairway"
+        },
+        {
+          "x": 11,
+          "y": 5,
+          "kind": "fairway"
+        },
+        {
+          "x": 12,
+          "y": 5,
+          "kind": "fairway",
+          "elevation": 1.5
+        },
+        {
+          "x": 13,
+          "y": 5,
+          "kind": "fairway",
+          "elevation": 1.5
+        },
+        {
+          "x": 14,
+          "y": 5,
+          "kind": "fairway",
+          "elevation": 1.5
+        },
+        {
+          "x": 1,
+          "y": 6,
+          "kind": "fairway",
+          "elevation": 1.5
+        },
+        {
+          "x": 2,
+          "y": 6,
+          "kind": "fairway",
+          "elevation": 1.5
+        },
+        {
+          "x": 3,
+          "y": 6,
+          "kind": "fairway",
+          "elevation": 1.5
+        },
+        {
+          "x": 4,
+          "y": 6,
+          "kind": "fairway"
+        },
+        {
+          "x": 5,
+          "y": 6,
+          "kind": "fairway"
+        },
+        {
+          "x": 6,
+          "y": 6,
+          "kind": "fairway"
+        },
+        {
+          "x": 7,
+          "y": 6,
+          "kind": "fairway"
+        },
+        {
+          "x": 8,
+          "y": 6,
+          "kind": "fairway"
+        },
+        {
+          "x": 9,
+          "y": 6,
+          "kind": "fairway"
+        },
+        {
+          "x": 10,
+          "y": 6,
+          "kind": "fairway"
+        },
+        {
+          "x": 11,
+          "y": 6,
+          "kind": "fairway"
+        },
+        {
+          "x": 12,
+          "y": 6,
+          "kind": "fairway",
+          "elevation": 1.5
+        },
+        {
+          "x": 13,
+          "y": 6,
+          "kind": "fairway",
+          "elevation": 1.5
+        },
+        {
+          "x": 14,
+          "y": 6,
+          "kind": "fairway",
+          "elevation": 1.5
+        },
+        {
+          "x": 1,
+          "y": 7,
+          "kind": "fairway",
+          "elevation": 1.5
+        },
+        {
+          "x": 2,
+          "y": 7,
+          "kind": "fairway",
+          "elevation": 1.5
+        },
+        {
+          "x": 3,
+          "y": 7,
+          "kind": "fairway",
+          "elevation": 1.5
+        },
+        {
+          "x": 4,
+          "y": 7,
+          "kind": "fairway"
+        },
+        {
+          "x": 5,
+          "y": 7,
+          "kind": "fairway"
+        },
+        {
+          "x": 6,
+          "y": 7,
+          "kind": "fairway"
+        },
+        {
+          "x": 7,
+          "y": 7,
+          "kind": "fairway"
+        },
+        {
+          "x": 8,
+          "y": 7,
+          "kind": "fairway"
+        },
+        {
+          "x": 9,
+          "y": 7,
+          "kind": "fairway"
+        },
+        {
+          "x": 10,
+          "y": 7,
+          "kind": "fairway"
+        },
+        {
+          "x": 11,
+          "y": 7,
+          "kind": "fairway"
+        },
+        {
+          "x": 12,
+          "y": 7,
+          "kind": "fairway",
+          "elevation": 1.5
+        },
+        {
+          "x": 13,
+          "y": 7,
+          "kind": "fairway",
+          "elevation": 1.5
+        },
+        {
+          "x": 14,
+          "y": 7,
+          "kind": "fairway",
+          "elevation": 1.5
+        },
+        {
+          "x": 1,
+          "y": 8,
+          "kind": "fairway",
+          "elevation": 1.5
+        },
+        {
+          "x": 2,
+          "y": 8,
+          "kind": "fairway",
+          "elevation": 1.5
+        },
+        {
+          "x": 3,
+          "y": 8,
+          "kind": "fairway",
+          "elevation": 1.5
+        },
+        {
+          "x": 4,
+          "y": 8,
+          "kind": "fairway"
+        },
+        {
+          "x": 5,
+          "y": 8,
+          "kind": "fairway"
+        },
+        {
+          "x": 6,
+          "y": 8,
+          "kind": "fairway"
+        },
+        {
+          "x": 7,
+          "y": 8,
+          "kind": "fairway"
+        },
+        {
+          "x": 8,
+          "y": 8,
+          "kind": "fairway"
+        },
+        {
+          "x": 9,
+          "y": 8,
+          "kind": "fairway"
+        },
+        {
+          "x": 10,
+          "y": 8,
+          "kind": "fairway"
+        },
+        {
+          "x": 11,
+          "y": 8,
+          "kind": "fairway"
+        },
+        {
+          "x": 12,
+          "y": 8,
+          "kind": "fairway",
+          "elevation": 1.5
+        },
+        {
+          "x": 13,
+          "y": 8,
+          "kind": "fairway",
+          "elevation": 1.5
+        },
+        {
+          "x": 14,
+          "y": 8,
+          "kind": "fairway",
+          "elevation": 1.5
+        }
+      ],
+      "objects": [
+        {
+          "id": "tee",
+          "partId": "tee",
+          "x": 2,
+          "y": 5,
+          "rotation": 0,
+          "config": {}
+        },
+        {
+          "id": "cup",
+          "partId": "cup",
+          "x": 13.5,
+          "y": 5,
+          "rotation": 0,
+          "config": {}
+        },
+        {
+          "id": "edge-0",
+          "partId": "rail",
+          "x": 4.46,
+          "y": 0.92,
+          "rotation": 0,
+          "config": {
+            "length": 7.08
+          }
+        },
+        {
+          "id": "edge-1",
+          "partId": "rail",
+          "x": 11.540000000000001,
+          "y": 0.92,
+          "rotation": 0,
+          "config": {
+            "length": 7.08
+          }
+        },
+        {
+          "id": "edge-2",
+          "partId": "rail",
+          "x": 4.46,
+          "y": 9.08,
+          "rotation": 0,
+          "config": {
+            "length": 7.08
+          }
+        },
+        {
+          "id": "edge-3",
+          "partId": "rail",
+          "x": 11.540000000000001,
+          "y": 9.08,
+          "rotation": 0,
+          "config": {
+            "length": 7.08
+          }
+        },
+        {
+          "id": "edge-4",
+          "partId": "rail",
+          "x": 0.92,
+          "y": 2.96,
+          "rotation": 90,
+          "config": {
+            "length": 4.08
+          }
+        },
+        {
+          "id": "edge-5",
+          "partId": "rail",
+          "x": 0.92,
+          "y": 7.04,
+          "rotation": 90,
+          "config": {
+            "length": 4.08
+          }
+        },
+        {
+          "id": "edge-6",
+          "partId": "rail",
+          "x": 15.08,
+          "y": 2.96,
+          "rotation": 90,
+          "config": {
+            "length": 4.08
+          }
+        },
+        {
+          "id": "edge-7",
+          "partId": "rail",
+          "x": 15.08,
+          "y": 7.04,
+          "rotation": 90,
+          "config": {
+            "length": 4.08
+          }
+        },
+        {
+          "id": "takeoff-ramp",
+          "partId": "ramp",
+          "x": 4,
+          "y": 5,
+          "rotation": 0,
+          "config": {
+            "length": 4,
+            "width": 2,
+            "rise": 1
+          },
+          "elevation": 1.5
+        },
+        {
+          "id": "return-ramp",
+          "partId": "ramp",
+          "x": 10,
+          "y": 5,
+          "rotation": 0,
+          "config": {
+            "length": 4,
+            "width": 2.2,
+            "rise": 1.5
+          },
+          "elevation": 0
+        }
+      ],
+      "rewardPartIds": []
+    },
+    "replay": {
+      "physicsVersion": "rapier-deterministic-0.20.0-ig2",
+      "catalogVersion": "ig2",
+      "seed": 1,
+      "commands": [
+        {
+          "type": "shot",
+          "tick": 0,
+          "x": 825,
+          "y": 0
+        }
+      ],
+      "endTick": 284
+    },
+    "state": {
+      "tick": 284,
+      "position": {
+        "x": 13.5,
+        "y": 5
+      },
+      "velocity": {
+        "x": 0,
+        "y": 0
+      },
+      "elevation": 1.5,
+      "verticalVelocity": 0,
+      "grounded": true,
+      "strokes": 1,
+      "penalties": 0,
+      "status": "holed",
+      "events": [
+        {
+          "tick": 0,
+          "type": "shot"
+        },
+        {
+          "tick": 1,
+          "type": "ramp",
+          "objectId": "takeoff-ramp"
+        },
+        {
+          "tick": 70,
+          "type": "fall"
+        },
+        {
+          "tick": 151,
+          "type": "land"
+        },
+        {
+          "tick": 151,
+          "type": "ramp",
+          "objectId": "return-ramp"
+        },
+        {
+          "tick": 284,
+          "type": "cup",
+          "objectId": "cup"
+        }
+      ],
+      "switches": [],
+      "consumedPerks": [],
+      "movingObjects": {}
+    },
+    "checkpoints": [
+      {
+        "tick": 5,
+        "position": {
+          "x": 2.3390369415283203,
+          "y": 5
+        },
+        "velocity": {
+          "x": 8.06152057647705,
+          "y": 0
+        },
+        "elevation": 1.584759235106867,
+        "verticalVelocity": 2.015380097019881,
+        "grounded": true,
+        "strokes": 1,
+        "penalties": 0,
+        "status": "rolling",
+        "events": [
+          {
+            "tick": 0,
+            "type": "shot"
+          },
+          {
+            "tick": 1,
+            "type": "ramp",
+            "objectId": "takeoff-ramp"
+          }
+        ],
+        "switches": [],
+        "consumedPerks": [],
+        "movingObjects": {}
+      },
+      {
+        "tick": 30,
+        "position": {
+          "x": 3.9164276123046875,
+          "y": 5
+        },
+        "velocity": {
+          "x": 7.119123458862305,
+          "y": 0
+        },
+        "elevation": 1.9791069030623243,
+        "verticalVelocity": 1.7797808174600436,
+        "grounded": true,
+        "strokes": 1,
+        "penalties": 0,
+        "status": "rolling",
+        "events": [
+          {
+            "tick": 0,
+            "type": "shot"
+          },
+          {
+            "tick": 1,
+            "type": "ramp",
+            "objectId": "takeoff-ramp"
+          }
+        ],
+        "switches": [],
+        "consumedPerks": [],
+        "movingObjects": {}
+      },
+      {
+        "tick": 60,
+        "position": {
+          "x": 5.550139427185059,
+          "y": 5
+        },
+        "velocity": {
+          "x": 5.988246917724609,
+          "y": 0
+        },
+        "elevation": 2.387534857053115,
+        "verticalVelocity": 1.497061681988239,
+        "grounded": true,
+        "strokes": 1,
+        "penalties": 0,
+        "status": "rolling",
+        "events": [
+          {
+            "tick": 0,
+            "type": "shot"
+          },
+          {
+            "tick": 1,
+            "type": "ramp",
+            "objectId": "takeoff-ramp"
+          }
+        ],
+        "switches": [],
+        "consumedPerks": [],
+        "movingObjects": {}
+      },
+      {
+        "tick": 90,
+        "position": {
+          "x": 6.967089653015137,
+          "y": 5
+        },
+        "velocity": {
+          "x": 5.611288070678711,
+          "y": 0
+        },
+        "elevation": 2.5492733231807976,
+        "verticalVelocity": -0.6971780298356959,
+        "grounded": false,
+        "strokes": 1,
+        "penalties": 0,
+        "status": "rolling",
+        "events": [
+          {
+            "tick": 0,
+            "type": "shot"
+          },
+          {
+            "tick": 1,
+            "type": "ramp",
+            "objectId": "takeoff-ramp"
+          },
+          {
+            "tick": 70,
+            "type": "fall"
+          }
+        ],
+        "switches": [],
+        "consumedPerks": [],
+        "movingObjects": {}
+      },
+      {
+        "tick": 120,
+        "position": {
+          "x": 8.369906425476074,
+          "y": 5
+        },
+        "velocity": {
+          "x": 5.611288070678711,
+          "y": 0
+        },
+        "elevation": 1.9874788157218732,
+        "verticalVelocity": -3.697178029835698,
+        "grounded": false,
+        "strokes": 1,
+        "penalties": 0,
+        "status": "rolling",
+        "events": [
+          {
+            "tick": 0,
+            "type": "shot"
+          },
+          {
+            "tick": 1,
+            "type": "ramp",
+            "objectId": "takeoff-ramp"
+          },
+          {
+            "tick": 70,
+            "type": "fall"
+          }
+        ],
+        "switches": [],
+        "consumedPerks": [],
+        "movingObjects": {}
+      },
+      {
+        "tick": 180,
+        "position": {
+          "x": 11.00500774383545,
+          "y": 5
+        },
+        "velocity": {
+          "x": 4.2470316886901855,
+          "y": 0
+        },
+        "elevation": 1.1268779041880808,
+        "verticalVelocity": 1.5926368635037602,
+        "grounded": true,
+        "strokes": 1,
+        "penalties": 0,
+        "status": "rolling",
+        "events": [
+          {
+            "tick": 0,
+            "type": "shot"
+          },
+          {
+            "tick": 1,
+            "type": "ramp",
+            "objectId": "takeoff-ramp"
+          },
+          {
+            "tick": 70,
+            "type": "fall"
+          },
+          {
+            "tick": 151,
+            "type": "land"
+          },
+          {
+            "tick": 151,
+            "type": "ramp",
+            "objectId": "return-ramp"
+          }
+        ],
+        "switches": [],
+        "consumedPerks": [],
+        "movingObjects": {}
+      },
+      {
+        "tick": 240,
+        "position": {
+          "x": 12.493311882019043,
+          "y": 5
+        },
+        "velocity": {
+          "x": 2.2134737968444824,
+          "y": 0
+        },
+        "elevation": 1.5,
+        "verticalVelocity": 0,
+        "grounded": true,
+        "strokes": 1,
+        "penalties": 0,
+        "status": "rolling",
+        "events": [
+          {
+            "tick": 0,
+            "type": "shot"
+          },
+          {
+            "tick": 1,
+            "type": "ramp",
+            "objectId": "takeoff-ramp"
+          },
+          {
+            "tick": 70,
+            "type": "fall"
+          },
+          {
+            "tick": 151,
+            "type": "land"
+          },
+          {
+            "tick": 151,
+            "type": "ramp",
+            "objectId": "return-ramp"
+          }
+        ],
+        "switches": [],
+        "consumedPerks": [],
+        "movingObjects": {}
+      }
+    ]
+  },
+  {
+    "id": "windmill-gate",
+    "hole": {
+      "schemaVersion": 1,
+      "id": "windmill-way",
+      "version": 1,
+      "physicsVersion": "rapier-deterministic-0.20.0-ig2",
+      "catalogVersion": "ig2",
+      "title": "Windmill Way",
+      "description": "Wait for the sails to lift, then putt through the mill. The sand catcher makes the far side welcoming.",
+      "creatorId": "studio",
+      "creatorName": "infini.golf Studio",
+      "width": 12,
+      "height": 10,
+      "par": 3,
+      "theme": "garden",
+      "packId": "up-and-away",
+      "difficulty": "gentle",
+      "tags": [
+        "official",
+        "windmill",
+        "timing",
+        "sand"
+      ],
+      "surfaces": [
+        {
+          "x": 1,
+          "y": 1,
+          "kind": "fairway"
+        },
+        {
+          "x": 2,
+          "y": 1,
+          "kind": "fairway"
+        },
+        {
+          "x": 3,
+          "y": 1,
+          "kind": "fairway"
+        },
+        {
+          "x": 4,
+          "y": 1,
+          "kind": "fairway"
+        },
+        {
+          "x": 5,
+          "y": 1,
+          "kind": "fairway"
+        },
+        {
+          "x": 6,
+          "y": 1,
+          "kind": "fairway"
+        },
+        {
+          "x": 7,
+          "y": 1,
+          "kind": "fairway"
+        },
+        {
+          "x": 8,
+          "y": 1,
+          "kind": "fairway"
+        },
+        {
+          "x": 9,
+          "y": 1,
+          "kind": "fairway"
+        },
+        {
+          "x": 10,
+          "y": 1,
+          "kind": "fairway"
+        },
+        {
+          "x": 1,
+          "y": 2,
+          "kind": "fairway"
+        },
+        {
+          "x": 2,
+          "y": 2,
+          "kind": "fairway"
+        },
+        {
+          "x": 3,
+          "y": 2,
+          "kind": "fairway"
+        },
+        {
+          "x": 4,
+          "y": 2,
+          "kind": "fairway"
+        },
+        {
+          "x": 5,
+          "y": 2,
+          "kind": "fairway"
+        },
+        {
+          "x": 6,
+          "y": 2,
+          "kind": "fairway"
+        },
+        {
+          "x": 7,
+          "y": 2,
+          "kind": "fairway"
+        },
+        {
+          "x": 8,
+          "y": 2,
+          "kind": "fairway"
+        },
+        {
+          "x": 9,
+          "y": 2,
+          "kind": "fairway"
+        },
+        {
+          "x": 10,
+          "y": 2,
+          "kind": "fairway"
+        },
+        {
+          "x": 1,
+          "y": 3,
+          "kind": "fairway"
+        },
+        {
+          "x": 2,
+          "y": 3,
+          "kind": "fairway"
+        },
+        {
+          "x": 3,
+          "y": 3,
+          "kind": "fairway"
+        },
+        {
+          "x": 4,
+          "y": 3,
+          "kind": "fairway"
+        },
+        {
+          "x": 5,
+          "y": 3,
+          "kind": "fairway"
+        },
+        {
+          "x": 6,
+          "y": 3,
+          "kind": "fairway"
+        },
+        {
+          "x": 7,
+          "y": 3,
+          "kind": "fairway"
+        },
+        {
+          "x": 8,
+          "y": 3,
+          "kind": "fairway"
+        },
+        {
+          "x": 9,
+          "y": 3,
+          "kind": "fairway"
+        },
+        {
+          "x": 10,
+          "y": 3,
+          "kind": "fairway"
+        },
+        {
+          "x": 1,
+          "y": 4,
+          "kind": "fairway"
+        },
+        {
+          "x": 2,
+          "y": 4,
+          "kind": "fairway"
+        },
+        {
+          "x": 3,
+          "y": 4,
+          "kind": "fairway"
+        },
+        {
+          "x": 4,
+          "y": 4,
+          "kind": "fairway"
+        },
+        {
+          "x": 5,
+          "y": 4,
+          "kind": "fairway"
+        },
+        {
+          "x": 6,
+          "y": 4,
+          "kind": "fairway"
+        },
+        {
+          "x": 7,
+          "y": 4,
+          "kind": "sand"
+        },
+        {
+          "x": 8,
+          "y": 4,
+          "kind": "sand"
+        },
+        {
+          "x": 9,
+          "y": 4,
+          "kind": "sand"
+        },
+        {
+          "x": 10,
+          "y": 4,
+          "kind": "fairway"
+        },
+        {
+          "x": 1,
+          "y": 5,
+          "kind": "fairway"
+        },
+        {
+          "x": 2,
+          "y": 5,
+          "kind": "fairway"
+        },
+        {
+          "x": 3,
+          "y": 5,
+          "kind": "fairway"
+        },
+        {
+          "x": 4,
+          "y": 5,
+          "kind": "fairway"
+        },
+        {
+          "x": 5,
+          "y": 5,
+          "kind": "fairway"
+        },
+        {
+          "x": 6,
+          "y": 5,
+          "kind": "fairway"
+        },
+        {
+          "x": 7,
+          "y": 5,
+          "kind": "sand"
+        },
+        {
+          "x": 8,
+          "y": 5,
+          "kind": "sand"
+        },
+        {
+          "x": 9,
+          "y": 5,
+          "kind": "sand"
+        },
+        {
+          "x": 10,
+          "y": 5,
+          "kind": "fairway"
+        },
+        {
+          "x": 1,
+          "y": 6,
+          "kind": "fairway"
+        },
+        {
+          "x": 2,
+          "y": 6,
+          "kind": "fairway"
+        },
+        {
+          "x": 3,
+          "y": 6,
+          "kind": "fairway"
+        },
+        {
+          "x": 4,
+          "y": 6,
+          "kind": "fairway"
+        },
+        {
+          "x": 5,
+          "y": 6,
+          "kind": "fairway"
+        },
+        {
+          "x": 6,
+          "y": 6,
+          "kind": "fairway"
+        },
+        {
+          "x": 7,
+          "y": 6,
+          "kind": "fairway"
+        },
+        {
+          "x": 8,
+          "y": 6,
+          "kind": "fairway"
+        },
+        {
+          "x": 9,
+          "y": 6,
+          "kind": "fairway"
+        },
+        {
+          "x": 10,
+          "y": 6,
+          "kind": "fairway"
+        },
+        {
+          "x": 1,
+          "y": 7,
+          "kind": "fairway"
+        },
+        {
+          "x": 2,
+          "y": 7,
+          "kind": "fairway"
+        },
+        {
+          "x": 3,
+          "y": 7,
+          "kind": "fairway"
+        },
+        {
+          "x": 4,
+          "y": 7,
+          "kind": "fairway"
+        },
+        {
+          "x": 5,
+          "y": 7,
+          "kind": "fairway"
+        },
+        {
+          "x": 6,
+          "y": 7,
+          "kind": "fairway"
+        },
+        {
+          "x": 7,
+          "y": 7,
+          "kind": "fairway"
+        },
+        {
+          "x": 8,
+          "y": 7,
+          "kind": "fairway"
+        },
+        {
+          "x": 9,
+          "y": 7,
+          "kind": "fairway"
+        },
+        {
+          "x": 10,
+          "y": 7,
+          "kind": "fairway"
+        },
+        {
+          "x": 1,
+          "y": 8,
+          "kind": "fairway"
+        },
+        {
+          "x": 2,
+          "y": 8,
+          "kind": "fairway"
+        },
+        {
+          "x": 3,
+          "y": 8,
+          "kind": "fairway"
+        },
+        {
+          "x": 4,
+          "y": 8,
+          "kind": "fairway"
+        },
+        {
+          "x": 5,
+          "y": 8,
+          "kind": "fairway"
+        },
+        {
+          "x": 6,
+          "y": 8,
+          "kind": "fairway"
+        },
+        {
+          "x": 7,
+          "y": 8,
+          "kind": "fairway"
+        },
+        {
+          "x": 8,
+          "y": 8,
+          "kind": "fairway"
+        },
+        {
+          "x": 9,
+          "y": 8,
+          "kind": "fairway"
+        },
+        {
+          "x": 10,
+          "y": 8,
+          "kind": "fairway"
+        }
+      ],
+      "objects": [
+        {
+          "id": "tee",
+          "partId": "tee",
+          "x": 2,
+          "y": 5,
+          "rotation": 0,
+          "config": {}
+        },
+        {
+          "id": "cup",
+          "partId": "cup",
+          "x": 9.3,
+          "y": 5,
+          "rotation": 0,
+          "config": {}
+        },
+        {
+          "id": "edge-0",
+          "partId": "rail",
+          "x": 3.46,
+          "y": 0.92,
+          "rotation": 0,
+          "config": {
+            "length": 5.08
+          }
+        },
+        {
+          "id": "edge-1",
+          "partId": "rail",
+          "x": 8.540000000000001,
+          "y": 0.92,
+          "rotation": 0,
+          "config": {
+            "length": 5.08
+          }
+        },
+        {
+          "id": "edge-2",
+          "partId": "rail",
+          "x": 3.46,
+          "y": 9.08,
+          "rotation": 0,
+          "config": {
+            "length": 5.08
+          }
+        },
+        {
+          "id": "edge-3",
+          "partId": "rail",
+          "x": 8.540000000000001,
+          "y": 9.08,
+          "rotation": 0,
+          "config": {
+            "length": 5.08
+          }
+        },
+        {
+          "id": "edge-4",
+          "partId": "rail",
+          "x": 0.92,
+          "y": 2.96,
+          "rotation": 90,
+          "config": {
+            "length": 4.08
+          }
+        },
+        {
+          "id": "edge-5",
+          "partId": "rail",
+          "x": 0.92,
+          "y": 7.04,
+          "rotation": 90,
+          "config": {
+            "length": 4.08
+          }
+        },
+        {
+          "id": "edge-6",
+          "partId": "rail",
+          "x": 11.08,
+          "y": 2.96,
+          "rotation": 90,
+          "config": {
+            "length": 4.08
+          }
+        },
+        {
+          "id": "edge-7",
+          "partId": "rail",
+          "x": 11.08,
+          "y": 7.04,
+          "rotation": 90,
+          "config": {
+            "length": 4.08
+          }
+        },
+        {
+          "id": "garden-mill",
+          "partId": "windmill",
+          "x": 6,
+          "y": 5,
+          "rotation": 0,
+          "config": {
+            "width": 2,
+            "speed": "slow"
+          }
+        },
+        {
+          "id": "mill-north",
+          "partId": "rail",
+          "x": 6,
+          "y": 2.5,
+          "rotation": 90,
+          "config": {
+            "length": 3
+          }
+        },
+        {
+          "id": "mill-south",
+          "partId": "rail",
+          "x": 6,
+          "y": 7.5,
+          "rotation": 90,
+          "config": {
+            "length": 3
+          }
+        }
+      ],
+      "rewardPartIds": []
+    },
+    "replay": {
+      "physicsVersion": "rapier-deterministic-0.20.0-ig2",
+      "catalogVersion": "ig2",
+      "seed": 1,
+      "commands": [
+        {
+          "type": "shot",
+          "tick": 0,
+          "x": 500,
+          "y": 0
+        }
+      ],
+      "endTick": 900
+    },
+    "state": {
+      "tick": 900,
+      "position": {
+        "x": 3.7504589557647705,
+        "y": 5
+      },
+      "velocity": {
+        "x": 0,
+        "y": 0
+      },
+      "elevation": 0,
+      "verticalVelocity": 0,
+      "grounded": true,
+      "strokes": 1,
+      "penalties": 0,
+      "status": "ready",
+      "events": [
+        {
+          "tick": 0,
+          "type": "shot"
+        },
+        {
+          "tick": 108,
+          "type": "windmill",
+          "objectId": "garden-mill"
+        }
+      ],
+      "switches": [],
+      "consumedPerks": [],
+      "movingObjects": {
+        "garden-mill": {
+          "x": 6,
+          "y": 5,
+          "rotation": 337.5,
+          "open": false,
+          "elevation": 0
+        }
+      }
+    },
+    "checkpoints": [
+      {
+        "tick": 5,
+        "position": {
+          "x": 2.206563949584961,
+          "y": 5
+        },
+        "velocity": {
+          "x": 4.929165840148926,
+          "y": 0
+        },
+        "elevation": 0,
+        "verticalVelocity": 0,
+        "grounded": true,
+        "strokes": 1,
+        "penalties": 0,
+        "status": "rolling",
+        "events": [
+          {
+            "tick": 0,
+            "type": "shot"
+          }
+        ],
+        "switches": [],
+        "consumedPerks": [],
+        "movingObjects": {
+          "garden-mill": {
+            "x": 6,
+            "y": 5,
+            "rotation": 1.875,
+            "open": true,
+            "elevation": 0
+          }
+        }
+      },
+      {
+        "tick": 30,
+        "position": {
+          "x": 3.1951026916503906,
+          "y": 5
+        },
+        "velocity": {
+          "x": 4.574995040893555,
+          "y": 0
+        },
+        "elevation": 0,
+        "verticalVelocity": 0,
+        "grounded": true,
+        "strokes": 1,
+        "penalties": 0,
+        "status": "rolling",
+        "events": [
+          {
+            "tick": 0,
+            "type": "shot"
+          }
+        ],
+        "switches": [],
+        "consumedPerks": [],
+        "movingObjects": {
+          "garden-mill": {
+            "x": 6,
+            "y": 5,
+            "rotation": 11.25,
+            "open": true,
+            "elevation": 0
+          }
+        }
+      },
+      {
+        "tick": 60,
+        "position": {
+          "x": 4.283962249755859,
+          "y": 5
+        },
+        "velocity": {
+          "x": 4.149990081787109,
+          "y": 0
+        },
+        "elevation": 0,
+        "verticalVelocity": 0,
+        "grounded": true,
+        "strokes": 1,
+        "penalties": 0,
+        "status": "rolling",
+        "events": [
+          {
+            "tick": 0,
+            "type": "shot"
+          }
+        ],
+        "switches": [],
+        "consumedPerks": [],
+        "movingObjects": {
+          "garden-mill": {
+            "x": 6,
+            "y": 5,
+            "rotation": 22.5,
+            "open": false,
+            "elevation": 0
+          }
+        }
+      },
+      {
+        "tick": 90,
+        "position": {
+          "x": 5.266559600830078,
+          "y": 5
+        },
+        "velocity": {
+          "x": 3.724989891052246,
+          "y": 0
+        },
+        "elevation": 0,
+        "verticalVelocity": 0,
+        "grounded": true,
+        "strokes": 1,
+        "penalties": 0,
+        "status": "rolling",
+        "events": [
+          {
+            "tick": 0,
+            "type": "shot"
+          }
+        ],
+        "switches": [],
+        "consumedPerks": [],
+        "movingObjects": {
+          "garden-mill": {
+            "x": 6,
+            "y": 5,
+            "rotation": 33.75,
+            "open": false,
+            "elevation": 0
+          }
+        }
+      },
+      {
+        "tick": 120,
+        "position": {
+          "x": 5.530490875244141,
+          "y": 5
+        },
+        "velocity": {
+          "x": -2.467193841934204,
+          "y": 0
+        },
+        "elevation": 0,
+        "verticalVelocity": 0,
+        "grounded": true,
+        "strokes": 1,
+        "penalties": 0,
+        "status": "rolling",
+        "events": [
+          {
+            "tick": 0,
+            "type": "shot"
+          },
+          {
+            "tick": 108,
+            "type": "windmill",
+            "objectId": "garden-mill"
+          }
+        ],
+        "switches": [],
+        "consumedPerks": [],
+        "movingObjects": {
+          "garden-mill": {
+            "x": 6,
+            "y": 5,
+            "rotation": 45,
+            "open": false,
+            "elevation": 0
+          }
+        }
+      },
+      {
+        "tick": 180,
+        "position": {
+          "x": 4.512928009033203,
+          "y": 5
+        },
+        "velocity": {
+          "x": -1.6171948909759521,
+          "y": 0
+        },
+        "elevation": 0,
+        "verticalVelocity": 0,
+        "grounded": true,
+        "strokes": 1,
+        "penalties": 0,
+        "status": "rolling",
+        "events": [
+          {
+            "tick": 0,
+            "type": "shot"
+          },
+          {
+            "tick": 108,
+            "type": "windmill",
+            "objectId": "garden-mill"
+          }
+        ],
+        "switches": [],
+        "consumedPerks": [],
+        "movingObjects": {
+          "garden-mill": {
+            "x": 6,
+            "y": 5,
+            "rotation": 67.5,
+            "open": false,
+            "elevation": 0
+          }
+        }
+      },
+      {
+        "tick": 240,
+        "position": {
+          "x": 3.9203808307647705,
+          "y": 5
+        },
+        "velocity": {
+          "x": -0.7671931385993958,
+          "y": 0
+        },
+        "elevation": 0,
+        "verticalVelocity": 0,
+        "grounded": true,
+        "strokes": 1,
+        "penalties": 0,
+        "status": "rolling",
+        "events": [
+          {
+            "tick": 0,
+            "type": "shot"
+          },
+          {
+            "tick": 108,
+            "type": "windmill",
+            "objectId": "garden-mill"
+          }
+        ],
+        "switches": [],
+        "consumedPerks": [],
+        "movingObjects": {
+          "garden-mill": {
+            "x": 6,
+            "y": 5,
+            "rotation": 90,
+            "open": true,
+            "elevation": 0
+          }
+        }
+      }
+    ]
+  },
+  {
+    "id": "vertical-loop",
+    "hole": {
+      "schemaVersion": 1,
+      "id": "loop-the-loop",
+      "version": 1,
+      "physicsVersion": "rapier-deterministic-0.20.0-ig2",
+      "catalogVersion": "ig2",
+      "title": "Loop the Loop",
+      "description": "Commit to the coral loop. Too little speed rolls back; a sandy landing catches a confident lap.",
+      "creatorId": "studio",
+      "creatorName": "infini.golf Studio",
+      "width": 14,
+      "height": 10,
+      "par": 3,
+      "theme": "garden",
+      "packId": "up-and-away",
+      "difficulty": "gentle",
+      "tags": [
+        "official",
+        "loop",
+        "sand",
+        "elevation"
+      ],
+      "surfaces": [
+        {
+          "x": 1,
+          "y": 1,
+          "kind": "fairway"
+        },
+        {
+          "x": 2,
+          "y": 1,
+          "kind": "fairway"
+        },
+        {
+          "x": 3,
+          "y": 1,
+          "kind": "fairway"
+        },
+        {
+          "x": 4,
+          "y": 1,
+          "kind": "fairway"
+        },
+        {
+          "x": 5,
+          "y": 1,
+          "kind": "fairway"
+        },
+        {
+          "x": 6,
+          "y": 1,
+          "kind": "fairway"
+        },
+        {
+          "x": 7,
+          "y": 1,
+          "kind": "fairway"
+        },
+        {
+          "x": 8,
+          "y": 1,
+          "kind": "fairway"
+        },
+        {
+          "x": 9,
+          "y": 1,
+          "kind": "fairway"
+        },
+        {
+          "x": 10,
+          "y": 1,
+          "kind": "fairway"
+        },
+        {
+          "x": 11,
+          "y": 1,
+          "kind": "fairway"
+        },
+        {
+          "x": 12,
+          "y": 1,
+          "kind": "fairway"
+        },
+        {
+          "x": 1,
+          "y": 2,
+          "kind": "fairway"
+        },
+        {
+          "x": 2,
+          "y": 2,
+          "kind": "fairway"
+        },
+        {
+          "x": 3,
+          "y": 2,
+          "kind": "fairway"
+        },
+        {
+          "x": 4,
+          "y": 2,
+          "kind": "fairway"
+        },
+        {
+          "x": 5,
+          "y": 2,
+          "kind": "fairway"
+        },
+        {
+          "x": 6,
+          "y": 2,
+          "kind": "fairway"
+        },
+        {
+          "x": 7,
+          "y": 2,
+          "kind": "fairway"
+        },
+        {
+          "x": 8,
+          "y": 2,
+          "kind": "fairway"
+        },
+        {
+          "x": 9,
+          "y": 2,
+          "kind": "fairway"
+        },
+        {
+          "x": 10,
+          "y": 2,
+          "kind": "fairway"
+        },
+        {
+          "x": 11,
+          "y": 2,
+          "kind": "fairway"
+        },
+        {
+          "x": 12,
+          "y": 2,
+          "kind": "fairway"
+        },
+        {
+          "x": 1,
+          "y": 3,
+          "kind": "fairway"
+        },
+        {
+          "x": 2,
+          "y": 3,
+          "kind": "fairway"
+        },
+        {
+          "x": 3,
+          "y": 3,
+          "kind": "fairway"
+        },
+        {
+          "x": 4,
+          "y": 3,
+          "kind": "fairway"
+        },
+        {
+          "x": 5,
+          "y": 3,
+          "kind": "fairway"
+        },
+        {
+          "x": 6,
+          "y": 3,
+          "kind": "fairway"
+        },
+        {
+          "x": 7,
+          "y": 3,
+          "kind": "fairway"
+        },
+        {
+          "x": 8,
+          "y": 3,
+          "kind": "sand"
+        },
+        {
+          "x": 9,
+          "y": 3,
+          "kind": "sand"
+        },
+        {
+          "x": 10,
+          "y": 3,
+          "kind": "sand"
+        },
+        {
+          "x": 11,
+          "y": 3,
+          "kind": "sand"
+        },
+        {
+          "x": 12,
+          "y": 3,
+          "kind": "sand"
+        },
+        {
+          "x": 1,
+          "y": 4,
+          "kind": "fairway"
+        },
+        {
+          "x": 2,
+          "y": 4,
+          "kind": "fairway"
+        },
+        {
+          "x": 3,
+          "y": 4,
+          "kind": "fairway"
+        },
+        {
+          "x": 4,
+          "y": 4,
+          "kind": "fairway"
+        },
+        {
+          "x": 5,
+          "y": 4,
+          "kind": "fairway"
+        },
+        {
+          "x": 6,
+          "y": 4,
+          "kind": "fairway"
+        },
+        {
+          "x": 7,
+          "y": 4,
+          "kind": "fairway"
+        },
+        {
+          "x": 8,
+          "y": 4,
+          "kind": "sand"
+        },
+        {
+          "x": 9,
+          "y": 4,
+          "kind": "sand"
+        },
+        {
+          "x": 10,
+          "y": 4,
+          "kind": "sand"
+        },
+        {
+          "x": 11,
+          "y": 4,
+          "kind": "sand"
+        },
+        {
+          "x": 12,
+          "y": 4,
+          "kind": "sand"
+        },
+        {
+          "x": 1,
+          "y": 5,
+          "kind": "fairway"
+        },
+        {
+          "x": 2,
+          "y": 5,
+          "kind": "fairway"
+        },
+        {
+          "x": 3,
+          "y": 5,
+          "kind": "fairway"
+        },
+        {
+          "x": 4,
+          "y": 5,
+          "kind": "fairway"
+        },
+        {
+          "x": 5,
+          "y": 5,
+          "kind": "fairway"
+        },
+        {
+          "x": 6,
+          "y": 5,
+          "kind": "fairway"
+        },
+        {
+          "x": 7,
+          "y": 5,
+          "kind": "fairway"
+        },
+        {
+          "x": 8,
+          "y": 5,
+          "kind": "sand"
+        },
+        {
+          "x": 9,
+          "y": 5,
+          "kind": "sand"
+        },
+        {
+          "x": 10,
+          "y": 5,
+          "kind": "sand"
+        },
+        {
+          "x": 11,
+          "y": 5,
+          "kind": "sand"
+        },
+        {
+          "x": 12,
+          "y": 5,
+          "kind": "sand"
+        },
+        {
+          "x": 1,
+          "y": 6,
+          "kind": "fairway"
+        },
+        {
+          "x": 2,
+          "y": 6,
+          "kind": "fairway"
+        },
+        {
+          "x": 3,
+          "y": 6,
+          "kind": "fairway"
+        },
+        {
+          "x": 4,
+          "y": 6,
+          "kind": "fairway"
+        },
+        {
+          "x": 5,
+          "y": 6,
+          "kind": "fairway"
+        },
+        {
+          "x": 6,
+          "y": 6,
+          "kind": "fairway"
+        },
+        {
+          "x": 7,
+          "y": 6,
+          "kind": "fairway"
+        },
+        {
+          "x": 8,
+          "y": 6,
+          "kind": "sand"
+        },
+        {
+          "x": 9,
+          "y": 6,
+          "kind": "sand"
+        },
+        {
+          "x": 10,
+          "y": 6,
+          "kind": "sand"
+        },
+        {
+          "x": 11,
+          "y": 6,
+          "kind": "sand"
+        },
+        {
+          "x": 12,
+          "y": 6,
+          "kind": "sand"
+        },
+        {
+          "x": 1,
+          "y": 7,
+          "kind": "fairway"
+        },
+        {
+          "x": 2,
+          "y": 7,
+          "kind": "fairway"
+        },
+        {
+          "x": 3,
+          "y": 7,
+          "kind": "fairway"
+        },
+        {
+          "x": 4,
+          "y": 7,
+          "kind": "fairway"
+        },
+        {
+          "x": 5,
+          "y": 7,
+          "kind": "fairway"
+        },
+        {
+          "x": 6,
+          "y": 7,
+          "kind": "fairway"
+        },
+        {
+          "x": 7,
+          "y": 7,
+          "kind": "fairway"
+        },
+        {
+          "x": 8,
+          "y": 7,
+          "kind": "fairway"
+        },
+        {
+          "x": 9,
+          "y": 7,
+          "kind": "fairway"
+        },
+        {
+          "x": 10,
+          "y": 7,
+          "kind": "fairway"
+        },
+        {
+          "x": 11,
+          "y": 7,
+          "kind": "fairway"
+        },
+        {
+          "x": 12,
+          "y": 7,
+          "kind": "fairway"
+        },
+        {
+          "x": 1,
+          "y": 8,
+          "kind": "fairway"
+        },
+        {
+          "x": 2,
+          "y": 8,
+          "kind": "fairway"
+        },
+        {
+          "x": 3,
+          "y": 8,
+          "kind": "fairway"
+        },
+        {
+          "x": 4,
+          "y": 8,
+          "kind": "fairway"
+        },
+        {
+          "x": 5,
+          "y": 8,
+          "kind": "fairway"
+        },
+        {
+          "x": 6,
+          "y": 8,
+          "kind": "fairway"
+        },
+        {
+          "x": 7,
+          "y": 8,
+          "kind": "fairway"
+        },
+        {
+          "x": 8,
+          "y": 8,
+          "kind": "fairway"
+        },
+        {
+          "x": 9,
+          "y": 8,
+          "kind": "fairway"
+        },
+        {
+          "x": 10,
+          "y": 8,
+          "kind": "fairway"
+        },
+        {
+          "x": 11,
+          "y": 8,
+          "kind": "fairway"
+        },
+        {
+          "x": 12,
+          "y": 8,
+          "kind": "fairway"
+        }
+      ],
+      "objects": [
+        {
+          "id": "tee",
+          "partId": "tee",
+          "x": 3,
+          "y": 5,
+          "rotation": 0,
+          "config": {}
+        },
+        {
+          "id": "cup",
+          "partId": "cup",
+          "x": 10.5,
+          "y": 5,
+          "rotation": 0,
+          "config": {}
+        },
+        {
+          "id": "edge-0",
+          "partId": "rail",
+          "x": 3.96,
+          "y": 0.92,
+          "rotation": 0,
+          "config": {
+            "length": 6.08
+          }
+        },
+        {
+          "id": "edge-1",
+          "partId": "rail",
+          "x": 10.040000000000001,
+          "y": 0.92,
+          "rotation": 0,
+          "config": {
+            "length": 6.08
+          }
+        },
+        {
+          "id": "edge-2",
+          "partId": "rail",
+          "x": 3.96,
+          "y": 9.08,
+          "rotation": 0,
+          "config": {
+            "length": 6.08
+          }
+        },
+        {
+          "id": "edge-3",
+          "partId": "rail",
+          "x": 10.040000000000001,
+          "y": 9.08,
+          "rotation": 0,
+          "config": {
+            "length": 6.08
+          }
+        },
+        {
+          "id": "edge-4",
+          "partId": "rail",
+          "x": 0.92,
+          "y": 2.96,
+          "rotation": 90,
+          "config": {
+            "length": 4.08
+          }
+        },
+        {
+          "id": "edge-5",
+          "partId": "rail",
+          "x": 0.92,
+          "y": 7.04,
+          "rotation": 90,
+          "config": {
+            "length": 4.08
+          }
+        },
+        {
+          "id": "edge-6",
+          "partId": "rail",
+          "x": 13.08,
+          "y": 2.96,
+          "rotation": 90,
+          "config": {
+            "length": 4.08
+          }
+        },
+        {
+          "id": "edge-7",
+          "partId": "rail",
+          "x": 13.08,
+          "y": 7.04,
+          "rotation": 90,
+          "config": {
+            "length": 4.08
+          }
+        },
+        {
+          "id": "coral-loop",
+          "partId": "loop",
+          "x": 5,
+          "y": 5,
+          "rotation": 0,
+          "config": {
+            "width": 1.4,
+            "rise": 2
+          }
+        }
+      ],
+      "rewardPartIds": []
+    },
+    "replay": {
+      "physicsVersion": "rapier-deterministic-0.20.0-ig2",
+      "catalogVersion": "ig2",
+      "seed": 1,
+      "commands": [
+        {
+          "type": "shot",
+          "tick": 0,
+          "x": 783,
+          "y": 0
+        }
+      ],
+      "endTick": 301
+    },
+    "state": {
+      "tick": 301,
+      "position": {
+        "x": 10.5,
+        "y": 5
+      },
+      "velocity": {
+        "x": 0,
+        "y": 0
+      },
+      "elevation": 0,
+      "verticalVelocity": 0,
+      "grounded": true,
+      "strokes": 1,
+      "penalties": 0,
+      "status": "holed",
+      "events": [
+        {
+          "tick": 0,
+          "type": "shot"
+        },
+        {
+          "tick": 27,
+          "type": "loop",
+          "objectId": "coral-loop"
+        },
+        {
+          "tick": 233,
+          "type": "sand"
+        },
+        {
+          "tick": 301,
+          "type": "cup",
+          "objectId": "cup"
+        }
+      ],
+      "switches": [],
+      "consumedPerks": [],
+      "movingObjects": {}
+    },
+    "checkpoints": [
+      {
+        "tick": 5,
+        "position": {
+          "x": 3.3244781494140625,
+          "y": 5
+        },
+        "velocity": {
+          "x": 7.7591657638549805,
+          "y": 0
+        },
+        "elevation": 0,
+        "verticalVelocity": 0,
+        "grounded": true,
+        "strokes": 1,
+        "penalties": 0,
+        "status": "rolling",
+        "events": [
+          {
+            "tick": 0,
+            "type": "shot"
+          }
+        ],
+        "switches": [],
+        "consumedPerks": [],
+        "movingObjects": {}
+      },
+      {
+        "tick": 30,
+        "position": {
+          "x": 5.184986591339111,
+          "y": 5
+        },
+        "velocity": {
+          "x": 7.306771755218506,
+          "y": 0
+        },
+        "elevation": 0.017258948545711084,
+        "verticalVelocity": 1.3753923849422474,
+        "grounded": false,
+        "strokes": 1,
+        "penalties": 0,
+        "status": "rolling",
+        "events": [
+          {
+            "tick": 0,
+            "type": "shot"
+          },
+          {
+            "tick": 27,
+            "type": "loop",
+            "objectId": "coral-loop"
+          }
+        ],
+        "switches": [],
+        "consumedPerks": [],
+        "movingObjects": {}
+      },
+      {
+        "tick": 60,
+        "position": {
+          "x": 5.971921920776367,
+          "y": 5
+        },
+        "velocity": {
+          "x": -1.2188103199005127,
+          "y": 0
+        },
+        "elevation": 1.235303327120358,
+        "verticalVelocity": 5.034304186250853,
+        "grounded": false,
+        "strokes": 1,
+        "penalties": 0,
+        "status": "rolling",
+        "events": [
+          {
+            "tick": 0,
+            "type": "shot"
+          },
+          {
+            "tick": 27,
+            "type": "loop",
+            "objectId": "coral-loop"
+          }
+        ],
+        "switches": [],
+        "consumedPerks": [],
+        "movingObjects": {}
+      },
+      {
+        "tick": 90,
+        "position": {
+          "x": 5.348487854003906,
+          "y": 5
+        },
+        "velocity": {
+          "x": -2.8411712646484375,
+          "y": 0
+        },
+        "elevation": 1.9373132554203396,
+        "verticalVelocity": 1.0563319720560165,
+        "grounded": false,
+        "strokes": 1,
+        "penalties": 0,
+        "status": "rolling",
+        "events": [
+          {
+            "tick": 0,
+            "type": "shot"
+          },
+          {
+            "tick": 27,
+            "type": "loop",
+            "objectId": "coral-loop"
+          }
+        ],
+        "switches": [],
+        "consumedPerks": [],
+        "movingObjects": {}
+      },
+      {
+        "tick": 120,
+        "position": {
+          "x": 4.658398151397705,
+          "y": 5
+        },
+        "velocity": {
+          "x": -2.774386167526245,
+          "y": 0
+        },
+        "elevation": 1.9398447497487372,
+        "verticalVelocity": -1.0083958236088408,
+        "grounded": false,
+        "strokes": 1,
+        "penalties": 0,
+        "status": "rolling",
+        "events": [
+          {
+            "tick": 0,
+            "type": "shot"
+          },
+          {
+            "tick": 27,
+            "type": "loop",
+            "objectId": "coral-loop"
+          }
+        ],
+        "switches": [],
+        "consumedPerks": [],
+        "movingObjects": {}
+      },
+      {
+        "tick": 180,
+        "position": {
+          "x": 4.742706298828125,
+          "y": 5
+        },
+        "velocity": {
+          "x": 7.116491794586182,
+          "y": 0
+        },
+        "elevation": 0.03366671921143116,
+        "verticalVelocity": -1.8948201246733791,
+        "grounded": false,
+        "strokes": 1,
+        "penalties": 0,
+        "status": "rolling",
+        "events": [
+          {
+            "tick": 0,
+            "type": "shot"
+          },
+          {
+            "tick": 27,
+            "type": "loop",
+            "objectId": "coral-loop"
+          }
+        ],
+        "switches": [],
+        "consumedPerks": [],
+        "movingObjects": {}
+      },
+      {
+        "tick": 240,
+        "position": {
+          "x": 8.382821083068848,
+          "y": 5
+        },
+        "velocity": {
+          "x": 5.729155540466309,
+          "y": 0
+        },
+        "elevation": 0,
+        "verticalVelocity": 0,
+        "grounded": true,
+        "strokes": 1,
+        "penalties": 0,
+        "status": "rolling",
+        "events": [
+          {
+            "tick": 0,
+            "type": "shot"
+          },
+          {
+            "tick": 27,
+            "type": "loop",
+            "objectId": "coral-loop"
+          },
+          {
+            "tick": 233,
+            "type": "sand"
+          }
+        ],
+        "switches": [],
+        "consumedPerks": [],
+        "movingObjects": {}
+      }
+    ]
+  },
+  {
+    "id": "cat-swat",
+    "hole": {
+      "schemaVersion": 1,
+      "id": "catnap-meadows",
+      "version": 1,
+      "physicsVersion": "rapier-deterministic-0.20.0-ig2",
+      "catalogVersion": "ig2",
+      "title": "Catnap Meadows",
+      "description": "A wide meadow for a long adventure. Pan along the course, skirt the pond, and decide whether to disturb the sleepy garden cat.",
+      "creatorId": "studio",
+      "creatorName": "infini.golf Studio",
+      "width": 32,
+      "height": 12,
+      "par": 6,
+      "theme": "garden",
+      "packId": "up-and-away",
+      "difficulty": "gentle",
+      "tags": [
+        "official",
+        "cat",
+        "sand",
+        "pannable",
+        "alternate-route"
+      ],
+      "surfaces": [
+        {
+          "x": 1,
+          "y": 1,
+          "kind": "fairway"
+        },
+        {
+          "x": 2,
+          "y": 1,
+          "kind": "fairway"
+        },
+        {
+          "x": 3,
+          "y": 1,
+          "kind": "fairway"
+        },
+        {
+          "x": 4,
+          "y": 1,
+          "kind": "fairway"
+        },
+        {
+          "x": 5,
+          "y": 1,
+          "kind": "fairway"
+        },
+        {
+          "x": 6,
+          "y": 1,
+          "kind": "fairway"
+        },
+        {
+          "x": 7,
+          "y": 1,
+          "kind": "fairway"
+        },
+        {
+          "x": 8,
+          "y": 1,
+          "kind": "fairway"
+        },
+        {
+          "x": 9,
+          "y": 1,
+          "kind": "fairway"
+        },
+        {
+          "x": 10,
+          "y": 1,
+          "kind": "fairway"
+        },
+        {
+          "x": 11,
+          "y": 1,
+          "kind": "fairway"
+        },
+        {
+          "x": 12,
+          "y": 1,
+          "kind": "fairway"
+        },
+        {
+          "x": 13,
+          "y": 1,
+          "kind": "fairway"
+        },
+        {
+          "x": 14,
+          "y": 1,
+          "kind": "fairway"
+        },
+        {
+          "x": 15,
+          "y": 1,
+          "kind": "fairway"
+        },
+        {
+          "x": 16,
+          "y": 1,
+          "kind": "fairway"
+        },
+        {
+          "x": 17,
+          "y": 1,
+          "kind": "fairway"
+        },
+        {
+          "x": 18,
+          "y": 1,
+          "kind": "fairway"
+        },
+        {
+          "x": 19,
+          "y": 1,
+          "kind": "fairway"
+        },
+        {
+          "x": 20,
+          "y": 1,
+          "kind": "fairway"
+        },
+        {
+          "x": 21,
+          "y": 1,
+          "kind": "fairway"
+        },
+        {
+          "x": 22,
+          "y": 1,
+          "kind": "fairway"
+        },
+        {
+          "x": 23,
+          "y": 1,
+          "kind": "fairway"
+        },
+        {
+          "x": 24,
+          "y": 1,
+          "kind": "fairway"
+        },
+        {
+          "x": 25,
+          "y": 1,
+          "kind": "fairway"
+        },
+        {
+          "x": 26,
+          "y": 1,
+          "kind": "fairway"
+        },
+        {
+          "x": 27,
+          "y": 1,
+          "kind": "fairway"
+        },
+        {
+          "x": 28,
+          "y": 1,
+          "kind": "fairway"
+        },
+        {
+          "x": 29,
+          "y": 1,
+          "kind": "fairway"
+        },
+        {
+          "x": 30,
+          "y": 1,
+          "kind": "fairway"
+        },
+        {
+          "x": 1,
+          "y": 2,
+          "kind": "fairway"
+        },
+        {
+          "x": 2,
+          "y": 2,
+          "kind": "fairway"
+        },
+        {
+          "x": 3,
+          "y": 2,
+          "kind": "fairway"
+        },
+        {
+          "x": 4,
+          "y": 2,
+          "kind": "fairway"
+        },
+        {
+          "x": 5,
+          "y": 2,
+          "kind": "fairway"
+        },
+        {
+          "x": 6,
+          "y": 2,
+          "kind": "fairway"
+        },
+        {
+          "x": 7,
+          "y": 2,
+          "kind": "fairway"
+        },
+        {
+          "x": 8,
+          "y": 2,
+          "kind": "fairway"
+        },
+        {
+          "x": 9,
+          "y": 2,
+          "kind": "fairway"
+        },
+        {
+          "x": 10,
+          "y": 2,
+          "kind": "fairway"
+        },
+        {
+          "x": 11,
+          "y": 2,
+          "kind": "fairway"
+        },
+        {
+          "x": 12,
+          "y": 2,
+          "kind": "fairway"
+        },
+        {
+          "x": 13,
+          "y": 2,
+          "kind": "fairway"
+        },
+        {
+          "x": 14,
+          "y": 2,
+          "kind": "fairway"
+        },
+        {
+          "x": 15,
+          "y": 2,
+          "kind": "fairway"
+        },
+        {
+          "x": 16,
+          "y": 2,
+          "kind": "fairway"
+        },
+        {
+          "x": 17,
+          "y": 2,
+          "kind": "fairway"
+        },
+        {
+          "x": 18,
+          "y": 2,
+          "kind": "fairway"
+        },
+        {
+          "x": 19,
+          "y": 2,
+          "kind": "fairway"
+        },
+        {
+          "x": 20,
+          "y": 2,
+          "kind": "fairway"
+        },
+        {
+          "x": 21,
+          "y": 2,
+          "kind": "fairway"
+        },
+        {
+          "x": 22,
+          "y": 2,
+          "kind": "fairway"
+        },
+        {
+          "x": 23,
+          "y": 2,
+          "kind": "fairway"
+        },
+        {
+          "x": 24,
+          "y": 2,
+          "kind": "fairway"
+        },
+        {
+          "x": 25,
+          "y": 2,
+          "kind": "fairway"
+        },
+        {
+          "x": 26,
+          "y": 2,
+          "kind": "fairway"
+        },
+        {
+          "x": 27,
+          "y": 2,
+          "kind": "fairway"
+        },
+        {
+          "x": 28,
+          "y": 2,
+          "kind": "fairway"
+        },
+        {
+          "x": 29,
+          "y": 2,
+          "kind": "fairway"
+        },
+        {
+          "x": 30,
+          "y": 2,
+          "kind": "fairway"
+        },
+        {
+          "x": 1,
+          "y": 3,
+          "kind": "fairway"
+        },
+        {
+          "x": 2,
+          "y": 3,
+          "kind": "fairway"
+        },
+        {
+          "x": 3,
+          "y": 3,
+          "kind": "fairway"
+        },
+        {
+          "x": 4,
+          "y": 3,
+          "kind": "fairway"
+        },
+        {
+          "x": 5,
+          "y": 3,
+          "kind": "fairway"
+        },
+        {
+          "x": 6,
+          "y": 3,
+          "kind": "fairway"
+        },
+        {
+          "x": 7,
+          "y": 3,
+          "kind": "fairway"
+        },
+        {
+          "x": 8,
+          "y": 3,
+          "kind": "fairway"
+        },
+        {
+          "x": 9,
+          "y": 3,
+          "kind": "fairway"
+        },
+        {
+          "x": 10,
+          "y": 3,
+          "kind": "fairway"
+        },
+        {
+          "x": 11,
+          "y": 3,
+          "kind": "fairway"
+        },
+        {
+          "x": 12,
+          "y": 3,
+          "kind": "fairway"
+        },
+        {
+          "x": 13,
+          "y": 3,
+          "kind": "fairway"
+        },
+        {
+          "x": 14,
+          "y": 3,
+          "kind": "fairway"
+        },
+        {
+          "x": 15,
+          "y": 3,
+          "kind": "fairway"
+        },
+        {
+          "x": 16,
+          "y": 3,
+          "kind": "fairway"
+        },
+        {
+          "x": 17,
+          "y": 3,
+          "kind": "fairway"
+        },
+        {
+          "x": 18,
+          "y": 3,
+          "kind": "fairway"
+        },
+        {
+          "x": 19,
+          "y": 3,
+          "kind": "fairway"
+        },
+        {
+          "x": 20,
+          "y": 3,
+          "kind": "fairway"
+        },
+        {
+          "x": 21,
+          "y": 3,
+          "kind": "fairway"
+        },
+        {
+          "x": 22,
+          "y": 3,
+          "kind": "fairway"
+        },
+        {
+          "x": 23,
+          "y": 3,
+          "kind": "fairway"
+        },
+        {
+          "x": 24,
+          "y": 3,
+          "kind": "fairway"
+        },
+        {
+          "x": 25,
+          "y": 3,
+          "kind": "fairway"
+        },
+        {
+          "x": 26,
+          "y": 3,
+          "kind": "fairway"
+        },
+        {
+          "x": 27,
+          "y": 3,
+          "kind": "fairway"
+        },
+        {
+          "x": 28,
+          "y": 3,
+          "kind": "fairway"
+        },
+        {
+          "x": 29,
+          "y": 3,
+          "kind": "fairway"
+        },
+        {
+          "x": 30,
+          "y": 3,
+          "kind": "fairway"
+        },
+        {
+          "x": 1,
+          "y": 4,
+          "kind": "fairway"
+        },
+        {
+          "x": 2,
+          "y": 4,
+          "kind": "fairway"
+        },
+        {
+          "x": 3,
+          "y": 4,
+          "kind": "fairway"
+        },
+        {
+          "x": 4,
+          "y": 4,
+          "kind": "fairway"
+        },
+        {
+          "x": 5,
+          "y": 4,
+          "kind": "fairway"
+        },
+        {
+          "x": 6,
+          "y": 4,
+          "kind": "fairway"
+        },
+        {
+          "x": 7,
+          "y": 4,
+          "kind": "fairway"
+        },
+        {
+          "x": 8,
+          "y": 4,
+          "kind": "fairway"
+        },
+        {
+          "x": 9,
+          "y": 4,
+          "kind": "fairway"
+        },
+        {
+          "x": 10,
+          "y": 4,
+          "kind": "fairway"
+        },
+        {
+          "x": 11,
+          "y": 4,
+          "kind": "fairway"
+        },
+        {
+          "x": 12,
+          "y": 4,
+          "kind": "fairway"
+        },
+        {
+          "x": 13,
+          "y": 4,
+          "kind": "fairway"
+        },
+        {
+          "x": 14,
+          "y": 4,
+          "kind": "fairway"
+        },
+        {
+          "x": 15,
+          "y": 4,
+          "kind": "fairway"
+        },
+        {
+          "x": 16,
+          "y": 4,
+          "kind": "fairway"
+        },
+        {
+          "x": 17,
+          "y": 4,
+          "kind": "fairway"
+        },
+        {
+          "x": 18,
+          "y": 4,
+          "kind": "fairway"
+        },
+        {
+          "x": 19,
+          "y": 4,
+          "kind": "fairway"
+        },
+        {
+          "x": 20,
+          "y": 4,
+          "kind": "fairway"
+        },
+        {
+          "x": 21,
+          "y": 4,
+          "kind": "fairway"
+        },
+        {
+          "x": 22,
+          "y": 4,
+          "kind": "fairway"
+        },
+        {
+          "x": 23,
+          "y": 4,
+          "kind": "fairway"
+        },
+        {
+          "x": 24,
+          "y": 4,
+          "kind": "fairway"
+        },
+        {
+          "x": 25,
+          "y": 4,
+          "kind": "fairway"
+        },
+        {
+          "x": 26,
+          "y": 4,
+          "kind": "fairway"
+        },
+        {
+          "x": 27,
+          "y": 4,
+          "kind": "fairway"
+        },
+        {
+          "x": 28,
+          "y": 4,
+          "kind": "fairway"
+        },
+        {
+          "x": 29,
+          "y": 4,
+          "kind": "fairway"
+        },
+        {
+          "x": 30,
+          "y": 4,
+          "kind": "fairway"
+        },
+        {
+          "x": 1,
+          "y": 5,
+          "kind": "fairway"
+        },
+        {
+          "x": 2,
+          "y": 5,
+          "kind": "fairway"
+        },
+        {
+          "x": 3,
+          "y": 5,
+          "kind": "fairway"
+        },
+        {
+          "x": 4,
+          "y": 5,
+          "kind": "fairway"
+        },
+        {
+          "x": 5,
+          "y": 5,
+          "kind": "fairway"
+        },
+        {
+          "x": 6,
+          "y": 5,
+          "kind": "fairway"
+        },
+        {
+          "x": 7,
+          "y": 5,
+          "kind": "fairway"
+        },
+        {
+          "x": 8,
+          "y": 5,
+          "kind": "water"
+        },
+        {
+          "x": 9,
+          "y": 5,
+          "kind": "water"
+        },
+        {
+          "x": 10,
+          "y": 5,
+          "kind": "water"
+        },
+        {
+          "x": 11,
+          "y": 5,
+          "kind": "water"
+        },
+        {
+          "x": 12,
+          "y": 5,
+          "kind": "fairway"
+        },
+        {
+          "x": 13,
+          "y": 5,
+          "kind": "fairway"
+        },
+        {
+          "x": 14,
+          "y": 5,
+          "kind": "fairway"
+        },
+        {
+          "x": 15,
+          "y": 5,
+          "kind": "fairway"
+        },
+        {
+          "x": 16,
+          "y": 5,
+          "kind": "fairway"
+        },
+        {
+          "x": 17,
+          "y": 5,
+          "kind": "fairway"
+        },
+        {
+          "x": 18,
+          "y": 5,
+          "kind": "fairway"
+        },
+        {
+          "x": 19,
+          "y": 5,
+          "kind": "fairway"
+        },
+        {
+          "x": 20,
+          "y": 5,
+          "kind": "fairway"
+        },
+        {
+          "x": 21,
+          "y": 5,
+          "kind": "fairway"
+        },
+        {
+          "x": 22,
+          "y": 5,
+          "kind": "fairway"
+        },
+        {
+          "x": 23,
+          "y": 5,
+          "kind": "fairway"
+        },
+        {
+          "x": 24,
+          "y": 5,
+          "kind": "sand"
+        },
+        {
+          "x": 25,
+          "y": 5,
+          "kind": "sand"
+        },
+        {
+          "x": 26,
+          "y": 5,
+          "kind": "sand"
+        },
+        {
+          "x": 27,
+          "y": 5,
+          "kind": "sand"
+        },
+        {
+          "x": 28,
+          "y": 5,
+          "kind": "sand"
+        },
+        {
+          "x": 29,
+          "y": 5,
+          "kind": "sand"
+        },
+        {
+          "x": 30,
+          "y": 5,
+          "kind": "fairway"
+        },
+        {
+          "x": 1,
+          "y": 6,
+          "kind": "fairway"
+        },
+        {
+          "x": 2,
+          "y": 6,
+          "kind": "fairway"
+        },
+        {
+          "x": 3,
+          "y": 6,
+          "kind": "fairway"
+        },
+        {
+          "x": 4,
+          "y": 6,
+          "kind": "fairway"
+        },
+        {
+          "x": 5,
+          "y": 6,
+          "kind": "fairway"
+        },
+        {
+          "x": 6,
+          "y": 6,
+          "kind": "fairway"
+        },
+        {
+          "x": 7,
+          "y": 6,
+          "kind": "fairway"
+        },
+        {
+          "x": 8,
+          "y": 6,
+          "kind": "water"
+        },
+        {
+          "x": 9,
+          "y": 6,
+          "kind": "water"
+        },
+        {
+          "x": 10,
+          "y": 6,
+          "kind": "water"
+        },
+        {
+          "x": 11,
+          "y": 6,
+          "kind": "water"
+        },
+        {
+          "x": 12,
+          "y": 6,
+          "kind": "fairway"
+        },
+        {
+          "x": 13,
+          "y": 6,
+          "kind": "fairway"
+        },
+        {
+          "x": 14,
+          "y": 6,
+          "kind": "fairway"
+        },
+        {
+          "x": 15,
+          "y": 6,
+          "kind": "fairway"
+        },
+        {
+          "x": 16,
+          "y": 6,
+          "kind": "fairway"
+        },
+        {
+          "x": 17,
+          "y": 6,
+          "kind": "fairway"
+        },
+        {
+          "x": 18,
+          "y": 6,
+          "kind": "fairway"
+        },
+        {
+          "x": 19,
+          "y": 6,
+          "kind": "fairway"
+        },
+        {
+          "x": 20,
+          "y": 6,
+          "kind": "fairway"
+        },
+        {
+          "x": 21,
+          "y": 6,
+          "kind": "fairway"
+        },
+        {
+          "x": 22,
+          "y": 6,
+          "kind": "fairway"
+        },
+        {
+          "x": 23,
+          "y": 6,
+          "kind": "fairway"
+        },
+        {
+          "x": 24,
+          "y": 6,
+          "kind": "sand"
+        },
+        {
+          "x": 25,
+          "y": 6,
+          "kind": "sand"
+        },
+        {
+          "x": 26,
+          "y": 6,
+          "kind": "sand"
+        },
+        {
+          "x": 27,
+          "y": 6,
+          "kind": "sand"
+        },
+        {
+          "x": 28,
+          "y": 6,
+          "kind": "sand"
+        },
+        {
+          "x": 29,
+          "y": 6,
+          "kind": "sand"
+        },
+        {
+          "x": 30,
+          "y": 6,
+          "kind": "fairway"
+        },
+        {
+          "x": 1,
+          "y": 7,
+          "kind": "fairway"
+        },
+        {
+          "x": 2,
+          "y": 7,
+          "kind": "fairway"
+        },
+        {
+          "x": 3,
+          "y": 7,
+          "kind": "fairway"
+        },
+        {
+          "x": 4,
+          "y": 7,
+          "kind": "fairway"
+        },
+        {
+          "x": 5,
+          "y": 7,
+          "kind": "fairway"
+        },
+        {
+          "x": 6,
+          "y": 7,
+          "kind": "fairway"
+        },
+        {
+          "x": 7,
+          "y": 7,
+          "kind": "fairway"
+        },
+        {
+          "x": 8,
+          "y": 7,
+          "kind": "water"
+        },
+        {
+          "x": 9,
+          "y": 7,
+          "kind": "water"
+        },
+        {
+          "x": 10,
+          "y": 7,
+          "kind": "water"
+        },
+        {
+          "x": 11,
+          "y": 7,
+          "kind": "water"
+        },
+        {
+          "x": 12,
+          "y": 7,
+          "kind": "fairway"
+        },
+        {
+          "x": 13,
+          "y": 7,
+          "kind": "fairway"
+        },
+        {
+          "x": 14,
+          "y": 7,
+          "kind": "fairway"
+        },
+        {
+          "x": 15,
+          "y": 7,
+          "kind": "fairway"
+        },
+        {
+          "x": 16,
+          "y": 7,
+          "kind": "fairway"
+        },
+        {
+          "x": 17,
+          "y": 7,
+          "kind": "fairway"
+        },
+        {
+          "x": 18,
+          "y": 7,
+          "kind": "fairway"
+        },
+        {
+          "x": 19,
+          "y": 7,
+          "kind": "fairway"
+        },
+        {
+          "x": 20,
+          "y": 7,
+          "kind": "fairway"
+        },
+        {
+          "x": 21,
+          "y": 7,
+          "kind": "fairway"
+        },
+        {
+          "x": 22,
+          "y": 7,
+          "kind": "fairway"
+        },
+        {
+          "x": 23,
+          "y": 7,
+          "kind": "fairway"
+        },
+        {
+          "x": 24,
+          "y": 7,
+          "kind": "sand"
+        },
+        {
+          "x": 25,
+          "y": 7,
+          "kind": "sand"
+        },
+        {
+          "x": 26,
+          "y": 7,
+          "kind": "sand"
+        },
+        {
+          "x": 27,
+          "y": 7,
+          "kind": "sand"
+        },
+        {
+          "x": 28,
+          "y": 7,
+          "kind": "sand"
+        },
+        {
+          "x": 29,
+          "y": 7,
+          "kind": "sand"
+        },
+        {
+          "x": 30,
+          "y": 7,
+          "kind": "fairway"
+        },
+        {
+          "x": 1,
+          "y": 8,
+          "kind": "fairway"
+        },
+        {
+          "x": 2,
+          "y": 8,
+          "kind": "fairway"
+        },
+        {
+          "x": 3,
+          "y": 8,
+          "kind": "fairway"
+        },
+        {
+          "x": 4,
+          "y": 8,
+          "kind": "fairway"
+        },
+        {
+          "x": 5,
+          "y": 8,
+          "kind": "fairway"
+        },
+        {
+          "x": 6,
+          "y": 8,
+          "kind": "fairway"
+        },
+        {
+          "x": 7,
+          "y": 8,
+          "kind": "fairway"
+        },
+        {
+          "x": 8,
+          "y": 8,
+          "kind": "water"
+        },
+        {
+          "x": 9,
+          "y": 8,
+          "kind": "water"
+        },
+        {
+          "x": 10,
+          "y": 8,
+          "kind": "water"
+        },
+        {
+          "x": 11,
+          "y": 8,
+          "kind": "water"
+        },
+        {
+          "x": 12,
+          "y": 8,
+          "kind": "fairway"
+        },
+        {
+          "x": 13,
+          "y": 8,
+          "kind": "rough"
+        },
+        {
+          "x": 14,
+          "y": 8,
+          "kind": "rough"
+        },
+        {
+          "x": 15,
+          "y": 8,
+          "kind": "rough"
+        },
+        {
+          "x": 16,
+          "y": 8,
+          "kind": "rough"
+        },
+        {
+          "x": 17,
+          "y": 8,
+          "kind": "rough"
+        },
+        {
+          "x": 18,
+          "y": 8,
+          "kind": "rough"
+        },
+        {
+          "x": 19,
+          "y": 8,
+          "kind": "rough"
+        },
+        {
+          "x": 20,
+          "y": 8,
+          "kind": "fairway"
+        },
+        {
+          "x": 21,
+          "y": 8,
+          "kind": "fairway"
+        },
+        {
+          "x": 22,
+          "y": 8,
+          "kind": "fairway"
+        },
+        {
+          "x": 23,
+          "y": 8,
+          "kind": "fairway"
+        },
+        {
+          "x": 24,
+          "y": 8,
+          "kind": "sand"
+        },
+        {
+          "x": 25,
+          "y": 8,
+          "kind": "sand"
+        },
+        {
+          "x": 26,
+          "y": 8,
+          "kind": "sand"
+        },
+        {
+          "x": 27,
+          "y": 8,
+          "kind": "sand"
+        },
+        {
+          "x": 28,
+          "y": 8,
+          "kind": "sand"
+        },
+        {
+          "x": 29,
+          "y": 8,
+          "kind": "sand"
+        },
+        {
+          "x": 30,
+          "y": 8,
+          "kind": "fairway"
+        },
+        {
+          "x": 1,
+          "y": 9,
+          "kind": "fairway"
+        },
+        {
+          "x": 2,
+          "y": 9,
+          "kind": "fairway"
+        },
+        {
+          "x": 3,
+          "y": 9,
+          "kind": "fairway"
+        },
+        {
+          "x": 4,
+          "y": 9,
+          "kind": "fairway"
+        },
+        {
+          "x": 5,
+          "y": 9,
+          "kind": "fairway"
+        },
+        {
+          "x": 6,
+          "y": 9,
+          "kind": "fairway"
+        },
+        {
+          "x": 7,
+          "y": 9,
+          "kind": "fairway"
+        },
+        {
+          "x": 8,
+          "y": 9,
+          "kind": "fairway"
+        },
+        {
+          "x": 9,
+          "y": 9,
+          "kind": "fairway"
+        },
+        {
+          "x": 10,
+          "y": 9,
+          "kind": "fairway"
+        },
+        {
+          "x": 11,
+          "y": 9,
+          "kind": "fairway"
+        },
+        {
+          "x": 12,
+          "y": 9,
+          "kind": "fairway"
+        },
+        {
+          "x": 13,
+          "y": 9,
+          "kind": "rough"
+        },
+        {
+          "x": 14,
+          "y": 9,
+          "kind": "rough"
+        },
+        {
+          "x": 15,
+          "y": 9,
+          "kind": "rough"
+        },
+        {
+          "x": 16,
+          "y": 9,
+          "kind": "rough"
+        },
+        {
+          "x": 17,
+          "y": 9,
+          "kind": "rough"
+        },
+        {
+          "x": 18,
+          "y": 9,
+          "kind": "rough"
+        },
+        {
+          "x": 19,
+          "y": 9,
+          "kind": "rough"
+        },
+        {
+          "x": 20,
+          "y": 9,
+          "kind": "fairway"
+        },
+        {
+          "x": 21,
+          "y": 9,
+          "kind": "fairway"
+        },
+        {
+          "x": 22,
+          "y": 9,
+          "kind": "fairway"
+        },
+        {
+          "x": 23,
+          "y": 9,
+          "kind": "fairway"
+        },
+        {
+          "x": 24,
+          "y": 9,
+          "kind": "fairway"
+        },
+        {
+          "x": 25,
+          "y": 9,
+          "kind": "fairway"
+        },
+        {
+          "x": 26,
+          "y": 9,
+          "kind": "fairway"
+        },
+        {
+          "x": 27,
+          "y": 9,
+          "kind": "fairway"
+        },
+        {
+          "x": 28,
+          "y": 9,
+          "kind": "fairway"
+        },
+        {
+          "x": 29,
+          "y": 9,
+          "kind": "fairway"
+        },
+        {
+          "x": 30,
+          "y": 9,
+          "kind": "fairway"
+        },
+        {
+          "x": 1,
+          "y": 10,
+          "kind": "fairway"
+        },
+        {
+          "x": 2,
+          "y": 10,
+          "kind": "fairway"
+        },
+        {
+          "x": 3,
+          "y": 10,
+          "kind": "fairway"
+        },
+        {
+          "x": 4,
+          "y": 10,
+          "kind": "fairway"
+        },
+        {
+          "x": 5,
+          "y": 10,
+          "kind": "fairway"
+        },
+        {
+          "x": 6,
+          "y": 10,
+          "kind": "fairway"
+        },
+        {
+          "x": 7,
+          "y": 10,
+          "kind": "fairway"
+        },
+        {
+          "x": 8,
+          "y": 10,
+          "kind": "fairway"
+        },
+        {
+          "x": 9,
+          "y": 10,
+          "kind": "fairway"
+        },
+        {
+          "x": 10,
+          "y": 10,
+          "kind": "fairway"
+        },
+        {
+          "x": 11,
+          "y": 10,
+          "kind": "fairway"
+        },
+        {
+          "x": 12,
+          "y": 10,
+          "kind": "fairway"
+        },
+        {
+          "x": 13,
+          "y": 10,
+          "kind": "fairway"
+        },
+        {
+          "x": 14,
+          "y": 10,
+          "kind": "fairway"
+        },
+        {
+          "x": 15,
+          "y": 10,
+          "kind": "fairway"
+        },
+        {
+          "x": 16,
+          "y": 10,
+          "kind": "fairway"
+        },
+        {
+          "x": 17,
+          "y": 10,
+          "kind": "fairway"
+        },
+        {
+          "x": 18,
+          "y": 10,
+          "kind": "fairway"
+        },
+        {
+          "x": 19,
+          "y": 10,
+          "kind": "fairway"
+        },
+        {
+          "x": 20,
+          "y": 10,
+          "kind": "fairway"
+        },
+        {
+          "x": 21,
+          "y": 10,
+          "kind": "fairway"
+        },
+        {
+          "x": 22,
+          "y": 10,
+          "kind": "fairway"
+        },
+        {
+          "x": 23,
+          "y": 10,
+          "kind": "fairway"
+        },
+        {
+          "x": 24,
+          "y": 10,
+          "kind": "fairway"
+        },
+        {
+          "x": 25,
+          "y": 10,
+          "kind": "fairway"
+        },
+        {
+          "x": 26,
+          "y": 10,
+          "kind": "fairway"
+        },
+        {
+          "x": 27,
+          "y": 10,
+          "kind": "fairway"
+        },
+        {
+          "x": 28,
+          "y": 10,
+          "kind": "fairway"
+        },
+        {
+          "x": 29,
+          "y": 10,
+          "kind": "fairway"
+        },
+        {
+          "x": 30,
+          "y": 10,
+          "kind": "fairway"
+        }
+      ],
+      "objects": [
+        {
+          "id": "tee",
+          "partId": "tee",
+          "x": 14.5,
+          "y": 7,
+          "rotation": 0,
+          "config": {}
+        },
+        {
+          "id": "cup",
+          "partId": "cup",
+          "x": 28,
+          "y": 7,
+          "rotation": 0,
+          "config": {}
+        },
+        {
+          "id": "edge-0",
+          "partId": "rail",
+          "x": 4.6899999999999995,
+          "y": 0.92,
+          "rotation": 0,
+          "config": {
+            "length": 7.539999999999999
+          }
+        },
+        {
+          "id": "edge-1",
+          "partId": "rail",
+          "x": 12.229999999999999,
+          "y": 0.92,
+          "rotation": 0,
+          "config": {
+            "length": 7.539999999999999
+          }
+        },
+        {
+          "id": "edge-2",
+          "partId": "rail",
+          "x": 19.77,
+          "y": 0.92,
+          "rotation": 0,
+          "config": {
+            "length": 7.539999999999999
+          }
+        },
+        {
+          "id": "edge-3",
+          "partId": "rail",
+          "x": 27.31,
+          "y": 0.92,
+          "rotation": 0,
+          "config": {
+            "length": 7.539999999999999
+          }
+        },
+        {
+          "id": "edge-4",
+          "partId": "rail",
+          "x": 4.6899999999999995,
+          "y": 11.08,
+          "rotation": 0,
+          "config": {
+            "length": 7.539999999999999
+          }
+        },
+        {
+          "id": "edge-5",
+          "partId": "rail",
+          "x": 12.229999999999999,
+          "y": 11.08,
+          "rotation": 0,
+          "config": {
+            "length": 7.539999999999999
+          }
+        },
+        {
+          "id": "edge-6",
+          "partId": "rail",
+          "x": 19.77,
+          "y": 11.08,
+          "rotation": 0,
+          "config": {
+            "length": 7.539999999999999
+          }
+        },
+        {
+          "id": "edge-7",
+          "partId": "rail",
+          "x": 27.31,
+          "y": 11.08,
+          "rotation": 0,
+          "config": {
+            "length": 7.539999999999999
+          }
+        },
+        {
+          "id": "edge-8",
+          "partId": "rail",
+          "x": 0.92,
+          "y": 3.46,
+          "rotation": 90,
+          "config": {
+            "length": 5.08
+          }
+        },
+        {
+          "id": "edge-9",
+          "partId": "rail",
+          "x": 0.92,
+          "y": 8.540000000000001,
+          "rotation": 90,
+          "config": {
+            "length": 5.08
+          }
+        },
+        {
+          "id": "edge-10",
+          "partId": "rail",
+          "x": 31.08,
+          "y": 3.46,
+          "rotation": 90,
+          "config": {
+            "length": 5.08
+          }
+        },
+        {
+          "id": "edge-11",
+          "partId": "rail",
+          "x": 31.08,
+          "y": 8.540000000000001,
+          "rotation": 90,
+          "config": {
+            "length": 5.08
+          }
+        },
+        {
+          "id": "meadow-cat",
+          "partId": "cat",
+          "x": 16,
+          "y": 7,
+          "rotation": 0,
+          "config": {}
+        },
+        {
+          "id": "pond-bank",
+          "partId": "diagonal",
+          "x": 7,
+          "y": 4.8,
+          "rotation": 135,
+          "config": {
+            "length": 1.5
+          }
+        },
+        {
+          "id": "finish-bank",
+          "partId": "rail",
+          "x": 30,
+          "y": 7,
+          "rotation": 90,
+          "config": {
+            "length": 6
+          }
+        }
+      ],
+      "rewardPartIds": []
+    },
+    "replay": {
+      "physicsVersion": "rapier-deterministic-0.20.0-ig2",
+      "catalogVersion": "ig2",
+      "seed": 1,
+      "commands": [
+        {
+          "type": "shot",
+          "tick": 0,
+          "x": 200,
+          "y": 0
+        }
+      ],
+      "endTick": 900
+    },
+    "state": {
+      "tick": 900,
+      "position": {
+        "x": 14.5,
+        "y": 7
+      },
+      "velocity": {
+        "x": 0,
+        "y": 0
+      },
+      "elevation": 0,
+      "verticalVelocity": 0,
+      "grounded": true,
+      "strokes": 2,
+      "penalties": 1,
+      "status": "ready",
+      "events": [
+        {
+          "tick": 0,
+          "type": "shot"
+        },
+        {
+          "tick": 1,
+          "type": "cat",
+          "objectId": "meadow-cat"
+        },
+        {
+          "tick": 25,
+          "type": "cat",
+          "objectId": "meadow-cat"
+        },
+        {
+          "tick": 57,
+          "type": "land"
+        },
+        {
+          "tick": 108,
+          "type": "penalty"
+        },
+        {
+          "tick": 108,
+          "type": "water"
+        }
+      ],
+      "switches": [],
+      "consumedPerks": [],
+      "movingObjects": {
+        "meadow-cat": {
+          "x": 16,
+          "y": 7,
+          "rotation": 0,
+          "elevation": 0,
+          "behavior": "sleeping"
+        }
+      }
+    },
+    "checkpoints": [
+      {
+        "tick": 5,
+        "position": {
+          "x": 14.581565856933594,
+          "y": 7
+        },
+        "velocity": {
+          "x": 1.9291664361953735,
+          "y": 0
+        },
+        "elevation": 0,
+        "verticalVelocity": 0,
+        "grounded": true,
+        "strokes": 1,
+        "penalties": 0,
+        "status": "rolling",
+        "events": [
+          {
+            "tick": 0,
+            "type": "shot"
+          },
+          {
+            "tick": 1,
+            "type": "cat",
+            "objectId": "meadow-cat"
+          }
+        ],
+        "switches": [],
+        "consumedPerks": [],
+        "movingObjects": {
+          "meadow-cat": {
+            "x": 15.910416666666668,
+            "y": 7,
+            "rotation": 180,
+            "elevation": 0,
+            "behavior": "chasing"
+          }
+        }
+      },
+      {
+        "tick": 30,
+        "position": {
+          "x": 14.648521423339844,
+          "y": 7
+        },
+        "velocity": {
+          "x": -4.320926666259766,
+          "y": 0
+        },
+        "elevation": 0.06749999999999998,
+        "verticalVelocity": 1.0999999999999994,
+        "grounded": false,
+        "strokes": 1,
+        "penalties": 0,
+        "status": "rolling",
+        "events": [
+          {
+            "tick": 0,
+            "type": "shot"
+          },
+          {
+            "tick": 1,
+            "type": "cat",
+            "objectId": "meadow-cat"
+          },
+          {
+            "tick": 25,
+            "type": "cat",
+            "objectId": "meadow-cat"
+          }
+        ],
+        "switches": [],
+        "consumedPerks": [],
+        "movingObjects": {
+          "meadow-cat": {
+            "x": 15.552083333333341,
+            "y": 7,
+            "rotation": 180,
+            "elevation": 0,
+            "behavior": "swatting"
+          }
+        }
+      },
+      {
+        "tick": 60,
+        "position": {
+          "x": 13.568916320800781,
+          "y": 7
+        },
+        "velocity": {
+          "x": -4.278426170349121,
+          "y": 0
+        },
+        "elevation": 0,
+        "verticalVelocity": 0,
+        "grounded": true,
+        "strokes": 1,
+        "penalties": 0,
+        "status": "rolling",
+        "events": [
+          {
+            "tick": 0,
+            "type": "shot"
+          },
+          {
+            "tick": 1,
+            "type": "cat",
+            "objectId": "meadow-cat"
+          },
+          {
+            "tick": 25,
+            "type": "cat",
+            "objectId": "meadow-cat"
+          },
+          {
+            "tick": 57,
+            "type": "land"
+          }
+        ],
+        "switches": [],
+        "consumedPerks": [],
+        "movingObjects": {
+          "meadow-cat": {
+            "x": 15.552083333333341,
+            "y": 7,
+            "rotation": 180,
+            "elevation": 0,
+            "behavior": "swatting"
+          }
+        }
+      },
+      {
+        "tick": 90,
+        "position": {
+          "x": 12.554214477539062,
+          "y": 7
+        },
+        "velocity": {
+          "x": -3.853423833847046,
+          "y": 0
+        },
+        "elevation": 0,
+        "verticalVelocity": 0,
+        "grounded": true,
+        "strokes": 1,
+        "penalties": 0,
+        "status": "rolling",
+        "events": [
+          {
+            "tick": 0,
+            "type": "shot"
+          },
+          {
+            "tick": 1,
+            "type": "cat",
+            "objectId": "meadow-cat"
+          },
+          {
+            "tick": 25,
+            "type": "cat",
+            "objectId": "meadow-cat"
+          },
+          {
+            "tick": 57,
+            "type": "land"
+          }
+        ],
+        "switches": [],
+        "consumedPerks": [],
+        "movingObjects": {
+          "meadow-cat": {
+            "x": 15.88208333333334,
+            "y": 7,
+            "rotation": 0,
+            "elevation": 0,
+            "behavior": "returning"
+          }
+        }
+      },
+      {
+        "tick": 120,
+        "position": {
+          "x": 14.5,
+          "y": 7
+        },
+        "velocity": {
+          "x": 0,
+          "y": 0
+        },
+        "elevation": 0,
+        "verticalVelocity": 0,
+        "grounded": true,
+        "strokes": 2,
+        "penalties": 1,
+        "status": "ready",
+        "events": [
+          {
+            "tick": 0,
+            "type": "shot"
+          },
+          {
+            "tick": 1,
+            "type": "cat",
+            "objectId": "meadow-cat"
+          },
+          {
+            "tick": 25,
+            "type": "cat",
+            "objectId": "meadow-cat"
+          },
+          {
+            "tick": 57,
+            "type": "land"
+          },
+          {
+            "tick": 108,
+            "type": "penalty"
+          },
+          {
+            "tick": 108,
+            "type": "water"
+          }
+        ],
+        "switches": [],
+        "consumedPerks": [],
+        "movingObjects": {
+          "meadow-cat": {
+            "x": 16,
+            "y": 7,
+            "rotation": 0,
+            "elevation": 0,
+            "behavior": "sleeping"
+          }
+        }
+      },
+      {
+        "tick": 180,
+        "position": {
+          "x": 14.5,
+          "y": 7
+        },
+        "velocity": {
+          "x": 0,
+          "y": 0
+        },
+        "elevation": 0,
+        "verticalVelocity": 0,
+        "grounded": true,
+        "strokes": 2,
+        "penalties": 1,
+        "status": "ready",
+        "events": [
+          {
+            "tick": 0,
+            "type": "shot"
+          },
+          {
+            "tick": 1,
+            "type": "cat",
+            "objectId": "meadow-cat"
+          },
+          {
+            "tick": 25,
+            "type": "cat",
+            "objectId": "meadow-cat"
+          },
+          {
+            "tick": 57,
+            "type": "land"
+          },
+          {
+            "tick": 108,
+            "type": "penalty"
+          },
+          {
+            "tick": 108,
+            "type": "water"
+          }
+        ],
+        "switches": [],
+        "consumedPerks": [],
+        "movingObjects": {
+          "meadow-cat": {
+            "x": 16,
+            "y": 7,
+            "rotation": 0,
+            "elevation": 0,
+            "behavior": "sleeping"
+          }
+        }
+      },
+      {
+        "tick": 240,
+        "position": {
+          "x": 14.5,
+          "y": 7
+        },
+        "velocity": {
+          "x": 0,
+          "y": 0
+        },
+        "elevation": 0,
+        "verticalVelocity": 0,
+        "grounded": true,
+        "strokes": 2,
+        "penalties": 1,
+        "status": "ready",
+        "events": [
+          {
+            "tick": 0,
+            "type": "shot"
+          },
+          {
+            "tick": 1,
+            "type": "cat",
+            "objectId": "meadow-cat"
+          },
+          {
+            "tick": 25,
+            "type": "cat",
+            "objectId": "meadow-cat"
+          },
+          {
+            "tick": 57,
+            "type": "land"
+          },
+          {
+            "tick": 108,
+            "type": "penalty"
+          },
+          {
+            "tick": 108,
+            "type": "water"
+          }
+        ],
+        "switches": [],
+        "consumedPerks": [],
+        "movingObjects": {
+          "meadow-cat": {
+            "x": 16,
+            "y": 7,
+            "rotation": 0,
+            "elevation": 0,
+            "behavior": "sleeping"
+          }
+        }
+      }
+    ]
+  }
+]

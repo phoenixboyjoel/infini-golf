@@ -1,0 +1,266 @@
+{
+  "description": "Momentum redistribution only; final positions, geometry and scores remain exactly compatible with released version 2 saves.",
+  "capturedAt": "2026-09-24T22:38:46.130Z",
+  "sourceSha256": "b4a3d145426a0f6ec3461e553697a65f602dcb84a76c2e65fcb7349a1378356e",
+  "baseline": "range-momentum-physics-before.json",
+  "limits": {
+    "minAngle": -50,
+    "maxAngle": 50,
+    "minPower": 0,
+    "maxPower": 100,
+    "maxCarry": 270,
+    "maxTotalDistance": 335,
+    "loftDegrees": 32,
+    "gravity": 9.81
+  },
+  "ground": {
+    "bounces": [
+      {
+        "vertical": 0.12,
+        "horizontal": 0.36
+      },
+      {
+        "vertical": 0.35,
+        "horizontal": 0.8
+      }
+    ],
+    "rollRetention": 0.96,
+    "deceleration": 1.617829358579274
+  },
+  "metrics": [
+    {
+      "before": {
+        "power": 25,
+        "carry": 75,
+        "carryDuration": 3.0910479204179264,
+        "bounceDistance": 5.723999999999998,
+        "bounceDurations": [
+          0.7418515009003023,
+          0.29674060036012095
+        ],
+        "bounceHeights": [
+          0.6748589000620733,
+          0.10797742400993175
+        ],
+        "rollEntrySpeed": 3.50609252234909,
+        "rollDistance": 3.0259999999999962,
+        "rollDuration": 1.726138132813776,
+        "deceleration": 2.031177259628586,
+        "totalDuration": 5.855778154492126,
+        "totalDistance": 83.75
+      },
+      "after": {
+        "power": 25,
+        "carry": 67.5,
+        "carryDuration": 2.9324255355742608,
+        "bounceDistance": 3.7324799999999994,
+        "bounceDurations": [
+          0.3518910642689113,
+          0.12316187249411895
+        ],
+        "bounceHeights": [
+          0.15184325251396655,
+          0.018600798432960898
+        ],
+        "rollEntrySpeed": 6.364151373530211,
+        "rollDistance": 12.517520000000005,
+        "rollDuration": 3.933759354644797,
+        "deceleration": 1.617829358579274,
+        "totalDuration": 7.341237826982088,
+        "totalDistance": 83.75
+      },
+      "ratios": {
+        "rollEntrySpeed": 1.8151692612111145,
+        "rollDistance": 4.136655651024461,
+        "rollDuration": 2.2789365925381535,
+        "deceleration": 0.7964983611893649,
+        "totalDuration": 1.2536741716129436
+      },
+      "presentationAtExisting1p8Rate": {
+        "totalSeconds": 4.078465459434493,
+        "rollSeconds": 2.1854218636915537
+      }
+    },
+    {
+      "before": {
+        "power": 50,
+        "carry": 150,
+        "carryDuration": 4.3714018910001835,
+        "bounceDistance": 11.447999999999995,
+        "bounceDurations": [
+          1.0491364538400438,
+          0.4196545815360176
+        ],
+        "bounceHeights": [
+          1.3497178001241468,
+          0.2159548480198635
+        ],
+        "rollEntrySpeed": 4.958363596040977,
+        "rollDistance": 6.0519999999999925,
+        "rollDuration": 2.441127957954613,
+        "deceleration": 2.031177259628586,
+        "totalDuration": 8.281320884330858,
+        "totalDistance": 167.5
+      },
+      "after": {
+        "power": 50,
+        "carry": 135,
+        "carryDuration": 4.147075963058307,
+        "bounceDistance": 7.464959999999998,
+        "bounceDurations": [
+          0.49764911556699676,
+          0.17417719044844884
+        ],
+        "bounceHeights": [
+          0.3036865050279331,
+          0.03720159686592179
+        ],
+        "rollEntrySpeed": 9.000269185441784,
+        "rollDistance": 25.03504000000001,
+        "rollDuration": 5.563175830450705,
+        "deceleration": 1.617829358579274,
+        "totalDuration": 10.382078099524458,
+        "totalDistance": 167.5
+      },
+      "ratios": {
+        "rollEntrySpeed": 1.8151692612111143,
+        "rollDistance": 4.136655651024461,
+        "rollDuration": 2.278936592538153,
+        "deceleration": 0.7964983611893649,
+        "totalDuration": 1.2536741716129436
+      },
+      "presentationAtExisting1p8Rate": {
+        "totalSeconds": 5.767821166402476,
+        "rollSeconds": 3.0906532391392805
+      }
+    },
+    {
+      "before": {
+        "power": 80,
+        "carry": 240,
+        "carryDuration": 5.529434617411075,
+        "bounceDistance": 18.316799999999994,
+        "bounceDurations": [
+          1.327064308178658,
+          0.5308257232714633
+        ],
+        "bounceHeights": [
+          2.1595484801986347,
+          0.3455277568317816
+        ],
+        "rollEntrySpeed": 6.271888972301012,
+        "rollDistance": 9.6832,
+        "rollDuration": 3.0878097628209304,
+        "deceleration": 2.031177259628586,
+        "totalDuration": 10.475134411682127,
+        "totalDistance": 268
+      },
+      "after": {
+        "power": 80,
+        "carry": 216,
+        "carryDuration": 5.24568226920022,
+        "bounceDistance": 11.943935999999997,
+        "bounceDurations": [
+          0.6294818723040264,
+          0.2203186553064092
+        ],
+        "bounceHeights": [
+          0.4858984080446929,
+          0.059522554985474874
+        ],
+        "rollEntrySpeed": 11.384540072249766,
+        "rollDistance": 40.05606399999999,
+        "rollDuration": 7.036922659289176,
+        "deceleration": 1.617829358579274,
+        "totalDuration": 13.132405456099832,
+        "totalDistance": 268
+      },
+      "ratios": {
+        "rollEntrySpeed": 1.815169261211115,
+        "rollDistance": 4.136655651024454,
+        "rollDuration": 2.2789365925381535,
+        "deceleration": 0.7964983611893649,
+        "totalDuration": 1.2536741716129438
+      },
+      "presentationAtExisting1p8Rate": {
+        "totalSeconds": 7.295780808944351,
+        "rollSeconds": 3.9094014773828754
+      }
+    },
+    {
+      "before": {
+        "power": 100,
+        "carry": 300,
+        "carryDuration": 6.182095840835853,
+        "bounceDistance": 22.895999999999994,
+        "bounceDurations": [
+          1.4837030018006045,
+          0.5934812007202419
+        ],
+        "bounceHeights": [
+          2.699435600248293,
+          0.431909696039727
+        ],
+        "rollEntrySpeed": 7.01218504469818,
+        "rollDistance": 12.103999999999985,
+        "rollDuration": 3.452276265627552,
+        "deceleration": 2.031177259628586,
+        "totalDuration": 11.711556308984251,
+        "totalDistance": 335
+      },
+      "after": {
+        "power": 100,
+        "carry": 270,
+        "carryDuration": 5.8648510711485216,
+        "bounceDistance": 14.929919999999997,
+        "bounceDurations": [
+          0.7037821285378226,
+          0.2463237449882379
+        ],
+        "bounceHeights": [
+          0.6073730100558662,
+          0.07440319373184359
+        ],
+        "rollEntrySpeed": 12.728302747060422,
+        "rollDistance": 50.07008000000002,
+        "rollDuration": 7.867518709289594,
+        "deceleration": 1.617829358579274,
+        "totalDuration": 14.682475653964175,
+        "totalDistance": 335
+      },
+      "ratios": {
+        "rollEntrySpeed": 1.8151692612111145,
+        "rollDistance": 4.136655651024461,
+        "rollDuration": 2.2789365925381535,
+        "deceleration": 0.7964983611893649,
+        "totalDuration": 1.2536741716129436
+      },
+      "presentationAtExisting1p8Rate": {
+        "totalSeconds": 8.156930918868985,
+        "rollSeconds": 4.370843727383107
+      }
+    }
+  ],
+  "compatibility": {
+    "gridCases": 4221,
+    "gridSha256": "d1c1ddde9f58bed6ae347a26e640adc7b23ac83ed739169ed5dd043279700e6b",
+    "exactGridMatch": true,
+    "ringBoundaryCases": 200,
+    "exactRingMatches": 200,
+    "targetsUnchanged": true
+  },
+  "stoppingTail": {
+    "finalQuarterMetreModelSeconds": 0.5559281250333503,
+    "atExisting1p8PlaybackSeconds": 0.30884895835186127
+  },
+  "tests": {
+    "report": "range-momentum-physics-tests.json",
+    "passed": 13,
+    "failed": 0,
+    "scope": "Analytic model only: endpoint/score compatibility, target reachability, monotonic power, continuous boundaries, decreasing impact and roll speeds, exact stop, deterministic sampling and bounded inputs."
+  },
+  "notVerified": [
+    "Browser animation appearance and human preference",
+    "Camera and UI integration; tested separately by root"
+  ]
+}

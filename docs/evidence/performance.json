@@ -1,0 +1,9 @@
+{
+  "environment": "Codex in-app Chromium 153 on Windows desktop; WebGL; local Vite app",
+  "viewport": [1280, 720],
+  "durationSecondsPerScene": 5,
+  "normal": {"scene": "Hello Cup", "frames": 297, "averageFps": 59.99878790327468, "p95FrameMs": 16.800000000000182},
+  "maximum": {"scene": "576 cells / 200 parts / 12 movers", "frames": 297, "averageFps": 59.99999999999999, "p95FrameMs": 16.799999999999272},
+  "method": "Actual requestAnimationFrame samples from rendered /perf.html; first few warm-up samples removed by harness.",
+  "limits": "Stationary/idle scene frame cadence. No physical phone, GPU model, long-term heap, battery, thermal, or network-throttled startup benchmark. Viewport emulation is not a phone performance result."
+}

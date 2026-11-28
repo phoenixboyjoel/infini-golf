@@ -1,0 +1,24 @@
+{
+  "at": "2026-09-24T20:22:35.029Z",
+  "productionClient": "index-BDcMR9lP.js",
+  "routeHTTP": {
+    "range": 200,
+    "trailingSlash": 200,
+    "currentRangeJS": 200,
+    "currentRangeCSS": 200
+  },
+  "readOnlyBrowser": {
+    "allAPIRequestsLocallyMocked": true,
+    "rangeWithAccount503": "Meadow Range opened with WebGL",
+    "mixedCaseRange": "Hello, Cup opened and /api/holes/hello-cup requested",
+    "failedRangeChunk": "Entire #root empty with Failed to fetch dynamically imported module"
+  },
+  "compiledProductionSWFixture": {
+    "cache": "Synthetic pre-range homepage, not a player cache",
+    "oldNavigationTitle": "Hello, Cup",
+    "oldNavigationNetworkCalls": 0,
+    "fixedNavigationTitle": "Meadow Range",
+    "fixedNavigationNetworkCalls": 1
+  },
+  "limits": "Does not identify the reported user’s spelling, cache contents, or device. No production API writes, account credentials, or stored player data were used."
+}

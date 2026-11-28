@@ -1,0 +1,22 @@
+{
+  "recordedAt": "2026-09-23T22:55:11.177Z",
+  "origin": "https://infini.golf",
+  "method": "Visible in-app browser UI through browser-client; no state injection.",
+  "deployment": "dpl_CZjk8EuaZev18PU32fR5ByBzNwvG",
+  "observations": [
+    "Applied the visible Save & reload update prompt.",
+    "Golfer C2B9 and 25 coins remained visible after the update.",
+    "Homepage displayed Big swings. Little joys. and Play driving range.",
+    "Play driving range opened Meadow Range with 0 points and 10 balls.",
+    "Direction -18.1 degrees, power 24.1 percent, Swing driver: Clover center scored 60, leaving 9 balls.",
+    "Share range opened Share Meadow Range with the preview image and https://infini.golf/range link.",
+    "Closed share and reloaded: 60 points, 9 balls, and Your unfinished round is ready, just where you left it.",
+    "Golfer C2B9 still had 25 coins; range is local practice and does not grant account rewards.",
+    "Range tab marked as the browser deliverable."
+  ],
+  "limitations": [
+    "One production driver shot; full ten-shot scoring is separately covered by candidate automation.",
+    "Native OS sharing and actual social scraper cards were not exercised.",
+    "No physical touchscreen, publisher upload or contract acceptance."
+  ]
+}

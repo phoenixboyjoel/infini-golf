@@ -1,0 +1,152 @@
+{
+  "at": "2026-09-24T20:42:41.454Z",
+  "schema": 8,
+  "preview": "https://infinigolf-eevlozezs-joel-zacharys-projects.vercel.app",
+  "files": [
+    {
+      "path": "apps/web/src/App.tsx",
+      "bytes": 59218,
+      "sha256": "492af5374005681a63c05c741fc158328d4a3ce922e8c00251384751146ab7b4"
+    },
+    {
+      "path": "apps/web/src/DrivingRange.tsx",
+      "bytes": 21927,
+      "sha256": "5cce01075cd25eac5391e66e70d4b622691730e5a0360324d72949424d0c71c8"
+    },
+    {
+      "path": "apps/web/src/RangeScene.tsx",
+      "bytes": 21539,
+      "sha256": "e7a50f6a399cf9ceabaf96e4268cbc315d0941b0abb87ac607a289a6931f54ea"
+    },
+    {
+      "path": "apps/web/src/range-layout.css",
+      "bytes": 9966,
+      "sha256": "2447847bdf628a3620b45a9eedab485d9a6c061fb2ec7e86035e817bbeb7d861"
+    },
+    {
+      "path": "apps/web/src/range-camera.ts",
+      "bytes": 1883,
+      "sha256": "9936fa2c6ab7e15796661a6d9c7ab432488f07bd41ee84a2c00d8c796acafd50"
+    },
+    {
+      "path": "apps/web/src/range-scene-renderer.ts",
+      "bytes": 8708,
+      "sha256": "cc17389354e967940026fa90f61121d9de5e3fd88d1bba83adee3e21e8ff0c97"
+    },
+    {
+      "path": "apps/web/src/CourseScene.tsx",
+      "bytes": 43902,
+      "sha256": "5c0eafa9b1f1fff78b7a40fd28230673fc5c974860435f29f1aab60325bebbab"
+    },
+    {
+      "path": "apps/web/src/course-renderer.ts",
+      "bytes": 16481,
+      "sha256": "7fe36b11dcdf54efab83758181ae3f986400f293e0174143d7856113d4e531c7"
+    },
+    {
+      "path": "apps/web/src/service-worker.ts",
+      "bytes": 1973,
+      "sha256": "ee8676cdc97760e5e57e636924f5511ad2838095e2a29287ce3f57f1a3a91d99"
+    },
+    {
+      "path": "apps/web/src/cup-skip.ts",
+      "bytes": 3738,
+      "sha256": "622df4b4770b5b1af7ea1d72b05b9ab5f2c8c8017fe73b153a54921dc12e99a2"
+    },
+    {
+      "path": "apps/web/src/navigation-response.ts",
+      "bytes": 805,
+      "sha256": "1b7969b1ac07fc1d81c505b60340d677b992a051515ecd891619b0d39c69186d"
+    },
+    {
+      "path": "apps/web/src/RangeRouteBoundary.tsx",
+      "bytes": 1840,
+      "sha256": "058b297e8ffee159db6c0135d8e3ce33aa7a5d540f8246f761ef2b008df83abd"
+    },
+    {
+      "path": "tests/e2e/cup-skip.spec.ts",
+      "bytes": 5247,
+      "sha256": "9916c5338dc571febcf85072c89b1d73e1fc9a0f8f6ad793b1b2143a10ceb0c4"
+    },
+    {
+      "path": "tests/e2e/meadow-range.spec.ts",
+      "bytes": 12802,
+      "sha256": "f804389c2bf3885b9b2032224d1bbd9704fec779a5f153a30239053ba5c99a54"
+    },
+    {
+      "path": "tests/e2e/range-alignment.spec.ts",
+      "bytes": 17965,
+      "sha256": "dd3f9e25ff3f2d01c5313b54ab16acad8f0cbab6914b83c4e762a524393bc731"
+    },
+    {
+      "path": "tests/e2e/range-flight.spec.ts",
+      "bytes": 5919,
+      "sha256": "4bba8d70f09384ac79a43471f4b589c83a690a8a4cf0cb3c75750df9753e18bf"
+    },
+    {
+      "path": "tests/e2e/range-route-recovery.spec.ts",
+      "bytes": 4971,
+      "sha256": "a0cfd1f18c35279040d28259eb47acfe28b482f79dbd1534e39c2285ea647585"
+    },
+    {
+      "path": "dist/web/index.html",
+      "bytes": 2008,
+      "sha256": "4153fae9eb05e58bd94f884419ae78f02dbf099ccbee35afc828f979fdc07d21"
+    },
+    {
+      "path": "dist/web/sw.js",
+      "bytes": 1705,
+      "sha256": "f3f6a8dc130a107257ec21a0062c9daec09acfc5afea221fa78d242fa97ba678"
+    },
+    {
+      "path": "dist/web/assets/CourseScene-Ds8B8Id6.js",
+      "bytes": 94583,
+      "sha256": "fd242b24534162b7b5fdd881f621558f8a8442cf7bf8d2ba047fcbe39293c223"
+    },
+    {
+      "path": "dist/web/assets/DrivingRange-Bz3_TWdO.js",
+      "bytes": 43309,
+      "sha256": "7a73fe062471105041a3cfcdb9f39e9b3a0737b2c4927c26eba0bcf016bcc0be"
+    },
+    {
+      "path": "dist/web/assets/DrivingRange-DjOvgYTZ.css",
+      "bytes": 13153,
+      "sha256": "806989a0c1df1fe88c2d7054837f793fc3e4301aa54f67e5202dbb19ead46fcc"
+    },
+    {
+      "path": "dist/web/assets/geometry-CqHtILp2.js",
+      "bytes": 2799524,
+      "sha256": "285187ed64ef5cf4c23017aed9446f0b421e63b730672ac68a9ac379159c234a"
+    },
+    {
+      "path": "dist/web/assets/index-CmofceXD.js",
+      "bytes": 371021,
+      "sha256": "4fbd05c3167659e11c59636d21ac2207f84e1c25f866a418ef8fda264b432eea"
+    },
+    {
+      "path": "dist/web/assets/index-DCXQgstN.css",
+      "bytes": 73230,
+      "sha256": "5ee3b42a25af7406cd47eebaaa0a92f069bc808a1c9830c695a69b9f5436b448"
+    },
+    {
+      "path": "dist/portal/index.html",
+      "bytes": 675,
+      "sha256": "5bbdea3d2c0b6ac0abcafa68c949959d3b0e455ac415d686a1ac6a32fc938dab"
+    },
+    {
+      "path": "dist/portal/assets/CourseScene-B603n0Ln.js",
+      "bytes": 2887124,
+      "sha256": "f450cefa2a93907da37cf8b2f115b90a7fa9e0513714b587bb10dd197f0e6c4b"
+    },
+    {
+      "path": "dist/portal/assets/index-BF9ozo6r.js",
+      "bytes": 327454,
+      "sha256": "21187650b729f2947961cbb28e4a9e606446746f806b59e33ba7998ad786ba91"
+    },
+    {
+      "path": ".vercel/output/functions/game.func/handler.mjs",
+      "bytes": 2472513,
+      "sha256": "a5db15e5c96b7975eff6bd2792bd0de6a9aac218a58a5d8e3b4ca2af1d8f091e"
+    }
+  ]
+}

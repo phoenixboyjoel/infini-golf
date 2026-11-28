@@ -1,0 +1,81 @@
+{
+  "verifiedAt": "2026-09-23T22:26:54.951Z",
+  "result": {
+    "passed": 11,
+    "failed": 0,
+    "intentionallyUnselected": 12,
+    "expectedCloudCases": 11,
+    "allCloudCasesPassed": true,
+    "cleanupVerified": true
+  },
+  "evidence": "pending-cloud-results.json",
+  "isolationEvidence": "pending-cloud-isolation.json",
+  "scope": [
+    "Actual PostgreSQL adapter: exact immutable data and binary assets, safe numeric clocks and aliases, serialized concurrent queries/transactions, rollback and finite claims.",
+    "Two independent application instances: durable sessions/rewards, concurrent idempotent verification, immutable publication/course codes/ratings, friends and expedition persistence, four-hole Daily checkpoints/leaderboard/once-per-day reward, public fixture/payment denial and sample brand/provenance reads.",
+    "Incremental PostgreSQL feedback migration with unchanged old profiles/snapshots, private feedback ownership, idempotent staff replies and audit persistence across independent pools/reopen."
+  ],
+  "limits": [
+    "Validation database only; three disposable generated schemas, removed after tests. No production writes or local player database access.",
+    "No browser, typecheck, build, deployment, load/soak test, production backup restore, or physical-device validation.",
+    "12 local SQLite/SQL-contract cases were intentionally unselected by the actual PostgreSQL name filter; none of the 11 requested cloud cases was skipped.",
+    "Node emitted its existing experimental SQLite module warning because server modules import node:sqlite; cloud data used PostgreSQL."
+  ],
+  "executed": [
+    {
+      "name": "actual PostgreSQL feedback migration and cross-pool persistence increments the old cloud schema once and preserves profiles and immutable bytes",
+      "status": "passed",
+      "durationMs": 278.01970000000074
+    },
+    {
+      "name": "actual PostgreSQL feedback migration and cross-pool persistence shares private receipts, idempotent staff replies and literal filtered pages across pools and reopen",
+      "status": "passed",
+      "durationMs": 18830.8929
+    },
+    {
+      "name": "actual PostgreSQL domain workflows across independent app instances retains a guest cookie and inventory after an application pool closes and reopens",
+      "status": "passed",
+      "durationMs": 13239.464700000004
+    },
+    {
+      "name": "actual PostgreSQL domain workflows across independent app instances verifies concurrent exact finishes once across pools and retains authenticated account identity",
+      "status": "passed",
+      "durationMs": 11362.509599999998
+    },
+    {
+      "name": "actual PostgreSQL domain workflows across independent app instances publishes verified immutable drafts/course codes and preserves public rating result aliases",
+      "status": "passed",
+      "durationMs": 19199.007900000004
+    },
+    {
+      "name": "actual PostgreSQL domain workflows across independent app instances commits ordered friend scorecards and resumes expedition stage/perk state across pools",
+      "status": "passed",
+      "durationMs": 37546.830700000006
+    },
+    {
+      "name": "actual PostgreSQL domain workflows across independent app instances persists Daily checkpoints and verifies all four stages into one ranked, rewarded full run",
+      "status": "passed",
+      "durationMs": 29897.1192
+    },
+    {
+      "name": "actual PostgreSQL domain workflows across independent app instances reads sample brand/provenance surfaces and disables staff fixtures and test payments publicly",
+      "status": "passed",
+      "durationMs": 9143.264400000015
+    },
+    {
+      "name": "actual PostgreSQL adapter in an isolated disposable schema stores 64-bit clocks, camelCase aliases, binary assets and exact immutable snapshot bytes",
+      "status": "passed",
+      "durationMs": 1184.6617999999999
+    },
+    {
+      "name": "actual PostgreSQL adapter in an isolated disposable schema serializes independent pools and rolls back nested awaited writes",
+      "status": "passed",
+      "durationMs": 3100.2744000000002
+    },
+    {
+      "name": "actual PostgreSQL adapter in an isolated disposable schema enforces one finite claim across pools and remains usable after a rejected transaction",
+      "status": "passed",
+      "durationMs": 917.0654000000004
+    }
+  ]
+}

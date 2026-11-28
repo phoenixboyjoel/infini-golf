@@ -1,0 +1,255 @@
+{
+  "current": "data/infini-golf.sqlite",
+  "backup": "data/pre-daily-course.sqlite",
+  "checkedAt": "2026-09-22T07:57:51.572Z",
+  "scope": "Original rows compared across every prior table using every prior column. Additive columns/tables/rows are allowed; no private row values are emitted.",
+  "tables": [
+    {
+      "table": "appeals",
+      "oldCount": 0,
+      "currentCount": 0,
+      "changedOrMissing": 0
+    },
+    {
+      "table": "asset_imports",
+      "oldCount": 0,
+      "currentCount": 0,
+      "changedOrMissing": 0
+    },
+    {
+      "table": "attempts",
+      "oldCount": 56,
+      "currentCount": 56,
+      "changedOrMissing": 0
+    },
+    {
+      "table": "audit",
+      "oldCount": 4,
+      "currentCount": 4,
+      "changedOrMissing": 0
+    },
+    {
+      "table": "blocks",
+      "oldCount": 0,
+      "currentCount": 0,
+      "changedOrMissing": 0
+    },
+    {
+      "table": "brand_settings",
+      "oldCount": 1,
+      "currentCount": 1,
+      "changedOrMissing": 0
+    },
+    {
+      "table": "campaign_completions",
+      "oldCount": 2,
+      "currentCount": 2,
+      "changedOrMissing": 0
+    },
+    {
+      "table": "campaign_publications",
+      "oldCount": 2,
+      "currentCount": 2,
+      "changedOrMissing": 0
+    },
+    {
+      "table": "campaigns",
+      "oldCount": 2,
+      "currentCount": 2,
+      "changedOrMissing": 0
+    },
+    {
+      "table": "challenge_members",
+      "oldCount": 8,
+      "currentCount": 8,
+      "changedOrMissing": 0
+    },
+    {
+      "table": "challenge_scores",
+      "oldCount": 14,
+      "currentCount": 14,
+      "changedOrMissing": 0
+    },
+    {
+      "table": "challenges",
+      "oldCount": 6,
+      "currentCount": 6,
+      "changedOrMissing": 0
+    },
+    {
+      "table": "clear_proofs",
+      "oldCount": 7,
+      "currentCount": 7,
+      "changedOrMissing": 0
+    },
+    {
+      "table": "cosmetics",
+      "oldCount": 285,
+      "currentCount": 285,
+      "changedOrMissing": 0
+    },
+    {
+      "table": "courses",
+      "oldCount": 0,
+      "currentCount": 0,
+      "changedOrMissing": 0
+    },
+    {
+      "table": "daily",
+      "oldCount": 8,
+      "currentCount": 8,
+      "changedOrMissing": 0
+    },
+    {
+      "table": "drafts",
+      "oldCount": 16,
+      "currentCount": 16,
+      "changedOrMissing": 0
+    },
+    {
+      "table": "edition_series",
+      "oldCount": 2,
+      "currentCount": 2,
+      "changedOrMissing": 0
+    },
+    {
+      "table": "editions",
+      "oldCount": 2,
+      "currentCount": 2,
+      "changedOrMissing": 0
+    },
+    {
+      "table": "entitlements",
+      "oldCount": 192,
+      "currentCount": 192,
+      "changedOrMissing": 0
+    },
+    {
+      "table": "events",
+      "oldCount": 401,
+      "currentCount": 401,
+      "changedOrMissing": 0
+    },
+    {
+      "table": "expeditions",
+      "oldCount": 5,
+      "currentCount": 5,
+      "changedOrMissing": 0
+    },
+    {
+      "table": "friends",
+      "oldCount": 0,
+      "currentCount": 0,
+      "changedOrMissing": 0
+    },
+    {
+      "table": "hole_ratings",
+      "oldCount": 0,
+      "currentCount": 0,
+      "changedOrMissing": 0
+    },
+    {
+      "table": "holes",
+      "oldCount": 60,
+      "currentCount": 60,
+      "changedOrMissing": 0
+    },
+    {
+      "table": "ingestion_tokens",
+      "oldCount": 0,
+      "currentCount": 0,
+      "changedOrMissing": 0
+    },
+    {
+      "table": "managed_briefs",
+      "oldCount": 2,
+      "currentCount": 2,
+      "changedOrMissing": 0
+    },
+    {
+      "table": "migrations",
+      "oldCount": 3,
+      "currentCount": 5,
+      "changedOrMissing": 0
+    },
+    {
+      "table": "organizations",
+      "oldCount": 4,
+      "currentCount": 4,
+      "changedOrMissing": 0
+    },
+    {
+      "table": "part_styles",
+      "oldCount": 3,
+      "currentCount": 3,
+      "changedOrMissing": 0
+    },
+    {
+      "table": "payment_events",
+      "oldCount": 0,
+      "currentCount": 0,
+      "changedOrMissing": 0
+    },
+    {
+      "table": "purchases",
+      "oldCount": 0,
+      "currentCount": 0,
+      "changedOrMissing": 0
+    },
+    {
+      "table": "reports",
+      "oldCount": 0,
+      "currentCount": 0,
+      "changedOrMissing": 0
+    },
+    {
+      "table": "review_recommendations",
+      "oldCount": 0,
+      "currentCount": 0,
+      "changedOrMissing": 0
+    },
+    {
+      "table": "reward_ledger",
+      "oldCount": 118,
+      "currentCount": 118,
+      "changedOrMissing": 0
+    },
+    {
+      "table": "sessions",
+      "oldCount": 57,
+      "currentCount": 57,
+      "changedOrMissing": 0
+    },
+    {
+      "table": "share_links",
+      "oldCount": 60,
+      "currentCount": 60,
+      "changedOrMissing": 0
+    },
+    {
+      "table": "style_entitlements",
+      "oldCount": 2,
+      "currentCount": 2,
+      "changedOrMissing": 0
+    },
+    {
+      "table": "test_payments",
+      "oldCount": 0,
+      "currentCount": 0,
+      "changedOrMissing": 0
+    },
+    {
+      "table": "tickets",
+      "oldCount": 124,
+      "currentCount": 124,
+      "changedOrMissing": 0
+    },
+    {
+      "table": "users",
+      "oldCount": 58,
+      "currentCount": 58,
+      "changedOrMissing": 0
+    }
+  ],
+  "originalRowsChangedOrMissing": 0
+}

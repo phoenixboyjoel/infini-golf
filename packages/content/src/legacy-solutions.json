@@ -1,0 +1,404 @@
+{
+  "hello-cup": {
+    "physicsVersion": "rapier-deterministic-0.20.0-cg1",
+    "catalogVersion": "cg1",
+    "seed": 1,
+    "commands": [
+      {
+        "type": "shot",
+        "tick": 0,
+        "x": 0,
+        "y": -412
+      }
+    ],
+    "endTick": 232
+  },
+  "bank-on-it": {
+    "physicsVersion": "rapier-deterministic-0.20.0-cg1",
+    "catalogVersion": "cg1",
+    "seed": 1,
+    "commands": [
+      {
+        "type": "shot",
+        "tick": 0,
+        "x": 0,
+        "y": -412
+      },
+      {
+        "type": "shot",
+        "tick": 310,
+        "x": 369,
+        "y": -2
+      }
+    ],
+    "endTick": 510
+  },
+  "sand-wishes": {
+    "physicsVersion": "rapier-deterministic-0.20.0-cg1",
+    "catalogVersion": "cg1",
+    "seed": 1,
+    "commands": [
+      {
+        "type": "shot",
+        "tick": 0,
+        "x": 0,
+        "y": -557
+      },
+      {
+        "type": "shot",
+        "tick": 238,
+        "x": 0,
+        "y": -135
+      }
+    ],
+    "endTick": 316
+  },
+  "rough-edges": {
+    "physicsVersion": "rapier-deterministic-0.20.0-cg1",
+    "catalogVersion": "cg1",
+    "seed": 1,
+    "commands": [
+      {
+        "type": "shot",
+        "tick": 0,
+        "x": 230,
+        "y": -460
+      }
+    ],
+    "endTick": 244
+  },
+  "waterline": {
+    "physicsVersion": "rapier-deterministic-0.20.0-cg1",
+    "catalogVersion": "cg1",
+    "seed": 1,
+    "commands": [
+      {
+        "type": "shot",
+        "tick": 0,
+        "x": -112,
+        "y": -603
+      }
+    ],
+    "endTick": 259
+  },
+  "cold-feet": {
+    "physicsVersion": "rapier-deterministic-0.20.0-cg1",
+    "catalogVersion": "cg1",
+    "seed": 1,
+    "commands": [
+      {
+        "type": "shot",
+        "tick": 0,
+        "x": 0,
+        "y": -289
+      }
+    ],
+    "endTick": 323
+  },
+  "second-opinion": {
+    "physicsVersion": "rapier-deterministic-0.20.0-cg1",
+    "catalogVersion": "cg1",
+    "seed": 1,
+    "commands": [
+      {
+        "type": "shot",
+        "tick": 0,
+        "x": 0,
+        "y": -412
+      },
+      {
+        "type": "shot",
+        "tick": 310,
+        "x": 369,
+        "y": -2
+      }
+    ],
+    "endTick": 510
+  },
+  "express-lane": {
+    "physicsVersion": "rapier-deterministic-0.20.0-cg1",
+    "catalogVersion": "cg1",
+    "seed": 1,
+    "commands": [
+      {
+        "type": "shot",
+        "tick": 0,
+        "x": 0,
+        "y": -227
+      }
+    ],
+    "endTick": 265
+  },
+  "belt-and-suspenders": {
+    "physicsVersion": "rapier-deterministic-0.20.0-cg1",
+    "catalogVersion": "cg1",
+    "seed": 1,
+    "commands": [
+      {
+        "type": "shot",
+        "tick": 0,
+        "x": 101,
+        "y": -430
+      }
+    ],
+    "endTick": 197
+  },
+  "cross-breeze": {
+    "physicsVersion": "rapier-deterministic-0.20.0-cg1",
+    "catalogVersion": "cg1",
+    "seed": 1,
+    "commands": [
+      {
+        "type": "shot",
+        "tick": 0,
+        "x": -101,
+        "y": -430
+      }
+    ],
+    "endTick": 195
+  },
+  "spin-class": {
+    "physicsVersion": "rapier-deterministic-0.20.0-cg1",
+    "catalogVersion": "cg1",
+    "seed": 1,
+    "commands": [
+      {
+        "type": "shot",
+        "tick": 0,
+        "x": 377,
+        "y": -780
+      },
+      {
+        "type": "shot",
+        "tick": 456,
+        "x": -243,
+        "y": 16
+      }
+    ],
+    "endTick": 567
+  },
+  "opening-time": {
+    "physicsVersion": "rapier-deterministic-0.20.0-cg1",
+    "catalogVersion": "cg1",
+    "seed": 1,
+    "commands": [
+      {
+        "type": "shot",
+        "tick": 0,
+        "x": -345,
+        "y": -10
+      },
+      {
+        "type": "shot",
+        "tick": 263,
+        "x": -1,
+        "y": -408
+      },
+      {
+        "type": "shot",
+        "tick": 570,
+        "x": 345,
+        "y": -2
+      }
+    ],
+    "endTick": 753
+  },
+  "shortcut-department": {
+    "physicsVersion": "rapier-deterministic-0.20.0-cg1",
+    "catalogVersion": "cg1",
+    "seed": 1,
+    "commands": [
+      {
+        "type": "shot",
+        "tick": 0,
+        "x": 161,
+        "y": -705
+      }
+    ],
+    "endTick": 323
+  },
+  "switch-sides": {
+    "physicsVersion": "rapier-deterministic-0.20.0-cg1",
+    "catalogVersion": "cg1",
+    "seed": 1,
+    "commands": [
+      {
+        "type": "shot",
+        "tick": 0,
+        "x": 0,
+        "y": -412
+      }
+    ],
+    "endTick": 232
+  },
+  "two-ways-home": {
+    "physicsVersion": "rapier-deterministic-0.20.0-cg1",
+    "catalogVersion": "cg1",
+    "seed": 1,
+    "commands": [
+      {
+        "type": "shot",
+        "tick": 0,
+        "x": 188,
+        "y": -523
+      }
+    ],
+    "endTick": 199
+  },
+  "timing-is-everything": {
+    "physicsVersion": "rapier-deterministic-0.20.0-cg1",
+    "catalogVersion": "cg1",
+    "seed": 1,
+    "commands": [
+      {
+        "type": "shot",
+        "tick": 0,
+        "x": -249,
+        "y": -169
+      },
+      {
+        "type": "shot",
+        "tick": 231,
+        "x": -1,
+        "y": -404
+      },
+      {
+        "type": "shot",
+        "tick": 535,
+        "x": 272,
+        "y": -40
+      }
+    ],
+    "endTick": 669
+  },
+  "the-long-way-round": {
+    "physicsVersion": "rapier-deterministic-0.20.0-cg1",
+    "catalogVersion": "cg1",
+    "seed": 1,
+    "commands": [
+      {
+        "type": "shot",
+        "tick": 0,
+        "x": 39,
+        "y": -432
+      },
+      {
+        "type": "shot",
+        "tick": 325,
+        "x": 460,
+        "y": 45
+      }
+    ],
+    "endTick": 523
+  },
+  "box-of-tricks": {
+    "physicsVersion": "rapier-deterministic-0.20.0-cg1",
+    "catalogVersion": "cg1",
+    "seed": 1,
+    "commands": [
+      {
+        "type": "shot",
+        "tick": 0,
+        "x": 0,
+        "y": -233
+      },
+      {
+        "type": "shot",
+        "tick": 183,
+        "x": 273,
+        "y": -233
+      }
+    ],
+    "endTick": 497
+  },
+  "cap-hop": {
+    "physicsVersion": "rapier-deterministic-0.20.0-cg1",
+    "catalogVersion": "cg1",
+    "seed": 1,
+    "commands": [
+      {
+        "type": "shot",
+        "tick": 0,
+        "x": 506,
+        "y": -517
+      },
+      {
+        "type": "shot",
+        "tick": 445,
+        "x": 48,
+        "y": -58
+      }
+    ],
+    "endTick": 468
+  },
+  "bottle-line": {
+    "physicsVersion": "rapier-deterministic-0.20.0-cg1",
+    "catalogVersion": "cg1",
+    "seed": 1,
+    "commands": [
+      {
+        "type": "shot",
+        "tick": 0,
+        "x": 327,
+        "y": -504
+      }
+    ],
+    "endTick": 286
+  },
+  "fizz-finale": {
+    "physicsVersion": "rapier-deterministic-0.20.0-cg1",
+    "catalogVersion": "cg1",
+    "seed": 1,
+    "commands": [
+      {
+        "type": "shot",
+        "tick": 0,
+        "x": 304,
+        "y": -354
+      }
+    ],
+    "endTick": 303
+  },
+  "stone-and-clover": {
+    "physicsVersion": "rapier-deterministic-0.20.0-cg1",
+    "catalogVersion": "cg1",
+    "seed": 1,
+    "commands": [
+      {
+        "type": "shot",
+        "tick": 0,
+        "x": 0,
+        "y": -487
+      }
+    ],
+    "endTick": 221
+  },
+  "the-quiet-path": {
+    "physicsVersion": "rapier-deterministic-0.20.0-cg1",
+    "catalogVersion": "cg1",
+    "seed": 1,
+    "commands": [
+      {
+        "type": "shot",
+        "tick": 0,
+        "x": 278,
+        "y": -575
+      }
+    ],
+    "endTick": 331
+  },
+  "garden-door": {
+    "physicsVersion": "rapier-deterministic-0.20.0-cg1",
+    "catalogVersion": "cg1",
+    "seed": 1,
+    "commands": [
+      {
+        "type": "shot",
+        "tick": 0,
+        "x": 0,
+        "y": -412
+      }
+    ],
+    "endTick": 232
+  }
+}

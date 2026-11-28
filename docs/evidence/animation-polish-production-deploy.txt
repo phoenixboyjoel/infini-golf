@@ -1,0 +1,39 @@
+Retrieving project…
+Deploying joel-zacharys-projects/infinigolf
+Inspect: https://vercel.com/joel-zacharys-projects/infinigolf/EMRv8rSEEtwzUsdVEwswyausBXJR [1s]
+Production: https://infinigolf-93jghkfhw-joel-zacharys-projects.vercel.app [1s]
+Building...
+Building...
+Building: Running build in Cleveland, USA (East) – cle1
+Building: Build machine configuration: 4 cores, 8 GB
+Building: Retrieving list of deployment files...
+Building: Previous build caches not available.
+Building: Downloading 660 deployment files...
+Building: Using prebuilt build artifacts from .vercel/output
+Building: Learn more: https://vercel.link/build-output-api
+Building: Deploying outputs...
+[2K[1A[2K[GProduction: https://infinigolf-93jghkfhw-joel-zacharys-projects.vercel.app [11s]
+Completing...
+Aliased: https://infini.golf [11s]
+{
+  "status": "ok",
+  "deployment": {
+    "id": "dpl_EMRv8rSEEtwzUsdVEwswyausBXJR",
+    "url": "https://infinigolf-93jghkfhw-joel-zacharys-projects.vercel.app",
+    "inspectorUrl": "https://vercel.com/joel-zacharys-projects/infinigolf/EMRv8rSEEtwzUsdVEwswyausBXJR",
+    "readyState": "READY",
+    "target": "production",
+    "deploymentApiUrl": "https://api.vercel.com/v13/deployments/dpl_EMRv8rSEEtwzUsdVEwswyausBXJR"
+  },
+  "message": "Deployment infinigolf-93jghkfhw-joel-zacharys-projects.vercel.app ready.",
+  "next": [
+    {
+      "command": "vercel inspect infinigolf-93jghkfhw-joel-zacharys-projects.vercel.app --scope joel-zacharys-projects",
+      "when": "Inspect deployment"
+    },
+    {
+      "command": "vercel deploy --prod --scope joel-zacharys-projects",
+      "when": "Promote to production"
+    }
+  ]
+}

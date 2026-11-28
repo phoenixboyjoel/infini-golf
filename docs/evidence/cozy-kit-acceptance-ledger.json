@@ -1,0 +1,277 @@
+{
+  "generatedAt": "2026-09-30T04:41:24.657Z",
+  "method": "Latest executed result for each project/file/suite/title, in report start-time order. Earlier failures remain in the source reports. Unrun fail-fast entries never replace an executed result.",
+  "counts": {
+    "passed": 22
+  },
+  "reports": [
+    {
+      "name": "cozy-kit-editor-initial-results.json",
+      "startTime": "2026-09-30T04:13:04.638Z",
+      "duration": 38625.724,
+      "expected": 0,
+      "skipped": 2,
+      "unexpected": 2,
+      "flaky": 0,
+      "runnerErrorCount": 1
+    },
+    {
+      "name": "cozy-kit-editor-reload-helper-results.json",
+      "startTime": "2026-09-30T04:14:26.518Z",
+      "duration": 91874.993,
+      "expected": 0,
+      "skipped": 2,
+      "unexpected": 2,
+      "flaky": 0,
+      "runnerErrorCount": 1
+    },
+    {
+      "name": "cozy-kit-editor-cache-assertion-results.json",
+      "startTime": "2026-09-30T04:16:49.881Z",
+      "duration": 106837.692,
+      "expected": 1,
+      "skipped": 1,
+      "unexpected": 2,
+      "flaky": 0,
+      "runnerErrorCount": 1
+    },
+    {
+      "name": "cozy-kit-editor-before-grounding-results.json",
+      "startTime": "2026-09-30T04:18:55.996Z",
+      "duration": 129586.94,
+      "expected": 3,
+      "skipped": 0,
+      "unexpected": 1,
+      "flaky": 0,
+      "runnerErrorCount": 0
+    },
+    {
+      "name": "cozy-kit-editor-preview-mismatch-results.json",
+      "startTime": "2026-09-30T04:18:55.996Z",
+      "duration": 129586.94,
+      "expected": 3,
+      "skipped": 0,
+      "unexpected": 1,
+      "flaky": 0,
+      "runnerErrorCount": 0
+    },
+    {
+      "name": "cozy-kit-editor-results.json",
+      "startTime": "2026-09-30T04:18:55.996Z",
+      "duration": 129586.94,
+      "expected": 3,
+      "skipped": 0,
+      "unexpected": 1,
+      "flaky": 0,
+      "runnerErrorCount": 0
+    },
+    {
+      "name": "cozy-kit-final-browser-results.json",
+      "startTime": "2026-09-30T04:27:39.761Z",
+      "duration": 348896.322,
+      "expected": 21,
+      "skipped": 0,
+      "unexpected": 1,
+      "flaky": 0,
+      "runnerErrorCount": 0
+    },
+    {
+      "name": "cozy-kit-final-creator-browser-results.json",
+      "startTime": "2026-09-30T04:34:16.239Z",
+      "duration": 208637.745,
+      "expected": 3,
+      "skipped": 0,
+      "unexpected": 1,
+      "flaky": 0,
+      "runnerErrorCount": 0
+    },
+    {
+      "name": "cozy-kit-webkit-diagnostic-results.json",
+      "startTime": "2026-09-30T04:39:57.213Z",
+      "duration": 50377.169,
+      "expected": 1,
+      "skipped": 0,
+      "unexpected": 0,
+      "flaky": 0,
+      "runnerErrorCount": 0
+    }
+  ],
+  "cases": [
+    {
+      "project": "chromium",
+      "file": "classic-gardens.spec.ts",
+      "title": "classic-gardens.spec.ts › a real waterfall lesson clear earns its part, then the builder rotates, configures and saves it",
+      "status": "passed",
+      "durationMs": 24434,
+      "report": "cozy-kit-final-browser-results.json"
+    },
+    {
+      "project": "chromium",
+      "file": "cozy-kit.spec.ts",
+      "title": "cozy-kit.spec.ts › 360px Canvas scenery previews and editing persist without changing the playable course",
+      "status": "passed",
+      "durationMs": 20461,
+      "report": "cozy-kit-final-creator-browser-results.json"
+    },
+    {
+      "project": "chromium",
+      "file": "cozy-kit.spec.ts",
+      "title": "cozy-kit.spec.ts › Desktop WebGL scenery previews and editing persist without changing the playable course",
+      "status": "passed",
+      "durationMs": 42566,
+      "report": "cozy-kit-final-creator-browser-results.json"
+    },
+    {
+      "project": "chromium",
+      "file": "graphics-compatibility.spec.ts",
+      "title": "graphics-compatibility.spec.ts › blocked WebGL still clears a real hole and opens a usable Canvas course builder",
+      "status": "passed",
+      "durationMs": 4946,
+      "report": "cozy-kit-final-browser-results.json"
+    },
+    {
+      "project": "chromium",
+      "file": "graphics-compatibility.spec.ts",
+      "title": "graphics-compatibility.spec.ts › GPU context loss swaps to Canvas while preserving the current ball, strokes, and verified replay",
+      "status": "passed",
+      "durationMs": 6502,
+      "report": "cozy-kit-final-browser-results.json"
+    },
+    {
+      "project": "chromium",
+      "file": "portal-practice.spec.ts",
+      "title": "portal-practice.spec.ts › standalone Canvas compatibility renderer draws and clears when every WebGL context is unavailable",
+      "status": "passed",
+      "durationMs": 3414,
+      "report": "cozy-kit-final-browser-results.json"
+    },
+    {
+      "project": "chromium",
+      "file": "portal-practice.spec.ts",
+      "title": "portal-practice.spec.ts › standalone clear unlocks the next green and survives reload without API, account, remote assets or service worker",
+      "status": "passed",
+      "durationMs": 10682,
+      "report": "cozy-kit-final-browser-results.json"
+    },
+    {
+      "project": "chromium",
+      "file": "range-roll.spec.ts",
+      "title": "range-roll.spec.ts › Canvas shot bounces and rolls before scoring; rolling pause and reload preserve one ball",
+      "status": "passed",
+      "durationMs": 15389,
+      "report": "cozy-kit-final-browser-results.json"
+    },
+    {
+      "project": "chromium",
+      "file": "range-roll.spec.ts",
+      "title": "range-roll.spec.ts › WebGL shot bounces and rolls before scoring; rolling pause and reload preserve one ball",
+      "status": "passed",
+      "durationMs": 17892,
+      "report": "cozy-kit-final-browser-results.json"
+    },
+    {
+      "project": "chromium",
+      "file": "windmill-welcome.spec.ts",
+      "title": "windmill-welcome.spec.ts › 360px compatibility view rotates and clears the relaxed windmill route",
+      "status": "passed",
+      "durationMs": 8250,
+      "report": "cozy-kit-final-browser-results.json"
+    },
+    {
+      "project": "chromium",
+      "file": "windmill-welcome.spec.ts",
+      "title": "windmill-welcome.spec.ts › the old windmill code opts into the easier revision and its untimed route earns the part",
+      "status": "passed",
+      "durationMs": 14176,
+      "report": "cozy-kit-final-browser-results.json"
+    },
+    {
+      "project": "webkit",
+      "file": "classic-gardens.spec.ts",
+      "title": "classic-gardens.spec.ts › a real waterfall lesson clear earns its part, then the builder rotates, configures and saves it",
+      "status": "passed",
+      "durationMs": 19625,
+      "report": "cozy-kit-final-browser-results.json"
+    },
+    {
+      "project": "webkit",
+      "file": "cozy-kit.spec.ts",
+      "title": "cozy-kit.spec.ts › 360px Canvas scenery previews and editing persist without changing the playable course",
+      "status": "passed",
+      "durationMs": 22863,
+      "report": "cozy-kit-final-creator-browser-results.json"
+    },
+    {
+      "project": "webkit",
+      "file": "cozy-kit.spec.ts",
+      "title": "cozy-kit.spec.ts › Desktop WebGL scenery previews and editing persist without changing the playable course",
+      "status": "passed",
+      "durationMs": 48859,
+      "report": "cozy-kit-webkit-diagnostic-results.json"
+    },
+    {
+      "project": "webkit",
+      "file": "graphics-compatibility.spec.ts",
+      "title": "graphics-compatibility.spec.ts › blocked WebGL still clears a real hole and opens a usable Canvas course builder",
+      "status": "passed",
+      "durationMs": 6159,
+      "report": "cozy-kit-final-browser-results.json"
+    },
+    {
+      "project": "webkit",
+      "file": "graphics-compatibility.spec.ts",
+      "title": "graphics-compatibility.spec.ts › GPU context loss swaps to Canvas while preserving the current ball, strokes, and verified replay",
+      "status": "passed",
+      "durationMs": 7295,
+      "report": "cozy-kit-final-browser-results.json"
+    },
+    {
+      "project": "webkit",
+      "file": "portal-practice.spec.ts",
+      "title": "portal-practice.spec.ts › standalone Canvas compatibility renderer draws and clears when every WebGL context is unavailable",
+      "status": "passed",
+      "durationMs": 4825,
+      "report": "cozy-kit-final-browser-results.json"
+    },
+    {
+      "project": "webkit",
+      "file": "portal-practice.spec.ts",
+      "title": "portal-practice.spec.ts › standalone clear unlocks the next green and survives reload without API, account, remote assets or service worker",
+      "status": "passed",
+      "durationMs": 8830,
+      "report": "cozy-kit-final-browser-results.json"
+    },
+    {
+      "project": "webkit",
+      "file": "range-roll.spec.ts",
+      "title": "range-roll.spec.ts › Canvas shot bounces and rolls before scoring; rolling pause and reload preserve one ball",
+      "status": "passed",
+      "durationMs": 23001,
+      "report": "cozy-kit-final-browser-results.json"
+    },
+    {
+      "project": "webkit",
+      "file": "range-roll.spec.ts",
+      "title": "range-roll.spec.ts › WebGL shot bounces and rolls before scoring; rolling pause and reload preserve one ball",
+      "status": "passed",
+      "durationMs": 25842,
+      "report": "cozy-kit-final-browser-results.json"
+    },
+    {
+      "project": "webkit",
+      "file": "windmill-welcome.spec.ts",
+      "title": "windmill-welcome.spec.ts › 360px compatibility view rotates and clears the relaxed windmill route",
+      "status": "passed",
+      "durationMs": 9793,
+      "report": "cozy-kit-final-browser-results.json"
+    },
+    {
+      "project": "webkit",
+      "file": "windmill-welcome.spec.ts",
+      "title": "windmill-welcome.spec.ts › the old windmill code opts into the easier revision and its untimed route earns the part",
+      "status": "passed",
+      "durationMs": 12580,
+      "report": "cozy-kit-final-browser-results.json"
+    }
+  ]
+}

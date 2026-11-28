@@ -1,0 +1,314 @@
+{
+  "generatedAt": "2026-09-22T22:38:40.936Z",
+  "method": "Latest executed result for each project/file/suite/title, in report start-time order. Earlier failures remain in the source reports. Unrun fail-fast entries never replace an executed result.",
+  "counts": {
+    "passed": 33,
+    "skipped": 1
+  },
+  "reports": [
+    {
+      "name": "camera-graphics-first-results.json",
+      "startTime": "2026-09-22T22:25:43.866Z",
+      "duration": 314615.552,
+      "expected": 23,
+      "skipped": 1,
+      "unexpected": 2,
+      "flaky": 0,
+      "runnerErrorCount": 0
+    },
+    {
+      "name": "camera-graphics-final-results.json",
+      "startTime": "2026-09-22T22:31:33.739Z",
+      "duration": 99299.741,
+      "expected": 12,
+      "skipped": 0,
+      "unexpected": 0,
+      "flaky": 0,
+      "runnerErrorCount": 0
+    },
+    {
+      "name": "camera-graphics-release-results.json",
+      "startTime": "2026-09-22T22:37:19.388Z",
+      "duration": 75397.803,
+      "expected": 10,
+      "skipped": 0,
+      "unexpected": 0,
+      "flaky": 0,
+      "runnerErrorCount": 0
+    }
+  ],
+  "cases": [
+    {
+      "project": "chromium",
+      "file": "aiming.spec.ts",
+      "title": "aiming.spec.ts › 1366px equal screen pulls keep power across zoom and camera changes",
+      "status": "passed",
+      "durationMs": 12100,
+      "report": "camera-graphics-first-results.json"
+    },
+    {
+      "project": "chromium",
+      "file": "aiming.spec.ts",
+      "title": "aiming.spec.ts › 1366px pointer aiming: off-center grab, dead zone, warning, clamp, cancel and real shot",
+      "status": "passed",
+      "durationMs": 16375,
+      "report": "camera-graphics-first-results.json"
+    },
+    {
+      "project": "chromium",
+      "file": "aiming.spec.ts",
+      "title": "aiming.spec.ts › 1366px release over Cancel shot and numeric cancel preserve stroke count",
+      "status": "passed",
+      "durationMs": 8082,
+      "report": "camera-graphics-first-results.json"
+    },
+    {
+      "project": "chromium",
+      "file": "aiming.spec.ts",
+      "title": "aiming.spec.ts › 360px equal screen pulls keep power across zoom and camera changes",
+      "status": "passed",
+      "durationMs": 5262,
+      "report": "camera-graphics-first-results.json"
+    },
+    {
+      "project": "chromium",
+      "file": "aiming.spec.ts",
+      "title": "aiming.spec.ts › 360px native touch drag shows separate warning and touch cancel never shoots",
+      "status": "passed",
+      "durationMs": 3604,
+      "report": "camera-graphics-first-results.json"
+    },
+    {
+      "project": "chromium",
+      "file": "aiming.spec.ts",
+      "title": "aiming.spec.ts › 360px pointer aiming: off-center grab, dead zone, warning, clamp, cancel and real shot",
+      "status": "passed",
+      "durationMs": 5998,
+      "report": "camera-graphics-final-results.json"
+    },
+    {
+      "project": "chromium",
+      "file": "aiming.spec.ts",
+      "title": "aiming.spec.ts › 360px release over Cancel shot and numeric cancel preserve stroke count",
+      "status": "passed",
+      "durationMs": 5846,
+      "report": "camera-graphics-first-results.json"
+    },
+    {
+      "project": "chromium",
+      "file": "aiming.spec.ts",
+      "title": "aiming.spec.ts › large course pans with empty-green drag, zooms, and Find ball restores the tee",
+      "status": "passed",
+      "durationMs": 10907,
+      "report": "camera-graphics-first-results.json"
+    },
+    {
+      "project": "chromium",
+      "file": "camera-charge.spec.ts",
+      "title": "camera-charge.spec.ts › 1366px camera rotation preserves a putt and cancels numeric and pointer aim",
+      "status": "passed",
+      "durationMs": 12478,
+      "report": "camera-graphics-final-results.json"
+    },
+    {
+      "project": "chromium",
+      "file": "camera-charge.spec.ts",
+      "title": "camera-charge.spec.ts › 1366px charging shows readable above-ball power and a growing arrow without cancel misfires",
+      "status": "passed",
+      "durationMs": 16287,
+      "report": "camera-graphics-release-results.json"
+    },
+    {
+      "project": "chromium",
+      "file": "camera-charge.spec.ts",
+      "title": "camera-charge.spec.ts › 360px camera rotation preserves a putt and cancels numeric and pointer aim",
+      "status": "passed",
+      "durationMs": 8546,
+      "report": "camera-graphics-final-results.json"
+    },
+    {
+      "project": "chromium",
+      "file": "camera-charge.spec.ts",
+      "title": "camera-charge.spec.ts › 360px charging shows readable above-ball power and a growing arrow without cancel misfires",
+      "status": "passed",
+      "durationMs": 7622,
+      "report": "camera-graphics-release-results.json"
+    },
+    {
+      "project": "chromium",
+      "file": "editor-rotation.spec.ts",
+      "title": "editor-rotation.spec.ts › camera and part rotation have visible separate controls at 1280px",
+      "status": "passed",
+      "durationMs": 17208,
+      "report": "camera-graphics-first-results.json"
+    },
+    {
+      "project": "chromium",
+      "file": "editor-rotation.spec.ts",
+      "title": "editor-rotation.spec.ts › camera and part rotation have visible separate controls at 360px",
+      "status": "passed",
+      "durationMs": 13793,
+      "report": "camera-graphics-first-results.json"
+    },
+    {
+      "project": "chromium",
+      "file": "graphics-compatibility.spec.ts",
+      "title": "graphics-compatibility.spec.ts › a failed first GPU canvas retries with reduced settings and still verifies a clear",
+      "status": "passed",
+      "durationMs": 4079,
+      "report": "camera-graphics-release-results.json"
+    },
+    {
+      "project": "chromium",
+      "file": "graphics-compatibility.spec.ts",
+      "title": "graphics-compatibility.spec.ts › blocked WebGL still clears a real hole and opens a usable Canvas course builder",
+      "status": "passed",
+      "durationMs": 5009,
+      "report": "camera-graphics-release-results.json"
+    },
+    {
+      "project": "chromium",
+      "file": "graphics-compatibility.spec.ts",
+      "title": "graphics-compatibility.spec.ts › GPU context loss swaps to Canvas while preserving the current ball, strokes, and verified replay",
+      "status": "passed",
+      "durationMs": 6972,
+      "report": "camera-graphics-release-results.json"
+    },
+    {
+      "project": "webkit",
+      "file": "aiming.spec.ts",
+      "title": "aiming.spec.ts › 1366px equal screen pulls keep power across zoom and camera changes",
+      "status": "passed",
+      "durationMs": 8506,
+      "report": "camera-graphics-first-results.json"
+    },
+    {
+      "project": "webkit",
+      "file": "aiming.spec.ts",
+      "title": "aiming.spec.ts › 1366px pointer aiming: off-center grab, dead zone, warning, clamp, cancel and real shot",
+      "status": "passed",
+      "durationMs": 9234,
+      "report": "camera-graphics-first-results.json"
+    },
+    {
+      "project": "webkit",
+      "file": "aiming.spec.ts",
+      "title": "aiming.spec.ts › 1366px release over Cancel shot and numeric cancel preserve stroke count",
+      "status": "passed",
+      "durationMs": 5445,
+      "report": "camera-graphics-first-results.json"
+    },
+    {
+      "project": "webkit",
+      "file": "aiming.spec.ts",
+      "title": "aiming.spec.ts › 360px equal screen pulls keep power across zoom and camera changes",
+      "status": "passed",
+      "durationMs": 4566,
+      "report": "camera-graphics-first-results.json"
+    },
+    {
+      "project": "webkit",
+      "file": "aiming.spec.ts",
+      "title": "aiming.spec.ts › 360px native touch drag shows separate warning and touch cancel never shoots",
+      "status": "skipped",
+      "durationMs": 0,
+      "report": "camera-graphics-first-results.json"
+    },
+    {
+      "project": "webkit",
+      "file": "aiming.spec.ts",
+      "title": "aiming.spec.ts › 360px pointer aiming: off-center grab, dead zone, warning, clamp, cancel and real shot",
+      "status": "passed",
+      "durationMs": 4907,
+      "report": "camera-graphics-final-results.json"
+    },
+    {
+      "project": "webkit",
+      "file": "aiming.spec.ts",
+      "title": "aiming.spec.ts › 360px release over Cancel shot and numeric cancel preserve stroke count",
+      "status": "passed",
+      "durationMs": 3364,
+      "report": "camera-graphics-first-results.json"
+    },
+    {
+      "project": "webkit",
+      "file": "aiming.spec.ts",
+      "title": "aiming.spec.ts › large course pans with empty-green drag, zooms, and Find ball restores the tee",
+      "status": "passed",
+      "durationMs": 5985,
+      "report": "camera-graphics-first-results.json"
+    },
+    {
+      "project": "webkit",
+      "file": "camera-charge.spec.ts",
+      "title": "camera-charge.spec.ts › 1366px camera rotation preserves a putt and cancels numeric and pointer aim",
+      "status": "passed",
+      "durationMs": 11026,
+      "report": "camera-graphics-final-results.json"
+    },
+    {
+      "project": "webkit",
+      "file": "camera-charge.spec.ts",
+      "title": "camera-charge.spec.ts › 1366px charging shows readable above-ball power and a growing arrow without cancel misfires",
+      "status": "passed",
+      "durationMs": 8719,
+      "report": "camera-graphics-release-results.json"
+    },
+    {
+      "project": "webkit",
+      "file": "camera-charge.spec.ts",
+      "title": "camera-charge.spec.ts › 360px camera rotation preserves a putt and cancels numeric and pointer aim",
+      "status": "passed",
+      "durationMs": 6186,
+      "report": "camera-graphics-final-results.json"
+    },
+    {
+      "project": "webkit",
+      "file": "camera-charge.spec.ts",
+      "title": "camera-charge.spec.ts › 360px charging shows readable above-ball power and a growing arrow without cancel misfires",
+      "status": "passed",
+      "durationMs": 5288,
+      "report": "camera-graphics-release-results.json"
+    },
+    {
+      "project": "webkit",
+      "file": "editor-rotation.spec.ts",
+      "title": "editor-rotation.spec.ts › camera and part rotation have visible separate controls at 1280px",
+      "status": "passed",
+      "durationMs": 18801,
+      "report": "camera-graphics-first-results.json"
+    },
+    {
+      "project": "webkit",
+      "file": "editor-rotation.spec.ts",
+      "title": "editor-rotation.spec.ts › camera and part rotation have visible separate controls at 360px",
+      "status": "passed",
+      "durationMs": 10822,
+      "report": "camera-graphics-first-results.json"
+    },
+    {
+      "project": "webkit",
+      "file": "graphics-compatibility.spec.ts",
+      "title": "graphics-compatibility.spec.ts › a failed first GPU canvas retries with reduced settings and still verifies a clear",
+      "status": "passed",
+      "durationMs": 5393,
+      "report": "camera-graphics-release-results.json"
+    },
+    {
+      "project": "webkit",
+      "file": "graphics-compatibility.spec.ts",
+      "title": "graphics-compatibility.spec.ts › blocked WebGL still clears a real hole and opens a usable Canvas course builder",
+      "status": "passed",
+      "durationMs": 6333,
+      "report": "camera-graphics-release-results.json"
+    },
+    {
+      "project": "webkit",
+      "file": "graphics-compatibility.spec.ts",
+      "title": "graphics-compatibility.spec.ts › GPU context loss swaps to Canvas while preserving the current ball, strokes, and verified replay",
+      "status": "passed",
+      "durationMs": 8361,
+      "report": "camera-graphics-release-results.json"
+    }
+  ]
+}

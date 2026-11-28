@@ -1,0 +1,10 @@
+{
+  "startedAt": "2026-09-24T07:00:43.075Z",
+  "finishedAt": "2026-09-24T07:01:07.461Z",
+  "source": "private validation file, direct connection, generated disposable schema only",
+  "expectedCloudCases": 1,
+  "cleanupVerified": true,
+  "newSchemasRemaining": 0,
+  "exitCode": 0,
+  "report": "docs/evidence/recommendations-server-cloud-results.json"
+}

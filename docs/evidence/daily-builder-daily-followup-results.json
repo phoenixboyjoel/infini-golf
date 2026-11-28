@@ -1,0 +1,338 @@
+{
+  "config": {
+    "argv": [
+      "C:\\Program Files\\nodejs\\node.exe",
+      "Q:\\Projects\\Infini-Golf\\node_modules\\@playwright\\test\\cli.js",
+      "test",
+      "tests/e2e/daily-course.spec.ts",
+      "--project=chromium",
+      "--project=webkit",
+      "--output=test-results-daily-builder-daily-followup",
+      "--max-failures=2"
+    ],
+    "configFile": "Q:\\Projects\\Infini-Golf\\playwright.config.ts",
+    "rootDir": "Q:/Projects/Infini-Golf/tests/e2e",
+    "failOnFlakyTests": false,
+    "forbidOnly": false,
+    "fullyParallel": false,
+    "globalSetup": null,
+    "globalTeardown": null,
+    "globalTimeout": 0,
+    "grep": {},
+    "grepInvert": null,
+    "maxFailures": 2,
+    "metadata": {
+      "actualWorkers": 1
+    },
+    "preserveOutput": "always",
+    "projects": [
+      {
+        "outputDir": "Q:/Projects/Infini-Golf/test-results-daily-builder-daily-followup",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "id": "chromium",
+        "name": "chromium",
+        "testDir": "Q:/Projects/Infini-Golf/tests/e2e",
+        "testIgnore": [],
+        "testMatch": [
+          "**/*.@(spec|test).?(c|m)[jt]s?(x)"
+        ],
+        "timeout": 60000
+      },
+      {
+        "outputDir": "Q:/Projects/Infini-Golf/test-results-daily-builder-daily-followup",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "id": "firefox",
+        "name": "firefox",
+        "testDir": "Q:/Projects/Infini-Golf/tests/e2e",
+        "testIgnore": [],
+        "testMatch": [
+          "**/*.@(spec|test).?(c|m)[jt]s?(x)"
+        ],
+        "timeout": 60000
+      },
+      {
+        "outputDir": "Q:/Projects/Infini-Golf/test-results-daily-builder-daily-followup",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "id": "webkit",
+        "name": "webkit",
+        "testDir": "Q:/Projects/Infini-Golf/tests/e2e",
+        "testIgnore": [],
+        "testMatch": [
+          "**/*.@(spec|test).?(c|m)[jt]s?(x)"
+        ],
+        "timeout": 60000
+      }
+    ],
+    "quiet": false,
+    "reporter": [
+      [
+        "list",
+        null
+      ],
+      [
+        "json",
+        {
+          "outputFile": "docs/evidence/playwright-results.json"
+        }
+      ]
+    ],
+    "reportSlowTests": {
+      "max": 5,
+      "threshold": 300000
+    },
+    "shard": null,
+    "tags": [],
+    "updateSnapshots": "missing",
+    "updateSourceMethod": "patch",
+    "version": "1.63.0",
+    "workers": 1,
+    "webServer": null
+  },
+  "suites": [
+    {
+      "title": "daily-course.spec.ts",
+      "file": "daily-course.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [
+        {
+          "title": "home exposes daily and creation, stays narrow, and defers the 3D engine until play",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 90000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "chromium",
+              "projectName": "chromium",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 1431,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-09-22T07:15:58.011Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "8ac0be0502d9e87d19de-c2f57af35bd6bd3acd5c",
+          "file": "daily-course.spec.ts",
+          "line": 18,
+          "column": 1
+        },
+        {
+          "title": "all four daily holes verify through visible controls, preserve a putt on reload, and publish a complete score",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 240000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "chromium",
+              "projectName": "chromium",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 53548,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-09-22T07:15:59.569Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "whole-course-result",
+                      "contentType": "application/json",
+                      "body": "eyJkYXRlIjoiMjAyNi0wOS0yMiIsInJ1biI6eyJpZCI6ImJmODIxZjBkLWYwNTQtNDAzNC04OGYyLTFjYjZjYzgwMjViMiIsImRhdGUiOiIyMDI2LTA5LTIyIiwiY291cnNlSWQiOiJkYWlseS0yMDI2LTA5LTIyIiwic3RhdHVzIjoiY29tcGxldGVkIiwic3RhZ2UiOjQsInN0YXJ0ZWRBdCI6MTc5MDA2MTM2MDA0NCwiZWxhcHNlZE1zIjo1MTAzOSwic3Ryb2tlcyI6MTAsInNjb3JlcyI6W3sic3RhZ2UiOjAsInN0cm9rZXMiOjIsImVsYXBzZWRNcyI6MTIyODUsImNvbXBsZXRlZCI6dHJ1ZX0seyJzdGFnZSI6MSwic3Ryb2tlcyI6MiwiZWxhcHNlZE1zIjo4MDkxLCJjb21wbGV0ZWQiOnRydWV9LHsic3RhZ2UiOjIsInN0cm9rZXMiOjMsImVsYXBzZWRNcyI6MTI3MDksImNvbXBsZXRlZCI6dHJ1ZX0seyJzdGFnZSI6Mywic3Ryb2tlcyI6MywiZWxhcHNlZE1zIjoxNDEyOCwiY29tcGxldGVkIjp0cnVlfV0sInJlc2V0QXQiOiIyMDI2LTA5LTIzVDAwOjAwOjAwLjAwMFoifSwiYmVzdCI6eyJyYW5rIjoyLCJ1c2VySWQiOiJhMzA2M2EyNS1jMGIzLTRlOTctODA4ZC0zNTdiZmNhNjdkM2EiLCJuYW1lIjoiR29sZmVyIEEzMDYiLCJzdHJva2VzIjoxMCwiZWxhcHNlZE1zIjo1MTAzOSwiY29tcGxldGVkQXQiOiIyMDI2LTA5LTIyVDA3OjE2OjUxLjA4M1oiLCJydW5JZCI6ImJmODIxZjBkLWYwNTQtNDAzNC04OGYyLTFjYjZjYzgwMjViMiJ9fQ=="
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "8ac0be0502d9e87d19de-b0b5818ee0bf11502e45",
+          "file": "daily-course.spec.ts",
+          "line": 32,
+          "column": 1
+        },
+        {
+          "title": "restart retires a run and archive scorecards cannot start yesterday’s competition",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 60000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "chromium",
+              "projectName": "chromium",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 3353,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-09-22T07:16:53.129Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "8ac0be0502d9e87d19de-2970b36fa98de04b8ab2",
+          "file": "daily-course.spec.ts",
+          "line": 62,
+          "column": 1
+        },
+        {
+          "title": "home exposes daily and creation, stays narrow, and defers the 3D engine until play",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 90000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "webkit",
+              "projectName": "webkit",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 2058,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-09-22T07:16:57.068Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "8ac0be0502d9e87d19de-a976e8c1a8a20b6d09fb",
+          "file": "daily-course.spec.ts",
+          "line": 18,
+          "column": 1
+        },
+        {
+          "title": "all four daily holes verify through visible controls, preserve a putt on reload, and publish a complete score",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 240000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "webkit",
+              "projectName": "webkit",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 45129,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-09-22T07:16:59.211Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "whole-course-result",
+                      "contentType": "application/json",
+                      "body": "eyJkYXRlIjoiMjAyNi0wOS0yMiIsInJ1biI6eyJpZCI6IjAwMWRiMDhlLWI5MDMtNGI0Ni04MmY3LTBhNmUxMjFjZTc4MyIsImRhdGUiOiIyMDI2LTA5LTIyIiwiY291cnNlSWQiOiJkYWlseS0yMDI2LTA5LTIyIiwic3RhdHVzIjoiY29tcGxldGVkIiwic3RhZ2UiOjQsInN0YXJ0ZWRBdCI6MTc5MDA2MTQyMDcyNSwiZWxhcHNlZE1zIjo0MDcwOCwic3Ryb2tlcyI6MTAsInNjb3JlcyI6W3sic3RhZ2UiOjAsInN0cm9rZXMiOjIsImVsYXBzZWRNcyI6MTEwMDYsImNvbXBsZXRlZCI6dHJ1ZX0seyJzdGFnZSI6MSwic3Ryb2tlcyI6MiwiZWxhcHNlZE1zIjo2MzUxLCJjb21wbGV0ZWQiOnRydWV9LHsic3RhZ2UiOjIsInN0cm9rZXMiOjMsImVsYXBzZWRNcyI6MTA0NTUsImNvbXBsZXRlZCI6dHJ1ZX0seyJzdGFnZSI6Mywic3Ryb2tlcyI6MywiZWxhcHNlZE1zIjoxMDYxMiwiY29tcGxldGVkIjp0cnVlfV0sInJlc2V0QXQiOiIyMDI2LTA5LTIzVDAwOjAwOjAwLjAwMFoifSwiYmVzdCI6eyJyYW5rIjoxLCJ1c2VySWQiOiIzY2FkMDdkMy1lODMzLTRlYTgtOTQ0Yy1kOWNkYTI0MjMyZGYiLCJuYW1lIjoiR29sZmVyIDNDQUQiLCJzdHJva2VzIjoxMCwiZWxhcHNlZE1zIjo0MDcwOCwiY29tcGxldGVkQXQiOiIyMDI2LTA5LTIyVDA3OjE3OjQxLjQzM1oiLCJydW5JZCI6IjAwMWRiMDhlLWI5MDMtNGI0Ni04MmY3LTBhNmUxMjFjZTc4MyJ9fQ=="
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "8ac0be0502d9e87d19de-20876bbddcfd9d491c1d",
+          "file": "daily-course.spec.ts",
+          "line": 32,
+          "column": 1
+        },
+        {
+          "title": "restart retires a run and archive scorecards cannot start yesterday’s competition",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 60000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "webkit",
+              "projectName": "webkit",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 5601,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-09-22T07:17:44.349Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "8ac0be0502d9e87d19de-f0d1c8aec5de9502d8b0",
+          "file": "daily-course.spec.ts",
+          "line": 62,
+          "column": 1
+        }
+      ]
+    }
+  ],
+  "errors": [],
+  "stats": {
+    "startTime": "2026-09-22T07:15:57.374Z",
+    "duration": 112730.824,
+    "expected": 6,
+    "skipped": 0,
+    "unexpected": 0,
+    "flaky": 0
+  }
+}

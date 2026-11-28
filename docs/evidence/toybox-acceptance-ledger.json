@@ -1,0 +1,683 @@
+{
+  "createdAt": "2026-09-22T06:30:50.316Z",
+  "build": "index-SxGQnMM-.js",
+  "method": "Latest scoped result for each browser/file/test title; historical failures retained in their source reports.",
+  "unit": {
+    "passed": 133,
+    "files": 16,
+    "report": "expansion-unit-results.json"
+  },
+  "authoredClears": {
+    "current": 29,
+    "legacy": 24
+  },
+  "browser": {
+    "unique": 90,
+    "totals": {
+      "passed": 84,
+      "skipped": 6
+    },
+    "runs": [
+      {
+        "file": "infini-expansion-editor-final-results.json",
+        "startTime": "2026-09-22T05:59:32.371Z",
+        "duration": 174331.206,
+        "expected": 13,
+        "skipped": 1,
+        "unexpected": 0,
+        "flaky": 0
+      },
+      {
+        "file": "expansion-final-browser-results.json",
+        "startTime": "2026-09-22T06:04:36.270Z",
+        "duration": 1151545.4980000001,
+        "expected": 68,
+        "skipped": 5,
+        "unexpected": 7,
+        "flaky": 0
+      },
+      {
+        "file": "expansion-followup-browser-results.json",
+        "startTime": "2026-09-22T06:24:33.350Z",
+        "duration": 309106.54600000003,
+        "expected": 29,
+        "skipped": 1,
+        "unexpected": 0,
+        "flaky": 0
+      }
+    ],
+    "cases": [
+      {
+        "project": "chromium",
+        "file": "creator.spec.ts",
+        "title": "slow identity shows loading and putting works once the verified course mounts",
+        "status": "passed",
+        "report": "infini-expansion-editor-final-results.json"
+      },
+      {
+        "project": "chromium",
+        "file": "creator.spec.ts",
+        "title": "earned part -> creator clear -> immutable publish -> independent visitor clear -> proof invalidation",
+        "status": "passed",
+        "report": "infini-expansion-editor-final-results.json"
+      },
+      {
+        "project": "chromium",
+        "file": "creator.spec.ts",
+        "title": "360px touch builder supports place, select, rotate, delete, undo, verified clear and publish",
+        "status": "passed",
+        "report": "infini-expansion-editor-final-results.json"
+      },
+      {
+        "project": "chromium",
+        "file": "creator.spec.ts",
+        "title": "a two-finger canvas pinch never stamps a construction part",
+        "status": "passed",
+        "report": "infini-expansion-editor-final-results.json"
+      },
+      {
+        "project": "webkit",
+        "file": "creator.spec.ts",
+        "title": "slow identity shows loading and putting works once the verified course mounts",
+        "status": "passed",
+        "report": "infini-expansion-editor-final-results.json"
+      },
+      {
+        "project": "webkit",
+        "file": "creator.spec.ts",
+        "title": "earned part -> creator clear -> immutable publish -> independent visitor clear -> proof invalidation",
+        "status": "passed",
+        "report": "infini-expansion-editor-final-results.json"
+      },
+      {
+        "project": "webkit",
+        "file": "creator.spec.ts",
+        "title": "360px touch builder supports place, select, rotate, delete, undo, verified clear and publish",
+        "status": "passed",
+        "report": "infini-expansion-editor-final-results.json"
+      },
+      {
+        "project": "webkit",
+        "file": "creator.spec.ts",
+        "title": "a two-finger canvas pinch never stamps a construction part",
+        "status": "skipped",
+        "report": "infini-expansion-editor-final-results.json"
+      },
+      {
+        "project": "chromium",
+        "file": "expansion-editor.spec.ts",
+        "title": "touch builder grows to 64 tiles, retains elevated terrain and prevents a destructive shrink",
+        "status": "passed",
+        "report": "expansion-final-browser-results.json"
+      },
+      {
+        "project": "chromium",
+        "file": "expansion-editor.spec.ts",
+        "title": "the explicit large-board template creates a full rendered green and Undo restores the original",
+        "status": "passed",
+        "report": "expansion-final-browser-results.json"
+      },
+      {
+        "project": "chromium",
+        "file": "expansion-editor.spec.ts",
+        "title": "a real uphill clear earns the ramp, windmill, loop and cat for configurable raised construction",
+        "status": "passed",
+        "report": "expansion-final-browser-results.json"
+      },
+      {
+        "project": "webkit",
+        "file": "expansion-editor.spec.ts",
+        "title": "touch builder grows to 64 tiles, retains elevated terrain and prevents a destructive shrink",
+        "status": "passed",
+        "report": "expansion-final-browser-results.json"
+      },
+      {
+        "project": "webkit",
+        "file": "expansion-editor.spec.ts",
+        "title": "the explicit large-board template creates a full rendered green and Undo restores the original",
+        "status": "passed",
+        "report": "expansion-final-browser-results.json"
+      },
+      {
+        "project": "webkit",
+        "file": "expansion-editor.spec.ts",
+        "title": "a real uphill clear earns the ramp, windmill, loop and cat for configurable raised construction",
+        "status": "passed",
+        "report": "expansion-final-browser-results.json"
+      },
+      {
+        "project": "chromium",
+        "file": "aiming.spec.ts",
+        "title": "1366px pointer aiming: off-center grab, dead zone, warning, clamp, cancel and real shot",
+        "status": "passed",
+        "report": "expansion-followup-browser-results.json"
+      },
+      {
+        "project": "chromium",
+        "file": "aiming.spec.ts",
+        "title": "1366px equal screen pulls keep power across zoom and camera changes",
+        "status": "passed",
+        "report": "expansion-followup-browser-results.json"
+      },
+      {
+        "project": "chromium",
+        "file": "aiming.spec.ts",
+        "title": "360px pointer aiming: off-center grab, dead zone, warning, clamp, cancel and real shot",
+        "status": "passed",
+        "report": "expansion-followup-browser-results.json"
+      },
+      {
+        "project": "chromium",
+        "file": "aiming.spec.ts",
+        "title": "360px equal screen pulls keep power across zoom and camera changes",
+        "status": "passed",
+        "report": "expansion-followup-browser-results.json"
+      },
+      {
+        "project": "chromium",
+        "file": "aiming.spec.ts",
+        "title": "360px native touch drag shows separate warning and touch cancel never shoots",
+        "status": "passed",
+        "report": "expansion-followup-browser-results.json"
+      },
+      {
+        "project": "chromium",
+        "file": "aiming.spec.ts",
+        "title": "1366px release over Cancel shot and numeric cancel preserve stroke count",
+        "status": "passed",
+        "report": "expansion-followup-browser-results.json"
+      },
+      {
+        "project": "chromium",
+        "file": "aiming.spec.ts",
+        "title": "360px release over Cancel shot and numeric cancel preserve stroke count",
+        "status": "passed",
+        "report": "expansion-followup-browser-results.json"
+      },
+      {
+        "project": "chromium",
+        "file": "aiming.spec.ts",
+        "title": "large course pans with empty-green drag, zooms, and Find ball restores the tee",
+        "status": "passed",
+        "report": "expansion-followup-browser-results.json"
+      },
+      {
+        "project": "webkit",
+        "file": "aiming.spec.ts",
+        "title": "1366px pointer aiming: off-center grab, dead zone, warning, clamp, cancel and real shot",
+        "status": "passed",
+        "report": "expansion-followup-browser-results.json"
+      },
+      {
+        "project": "webkit",
+        "file": "aiming.spec.ts",
+        "title": "1366px equal screen pulls keep power across zoom and camera changes",
+        "status": "passed",
+        "report": "expansion-followup-browser-results.json"
+      },
+      {
+        "project": "webkit",
+        "file": "aiming.spec.ts",
+        "title": "360px pointer aiming: off-center grab, dead zone, warning, clamp, cancel and real shot",
+        "status": "passed",
+        "report": "expansion-followup-browser-results.json"
+      },
+      {
+        "project": "webkit",
+        "file": "aiming.spec.ts",
+        "title": "360px equal screen pulls keep power across zoom and camera changes",
+        "status": "passed",
+        "report": "expansion-followup-browser-results.json"
+      },
+      {
+        "project": "webkit",
+        "file": "aiming.spec.ts",
+        "title": "360px native touch drag shows separate warning and touch cancel never shoots",
+        "status": "skipped",
+        "report": "expansion-followup-browser-results.json"
+      },
+      {
+        "project": "webkit",
+        "file": "aiming.spec.ts",
+        "title": "1366px release over Cancel shot and numeric cancel preserve stroke count",
+        "status": "passed",
+        "report": "expansion-followup-browser-results.json"
+      },
+      {
+        "project": "webkit",
+        "file": "aiming.spec.ts",
+        "title": "360px release over Cancel shot and numeric cancel preserve stroke count",
+        "status": "passed",
+        "report": "expansion-followup-browser-results.json"
+      },
+      {
+        "project": "webkit",
+        "file": "aiming.spec.ts",
+        "title": "large course pans with empty-green drag, zooms, and Find ball restores the tee",
+        "status": "passed",
+        "report": "expansion-followup-browser-results.json"
+      },
+      {
+        "project": "chromium",
+        "file": "brand.spec.ts",
+        "title": "sample pack clears unlock a reusable style, numbered provenance and a published placement",
+        "status": "passed",
+        "report": "expansion-final-browser-results.json"
+      },
+      {
+        "project": "chromium",
+        "file": "brand.spec.ts",
+        "title": "390px studio creates separate persistent organization and managed-brief records",
+        "status": "passed",
+        "report": "expansion-final-browser-results.json"
+      },
+      {
+        "project": "chromium",
+        "file": "brand.spec.ts",
+        "title": "explicit local staff fixture quarantines, approves and lists imported catalog geometry",
+        "status": "passed",
+        "report": "expansion-final-browser-results.json"
+      },
+      {
+        "project": "webkit",
+        "file": "brand.spec.ts",
+        "title": "sample pack clears unlock a reusable style, numbered provenance and a published placement",
+        "status": "passed",
+        "report": "expansion-final-browser-results.json"
+      },
+      {
+        "project": "webkit",
+        "file": "brand.spec.ts",
+        "title": "390px studio creates separate persistent organization and managed-brief records",
+        "status": "passed",
+        "report": "expansion-final-browser-results.json"
+      },
+      {
+        "project": "webkit",
+        "file": "brand.spec.ts",
+        "title": "explicit local staff fixture quarantines, approves and lists imported catalog geometry",
+        "status": "passed",
+        "report": "expansion-final-browser-results.json"
+      },
+      {
+        "project": "chromium",
+        "file": "daily-unavailable.spec.ts",
+        "title": "a removed archive entry stays disabled while the real current daily remains playable",
+        "status": "passed",
+        "report": "expansion-final-browser-results.json"
+      },
+      {
+        "project": "chromium",
+        "file": "daily-unavailable.spec.ts",
+        "title": "an unavailable current daily exposes no course geometry and permits an available archive",
+        "status": "passed",
+        "report": "expansion-final-browser-results.json"
+      },
+      {
+        "project": "webkit",
+        "file": "daily-unavailable.spec.ts",
+        "title": "a removed archive entry stays disabled while the real current daily remains playable",
+        "status": "passed",
+        "report": "expansion-final-browser-results.json"
+      },
+      {
+        "project": "webkit",
+        "file": "daily-unavailable.spec.ts",
+        "title": "an unavailable current daily exposes no course geometry and permits an available archive",
+        "status": "passed",
+        "report": "expansion-final-browser-results.json"
+      },
+      {
+        "project": "chromium",
+        "file": "demo.spec.ts",
+        "title": "record the real play, earn, build, verify and publish loop",
+        "status": "passed",
+        "report": "expansion-final-browser-results.json"
+      },
+      {
+        "project": "webkit",
+        "file": "demo.spec.ts",
+        "title": "record the real play, earn, build, verify and publish loop",
+        "status": "skipped",
+        "report": "expansion-final-browser-results.json"
+      },
+      {
+        "project": "chromium",
+        "file": "game.spec.ts",
+        "title": "browser agrees exactly with seventeen saved Node simulation traces and elevation checkpoints",
+        "status": "passed",
+        "report": "expansion-final-browser-results.json"
+      },
+      {
+        "project": "chromium",
+        "file": "game.spec.ts",
+        "title": "tutorial and bumper reward connect to a usable persistent editor",
+        "status": "passed",
+        "report": "expansion-final-browser-results.json"
+      },
+      {
+        "project": "chromium",
+        "file": "game.spec.ts",
+        "title": "responsive gameplay and touch editor have no horizontal page overflow",
+        "status": "passed",
+        "report": "expansion-final-browser-results.json"
+      },
+      {
+        "project": "webkit",
+        "file": "game.spec.ts",
+        "title": "browser agrees exactly with seventeen saved Node simulation traces and elevation checkpoints",
+        "status": "passed",
+        "report": "expansion-final-browser-results.json"
+      },
+      {
+        "project": "webkit",
+        "file": "game.spec.ts",
+        "title": "tutorial and bumper reward connect to a usable persistent editor",
+        "status": "passed",
+        "report": "expansion-final-browser-results.json"
+      },
+      {
+        "project": "webkit",
+        "file": "game.spec.ts",
+        "title": "responsive gameplay and touch editor have no horizontal page overflow",
+        "status": "passed",
+        "report": "expansion-final-browser-results.json"
+      },
+      {
+        "project": "chromium",
+        "file": "mode-reload.spec.ts",
+        "title": "reload of an active challenge preserves its ticket context and scorecard",
+        "status": "passed",
+        "report": "expansion-followup-browser-results.json"
+      },
+      {
+        "project": "chromium",
+        "file": "mode-reload.spec.ts",
+        "title": "reload of an active expedition preserves budget, mode and reward isolation",
+        "status": "passed",
+        "report": "expansion-followup-browser-results.json"
+      },
+      {
+        "project": "chromium",
+        "file": "mode-reload.spec.ts",
+        "title": "reload of an active daily keeps daily verification and its recorded best",
+        "status": "passed",
+        "report": "expansion-followup-browser-results.json"
+      },
+      {
+        "project": "webkit",
+        "file": "mode-reload.spec.ts",
+        "title": "reload of an active challenge preserves its ticket context and scorecard",
+        "status": "passed",
+        "report": "expansion-followup-browser-results.json"
+      },
+      {
+        "project": "webkit",
+        "file": "mode-reload.spec.ts",
+        "title": "reload of an active expedition preserves budget, mode and reward isolation",
+        "status": "passed",
+        "report": "expansion-followup-browser-results.json"
+      },
+      {
+        "project": "webkit",
+        "file": "mode-reload.spec.ts",
+        "title": "reload of an active daily keeps daily verification and its recorded best",
+        "status": "passed",
+        "report": "expansion-followup-browser-results.json"
+      },
+      {
+        "project": "chromium",
+        "file": "moderation.spec.ts",
+        "title": "independent report, reviewer recommendation, staff removal and creator appeal restore a published green",
+        "status": "passed",
+        "report": "expansion-final-browser-results.json"
+      },
+      {
+        "project": "webkit",
+        "file": "moderation.spec.ts",
+        "title": "independent report, reviewer recommendation, staff removal and creator appeal restore a published green",
+        "status": "passed",
+        "report": "expansion-final-browser-results.json"
+      },
+      {
+        "project": "chromium",
+        "file": "recovery.spec.ts",
+        "title": "offline completion survives reload and reconnecting twice grants exactly once",
+        "status": "passed",
+        "report": "expansion-final-browser-results.json"
+      },
+      {
+        "project": "chromium",
+        "file": "recovery.spec.ts",
+        "title": "a service-worker update waits until the round and editor are left",
+        "status": "passed",
+        "report": "expansion-final-browser-results.json"
+      },
+      {
+        "project": "chromium",
+        "file": "recovery.spec.ts",
+        "title": "iframe on a separate local host is click-to-play and offers full-page identity",
+        "status": "passed",
+        "report": "expansion-final-browser-results.json"
+      },
+      {
+        "project": "chromium",
+        "file": "recovery.spec.ts",
+        "title": "offline draft edits survive reload and save after reconnect",
+        "status": "passed",
+        "report": "expansion-final-browser-results.json"
+      },
+      {
+        "project": "chromium",
+        "file": "recovery.spec.ts",
+        "title": "storage denial preserves online putting and explains draft export recovery",
+        "status": "passed",
+        "report": "expansion-final-browser-results.json"
+      },
+      {
+        "project": "webkit",
+        "file": "recovery.spec.ts",
+        "title": "offline completion survives reload and reconnecting twice grants exactly once",
+        "status": "skipped",
+        "report": "expansion-final-browser-results.json"
+      },
+      {
+        "project": "webkit",
+        "file": "recovery.spec.ts",
+        "title": "a service-worker update waits until the round and editor are left",
+        "status": "skipped",
+        "report": "expansion-final-browser-results.json"
+      },
+      {
+        "project": "webkit",
+        "file": "recovery.spec.ts",
+        "title": "iframe on a separate local host is click-to-play and offers full-page identity",
+        "status": "passed",
+        "report": "expansion-final-browser-results.json"
+      },
+      {
+        "project": "webkit",
+        "file": "recovery.spec.ts",
+        "title": "offline draft edits survive reload and save after reconnect",
+        "status": "skipped",
+        "report": "expansion-final-browser-results.json"
+      },
+      {
+        "project": "webkit",
+        "file": "recovery.spec.ts",
+        "title": "storage denial preserves online putting and explains draft export recovery",
+        "status": "passed",
+        "report": "expansion-final-browser-results.json"
+      },
+      {
+        "project": "chromium",
+        "file": "shop.spec.ts",
+        "title": "earned coins buy Coral Pop once and equipped ownership survives reload",
+        "status": "passed",
+        "report": "expansion-final-browser-results.json"
+      },
+      {
+        "project": "webkit",
+        "file": "shop.spec.ts",
+        "title": "earned coins buy Coral Pop once and equipped ownership survives reload",
+        "status": "passed",
+        "report": "expansion-final-browser-results.json"
+      },
+      {
+        "project": "chromium",
+        "file": "short-codes.spec.ts",
+        "title": "course-code entry and lowercase short links preserve old and updated versions on reload",
+        "status": "passed",
+        "report": "expansion-final-browser-results.json"
+      },
+      {
+        "project": "chromium",
+        "file": "short-codes.spec.ts",
+        "title": "an immutable two-hole course opens from discovery and keeps its code, stage and verified scorecard",
+        "status": "passed",
+        "report": "expansion-final-browser-results.json"
+      },
+      {
+        "project": "webkit",
+        "file": "short-codes.spec.ts",
+        "title": "course-code entry and lowercase short links preserve old and updated versions on reload",
+        "status": "passed",
+        "report": "expansion-final-browser-results.json"
+      },
+      {
+        "project": "webkit",
+        "file": "short-codes.spec.ts",
+        "title": "an immutable two-hole course opens from discovery and keeps its code, stage and verified scorecard",
+        "status": "passed",
+        "report": "expansion-final-browser-results.json"
+      },
+      {
+        "project": "chromium",
+        "file": "social.spec.ts",
+        "title": "three distinct frozen holes support two friends, partial resume, verified totals and rematch",
+        "status": "passed",
+        "report": "expansion-followup-browser-results.json"
+      },
+      {
+        "project": "chromium",
+        "file": "social.spec.ts",
+        "title": "daily and archive UI use the server day and send the correct play context",
+        "status": "passed",
+        "report": "expansion-followup-browser-results.json"
+      },
+      {
+        "project": "chromium",
+        "file": "social.spec.ts",
+        "title": "seeded expedition branch, verified budget, perk and refresh resume remain separate from classic rewards",
+        "status": "passed",
+        "report": "expansion-followup-browser-results.json"
+      },
+      {
+        "project": "webkit",
+        "file": "social.spec.ts",
+        "title": "three distinct frozen holes support two friends, partial resume, verified totals and rematch",
+        "status": "passed",
+        "report": "expansion-followup-browser-results.json"
+      },
+      {
+        "project": "webkit",
+        "file": "social.spec.ts",
+        "title": "daily and archive UI use the server day and send the correct play context",
+        "status": "passed",
+        "report": "expansion-followup-browser-results.json"
+      },
+      {
+        "project": "webkit",
+        "file": "social.spec.ts",
+        "title": "seeded expedition branch, verified budget, perk and refresh resume remain separate from classic rewards",
+        "status": "passed",
+        "report": "expansion-followup-browser-results.json"
+      },
+      {
+        "project": "chromium",
+        "file": "toybox-play.spec.ts",
+        "title": "uphill-garden renders and clears through visible putting controls with server verification",
+        "status": "passed",
+        "report": "expansion-final-browser-results.json"
+      },
+      {
+        "project": "chromium",
+        "file": "toybox-play.spec.ts",
+        "title": "skybridge renders and clears through visible putting controls with server verification",
+        "status": "passed",
+        "report": "expansion-final-browser-results.json"
+      },
+      {
+        "project": "chromium",
+        "file": "toybox-play.spec.ts",
+        "title": "loop-the-loop renders and clears through visible putting controls with server verification",
+        "status": "passed",
+        "report": "expansion-final-browser-results.json"
+      },
+      {
+        "project": "chromium",
+        "file": "toybox-play.spec.ts",
+        "title": "catnap-meadows renders and clears through visible putting controls with server verification",
+        "status": "passed",
+        "report": "expansion-final-browser-results.json"
+      },
+      {
+        "project": "chromium",
+        "file": "toybox-play.spec.ts",
+        "title": "windmill renders and accepts a real putt without errors",
+        "status": "passed",
+        "report": "expansion-final-browser-results.json"
+      },
+      {
+        "project": "webkit",
+        "file": "toybox-play.spec.ts",
+        "title": "uphill-garden renders and clears through visible putting controls with server verification",
+        "status": "passed",
+        "report": "expansion-final-browser-results.json"
+      },
+      {
+        "project": "webkit",
+        "file": "toybox-play.spec.ts",
+        "title": "skybridge renders and clears through visible putting controls with server verification",
+        "status": "passed",
+        "report": "expansion-final-browser-results.json"
+      },
+      {
+        "project": "webkit",
+        "file": "toybox-play.spec.ts",
+        "title": "loop-the-loop renders and clears through visible putting controls with server verification",
+        "status": "passed",
+        "report": "expansion-final-browser-results.json"
+      },
+      {
+        "project": "webkit",
+        "file": "toybox-play.spec.ts",
+        "title": "catnap-meadows renders and clears through visible putting controls with server verification",
+        "status": "passed",
+        "report": "expansion-final-browser-results.json"
+      },
+      {
+        "project": "webkit",
+        "file": "toybox-play.spec.ts",
+        "title": "windmill renders and accepts a real putt without errors",
+        "status": "passed",
+        "report": "expansion-final-browser-results.json"
+      },
+      {
+        "project": "chromium",
+        "file": "cancel-modal.spec.ts",
+        "title": "Escape closes settings during numeric aiming, then cancels the resumed aim without pausing",
+        "status": "passed",
+        "report": "expansion-followup-browser-results.json"
+      },
+      {
+        "project": "webkit",
+        "file": "cancel-modal.spec.ts",
+        "title": "Escape closes settings during numeric aiming, then cancels the resumed aim without pausing",
+        "status": "passed",
+        "report": "expansion-followup-browser-results.json"
+      }
+    ]
+  },
+  "remaining": "Physical phone and Safari hardware, Firefox, sustained load/GPU/thermal behavior, stacked overlapping terrain, public hosting and external providers not verified."
+}

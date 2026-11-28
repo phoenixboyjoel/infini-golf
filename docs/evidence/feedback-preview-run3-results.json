@@ -1,0 +1,359 @@
+{
+  "config": {
+    "argv": [
+      "C:\\Program Files\\nodejs\\node.exe",
+      "Q:\\Projects\\Infini-Golf\\node_modules\\@playwright\\test\\cli.js",
+      "test",
+      "tests/e2e/feedback.spec.ts",
+      "--project=chromium",
+      "--project=webkit",
+      "--output=test-results-feedback-preview3",
+      "--max-failures=1"
+    ],
+    "configFile": "Q:\\Projects\\Infini-Golf\\playwright.config.ts",
+    "rootDir": "Q:/Projects/Infini-Golf/tests/e2e",
+    "failOnFlakyTests": false,
+    "forbidOnly": false,
+    "fullyParallel": false,
+    "globalSetup": null,
+    "globalTeardown": null,
+    "globalTimeout": 0,
+    "grep": {},
+    "grepInvert": null,
+    "maxFailures": 1,
+    "metadata": {
+      "actualWorkers": 1
+    },
+    "preserveOutput": "always",
+    "projects": [
+      {
+        "outputDir": "Q:/Projects/Infini-Golf/test-results-feedback-preview3",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "id": "chromium",
+        "name": "chromium",
+        "testDir": "Q:/Projects/Infini-Golf/tests/e2e",
+        "testIgnore": [],
+        "testMatch": [
+          "**/*.@(spec|test).?(c|m)[jt]s?(x)"
+        ],
+        "timeout": 60000
+      },
+      {
+        "outputDir": "Q:/Projects/Infini-Golf/test-results-feedback-preview3",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "id": "firefox",
+        "name": "firefox",
+        "testDir": "Q:/Projects/Infini-Golf/tests/e2e",
+        "testIgnore": [],
+        "testMatch": [
+          "**/*.@(spec|test).?(c|m)[jt]s?(x)"
+        ],
+        "timeout": 60000
+      },
+      {
+        "outputDir": "Q:/Projects/Infini-Golf/test-results-feedback-preview3",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "id": "webkit",
+        "name": "webkit",
+        "testDir": "Q:/Projects/Infini-Golf/tests/e2e",
+        "testIgnore": [],
+        "testMatch": [
+          "**/*.@(spec|test).?(c|m)[jt]s?(x)"
+        ],
+        "timeout": 60000
+      }
+    ],
+    "quiet": false,
+    "reporter": [
+      [
+        "list",
+        null
+      ],
+      [
+        "json",
+        {
+          "outputFile": "docs/evidence/playwright-results.json"
+        }
+      ]
+    ],
+    "reportSlowTests": {
+      "max": 5,
+      "threshold": 300000
+    },
+    "shard": null,
+    "tags": [],
+    "updateSnapshots": "missing",
+    "updateSourceMethod": "patch",
+    "version": "1.63.0",
+    "workers": 1,
+    "webServer": null
+  },
+  "suites": [
+    {
+      "title": "feedback.spec.ts",
+      "file": "feedback.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [
+        {
+          "title": "public navigation submits feedback with a receipt and private history that survives reload",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 60000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "chromium",
+              "projectName": "chromium",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 3073,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-09-23T00:03:16.932Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "eccc8495635fa8823817-fc705a8b846a210d2dc6",
+          "file": "feedback.spec.ts",
+          "line": 35,
+          "column": 1
+        },
+        {
+          "title": "360px feedback retains a lost-response submission for retry and stores it only once",
+          "ok": false,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 60000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "chromium",
+              "projectName": "chromium",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "failed",
+                  "duration": 16637,
+                  "error": {
+                    "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoHaveValue\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator: getByLabel('Message', { exact: true })\nExpected: \u001b[32m\"My mobile suggestion remains intact after a temporary connection failure. Preview acceptance only.\"\u001b[39m\nTimeout: 15000ms\nError: element(s) not found\n\nCall log:\n\u001b[2m  - Expect \"toHaveValue\" getByLabel('Message', { exact: true }) with timeout 15000ms\u001b[22m\n\u001b[2m  - waiting for getByLabel('Message', { exact: true })\u001b[22m\n",
+                    "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoHaveValue\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator: getByLabel('Message', { exact: true })\nExpected: \u001b[32m\"My mobile suggestion remains intact after a temporary connection failure. Preview acceptance only.\"\u001b[39m\nTimeout: 15000ms\nError: element(s) not found\n\nCall log:\n\u001b[2m  - Expect \"toHaveValue\" getByLabel('Message', { exact: true }) with timeout 15000ms\u001b[22m\n\u001b[2m  - waiting for getByLabel('Message', { exact: true })\u001b[22m\n\n    at Q:\\Projects\\Infini-Golf\\tests\\e2e\\feedback.spec.ts:70:57",
+                    "location": {
+                      "file": "Q:\\Projects\\Infini-Golf\\tests\\e2e\\feedback.spec.ts",
+                      "column": 57,
+                      "line": 70
+                    },
+                    "snippet": "  68 |   await expect(page.getByLabel('Subject',{exact:true})).toHaveValue(subject);expect(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth)).toBe(true);\n  69 |   release();await expect(page.getByRole('button',{name:'Retry sending',exact:true})).toBeVisible();\n> 70 |   await expect(page.getByLabel('Message',{exact:true})).toHaveValue(message);await expect(page.getByRole('combobox',{name:'Category',exact:true})).toHaveValue('idea');\n     |                                                         ^\n  71 |   await expect(page.getByLabel('Course link or code (optional)',{exact:true})).toHaveValue('https://infini.golf/h/hello-cup?v=2');await expect(page.getByLabel('Browser or device (optional)',{exact:true})).toHaveValue('Preview acceptance browser');\n  72 |   const retried=page.waitForResponse(r=>new URL(r.url()).pathname==='/api/feedback'&&r.request().method()==='POST');await page.getByRole('button',{name:'Retry sending',exact:true}).click();\n  73 |   const accepted=await retried;expect(accepted.ok(),await accepted.text()).toBe(true);expect((await accepted.json() as FeedbackReceipt).feedback.id).toBe(committed!.feedback.id);"
+                  },
+                  "errors": [
+                    {
+                      "location": {
+                        "file": "Q:\\Projects\\Infini-Golf\\tests\\e2e\\feedback.spec.ts",
+                        "column": 57,
+                        "line": 70
+                      },
+                      "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoHaveValue\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator: getByLabel('Message', { exact: true })\nExpected: \u001b[32m\"My mobile suggestion remains intact after a temporary connection failure. Preview acceptance only.\"\u001b[39m\nTimeout: 15000ms\nError: element(s) not found\n\nCall log:\n\u001b[2m  - Expect \"toHaveValue\" getByLabel('Message', { exact: true }) with timeout 15000ms\u001b[22m\n\u001b[2m  - waiting for getByLabel('Message', { exact: true })\u001b[22m\n\n\n  68 |   await expect(page.getByLabel('Subject',{exact:true})).toHaveValue(subject);expect(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth)).toBe(true);\n  69 |   release();await expect(page.getByRole('button',{name:'Retry sending',exact:true})).toBeVisible();\n> 70 |   await expect(page.getByLabel('Message',{exact:true})).toHaveValue(message);await expect(page.getByRole('combobox',{name:'Category',exact:true})).toHaveValue('idea');\n     |                                                         ^\n  71 |   await expect(page.getByLabel('Course link or code (optional)',{exact:true})).toHaveValue('https://infini.golf/h/hello-cup?v=2');await expect(page.getByLabel('Browser or device (optional)',{exact:true})).toHaveValue('Preview acceptance browser');\n  72 |   const retried=page.waitForResponse(r=>new URL(r.url()).pathname==='/api/feedback'&&r.request().method()==='POST');await page.getByRole('button',{name:'Retry sending',exact:true}).click();\n  73 |   const accepted=await retried;expect(accepted.ok(),await accepted.text()).toBe(true);expect((await accepted.json() as FeedbackReceipt).feedback.id).toBe(committed!.feedback.id);\n    at Q:\\Projects\\Infini-Golf\\tests\\e2e\\feedback.spec.ts:70:57"
+                    }
+                  ],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-09-23T00:03:20.113Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "screenshot",
+                      "contentType": "image/png",
+                      "path": "Q:\\Projects\\Infini-Golf\\test-results-feedback-preview3\\feedback-360px-feedback-re-0c5e8-try-and-stores-it-only-once-chromium\\test-failed-1.png"
+                    },
+                    {
+                      "name": "error-context",
+                      "contentType": "text/markdown",
+                      "path": "Q:\\Projects\\Infini-Golf\\test-results-feedback-preview3\\feedback-360px-feedback-re-0c5e8-try-and-stores-it-only-once-chromium\\error-context.md"
+                    }
+                  ],
+                  "errorLocation": {
+                    "file": "Q:\\Projects\\Infini-Golf\\tests\\e2e\\feedback.spec.ts",
+                    "column": 57,
+                    "line": 70
+                  }
+                }
+              ],
+              "status": "unexpected"
+            }
+          ],
+          "id": "eccc8495635fa8823817-3b2472299ba664cd323b",
+          "file": "feedback.spec.ts",
+          "line": 50,
+          "column": 1
+        },
+        {
+          "title": "players see only their feedback and neither guests nor registered players can open the staff inbox",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 60000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "chromium",
+              "projectName": "chromium",
+              "results": [],
+              "status": "skipped"
+            }
+          ],
+          "id": "eccc8495635fa8823817-ab9486f67ef0f46de140",
+          "file": "feedback.spec.ts",
+          "line": 81,
+          "column": 1
+        },
+        {
+          "title": "public navigation submits feedback with a receipt and private history that survives reload",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 60000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "webkit",
+              "projectName": "webkit",
+              "results": [],
+              "status": "skipped"
+            }
+          ],
+          "id": "eccc8495635fa8823817-eb649fce7e782c624dd8",
+          "file": "feedback.spec.ts",
+          "line": 35,
+          "column": 1
+        },
+        {
+          "title": "360px feedback retains a lost-response submission for retry and stores it only once",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 60000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "webkit",
+              "projectName": "webkit",
+              "results": [],
+              "status": "skipped"
+            }
+          ],
+          "id": "eccc8495635fa8823817-d6302bfcdbe2882c812b",
+          "file": "feedback.spec.ts",
+          "line": 50,
+          "column": 1
+        },
+        {
+          "title": "players see only their feedback and neither guests nor registered players can open the staff inbox",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 60000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "webkit",
+              "projectName": "webkit",
+              "results": [],
+              "status": "skipped"
+            }
+          ],
+          "id": "eccc8495635fa8823817-9748b59ad0e67322a404",
+          "file": "feedback.spec.ts",
+          "line": 81,
+          "column": 1
+        }
+      ],
+      "suites": [
+        {
+          "title": "registered preview staff",
+          "file": "feedback.spec.ts",
+          "line": 95,
+          "column": 6,
+          "specs": [
+            {
+              "title": "the owner replies and resolves a message, and its player sees the persisted response",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 60000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [],
+                  "status": "skipped"
+                }
+              ],
+              "id": "eccc8495635fa8823817-1c9abe42d63c962aada3",
+              "file": "feedback.spec.ts",
+              "line": 98,
+              "column": 2
+            },
+            {
+              "title": "the owner replies and resolves a message, and its player sees the persisted response",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 60000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "webkit",
+                  "projectName": "webkit",
+                  "results": [],
+                  "status": "skipped"
+                }
+              ],
+              "id": "eccc8495635fa8823817-87cd66a48722294d8000",
+              "file": "feedback.spec.ts",
+              "line": 98,
+              "column": 2
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "errors": [
+    {
+      "message": "\u001b[31mTesting stopped early after 1 maximum allowed failures.\u001b[39m"
+    }
+  ],
+  "stats": {
+    "startTime": "2026-09-23T00:03:16.448Z",
+    "duration": 20375.744000000002,
+    "expected": 1,
+    "skipped": 6,
+    "unexpected": 1,
+    "flaky": 0
+  }
+}

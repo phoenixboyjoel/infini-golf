@@ -1,0 +1,58 @@
+{
+  "name": "infini-golf",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ],
+  "engines": {
+    "node": ">=24.13.0"
+  },
+  "scripts": {
+    "dev": "concurrently -k -n api,web \"npm run dev:server\" \"npm run dev:web\"",
+    "dev:web": "vite --config apps/web/vite.config.ts --host 127.0.0.1",
+    "dev:server": "tsx watch --env-file-if-exists=.env apps/server/src/index.ts",
+    "build": "tsc --noEmit && vite build --config apps/web/vite.config.ts",
+    "start": "node --env-file-if-exists=.env --import tsx apps/server/src/index.ts",
+    "db:seed": "node --env-file-if-exists=.env --import tsx tools/seed.ts",
+    "test": "vitest run",
+    "test:e2e": "playwright test",
+    "content:verify": "tsx tools/verify-content.ts",
+    "build:portal": "vite build --config apps/web/vite.portal.config.ts && node tools/portal-notices.mjs",
+    "build:vercel": "npm run build && npm run build:portal && node tools/build-vercel.mjs"
+  },
+  "dependencies": {
+    "@dimforge/rapier2d-deterministic-compat": "0.20.0",
+    "@fastify/cookie": "11.0.2",
+    "@fastify/static": "10.1.4",
+    "@fontsource/dm-sans": "5.3.0",
+    "@fontsource/manrope": "5.3.0",
+    "@resvg/resvg-wasm": "2.6.2",
+    "@vercel/functions": "3.9.9",
+    "fastify": "5.12.5",
+    "idb": "8.0.3",
+    "lucide-react": "0.468.0",
+    "pg": "8.23.0",
+    "react": "19.3.0",
+    "react-dom": "19.3.0",
+    "three": "0.186.0",
+    "zod": "4.1.12"
+  },
+  "devDependencies": {
+    "@playwright/test": "1.63.0",
+    "@types/node": "24.10.1",
+    "@types/pg": "8.23.1",
+    "@types/react": "19.2.2",
+    "@types/react-dom": "19.2.2",
+    "@types/three": "0.183.1",
+    "@vitejs/plugin-react": "6.0.1",
+    "concurrently": "9.2.4",
+    "esbuild": "0.28.2",
+    "tsx": "4.20.6",
+    "typescript": "7.0.2",
+    "vite": "8.3.0",
+    "vitest": "5.0.1"
+  }
+}

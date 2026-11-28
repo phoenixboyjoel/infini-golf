@@ -1,0 +1,43 @@
+
+> infini-golf@0.1.0 content:verify
+> tsx tools/verify-content.ts
+
+hello-cup: 2/2, 502 ticks, zero penalties
+bank-on-it: 2/3, 704 ticks, zero penalties
+sand-wishes: 2/3, 406 ticks, zero penalties
+rough-edges: 3/3, 801 ticks, zero penalties
+waterline: 3/4, 1024 ticks, zero penalties
+cold-feet: 1/3, 486 ticks, zero penalties
+second-opinion: 2/3, 497 ticks, zero penalties
+express-lane: 1/3, 258 ticks, zero penalties
+belt-and-suspenders: 1/3, 159 ticks, zero penalties
+cross-breeze: 1/4, 277 ticks, zero penalties
+spin-class: 2/4, 608 ticks, zero penalties
+opening-time: 1/4, 246 ticks, zero penalties
+shortcut-department: 1/3, 311 ticks, zero penalties
+switch-sides: 1/4, 219 ticks, zero penalties
+two-ways-home: 1/4, 181 ticks, zero penalties
+timing-is-everything: 1/4, 339 ticks, zero penalties
+the-long-way-round: 2/4, 605 ticks, zero penalties
+box-of-tricks: 2/5, 487 ticks, zero penalties
+cap-hop: 1/3, 391 ticks, zero penalties
+bottle-line: 1/3, 303 ticks, zero penalties
+fizz-finale: 1/4, 265 ticks, zero penalties
+stone-and-clover: 1/3, 205 ticks, zero penalties
+the-quiet-path: 1/4, 298 ticks, zero penalties
+garden-door: 1/4, 219 ticks, zero penalties
+uphill-garden: 1/3, 146 ticks, zero penalties
+skybridge: 1/4, 284 ticks, zero penalties
+windmill-way: 2/3, 462 ticks, zero penalties
+loop-the-loop: 1/3, 301 ticks, zero penalties
+catnap-meadows: 3/6, 1011 ticks, zero penalties
+windmill-welcome: 2/3, 434 ticks, zero penalties
+waterfall-walk: 2/3, 741 ticks, zero penalties
+crooked-mill: 2/4, 756 ticks, zero penalties
+cascade-crossing: 2/4, 1165 ticks, zero penalties
+millpond-steps: 3/4, 938 ticks, zero penalties
+waterfall-finale: 4/5, 1506 ticks, zero penalties
+PASS: 35 current authored clears + 33 archived ig2 clears + 24 preserved legacy clears; all 25 mechanics represented; 24 cosmetics; seven complete packs.
+PASS: two dry waterfall alternatives clear at par without current contact or water penalties.
+PASS: relaxed Windmill Welcome route clears in three putts without blade or rail contact.
+This is replay/structure verification. Human pacing and browser visual inspection are separate checks.

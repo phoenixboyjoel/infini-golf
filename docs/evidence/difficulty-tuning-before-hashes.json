@@ -1,0 +1,215 @@
+{
+  "method": "SHA256 of JSON.stringify(snapshot/proof) before any current content change.",
+  "holes": [
+    {
+      "id": "hello-cup",
+      "version": 3,
+      "hole": "b056affee5fac70d5a3485a558388a2a8500c6a7b86cb6a491b70449a234059d",
+      "proof": "1c1dc16469867ef892d974f1a179dc1dc54ad44c935bc7ab28ee12544f059184"
+    },
+    {
+      "id": "bank-on-it",
+      "version": 3,
+      "hole": "bca089d6441e7555005b6a2c1a3d34695fdfb3a8cce1dd6f6877fc35b76c929b",
+      "proof": "d419d88be331c282a694c7879b16a6d16a95c6c80c63c1f7a3584d7e181c1cdb"
+    },
+    {
+      "id": "sand-wishes",
+      "version": 3,
+      "hole": "51232a810e9614a478a65900e01b05f05c63d9519edc517c588b82b8396f5a97",
+      "proof": "b17aee2d30cdadb6c35ef3d96ba6b96ef933e1980f090f49004b6fd49c6a1499"
+    },
+    {
+      "id": "rough-edges",
+      "version": 3,
+      "hole": "6afa814f81d5d4a5443b5caf6cf34fba0923ef44f672cb0678c76a965d044308",
+      "proof": "f75c6c4b05baab03944bdd60501f63f4ef94541db9e250a39ae830f692183ee6"
+    },
+    {
+      "id": "waterline",
+      "version": 3,
+      "hole": "d39043c269f3efbf8e74fbe7f89041b3e0348e2a9eb622bd74c215938314acd3",
+      "proof": "86516b1baf5b075950ce36061364efbdba3780dfdc4b65841026892fefa78acd"
+    },
+    {
+      "id": "cold-feet",
+      "version": 3,
+      "hole": "ce6c1e34ea1738a20d2cfd32f5636406de0eba85d6e41119bacc593b5a013271",
+      "proof": "a48cda6f72d77f168d67f53848c2d1b788eb7bc5f3ff398671137f0636e8ba83"
+    },
+    {
+      "id": "second-opinion",
+      "version": 2,
+      "hole": "fb55954cbfb6636021232f0fb5ac98f4c58deb5c0f0ba85a454471beaa878d03",
+      "proof": "7246e627bb6539a4592b588a81df83e3e3ec287c23b013ad961176dc7afb4c49"
+    },
+    {
+      "id": "express-lane",
+      "version": 2,
+      "hole": "7208218cd78f07c066fe590526a4364055e906a99e13fd03d52043e74228ac19",
+      "proof": "b564b191830695a8d4e69781cf234de051a7b8e6f53590618a556a7376867962"
+    },
+    {
+      "id": "belt-and-suspenders",
+      "version": 2,
+      "hole": "bbb34d09e8d12e675881b7fd12a2b2af3aab6fe9a62159f8c4f181e90578ec49",
+      "proof": "c89b12b652d72e30153b100bee0571936a2f61554cae8cee3d78c28eb10ac0dc"
+    },
+    {
+      "id": "cross-breeze",
+      "version": 2,
+      "hole": "5f65abab2d25cf55a4c4c562f5f34ef630e606070c14aa572289224c865f2288",
+      "proof": "099a8592588fa90c01adce0bf384b4fc3f06b3263fc9fe578b72bd36594ffbff"
+    },
+    {
+      "id": "spin-class",
+      "version": 2,
+      "hole": "fe589da77ecbb36d61e61821498c3a00e64b282ce6dbd09564cd6b14a7e226de",
+      "proof": "098bdbbad703cdfe9f3b8ab5bed0637d6c0d1f85b132942b462661d8342581fb"
+    },
+    {
+      "id": "opening-time",
+      "version": 2,
+      "hole": "67e849b45ce3f8c4acc4bebae5110c635742e2eacb53f5740d550bca3b03a701",
+      "proof": "ebe77fcfd9d2cc98cc2e0dd1b607a193115cdcebda9a5a868bd5b325f05cd13e"
+    },
+    {
+      "id": "shortcut-department",
+      "version": 2,
+      "hole": "bbcc979ab24bf6f620bef306fe24c110df854947d9460958a5eceeaabc8ea7b0",
+      "proof": "3d73706e1e6ae735f883946894cc7ff4fd8b77d151e869e5b89b307f80e66868"
+    },
+    {
+      "id": "switch-sides",
+      "version": 2,
+      "hole": "fb073bdfffddb84563e4e626ce0838809ab09621c562dd75b4c5bd77f372f344",
+      "proof": "b588f66c963518cfc08f5086a1259253dacc6a7111b2d4e81fe76a14b3c4ed76"
+    },
+    {
+      "id": "two-ways-home",
+      "version": 2,
+      "hole": "c14cadf3a471bd86033f122783316c435ff3904ea278a22d55c7feba905a6020",
+      "proof": "860b73d277ce65f3a58ffdae9cc8020ea61eca6a5758a7994ee0cdf6fe57581d"
+    },
+    {
+      "id": "timing-is-everything",
+      "version": 2,
+      "hole": "fd9f1b160c915a03bbb8112594a3429b8dcc373f56fbfda38ecc8b93bbf28e2c",
+      "proof": "5c2eb4a40a2c8fd57cfc11d05111b35a4a8488c93508dcb25f2d6ea86bb1eb96"
+    },
+    {
+      "id": "the-long-way-round",
+      "version": 2,
+      "hole": "cd1216088515600153c2a997306c6204b7590b40b7272c6517b110e22d56ccbc",
+      "proof": "369b0937977b421ca9861fbedc3229e1fdb9c1d3e479ee3a221b915a12884d1c"
+    },
+    {
+      "id": "box-of-tricks",
+      "version": 2,
+      "hole": "daa0c7fb571f83ae6f319e242e625a986b93203e8a3896eec0ba5a4e0fad3cb4",
+      "proof": "e3b6a074c3c55668bde990567acebec01d2c591131ae146e1ba37bd61ee5c9d0"
+    },
+    {
+      "id": "cap-hop",
+      "version": 2,
+      "hole": "557928dbba305152d95f54ddeb319bdb283527b98334fda1b22f45f4af991ea9",
+      "proof": "f1223ad5f8157ccbba438cfa6b746c53c742917fe63f2d60c8479b50f7789a8c"
+    },
+    {
+      "id": "bottle-line",
+      "version": 2,
+      "hole": "1d669ddca989721f4d44e7cc1a97139e4edc1d6ec53683beed36f2c0f3a8e540",
+      "proof": "373672b4e4b5a283c5645442e970cc63abacb40c25cd9e6aaece4333fc59dce9"
+    },
+    {
+      "id": "fizz-finale",
+      "version": 2,
+      "hole": "ee25769a570f73597322f53c3bf8e902f33758b7fad1bdc78ae1aaf7e20ea24c",
+      "proof": "195c12e578eb14ffa22a7d933996ba5ea24efa7c1604d615e456f223861102d2"
+    },
+    {
+      "id": "stone-and-clover",
+      "version": 2,
+      "hole": "ade1f4a4daa17a9c7382614ac9ac91d98799b7ac4db8d7bfa64c23f303857ae0",
+      "proof": "dc6bb6cd0a2ab61092fd259ed7570ad79dd8b425395faeda5b29177fd08604b8"
+    },
+    {
+      "id": "the-quiet-path",
+      "version": 2,
+      "hole": "2918856c4a5e0546b30db592dfedb508076587f2a9e7e129799fb8d0d5f1ecf8",
+      "proof": "45012bfbe6440955c81186bd81973d1e0835b24bf4bc33f4636cec51760c7c96"
+    },
+    {
+      "id": "garden-door",
+      "version": 2,
+      "hole": "dd5769bda570a2fb22c5b1dbaa24e764071ce0573c3833646b9b271951afabf2",
+      "proof": "b588f66c963518cfc08f5086a1259253dacc6a7111b2d4e81fe76a14b3c4ed76"
+    },
+    {
+      "id": "uphill-garden",
+      "version": 1,
+      "hole": "4883105e0c335f405c6e2056db2e7deacdd19157223d9bbcb16fecfb3f7b5a04",
+      "proof": "4b2deee62d43458258183828bc54c680e32feedac227f4e5f1d4fd9aca8b3b83"
+    },
+    {
+      "id": "skybridge",
+      "version": 1,
+      "hole": "6c4f75e2c70adf9201afc463554e1408890672f9e5ae37c5b926bceddd935762",
+      "proof": "76285d160774008f0f5b5bead3ffc7896cc48e1d38e967954a7cedc8fb2eecea"
+    },
+    {
+      "id": "windmill-way",
+      "version": 1,
+      "hole": "e01cf9ef3191e4397c26564d70c114a3dd62902baddeef28bd5f56d8420f1e94",
+      "proof": "319048da340c56731072b230327516cb4e1f08040bfd1beeda8c6faca14bd11e"
+    },
+    {
+      "id": "loop-the-loop",
+      "version": 1,
+      "hole": "a4f6cc834568c352111ace03ff7806b8d1639ce37045cd83ec91a09464126856",
+      "proof": "aab87339eca151a28f9547e6c80de6a3440f351f164c240df0ca97fe26eb0cda"
+    },
+    {
+      "id": "catnap-meadows",
+      "version": 1,
+      "hole": "c91d2d6da58b13724cc17c4fddd7708ccf874bc245dfeab5a7a810e1e18de497",
+      "proof": "2c40a8d7cfb33dcaaa97ffab507fc758be7002677b48d994313a1331e04350d9"
+    },
+    {
+      "id": "windmill-welcome",
+      "version": 1,
+      "hole": "8e002301a28ed61f709f3e5597775d046fe6251ceafb1ca4610bb8bdf99a6ad3",
+      "proof": "072faabef92c57ec960877df09a71983d745158f551c8406cb9fb6fcdece0a7c"
+    },
+    {
+      "id": "waterfall-walk",
+      "version": 1,
+      "hole": "b72206547c3e0722261913e6f3f31766370fcaf14b9b560ffb3b2a1939ace224",
+      "proof": "d99ba1412c685ecdec27dfeae39e642ba8036f56fba3712841b16f01c257d99d"
+    },
+    {
+      "id": "crooked-mill",
+      "version": 1,
+      "hole": "f7f4dda7b912e507a2f8a673dbdc794c648ec3f8732d6229fbc19ba2f67e6638",
+      "proof": "dd85b2b957b2ca1e40c8ece5f181f28d1bd62c83f1988aabe414f8ede5666258"
+    },
+    {
+      "id": "cascade-crossing",
+      "version": 1,
+      "hole": "219ecf6d22d9605e1a55dacc18f7af6785b153460f663c81f18e620c4fb8f0c0",
+      "proof": "e263fa2d6ab862128e25b479b22c52cf3453575d0562ef8ed10c626023131749"
+    },
+    {
+      "id": "millpond-steps",
+      "version": 1,
+      "hole": "d628b752cb56ac7d5f76b2f8a751252c15066d88c28b0f80d144fae251e54b4e",
+      "proof": "a4d4938a5154da5a81013f004da3436cabe96be770cd5c5bf656bb8cc4c96ea0"
+    },
+    {
+      "id": "waterfall-finale",
+      "version": 1,
+      "hole": "9c774b6d828e3a8ab7d501f7d6b1acaf10ee5ffc1164e71f6f0cee29422e3c61",
+      "proof": "d08fa48afda0df1a70003884835832b9336a5bba0fb13eb23e2670c4364016f2"
+    }
+  ]
+}

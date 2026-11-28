@@ -1,0 +1,289 @@
+{
+  "config": {
+    "argv": [
+      "C:\\Program Files\\nodejs\\node.exe",
+      "Q:\\Projects\\Infini-Golf\\node_modules\\@playwright\\test\\cli.js",
+      "test",
+      "tests/e2e/moderation.spec.ts",
+      "tests/e2e/brand.spec.ts",
+      "--grep=independent report|explicit local staff",
+      "--project=chromium",
+      "--project=webkit",
+      "--workers=1",
+      "--output=test-results-staff-review",
+      "--reporter=list,json"
+    ],
+    "configFile": "Q:\\Projects\\Infini-Golf\\playwright.config.ts",
+    "rootDir": "Q:/Projects/Infini-Golf/tests/e2e",
+    "failOnFlakyTests": false,
+    "forbidOnly": false,
+    "fullyParallel": false,
+    "globalSetup": null,
+    "globalTeardown": null,
+    "globalTimeout": 0,
+    "grep": {},
+    "grepInvert": null,
+    "maxFailures": 0,
+    "metadata": {
+      "actualWorkers": 1
+    },
+    "preserveOutput": "always",
+    "projects": [
+      {
+        "outputDir": "Q:/Projects/Infini-Golf/test-results-staff-review",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "id": "chromium",
+        "name": "chromium",
+        "testDir": "Q:/Projects/Infini-Golf/tests/e2e",
+        "testIgnore": [],
+        "testMatch": [
+          "**/*.@(spec|test).?(c|m)[jt]s?(x)"
+        ],
+        "timeout": 60000
+      },
+      {
+        "outputDir": "Q:/Projects/Infini-Golf/test-results-staff-review",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "id": "firefox",
+        "name": "firefox",
+        "testDir": "Q:/Projects/Infini-Golf/tests/e2e",
+        "testIgnore": [],
+        "testMatch": [
+          "**/*.@(spec|test).?(c|m)[jt]s?(x)"
+        ],
+        "timeout": 60000
+      },
+      {
+        "outputDir": "Q:/Projects/Infini-Golf/test-results-staff-review",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "id": "webkit",
+        "name": "webkit",
+        "testDir": "Q:/Projects/Infini-Golf/tests/e2e",
+        "testIgnore": [],
+        "testMatch": [
+          "**/*.@(spec|test).?(c|m)[jt]s?(x)"
+        ],
+        "timeout": 60000
+      }
+    ],
+    "quiet": false,
+    "reporter": [
+      [
+        "list"
+      ],
+      [
+        "json"
+      ]
+    ],
+    "reportSlowTests": {
+      "max": 5,
+      "threshold": 300000
+    },
+    "shard": null,
+    "tags": [],
+    "updateSnapshots": "missing",
+    "updateSourceMethod": "patch",
+    "version": "1.63.0",
+    "workers": 1,
+    "webServer": null
+  },
+  "suites": [
+    {
+      "title": "brand.spec.ts",
+      "file": "brand.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [
+        {
+          "title": "explicit local staff fixture quarantines, approves and lists imported catalog geometry",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 60000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "chromium",
+              "projectName": "chromium",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 5660,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-09-22T05:12:35.481Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "approved-import",
+                      "contentType": "application/json",
+                      "body": "ewogICJpZCI6ICJhOTg2MDc0Zi1jNWM4LTRkZDQtYmM0ZS04YmNiOWUxYzBhMDEiLAogICJzdGF0ZSI6ICJhcHByb3ZlZCIsCiAgInRyaWFuZ2xlcyI6IDQ4LAogICJyZXR1cm5lZFBsYXllcklkIjogIjk3ZmNjZTNkLTdlNTgtNGM0ZS04N2Q4LTU2ZTE2NzJlODA2YSIKfQ=="
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "7f66a5e57d790915269d-0774e1da966499918e62",
+          "file": "brand.spec.ts",
+          "line": 165,
+          "column": 1
+        },
+        {
+          "title": "explicit local staff fixture quarantines, approves and lists imported catalog geometry",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 60000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "webkit",
+              "projectName": "webkit",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 33234,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-09-22T05:14:00.917Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "approved-import",
+                      "contentType": "application/json",
+                      "body": "ewogICJpZCI6ICIzYTYzM2JkZC1hNWYxLTRhOGQtOTVlYy00ZmI0MmM3ZTE2NjMiLAogICJzdGF0ZSI6ICJhcHByb3ZlZCIsCiAgInRyaWFuZ2xlcyI6IDQ4LAogICJyZXR1cm5lZFBsYXllcklkIjogIjc0MzcyMmM0LWFlM2EtNDUyYy05NDNhLWY4YzlhODdkNTk1NyIKfQ=="
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "7f66a5e57d790915269d-c63e2c87373d56704f30",
+          "file": "brand.spec.ts",
+          "line": 165,
+          "column": 1
+        }
+      ]
+    },
+    {
+      "title": "moderation.spec.ts",
+      "file": "moderation.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [
+        {
+          "title": "independent report, reviewer recommendation, staff removal and creator appeal restore a published green",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 150000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "chromium",
+              "projectName": "chromium",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 78700,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-09-22T05:12:41.307Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "moderation-persisted-workflow",
+                      "contentType": "application/json",
+                      "body": "ewogICJob2xlSWQiOiAiYTUzYTg1ODgtZjdjMi00OWNjLWFhZGYtMjEyZmNmODhmZTYwIiwKICAic2hhcmVQYXRoIjogIi9oL2E1M2E4NTg4LWY3YzItNDljYy1hYWRmLTIxMmZjZjg4ZmU2MD92PTIiLAogICJjcmVhdG9ySWQiOiAiNGZjZTAyYjMtYmVjMC00MzNhLWFhMjktOGY0M2M3MzYyMzI1IiwKICAicmVwb3J0ZXJJZCI6ICI5ZDNjYWFkMS1hNWE3LTRiOGUtOTlhNS1jYjQ0NjgwYjQ4ZjkiLAogICJyZXBvcnRJZCI6ICI0ZTY0MzVmYS00Yjk5LTQ5N2MtOGQwNy0xMTc5NGYwOGQ4ZTciLAogICJmaW5hbFJlcG9ydCI6IHsKICAgICJpZCI6ICI0ZTY0MzVmYS00Yjk5LTQ5N2MtOGQwNy0xMTc5NGYwOGQ4ZTciLAogICAgInRhcmdldFR5cGUiOiAiaG9sZSIsCiAgICAidGFyZ2V0SWQiOiAiYTUzYTg1ODgtZjdjMi00OWNjLWFhZGYtMjEyZmNmODhmZTYwIiwKICAgICJ2ZXJzaW9uIjogMiwKICAgICJyZWFzb24iOiAiYnJva2VuLXBsYXkiLAogICAgIm5vdGUiOiAiTG9jYWwgYnJvd3NlciBRQSByZXBvcnQ6IGV4ZXJjaXNlIGluZGVwZW5kZW50IHJldmlldyBvZiB0aGlzIGZpY3Rpb25hbCB0ZXN0IGdyZWVuLiIsCiAgICAic3RhdHVzIjogInJlc29sdmVkIiwKICAgICJyZXNvbHV0aW9uIjogInJlbW92ZSIsCiAgICAidGFyZ2V0IjogewogICAgICAib3duZXJJZCI6ICI0ZmNlMDJiMy1iZWMwLTQzM2EtYWEyOS04ZjQzYzczNjIzMjUiLAogICAgICAidGl0bGUiOiAiQ29tbXVuaXR5IGNhcmUgUUEgY2hyb21pdW0gMTc5MDA1Mzk2MzcwOCIsCiAgICAgICJwcmV2aWV3VXJsIjogIi9hcGkvdGh1bWJuYWlscy9hNTNhODU4OC1mN2MyLTQ5Y2MtYWFkZi0yMTJmY2Y4OGZlNjAuc3ZnP3Y9MiIsCiAgICAgICJyZW1vdmVkIjogZmFsc2UKICAgIH0sCiAgICAiYXBwZWFscyI6IFsKICAgICAgewogICAgICAgICJpZCI6ICJjMjIyN2I2Yy1lMDZlLTQ1MWYtYWQ5Yy0zMGIzYjY2N2FmYjkiLAogICAgICAgICJub3RlIjogIkNyZWF0b3IgYXBwZWFsIENvbW11bml0eSBjYXJlIFFBIGNocm9taXVtIDE3OTAwNTM5NjM3MDg6IHRoaXMgcGxheWFibGUgbG9jYWwgdGVzdCBncmVlbiBjYW4gYmUgcmVpbnN0YXRlZCBhZnRlciBpbmRlcGVuZGVudCByZXZpZXcuIiwKICAgICAgICAic3RhdHVzIjogInJlaW5zdGF0ZSIsCiAgICAgICAgImRlY2lzaW9uTm90ZSI6ICJJbmRlcGVuZGVudCBzdGFmZiBmaXh0dXJlIGNvbmZpcm1zIHRoZSBsb2NhbCB0ZXN0IGhvbGUgaXMgcmVzdG9yZWQgYWZ0ZXIgdGhpcyBhcHBlYWwuIgogICAgICB9CiAgICBdCiAgfQp9"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "88f82510f6a2d234de16-f90182deb196937057b9",
+          "file": "moderation.spec.ts",
+          "line": 42,
+          "column": 1
+        },
+        {
+          "title": "independent report, reviewer recommendation, staff removal and creator appeal restore a published green",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 150000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "webkit",
+              "projectName": "webkit",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 86690,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-09-22T05:14:34.400Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "moderation-persisted-workflow",
+                      "contentType": "application/json",
+                      "body": "ewogICJob2xlSWQiOiAiNTAyYzRjMTQtZjM0OC00MzExLWE1ZTgtZTA0NTlhNWJjY2Y5IiwKICAic2hhcmVQYXRoIjogIi9oLzUwMmM0YzE0LWYzNDgtNDMxMS1hNWU4LWUwNDU5YTViY2NmOT92PTIiLAogICJjcmVhdG9ySWQiOiAiNDY3MDBhM2MtYmJiNi00OWE0LWFjNWYtNmQwZDk3N2RlNDZmIiwKICAicmVwb3J0ZXJJZCI6ICI0MDdlZjU5ZS03OGUwLTQ4ZDYtYjU3Yi0wMjhhOTRhYzYzOWIiLAogICJyZXBvcnRJZCI6ICJjOTA1NDBkYS02NmEwLTRhYjAtYWVjOS1lZTM4NDBhZjFjMDIiLAogICJmaW5hbFJlcG9ydCI6IHsKICAgICJpZCI6ICJjOTA1NDBkYS02NmEwLTRhYjAtYWVjOS1lZTM4NDBhZjFjMDIiLAogICAgInRhcmdldFR5cGUiOiAiaG9sZSIsCiAgICAidGFyZ2V0SWQiOiAiNTAyYzRjMTQtZjM0OC00MzExLWE1ZTgtZTA0NTlhNWJjY2Y5IiwKICAgICJ2ZXJzaW9uIjogMiwKICAgICJyZWFzb24iOiAiYnJva2VuLXBsYXkiLAogICAgIm5vdGUiOiAiTG9jYWwgYnJvd3NlciBRQSByZXBvcnQ6IGV4ZXJjaXNlIGluZGVwZW5kZW50IHJldmlldyBvZiB0aGlzIGZpY3Rpb25hbCB0ZXN0IGdyZWVuLiIsCiAgICAic3RhdHVzIjogInJlc29sdmVkIiwKICAgICJyZXNvbHV0aW9uIjogInJlbW92ZSIsCiAgICAidGFyZ2V0IjogewogICAgICAib3duZXJJZCI6ICI0NjcwMGEzYy1iYmI2LTQ5YTQtYWM1Zi02ZDBkOTc3ZGU0NmYiLAogICAgICAidGl0bGUiOiAiQ29tbXVuaXR5IGNhcmUgUUEgd2Via2l0IDE3OTAwNTQwODQxMTQiLAogICAgICAicHJldmlld1VybCI6ICIvYXBpL3RodW1ibmFpbHMvNTAyYzRjMTQtZjM0OC00MzExLWE1ZTgtZTA0NTlhNWJjY2Y5LnN2Zz92PTIiLAogICAgICAicmVtb3ZlZCI6IGZhbHNlCiAgICB9LAogICAgImFwcGVhbHMiOiBbCiAgICAgIHsKICAgICAgICAiaWQiOiAiOTMyOTQzZjUtODVmYi00NTY4LWIyNTQtMjkwM2JhYzc3MTY5IiwKICAgICAgICAibm90ZSI6ICJDcmVhdG9yIGFwcGVhbCBDb21tdW5pdHkgY2FyZSBRQSB3ZWJraXQgMTc5MDA1NDA4NDExNDogdGhpcyBwbGF5YWJsZSBsb2NhbCB0ZXN0IGdyZWVuIGNhbiBiZSByZWluc3RhdGVkIGFmdGVyIGluZGVwZW5kZW50IHJldmlldy4iLAogICAgICAgICJzdGF0dXMiOiAicmVpbnN0YXRlIiwKICAgICAgICAiZGVjaXNpb25Ob3RlIjogIkluZGVwZW5kZW50IHN0YWZmIGZpeHR1cmUgY29uZmlybXMgdGhlIGxvY2FsIHRlc3QgaG9sZSBpcyByZXN0b3JlZCBhZnRlciB0aGlzIGFwcGVhbC4iCiAgICAgIH0KICAgIF0KICB9Cn0="
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "88f82510f6a2d234de16-8fc807b2a493a898cfb0",
+          "file": "moderation.spec.ts",
+          "line": 42,
+          "column": 1
+        }
+      ]
+    }
+  ],
+  "errors": [],
+  "stats": {
+    "startTime": "2026-09-22T05:12:34.782Z",
+    "duration": 206527.07,
+    "expected": 4,
+    "skipped": 0,
+    "unexpected": 0,
+    "flaky": 0
+  }
+}

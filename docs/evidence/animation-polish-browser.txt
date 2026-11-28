@@ -1,0 +1,33 @@
+
+Running 20 tests using 1 worker
+
+(node:75744) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ok  1 [chromium] › tests\e2e\animation-polish.spec.ts:62:2 › WebGL waterfall animation changes visible pixels, freezes paused, and resets to a static reduced-motion view (16.9s)
+  ok  2 [chromium] › tests\e2e\animation-polish.spec.ts:78:2 › WebGL actual putts emit pausable feedback, clear transients in reduced motion, and visibly settle a verified cup (18.8s)
+  ok  3 [chromium] › tests\e2e\animation-polish.spec.ts:62:2 › Canvas waterfall animation changes visible pixels, freezes paused, and resets to a static reduced-motion view (3.5s)
+  ok  4 [chromium] › tests\e2e\animation-polish.spec.ts:78:2 › Canvas actual putts emit pausable feedback, clear transients in reduced motion, and visibly settle a verified cup (11.3s)
+  ok  5 [chromium] › tests\e2e\range-roll.spec.ts:13:41 › WebGL shot bounces and rolls before scoring; rolling pause and reload preserve one ball (17.9s)
+  ok  6 [chromium] › tests\e2e\range-roll.spec.ts:13:41 › Canvas shot bounces and rolls before scoring; rolling pause and reload preserve one ball (15.5s)
+  ok  7 [chromium] › tests\e2e\range-roll.spec.ts:32:1 › earlier meadow records keep their original scores and bytes; new targets are available above the green (2.9s)
+(node:82596) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ok  8 [chromium] › tests\e2e\cup-skip.spec.ts:16:28 › a real fast version2 cup crossing hops, explains the miss, and freezes its feedback when paused (7.9s)
+  ok  9 [chromium] › tests\e2e\cup-skip.spec.ts:16:28 › a real fast version1 cup crossing hops, explains the miss, and freezes its feedback when paused (7.0s)
+  ok 10 [chromium] › tests\e2e\cup-skip.spec.ts:31:1 › reduced-motion Canvas fallback explains the same fast pass without a cosmetic jump (5.6s)
+(node:81524) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ok 11 [webkit] › tests\e2e\animation-polish.spec.ts:62:2 › WebGL waterfall animation changes visible pixels, freezes paused, and resets to a static reduced-motion view (11.0s)
+  ok 12 [webkit] › tests\e2e\animation-polish.spec.ts:78:2 › WebGL actual putts emit pausable feedback, clear transients in reduced motion, and visibly settle a verified cup (21.5s)
+  ok 13 [webkit] › tests\e2e\animation-polish.spec.ts:62:2 › Canvas waterfall animation changes visible pixels, freezes paused, and resets to a static reduced-motion view (11.4s)
+  ok 14 [webkit] › tests\e2e\animation-polish.spec.ts:78:2 › Canvas actual putts emit pausable feedback, clear transients in reduced motion, and visibly settle a verified cup (20.0s)
+  ok 15 [webkit] › tests\e2e\range-roll.spec.ts:13:41 › WebGL shot bounces and rolls before scoring; rolling pause and reload preserve one ball (28.0s)
+  ok 16 [webkit] › tests\e2e\range-roll.spec.ts:13:41 › Canvas shot bounces and rolls before scoring; rolling pause and reload preserve one ball (28.9s)
+  ok 17 [webkit] › tests\e2e\range-roll.spec.ts:32:1 › earlier meadow records keep their original scores and bytes; new targets are available above the green (2.4s)
+(node:78944) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ok 18 [webkit] › tests\e2e\cup-skip.spec.ts:16:28 › a real fast version2 cup crossing hops, explains the miss, and freezes its feedback when paused (9.5s)
+  ok 19 [webkit] › tests\e2e\cup-skip.spec.ts:16:28 › a real fast version1 cup crossing hops, explains the miss, and freezes its feedback when paused (7.9s)
+  ok 20 [webkit] › tests\e2e\cup-skip.spec.ts:31:1 › reduced-motion Canvas fallback explains the same fast pass without a cosmetic jump (6.7s)
+
+  20 passed (4.5m)

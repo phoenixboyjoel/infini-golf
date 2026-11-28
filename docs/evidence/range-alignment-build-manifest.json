@@ -1,0 +1,97 @@
+{
+  "at": "2026-09-24T19:49:56.250Z",
+  "schema": 8,
+  "preview": "https://infinigolf-hemgg0pe6-joel-zacharys-projects.vercel.app",
+  "files": [
+    {
+      "path": "apps/web/src/DrivingRange.tsx",
+      "bytes": 21861,
+      "sha256": "8b73fdec9fe92c12c4d4e162e58191e8c3217cd7b93d9289b86f2b5283d1e873"
+    },
+    {
+      "path": "apps/web/src/RangeScene.tsx",
+      "bytes": 16913,
+      "sha256": "81f9e6af37bf3e574d4f89f8e90aac0a050f09d81037351c5a557e2e1853b40a"
+    },
+    {
+      "path": "apps/web/src/range-layout.css",
+      "bytes": 9801,
+      "sha256": "987dcba1b550faac2633f1ec100ec759861e22974077503877ce36e5d403ea5f"
+    },
+    {
+      "path": "apps/web/src/range-scene.css",
+      "bytes": 2927,
+      "sha256": "544b5c22957ce06967c4f7adb993fa12203762311ec17f8ed7dca7a05a484e7c"
+    },
+    {
+      "path": "apps/web/src/range-scene-world.ts",
+      "bytes": 5961,
+      "sha256": "5da4fbeecc82e6f89793d0207fece610a3e7229cff7b2b6020384051c73cc94f"
+    },
+    {
+      "path": "apps/web/src/range-scene-renderer.ts",
+      "bytes": 7247,
+      "sha256": "e36c6fe5bfe6130f37fa580173d5ee92e3bc8a51b0ca88de611fc91c11ca8574"
+    },
+    {
+      "path": "apps/web/src/range-model.ts",
+      "bytes": 5354,
+      "sha256": "bf8e62cdc2cb910cf9a197483c1f1097b8ad831d872a3ac42857ae73c89fd3f5"
+    },
+    {
+      "path": "apps/web/src/aim.ts",
+      "bytes": 571,
+      "sha256": "cfa55a7eb12f7b4863d0bc56079277124cccd67f542a378ac3e1102e80ef9ab5"
+    },
+    {
+      "path": "apps/web/src/App.tsx",
+      "bytes": 59129,
+      "sha256": "041611464e712a6e60d9f09443d39d4889121e5fefb5c29063e8de6367dad077"
+    },
+    {
+      "path": "tests/e2e/range-alignment.spec.ts",
+      "bytes": 17556,
+      "sha256": "e5e9a97db84bf43a7fa35b30ec13020eb38abbf4708668fdc2ee613de2c457c1"
+    },
+    {
+      "path": "tests/e2e/meadow-range.spec.ts",
+      "bytes": 12714,
+      "sha256": "8fdbf0b30b51907e5e357b274f32b7b069af8cbc0ae6a86e727b235e1236d861"
+    },
+    {
+      "path": "dist/web/index.html",
+      "bytes": 2008,
+      "sha256": "2c679df29786e8df4e171d785f696c8e06593805a9f7acff7f3402beb145dcf0"
+    },
+    {
+      "path": "dist/web/assets/DrivingRange-BF1vZjsf.css",
+      "bytes": 12699,
+      "sha256": "a600fe77088300ad9e724d2fd941b245087a011e0c1f6de74b970e064b7b8deb"
+    },
+    {
+      "path": "dist/web/assets/DrivingRange-xe6SrDFg.js",
+      "bytes": 39035,
+      "sha256": "756e29f4129692871f79fd4a0509d0761d9f4262c9e73c051de4aaec0cdb3e29"
+    },
+    {
+      "path": "dist/web/assets/geometry-CqHtILp2.js",
+      "bytes": 2799524,
+      "sha256": "285187ed64ef5cf4c23017aed9446f0b421e63b730672ac68a9ac379159c234a"
+    },
+    {
+      "path": "dist/web/assets/index-BDcMR9lP.js",
+      "bytes": 369611,
+      "sha256": "941324a5ece66821923dfc6a1c7792250f331920ba8f29ca38b13de044684865"
+    },
+    {
+      "path": "dist/web/assets/index-DCXQgstN.css",
+      "bytes": 73230,
+      "sha256": "5ee3b42a25af7406cd47eebaaa0a92f069bc808a1c9830c695a69b9f5436b448"
+    },
+    {
+      "path": ".vercel/output/functions/game.func/handler.mjs",
+      "bytes": 2472513,
+      "sha256": "a5db15e5c96b7975eff6bd2792bd0de6a9aac218a58a5d8e3b4ca2af1d8f091e"
+    }
+  ]
+}

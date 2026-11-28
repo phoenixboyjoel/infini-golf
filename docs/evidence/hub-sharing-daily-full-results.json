@@ -1,0 +1,204 @@
+{
+  "config": {
+    "argv": [
+      "C:\\Program Files\\nodejs\\node.exe",
+      "Q:\\Projects\\Infini-Golf\\node_modules\\@playwright\\test\\cli.js",
+      "test",
+      "tests/e2e/daily-course.spec.ts",
+      "--grep",
+      "all four daily holes",
+      "--project=chromium",
+      "--project=webkit",
+      "--output=test-results-hub-sharing-daily",
+      "--max-failures=1"
+    ],
+    "configFile": "Q:\\Projects\\Infini-Golf\\playwright.config.ts",
+    "rootDir": "Q:/Projects/Infini-Golf/tests/e2e",
+    "failOnFlakyTests": false,
+    "forbidOnly": false,
+    "fullyParallel": false,
+    "globalSetup": null,
+    "globalTeardown": null,
+    "globalTimeout": 0,
+    "grep": {},
+    "grepInvert": null,
+    "maxFailures": 1,
+    "metadata": {
+      "actualWorkers": 1
+    },
+    "preserveOutput": "always",
+    "projects": [
+      {
+        "outputDir": "Q:/Projects/Infini-Golf/test-results-hub-sharing-daily",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "id": "chromium",
+        "name": "chromium",
+        "testDir": "Q:/Projects/Infini-Golf/tests/e2e",
+        "testIgnore": [],
+        "testMatch": [
+          "**/*.@(spec|test).?(c|m)[jt]s?(x)"
+        ],
+        "timeout": 60000
+      },
+      {
+        "outputDir": "Q:/Projects/Infini-Golf/test-results-hub-sharing-daily",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "id": "firefox",
+        "name": "firefox",
+        "testDir": "Q:/Projects/Infini-Golf/tests/e2e",
+        "testIgnore": [],
+        "testMatch": [
+          "**/*.@(spec|test).?(c|m)[jt]s?(x)"
+        ],
+        "timeout": 60000
+      },
+      {
+        "outputDir": "Q:/Projects/Infini-Golf/test-results-hub-sharing-daily",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "id": "webkit",
+        "name": "webkit",
+        "testDir": "Q:/Projects/Infini-Golf/tests/e2e",
+        "testIgnore": [],
+        "testMatch": [
+          "**/*.@(spec|test).?(c|m)[jt]s?(x)"
+        ],
+        "timeout": 60000
+      }
+    ],
+    "quiet": false,
+    "reporter": [
+      [
+        "list",
+        null
+      ],
+      [
+        "json",
+        {
+          "outputFile": "docs/evidence/playwright-results.json"
+        }
+      ]
+    ],
+    "reportSlowTests": {
+      "max": 5,
+      "threshold": 300000
+    },
+    "shard": null,
+    "tags": [],
+    "updateSnapshots": "missing",
+    "updateSourceMethod": "patch",
+    "version": "1.63.0",
+    "workers": 1,
+    "webServer": null
+  },
+  "suites": [
+    {
+      "title": "daily-course.spec.ts",
+      "file": "daily-course.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [
+        {
+          "title": "all four daily holes verify through visible controls, preserve a putt on reload, and publish a complete score",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 240000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "chromium",
+              "projectName": "chromium",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 59402,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-09-23T21:23:31.111Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "whole-course-result",
+                      "contentType": "application/json",
+                      "body": "eyJkYXRlIjoiMjAyNi0wOS0yMyIsInJ1biI6eyJpZCI6ImEzYzA0OTZhLWUyNjYtNDE5Ny1hN2NkLWNiZTY3MTBmMmM0NSIsImRhdGUiOiIyMDI2LTA5LTIzIiwiY291cnNlSWQiOiJkYWlseS0yMDI2LTA5LTIzIiwic3RhdHVzIjoiY29tcGxldGVkIiwic3RhZ2UiOjQsInN0YXJ0ZWRBdCI6MTc5MDE5ODYxMzczMiwiZWxhcHNlZE1zIjo1NDQ4Nywic3Ryb2tlcyI6MTEsInNjb3JlcyI6W3sic3RhZ2UiOjAsInN0cm9rZXMiOjIsImVsYXBzZWRNcyI6MTI4NDIsImNvbXBsZXRlZCI6dHJ1ZX0seyJzdGFnZSI6MSwic3Ryb2tlcyI6MywiZWxhcHNlZE1zIjoxMjM3NCwiY29tcGxldGVkIjp0cnVlfSx7InN0YWdlIjoyLCJzdHJva2VzIjozLCJlbGFwc2VkTXMiOjEyMjk4LCJjb21wbGV0ZWQiOnRydWV9LHsic3RhZ2UiOjMsInN0cm9rZXMiOjMsImVsYXBzZWRNcyI6MTIyNjcsImNvbXBsZXRlZCI6dHJ1ZX1dLCJyZXNldEF0IjoiMjAyNi0wOS0yNFQwMDowMDowMC4wMDBaIn0sImJlc3QiOnsicmFuayI6MSwidXNlcklkIjoiY2RjZjZhM2QtOTdjNi00MWZjLWJiODEtY2ZiYjE4NWEyNjFlIiwibmFtZSI6IkdvbGZlciBDRENGIiwic3Ryb2tlcyI6MTEsImVsYXBzZWRNcyI6NTQ0ODcsImNvbXBsZXRlZEF0IjoiMjAyNi0wOS0yM1QyMToyNDoyOC4yMTlaIiwicnVuSWQiOiJhM2MwNDk2YS1lMjY2LTQxOTctYTdjZC1jYmU2NzEwZjJjNDUifX0="
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "8ac0be0502d9e87d19de-b0b5818ee0bf11502e45",
+          "file": "daily-course.spec.ts",
+          "line": 32,
+          "column": 1
+        },
+        {
+          "title": "all four daily holes verify through visible controls, preserve a putt on reload, and publish a complete score",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 240000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "webkit",
+              "projectName": "webkit",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 51008,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-09-23T21:24:31.159Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "whole-course-result",
+                      "contentType": "application/json",
+                      "body": "eyJkYXRlIjoiMjAyNi0wOS0yMyIsInJ1biI6eyJpZCI6IjlmMDE4YmYxLTAzODEtNDZkYi1hNWUyLTFmNTU0ZmI2YzhkNSIsImRhdGUiOiIyMDI2LTA5LTIzIiwiY291cnNlSWQiOiJkYWlseS0yMDI2LTA5LTIzIiwic3RhdHVzIjoiY29tcGxldGVkIiwic3RhZ2UiOjQsInN0YXJ0ZWRBdCI6MTc5MDE5ODY3NDE2MSwiZWxhcHNlZE1zIjo0NTE2OSwic3Ryb2tlcyI6MTEsInNjb3JlcyI6W3sic3RhZ2UiOjAsInN0cm9rZXMiOjIsImVsYXBzZWRNcyI6MTE0ODQsImNvbXBsZXRlZCI6dHJ1ZX0seyJzdGFnZSI6MSwic3Ryb2tlcyI6MywiZWxhcHNlZE1zIjoxMDkxMiwiY29tcGxldGVkIjp0cnVlfSx7InN0YWdlIjoyLCJzdHJva2VzIjozLCJlbGFwc2VkTXMiOjkzNjksImNvbXBsZXRlZCI6dHJ1ZX0seyJzdGFnZSI6Mywic3Ryb2tlcyI6MywiZWxhcHNlZE1zIjoxMDI0MiwiY29tcGxldGVkIjp0cnVlfV0sInJlc2V0QXQiOiIyMDI2LTA5LTI0VDAwOjAwOjAwLjAwMFoifSwiYmVzdCI6eyJyYW5rIjoxLCJ1c2VySWQiOiI0NWVmOTUzNi1kYzM2LTRlYTgtODUyYS01OTgwMzlkMzQ5YjIiLCJuYW1lIjoiR29sZmVyIDQ1RUYiLCJzdHJva2VzIjoxMSwiZWxhcHNlZE1zIjo0NTE2OSwiY29tcGxldGVkQXQiOiIyMDI2LTA5LTIzVDIxOjI1OjE5LjMzMFoiLCJydW5JZCI6IjlmMDE4YmYxLTAzODEtNDZkYi1hNWUyLTFmNTU0ZmI2YzhkNSJ9fQ=="
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "8ac0be0502d9e87d19de-20876bbddcfd9d491c1d",
+          "file": "daily-course.spec.ts",
+          "line": 32,
+          "column": 1
+        }
+      ]
+    }
+  ],
+  "errors": [],
+  "stats": {
+    "startTime": "2026-09-23T21:23:30.482Z",
+    "duration": 111881.514,
+    "expected": 2,
+    "skipped": 0,
+    "unexpected": 0,
+    "flaky": 0
+  }
+}

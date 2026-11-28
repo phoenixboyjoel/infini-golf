@@ -1,0 +1,56 @@
+{
+  "createdAt": "2026-09-23T22:36:12.023Z",
+  "method": "Cover first0.52s, then a contiguous18s actual Playwright UI recording at original speed, silent H264; no bars or added promotional overlay. Static cover scaled/cropped to frame only; gameplay pixels retain native capture dimensions.",
+  "videos": [
+    {
+      "path": "docs/distribution/art/infini-golf-preview-landscape.mp4",
+      "bytes": 510700,
+      "sha256": "cf3b2e3aed79d9e1d240a67b6775b65f99db93f6346568e9970cd2dc740454b2",
+      "programs": [],
+      "stream_groups": [],
+      "streams": [
+        {
+          "codec_name": "h264",
+          "codec_type": "video",
+          "width": 1920,
+          "height": 1080,
+          "r_frame_rate": "25/1"
+        }
+      ],
+      "format": {
+        "duration": "18.520000"
+      },
+      "source": "docs/evidence/portal-videos/portal-landscape-source.webm",
+      "sourceStartSeconds": 3,
+      "gameplaySeconds": 18,
+      "coverSeconds": 0.52,
+      "speed": 1,
+      "audioTracks": 0
+    },
+    {
+      "path": "docs/distribution/art/infini-golf-preview-portrait.mp4",
+      "bytes": 502228,
+      "sha256": "083756483eec61a3cec943533ba6757a4c62e194aaebd8a53445ff3a78b19dc7",
+      "programs": [],
+      "stream_groups": [],
+      "streams": [
+        {
+          "codec_name": "h264",
+          "codec_type": "video",
+          "width": 1080,
+          "height": 1620,
+          "r_frame_rate": "25/1"
+        }
+      ],
+      "format": {
+        "duration": "18.520000"
+      },
+      "source": "docs/evidence/portal-videos/portal-portrait-source.webm",
+      "sourceStartSeconds": 3,
+      "gameplaySeconds": 18,
+      "coverSeconds": 0.52,
+      "speed": 1,
+      "audioTracks": 0
+    }
+  ]
+}

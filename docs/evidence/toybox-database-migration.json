@@ -1,0 +1,119 @@
+{
+  "createdAt": "2026-09-22T06:30:50.320Z",
+  "database": "data/infini-golf.sqlite",
+  "backup": "data/pre-toybox-expansion.sqlite",
+  "beforeManualPlay": true,
+  "tables": [
+    {
+      "table": "users",
+      "before": 56,
+      "after": 56,
+      "missingOrChangedOriginalRows": 0
+    },
+    {
+      "table": "sessions",
+      "before": 55,
+      "after": 55,
+      "missingOrChangedOriginalRows": 0
+    },
+    {
+      "table": "holes",
+      "before": 31,
+      "after": 60,
+      "missingOrChangedOriginalRows": 0
+    },
+    {
+      "table": "drafts",
+      "before": 16,
+      "after": 16,
+      "missingOrChangedOriginalRows": 0
+    },
+    {
+      "table": "attempts",
+      "before": 53,
+      "after": 53,
+      "missingOrChangedOriginalRows": 0
+    },
+    {
+      "table": "tickets",
+      "before": 119,
+      "after": 119,
+      "missingOrChangedOriginalRows": 0
+    },
+    {
+      "table": "entitlements",
+      "before": 187,
+      "after": 187,
+      "missingOrChangedOriginalRows": 0
+    },
+    {
+      "table": "cosmetics",
+      "before": 275,
+      "after": 275,
+      "missingOrChangedOriginalRows": 0
+    },
+    {
+      "table": "reward_ledger",
+      "before": 115,
+      "after": 115,
+      "missingOrChangedOriginalRows": 0
+    },
+    {
+      "table": "purchases",
+      "before": 0,
+      "after": 0,
+      "missingOrChangedOriginalRows": 0
+    },
+    {
+      "table": "editions",
+      "before": 2,
+      "after": 2,
+      "missingOrChangedOriginalRows": 0
+    },
+    {
+      "table": "courses",
+      "before": 0,
+      "after": 0,
+      "missingOrChangedOriginalRows": 0
+    },
+    {
+      "table": "daily",
+      "before": 8,
+      "after": 8,
+      "missingOrChangedOriginalRows": 0
+    },
+    {
+      "table": "challenges",
+      "before": 6,
+      "after": 6,
+      "missingOrChangedOriginalRows": 0
+    },
+    {
+      "table": "challenge_scores",
+      "before": 14,
+      "after": 14,
+      "missingOrChangedOriginalRows": 0
+    },
+    {
+      "table": "expeditions",
+      "before": 5,
+      "after": 5,
+      "missingOrChangedOriginalRows": 0
+    }
+  ],
+  "allOriginalRowsPreserved": true,
+  "holeVersionCounts": [
+    {
+      "version": 1,
+      "count": 29
+    },
+    {
+      "version": 2,
+      "count": 26
+    },
+    {
+      "version": 3,
+      "count": 5
+    }
+  ]
+}

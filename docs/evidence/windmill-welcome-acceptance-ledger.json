@@ -1,0 +1,63 @@
+{
+  "generatedAt": "2026-09-28T23:14:15.906Z",
+  "method": "Latest executed result for each project/file/suite/title, in report start-time order. Earlier failures remain in the source reports. Unrun fail-fast entries never replace an executed result.",
+  "counts": {
+    "passed": 4
+  },
+  "reports": [
+    {
+      "name": "windmill-welcome-initial-runner-results.json",
+      "startTime": "2026-09-28T23:12:52.074Z",
+      "duration": 180.51000000000005,
+      "expected": 0,
+      "skipped": 0,
+      "unexpected": 0,
+      "flaky": 0,
+      "runnerErrorCount": 2
+    },
+    {
+      "name": "windmill-welcome-browser-results.json",
+      "startTime": "2026-09-28T23:13:07.064Z",
+      "duration": 51687.669,
+      "expected": 4,
+      "skipped": 0,
+      "unexpected": 0,
+      "flaky": 0,
+      "runnerErrorCount": 0
+    }
+  ],
+  "cases": [
+    {
+      "project": "chromium",
+      "file": "windmill-welcome.spec.ts",
+      "title": "windmill-welcome.spec.ts › 360px compatibility view rotates and clears the relaxed windmill route",
+      "status": "passed",
+      "durationMs": 9292,
+      "report": "windmill-welcome-browser-results.json"
+    },
+    {
+      "project": "chromium",
+      "file": "windmill-welcome.spec.ts",
+      "title": "windmill-welcome.spec.ts › the old windmill code opts into the easier revision and its untimed route earns the part",
+      "status": "passed",
+      "durationMs": 18916,
+      "report": "windmill-welcome-browser-results.json"
+    },
+    {
+      "project": "webkit",
+      "file": "windmill-welcome.spec.ts",
+      "title": "windmill-welcome.spec.ts › 360px compatibility view rotates and clears the relaxed windmill route",
+      "status": "passed",
+      "durationMs": 9379,
+      "report": "windmill-welcome-browser-results.json"
+    },
+    {
+      "project": "webkit",
+      "file": "windmill-welcome.spec.ts",
+      "title": "windmill-welcome.spec.ts › the old windmill code opts into the easier revision and its untimed route earns the part",
+      "status": "passed",
+      "durationMs": 12808,
+      "report": "windmill-welcome-browser-results.json"
+    }
+  ]
+}

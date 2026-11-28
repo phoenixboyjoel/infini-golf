@@ -1,0 +1,35 @@
+{
+  "observedAt": "2026-09-24T20:37:25.333Z",
+  "preview": "https://infinigolf-hvnjqg8uf-joel-zacharys-projects.vercel.app",
+  "browser": "Playwright WebKit",
+  "initialInjectedFailure": "DrivingRange-dbf8IyFv.js request aborted once",
+  "controlledNavigationChecks": [
+    {
+      "variant": "initial",
+      "rangeRequests": 1,
+      "heading": "Meadow Range could not open."
+    },
+    {
+      "variant": "document reload",
+      "rangeRequests": 1,
+      "heading": "Meadow Range could not open."
+    },
+    {
+      "variant": "document query changed",
+      "rangeRequests": 1,
+      "heading": "Meadow Range could not open."
+    },
+    {
+      "variant": "about:blank then original URL",
+      "rangeRequests": 1,
+      "heading": "Meadow Range could not open."
+    }
+  ],
+  "actualModuleQueryCheck": {
+    "rangeRequests": 2,
+    "moduleDefaultType": "function",
+    "result": "A fresh query on the actual module URL loads successfully in the same affected WebKit context"
+  },
+  "fix": "Retry the same-origin Vite-emitted Range module URL with a unique query and a fresh React.lazy instance; retain the successful module for route remounts.",
+  "scope": "Observed Range module failure only. Failures in a separate underlying dependency are not claimed repaired. No production writes or credentials in evidence."
+}

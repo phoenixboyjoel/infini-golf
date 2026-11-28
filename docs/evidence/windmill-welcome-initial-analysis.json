@@ -1,0 +1,28 @@
+{
+  "timing": [
+    {
+      "name": "original",
+      "samples": 80,
+      "passed": 24,
+      "cleanPassages": 22,
+      "clears": 24,
+      "longestCleanWindowMs": 550
+    },
+    {
+      "name": "width-only",
+      "samples": 80,
+      "passed": 24,
+      "cleanPassages": 22,
+      "clears": 24,
+      "longestCleanWindowMs": 550
+    },
+    {
+      "name": "width-and-bypass",
+      "samples": 80,
+      "passed": 24,
+      "cleanPassages": 22,
+      "clears": 24,
+      "longestCleanWindowMs": 550
+    }
+  ]
+}

@@ -1,0 +1,182 @@
+{
+  "at": "2026-09-24T21:29:12.011Z",
+  "schema": 8,
+  "preview": "https://infinigolf-foco6sx56-joel-zacharys-projects.vercel.app",
+  "files": [
+    {
+      "path": "apps/web/src/App.tsx",
+      "bytes": 59923,
+      "sha256": "3e7569a5fe5e9f3fa49107855919cf581febf7115808bdefea9aa8e8eaaa8382"
+    },
+    {
+      "path": "apps/web/src/DrivingRange.tsx",
+      "bytes": 21682,
+      "sha256": "90f9c401674eb6834b036edb8a658e1c6de82f81cf07c39bdd4e09a2f6436949"
+    },
+    {
+      "path": "apps/web/src/RangeScene.tsx",
+      "bytes": 22692,
+      "sha256": "850233cd332f6f8cbbd6e50e181bdd7f4e8bf8503a8ba78343236328a6a8c627"
+    },
+    {
+      "path": "apps/web/src/range-layout.css",
+      "bytes": 11234,
+      "sha256": "4fe3c37dede0c13106a582a3db55c2554b1f21b729ca9eb23cfc552716f94375"
+    },
+    {
+      "path": "apps/web/src/range-camera.ts",
+      "bytes": 2263,
+      "sha256": "37c14a5802a3590be1017368a41fe2922e80dabd99623fc13f5fb632efa899d1"
+    },
+    {
+      "path": "apps/web/src/range-model.ts",
+      "bytes": 9153,
+      "sha256": "3bd7aae3b43bbdcd0887d3d286f50aab45c17f30d124f3c6e54ae9f2ccaf3d10"
+    },
+    {
+      "path": "apps/web/src/range-model-v1.ts",
+      "bytes": 5354,
+      "sha256": "bf8e62cdc2cb910cf9a197483c1f1097b8ad831d872a3ac42857ae73c89fd3f5"
+    },
+    {
+      "path": "apps/web/src/range-save.ts",
+      "bytes": 3912,
+      "sha256": "f36bec02b25f95eacf7912d449795cf41ce06e10d67638f8b255678c3cd8b703"
+    },
+    {
+      "path": "apps/web/src/range-scene-world.ts",
+      "bytes": 7970,
+      "sha256": "ee1ad8ce074a4d2f2b7658a19d709a4e6e1b2f57cacb2a36d25c1c97bf238ee8"
+    },
+    {
+      "path": "apps/web/src/sw-registration.ts",
+      "bytes": 4362,
+      "sha256": "efaaeae65e863fda20dd0a702c73e2dca60a4f3e721d34ad8ca07a37a2ae09c3"
+    },
+    {
+      "path": "apps/web/src/range-scene-renderer.ts",
+      "bytes": 9585,
+      "sha256": "0d6d8088080b559fd10cddc87de9f108eefbf745f2a8f8210fb013dc4f0430dc"
+    },
+    {
+      "path": "apps/web/src/CourseScene.tsx",
+      "bytes": 43902,
+      "sha256": "5c0eafa9b1f1fff78b7a40fd28230673fc5c974860435f29f1aab60325bebbab"
+    },
+    {
+      "path": "apps/web/src/course-renderer.ts",
+      "bytes": 16481,
+      "sha256": "7fe36b11dcdf54efab83758181ae3f986400f293e0174143d7856113d4e531c7"
+    },
+    {
+      "path": "apps/web/src/service-worker.ts",
+      "bytes": 1973,
+      "sha256": "ee8676cdc97760e5e57e636924f5511ad2838095e2a29287ce3f57f1a3a91d99"
+    },
+    {
+      "path": "apps/web/src/cup-skip.ts",
+      "bytes": 3738,
+      "sha256": "622df4b4770b5b1af7ea1d72b05b9ab5f2c8c8017fe73b153a54921dc12e99a2"
+    },
+    {
+      "path": "apps/web/src/navigation-response.ts",
+      "bytes": 805,
+      "sha256": "1b7969b1ac07fc1d81c505b60340d677b992a051515ecd891619b0d39c69186d"
+    },
+    {
+      "path": "apps/web/src/RangeRouteBoundary.tsx",
+      "bytes": 1840,
+      "sha256": "058b297e8ffee159db6c0135d8e3ce33aa7a5d540f8246f761ef2b008df83abd"
+    },
+    {
+      "path": "tests/e2e/meadow-range.spec.ts",
+      "bytes": 12887,
+      "sha256": "3b3c378922d075e2ddf617e937d9c352d988d78143b79d4f2024b515861adbf4"
+    },
+    {
+      "path": "tests/e2e/range-alignment.spec.ts",
+      "bytes": 17955,
+      "sha256": "5d2071ed07d1f30e1b7d9d085d9586ccd08495033163c6dfb5b0adb35c96e33a"
+    },
+    {
+      "path": "tests/e2e/range-flight.spec.ts",
+      "bytes": 10029,
+      "sha256": "21366226b67184dc4559c0537996f8c40510db0d71a85aa5a2390c1aca7f2952"
+    },
+    {
+      "path": "tests/e2e/range-roll.spec.ts",
+      "bytes": 6323,
+      "sha256": "90edde1b0a00d903c90bed85969a427231b537b5d027ae2e687110608b62446c"
+    },
+    {
+      "path": "tests/e2e/range-route-recovery.spec.ts",
+      "bytes": 4971,
+      "sha256": "8c974b6dc5edf6e9eda0f39b11490272f3b8755ab87697c525c768fafa02195c"
+    },
+    {
+      "path": "tests/e2e/range-update.spec.ts",
+      "bytes": 11332,
+      "sha256": "d2f7b984faf6134f8d4dbb815ca8932788329c8cbd759b9b438d59b4c37c3811"
+    },
+    {
+      "path": "dist/web/index.html",
+      "bytes": 2008,
+      "sha256": "bb084359b7ae9cc95b2ba0e4cc901fabb5e113788ae75e2dc392258f9bcefb03"
+    },
+    {
+      "path": "dist/web/sw.js",
+      "bytes": 1705,
+      "sha256": "8c83dcd277a5621717fdf79b95f12d33fe96710e50926498d79d7887b461f9be"
+    },
+    {
+      "path": "dist/web/assets/CourseScene-unXhsCNz.js",
+      "bytes": 94584,
+      "sha256": "79db4f1ffb24e0067afa1374079bbc4882aaac2a73b4b12ee0e3b09eab42cb5d"
+    },
+    {
+      "path": "dist/web/assets/DrivingRange-B5T2Dk8Y.css",
+      "bytes": 14285,
+      "sha256": "2c467db1e7748c07553c6701a859d500df380eac157db5be757280bcda461897"
+    },
+    {
+      "path": "dist/web/assets/DrivingRange-Bfc1-9Hv.js",
+      "bytes": 50494,
+      "sha256": "f1eaf430340fe10ed018326185952f9d42b8f75e28f994e077707a5b55404863"
+    },
+    {
+      "path": "dist/web/assets/geometry-BE4KA2jc.js",
+      "bytes": 2800453,
+      "sha256": "24e6d68e46465886e2d09047203ba3046297b160c905ac4171efb1be348c4e20"
+    },
+    {
+      "path": "dist/web/assets/index-DCXQgstN.css",
+      "bytes": 73230,
+      "sha256": "5ee3b42a25af7406cd47eebaaa0a92f069bc808a1c9830c695a69b9f5436b448"
+    },
+    {
+      "path": "dist/web/assets/index-zcRqX25b.js",
+      "bytes": 373296,
+      "sha256": "a4b2fa24e28245525ddc6c2c4fe36fc6fddff0dab761a7bce688629775766a93"
+    },
+    {
+      "path": "dist/portal/index.html",
+      "bytes": 675,
+      "sha256": "5bbdea3d2c0b6ac0abcafa68c949959d3b0e455ac415d686a1ac6a32fc938dab"
+    },
+    {
+      "path": "dist/portal/assets/CourseScene-B603n0Ln.js",
+      "bytes": 2887124,
+      "sha256": "f450cefa2a93907da37cf8b2f115b90a7fa9e0513714b587bb10dd197f0e6c4b"
+    },
+    {
+      "path": "dist/portal/assets/index-BF9ozo6r.js",
+      "bytes": 327454,
+      "sha256": "21187650b729f2947961cbb28e4a9e606446746f806b59e33ba7998ad786ba91"
+    },
+    {
+      "path": ".vercel/output/functions/game.func/handler.mjs",
+      "bytes": 2472513,
+      "sha256": "a5db15e5c96b7975eff6bd2792bd0de6a9aac218a58a5d8e3b4ca2af1d8f091e"
+    }
+  ]
+}

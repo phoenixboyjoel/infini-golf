@@ -1,0 +1,18 @@
+/* Six clear destinations. Feedback remains immediately after Friends. */
+.staff-workspace-nav{display:flex;gap:10px;max-width:1240px;margin:22px auto 0;padding:0 34px;flex-wrap:wrap}
+.staff-workspace-nav button[aria-current=page]{background:#1d4034;color:#fffdf1}
+@media(max-width:1200px) and (min-width:761px){.site-header{gap:10px;padding-left:20px;padding-right:20px}.site-header nav button{font-size:11px;padding:9px 10px;gap:5px}.site-header nav button svg{width:15px}.profile-chip>span:last-child{display:none}.header-player{gap:6px}.wordmark{font-size:22px}.logo-mark{width:28px}}
+@media(max-width:760px){.site-header{height:auto;min-height:123px;padding-bottom:8px}.site-header nav{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:2px;align-items:stretch}.site-header nav button{flex-direction:column;gap:4px;font-size:10px;line-height:1.15;padding:6px 2px;min-height:51px;white-space:normal;text-align:center}.site-header nav button svg{width:17px;height:17px}.site-header nav button span{white-space:normal}.staff-workspace-nav{padding:0 14px}.staff-workspace-nav button{font-size:12px}}
+
+.hub-welcome.hub-welcome-illustrated{display:grid;grid-template-columns:minmax(0,1fr);padding:0;gap:0;align-content:space-between}
+.hub-welcome-illustrated .hub-welcome-copy{padding:29px 30px 20px;max-width:none}
+.hub-welcome-illustrated h1{max-width:480px}
+.hub-cover-art{display:block;overflow:hidden;border-radius:0 0 22px 22px;background:#fbf8f0;line-height:0}
+.hub-cover-art img{display:block;width:100%;height:auto;aspect-ratio:1672/941;object-fit:contain}
+.hub-feature-grid:has(.hub-welcome-illustrated){grid-template-columns:minmax(0,1.8fr) minmax(260px,1fr);align-items:start}
+.hub-club-invite{display:flex;align-items:center;gap:22px;background:#efe4d6;border:1px solid #e4d4c1;border-radius:20px;padding:24px 28px;margin-top:18px}
+.hub-club-badge{display:grid;place-items:center;flex:0 0 66px;height:66px;background:#faf4e9;border-radius:50%;color:#886448}
+.hub-club-invite>div{flex:1;min-width:0}.hub-club-invite .eyebrow{color:#815d45;font-size:9px}.hub-club-invite h2{font-size:25px;margin:6px 0}.hub-club-invite p{font-size:13px;line-height:1.6;color:#655747;margin:0}.hub-club-invite>button{background:#fff9ee;min-height:46px;flex-shrink:0;font-size:13px}
+@media(min-width:1100px){.hub-welcome.hub-welcome-illustrated{grid-template-columns:minmax(260px,1.08fr) minmax(220px,1fr);align-items:center;align-content:center;min-height:355px}.hub-welcome-illustrated .hub-welcome-copy{padding:28px 12px 28px 27px}.hub-welcome-illustrated h1{font-size:37px}.hub-cover-art{border-radius:18px;margin-right:12px}.hub-cover-art img{max-height:290px}.hub-feature-grid:has(.hub-welcome-illustrated)>.home-daily-card{align-self:stretch}}
+@media(max-width:800px){.hub-feature-grid:has(.hub-welcome-illustrated){grid-template-columns:1fr}.hub-welcome-illustrated .hub-welcome-copy{padding:25px 24px 19px}.hub-cover-art img{max-height:270px}.hub-club-invite{flex-wrap:wrap;padding:21px;gap:15px}.hub-club-invite>button{margin-left:81px}}
+@media(max-width:480px){.hub-welcome-illustrated .hub-welcome-copy{padding:23px 20px 17px}.hub-welcome-illustrated h1{font-size:33px}.hub-club-badge{flex-basis:45px;height:45px}.hub-club-badge svg{width:24px}.hub-club-invite>button{width:100%;margin:0}.hub-club-invite h2{font-size:23px}.hub-club-invite p{font-size:12px}}

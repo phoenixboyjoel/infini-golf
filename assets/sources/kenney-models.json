@@ -1,0 +1,16 @@
+{
+  "nature": [
+    "tree_oak",
+    "tree_detailed",
+    "tree_pineRoundC",
+    "plant_bushDetailed",
+    "flower_redA",
+    "flower_yellowB",
+    "flower_purpleA",
+    "mushroom_redGroup",
+    "rock_largeC"
+  ],
+  "minigolf": [
+    "structure-windmill"
+  ]
+}

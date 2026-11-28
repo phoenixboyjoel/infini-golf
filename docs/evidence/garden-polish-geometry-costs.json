@@ -1,0 +1,38 @@
+{
+  "at": "2026-09-30T06:09:53.274Z",
+  "method": "Scene mesh/index traversal for default obstacles and current Waterfall Finale. Mesh counts are potential main-pass draws before culling; these are structural counts, not measured GPU draws or sustained frame rates.",
+  "baseline": {
+    "windmill": {
+      "meshes": 32,
+      "triangles": 8805,
+      "shadowCasters": 32
+    },
+    "waterfall": {
+      "meshes": 43,
+      "triangles": 11477,
+      "shadowCasters": 9
+    },
+    "waterfallFinale": {
+      "meshes": 179,
+      "triangles": 58636,
+      "shadowCasters": 103
+    }
+  },
+  "current": {
+    "windmill": {
+      "meshes": 6,
+      "triangles": 3653,
+      "shadowCasters": 6
+    },
+    "waterfall": {
+      "meshes": 37,
+      "triangles": 10705,
+      "shadowCasters": 3
+    },
+    "waterfallFinale": {
+      "meshes": 141,
+      "triangles": 47704,
+      "shadowCasters": 65
+    }
+  }
+}

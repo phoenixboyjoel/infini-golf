@@ -1,0 +1,95 @@
+{
+  "generatedAt": "2026-09-23T00:28:48.434Z",
+  "method": "Latest executed result for each project/file/suite/title, in report start-time order. Earlier failures remain in the source reports. Unrun fail-fast entries never replace an executed result.",
+  "counts": {
+    "passed": 8
+  },
+  "reports": [
+    {
+      "name": "account-split-preview-final-results.json",
+      "startTime": "2026-09-23T00:26:58.685Z",
+      "duration": 22356.722999999998,
+      "expected": 6,
+      "skipped": 0,
+      "unexpected": 0,
+      "flaky": 0,
+      "runnerErrorCount": 0
+    },
+    {
+      "name": "account-split-staff-preview-results.json",
+      "startTime": "2026-09-23T00:27:52.949Z",
+      "duration": 16370.884,
+      "expected": 2,
+      "skipped": 0,
+      "unexpected": 0,
+      "flaky": 0,
+      "runnerErrorCount": 0
+    }
+  ],
+  "cases": [
+    {
+      "project": "chromium",
+      "file": "account-access.spec.ts",
+      "title": "account-access.spec.ts › 360px header, collection, feedback and staff entry points open the correct separate account screen without overflow",
+      "status": "passed",
+      "durationMs": 2688,
+      "report": "account-split-preview-final-results.json"
+    },
+    {
+      "project": "chromium",
+      "file": "account-access.spec.ts",
+      "title": "account-access.spec.ts › creating an account keeps the guest collection; Enter signs back into the same account without creating another",
+      "status": "passed",
+      "durationMs": 3785,
+      "report": "account-split-preview-final-results.json"
+    },
+    {
+      "project": "chromium",
+      "file": "account-access.spec.ts",
+      "title": "account-access.spec.ts › failed sign-in stays on its own form, prevents pending duplicates, and clears passwords and errors when switching screens",
+      "status": "passed",
+      "durationMs": 1241,
+      "report": "account-split-preview-final-results.json"
+    },
+    {
+      "project": "chromium",
+      "file": "feedback.spec.ts",
+      "title": "feedback.spec.ts › registered preview staff › the owner replies and resolves a message, and its player sees the persisted response",
+      "status": "passed",
+      "durationMs": 5400,
+      "report": "account-split-staff-preview-results.json"
+    },
+    {
+      "project": "webkit",
+      "file": "account-access.spec.ts",
+      "title": "account-access.spec.ts › 360px header, collection, feedback and staff entry points open the correct separate account screen without overflow",
+      "status": "passed",
+      "durationMs": 4590,
+      "report": "account-split-preview-final-results.json"
+    },
+    {
+      "project": "webkit",
+      "file": "account-access.spec.ts",
+      "title": "account-access.spec.ts › creating an account keeps the guest collection; Enter signs back into the same account without creating another",
+      "status": "passed",
+      "durationMs": 5761,
+      "report": "account-split-preview-final-results.json"
+    },
+    {
+      "project": "webkit",
+      "file": "account-access.spec.ts",
+      "title": "account-access.spec.ts › failed sign-in stays on its own form, prevents pending duplicates, and clears passwords and errors when switching screens",
+      "status": "passed",
+      "durationMs": 3172,
+      "report": "account-split-preview-final-results.json"
+    },
+    {
+      "project": "webkit",
+      "file": "feedback.spec.ts",
+      "title": "feedback.spec.ts › registered preview staff › the owner replies and resolves a message, and its player sees the persisted response",
+      "status": "passed",
+      "durationMs": 10014,
+      "report": "account-split-staff-preview-results.json"
+    }
+  ]
+}

@@ -1,0 +1,445 @@
+{
+  "generatedAt": "2026-09-23T21:34:51.884Z",
+  "method": "Latest executed result for each project/file/suite/title, in report start-time order. Earlier failures remain in the source reports. Unrun fail-fast entries never replace an executed result.",
+  "counts": {
+    "passed": 38
+  },
+  "reports": [
+    {
+      "name": "hub-sharing-preview-results.json",
+      "startTime": "2026-09-23T21:09:23.360Z",
+      "duration": 99517.657,
+      "expected": 4,
+      "skipped": 3,
+      "unexpected": 1,
+      "flaky": 0,
+      "runnerErrorCount": 1
+    },
+    {
+      "name": "hub-sharing-final-preview-results.json",
+      "startTime": "2026-09-23T21:13:25.588Z",
+      "duration": 27726.152,
+      "expected": 2,
+      "skipped": 15,
+      "unexpected": 1,
+      "flaky": 0,
+      "runnerErrorCount": 1
+    },
+    {
+      "name": "hub-sharing-portal-results.json",
+      "startTime": "2026-09-23T21:14:22.775Z",
+      "duration": 13545.816,
+      "expected": 0,
+      "skipped": 9,
+      "unexpected": 1,
+      "flaky": 0,
+      "runnerErrorCount": 1
+    },
+    {
+      "name": "hub-sharing-accepted-preview-results.json",
+      "startTime": "2026-09-23T21:15:45.834Z",
+      "duration": 18573.621,
+      "expected": 2,
+      "skipped": 15,
+      "unexpected": 1,
+      "flaky": 0,
+      "runnerErrorCount": 1
+    },
+    {
+      "name": "hub-sharing-portal-final-results.json",
+      "startTime": "2026-09-23T21:16:32.726Z",
+      "duration": 73900.112,
+      "expected": 10,
+      "skipped": 0,
+      "unexpected": 0,
+      "flaky": 0,
+      "runnerErrorCount": 0
+    },
+    {
+      "name": "hub-sharing-release-preview-results.json",
+      "startTime": "2026-09-23T21:19:11.287Z",
+      "duration": 23058.707,
+      "expected": 5,
+      "skipped": 16,
+      "unexpected": 1,
+      "flaky": 0,
+      "runnerErrorCount": 1
+    },
+    {
+      "name": "hub-sharing-regression-results.json",
+      "startTime": "2026-09-23T21:20:13.229Z",
+      "duration": 161723.014,
+      "expected": 22,
+      "skipped": 0,
+      "unexpected": 0,
+      "flaky": 0,
+      "runnerErrorCount": 0
+    },
+    {
+      "name": "hub-sharing-daily-full-results.json",
+      "startTime": "2026-09-23T21:23:30.482Z",
+      "duration": 111881.514,
+      "expected": 2,
+      "skipped": 0,
+      "unexpected": 0,
+      "flaky": 0,
+      "runnerErrorCount": 0
+    },
+    {
+      "name": "hub-sharing-final-delta-results.json",
+      "startTime": "2026-09-23T21:26:05.912Z",
+      "duration": 53141.138,
+      "expected": 4,
+      "skipped": 7,
+      "unexpected": 1,
+      "flaky": 0,
+      "runnerErrorCount": 1
+    },
+    {
+      "name": "hub-sharing-final-accepted-results.json",
+      "startTime": "2026-09-23T21:27:22.383Z",
+      "duration": 98342.817,
+      "expected": 6,
+      "skipped": 5,
+      "unexpected": 1,
+      "flaky": 0,
+      "runnerErrorCount": 1
+    },
+    {
+      "name": "hub-sharing-stable-layout-results.json",
+      "startTime": "2026-09-23T21:30:19.415Z",
+      "duration": 21919.923,
+      "expected": 3,
+      "skipped": 0,
+      "unexpected": 0,
+      "flaky": 0,
+      "runnerErrorCount": 0
+    },
+    {
+      "name": "hub-sharing-shipping-delta-results.json",
+      "startTime": "2026-09-23T21:31:15.028Z",
+      "duration": 89820.395,
+      "expected": 10,
+      "skipped": 1,
+      "unexpected": 1,
+      "flaky": 0,
+      "runnerErrorCount": 1
+    },
+    {
+      "name": "hub-sharing-result-final-results.json",
+      "startTime": "2026-09-23T21:34:01.651Z",
+      "duration": 41852.749,
+      "expected": 4,
+      "skipped": 0,
+      "unexpected": 0,
+      "flaky": 0,
+      "runnerErrorCount": 0
+    }
+  ],
+  "cases": [
+    {
+      "project": "chromium",
+      "file": "account-access.spec.ts",
+      "title": "account-access.spec.ts › 360px header, collection, feedback and staff entry points open the correct separate account screen without overflow",
+      "status": "passed",
+      "durationMs": 2658,
+      "report": "hub-sharing-regression-results.json"
+    },
+    {
+      "project": "chromium",
+      "file": "account-access.spec.ts",
+      "title": "account-access.spec.ts › creating an account keeps the guest collection; Enter signs back into the same account without creating another",
+      "status": "passed",
+      "durationMs": 3074,
+      "report": "hub-sharing-regression-results.json"
+    },
+    {
+      "project": "chromium",
+      "file": "account-access.spec.ts",
+      "title": "account-access.spec.ts › failed sign-in stays on its own form, prevents pending duplicates, and clears passwords and errors when switching screens",
+      "status": "passed",
+      "durationMs": 1389,
+      "report": "hub-sharing-regression-results.json"
+    },
+    {
+      "project": "chromium",
+      "file": "daily-availability.spec.ts",
+      "title": "daily-availability.spec.ts › Daily Course explains a service failure and retries without creating a run",
+      "status": "passed",
+      "durationMs": 1629,
+      "report": "hub-sharing-regression-results.json"
+    },
+    {
+      "project": "chromium",
+      "file": "daily-availability.spec.ts",
+      "title": "daily-availability.spec.ts › midnight countdown opens the new day and removes the stale shared date from the URL",
+      "status": "passed",
+      "durationMs": 3983,
+      "report": "hub-sharing-regression-results.json"
+    },
+    {
+      "project": "chromium",
+      "file": "daily-course.spec.ts",
+      "title": "daily-course.spec.ts › all four daily holes verify through visible controls, preserve a putt on reload, and publish a complete score",
+      "status": "passed",
+      "durationMs": 59402,
+      "report": "hub-sharing-daily-full-results.json"
+    },
+    {
+      "project": "chromium",
+      "file": "hub-sharing.spec.ts",
+      "title": "hub-sharing.spec.ts › a failed catalogue request has an inline retry that restores courses and clears the error",
+      "status": "passed",
+      "durationMs": 654,
+      "report": "hub-sharing-shipping-delta-results.json"
+    },
+    {
+      "project": "chromium",
+      "file": "hub-sharing.spec.ts",
+      "title": "hub-sharing.spec.ts › course and home sharing preserve canonical exact versions, copy messages, and handle native cancellation and blocked clipboard at 360px",
+      "status": "passed",
+      "durationMs": 7145,
+      "report": "hub-sharing-shipping-delta-results.json"
+    },
+    {
+      "project": "chromium",
+      "file": "hub-sharing.spec.ts",
+      "title": "hub-sharing.spec.ts › desktop and 360px hub filters, searches and pages real courses without loading the game renderer",
+      "status": "passed",
+      "durationMs": 3328,
+      "report": "hub-sharing-shipping-delta-results.json"
+    },
+    {
+      "project": "chromium",
+      "file": "hub-sharing.spec.ts",
+      "title": "hub-sharing.spec.ts › sharing a running collection or Daily uses the public target, and private creator playtests have no public share action",
+      "status": "passed",
+      "durationMs": 11284,
+      "report": "hub-sharing-shipping-delta-results.json"
+    },
+    {
+      "project": "chromium",
+      "file": "portal-practice.spec.ts",
+      "title": "portal-practice.spec.ts › 360px practice controls fit, reject invalid input, cancel aim, rotate and pause without resetting a putt",
+      "status": "passed",
+      "durationMs": 5821,
+      "report": "hub-sharing-portal-final-results.json"
+    },
+    {
+      "project": "chromium",
+      "file": "portal-practice.spec.ts",
+      "title": "portal-practice.spec.ts › denied browser storage keeps a real clear and next green playable while explaining session-only progress",
+      "status": "passed",
+      "durationMs": 8530,
+      "report": "hub-sharing-portal-final-results.json"
+    },
+    {
+      "project": "chromium",
+      "file": "portal-practice.spec.ts",
+      "title": "portal-practice.spec.ts › malformed local progress recovers visibly and a subsequent real clear saves a usable replacement",
+      "status": "passed",
+      "durationMs": 6976,
+      "report": "hub-sharing-portal-final-results.json"
+    },
+    {
+      "project": "chromium",
+      "file": "portal-practice.spec.ts",
+      "title": "portal-practice.spec.ts › standalone Canvas compatibility renderer draws and clears when every WebGL context is unavailable",
+      "status": "passed",
+      "durationMs": 2940,
+      "report": "hub-sharing-portal-final-results.json"
+    },
+    {
+      "project": "chromium",
+      "file": "portal-practice.spec.ts",
+      "title": "portal-practice.spec.ts › standalone clear unlocks the next green and survives reload without API, account, remote assets or service worker",
+      "status": "passed",
+      "durationMs": 12265,
+      "report": "hub-sharing-portal-final-results.json"
+    },
+    {
+      "project": "chromium",
+      "file": "share-result-publish.spec.ts",
+      "title": "share-result-publish.spec.ts › a real one-stroke result shares the exact published version and Escape preserves the verified result",
+      "status": "passed",
+      "durationMs": 8950,
+      "report": "hub-sharing-result-final-results.json"
+    },
+    {
+      "project": "chromium",
+      "file": "share-result-publish.spec.ts",
+      "title": "share-result-publish.spec.ts › saving, clearing and publishing the default draft exposes its real PNG and restores publication-dialog focus",
+      "status": "passed",
+      "durationMs": 11132,
+      "report": "hub-sharing-result-final-results.json"
+    },
+    {
+      "project": "chromium",
+      "file": "short-codes.spec.ts",
+      "title": "short-codes.spec.ts › an immutable two-hole course opens from discovery and keeps its code, stage and verified scorecard",
+      "status": "passed",
+      "durationMs": 23937,
+      "report": "hub-sharing-regression-results.json"
+    },
+    {
+      "project": "chromium",
+      "file": "short-codes.spec.ts",
+      "title": "short-codes.spec.ts › course-code entry and lowercase short links preserve old and updated versions on reload",
+      "status": "passed",
+      "durationMs": 10473,
+      "report": "hub-sharing-regression-results.json"
+    },
+    {
+      "project": "webkit",
+      "file": "account-access.spec.ts",
+      "title": "account-access.spec.ts › 360px header, collection, feedback and staff entry points open the correct separate account screen without overflow",
+      "status": "passed",
+      "durationMs": 4942,
+      "report": "hub-sharing-regression-results.json"
+    },
+    {
+      "project": "webkit",
+      "file": "account-access.spec.ts",
+      "title": "account-access.spec.ts › creating an account keeps the guest collection; Enter signs back into the same account without creating another",
+      "status": "passed",
+      "durationMs": 6152,
+      "report": "hub-sharing-regression-results.json"
+    },
+    {
+      "project": "webkit",
+      "file": "account-access.spec.ts",
+      "title": "account-access.spec.ts › failed sign-in stays on its own form, prevents pending duplicates, and clears passwords and errors when switching screens",
+      "status": "passed",
+      "durationMs": 3590,
+      "report": "hub-sharing-regression-results.json"
+    },
+    {
+      "project": "webkit",
+      "file": "daily-availability.spec.ts",
+      "title": "daily-availability.spec.ts › Daily Course explains a service failure and retries without creating a run",
+      "status": "passed",
+      "durationMs": 2326,
+      "report": "hub-sharing-regression-results.json"
+    },
+    {
+      "project": "webkit",
+      "file": "daily-availability.spec.ts",
+      "title": "daily-availability.spec.ts › midnight countdown opens the new day and removes the stale shared date from the URL",
+      "status": "passed",
+      "durationMs": 5200,
+      "report": "hub-sharing-regression-results.json"
+    },
+    {
+      "project": "webkit",
+      "file": "daily-course.spec.ts",
+      "title": "daily-course.spec.ts › all four daily holes verify through visible controls, preserve a putt on reload, and publish a complete score",
+      "status": "passed",
+      "durationMs": 51008,
+      "report": "hub-sharing-daily-full-results.json"
+    },
+    {
+      "project": "webkit",
+      "file": "hub-sharing.spec.ts",
+      "title": "hub-sharing.spec.ts › a failed catalogue request has an inline retry that restores courses and clears the error",
+      "status": "passed",
+      "durationMs": 1199,
+      "report": "hub-sharing-shipping-delta-results.json"
+    },
+    {
+      "project": "webkit",
+      "file": "hub-sharing.spec.ts",
+      "title": "hub-sharing.spec.ts › course and home sharing preserve canonical exact versions, copy messages, and handle native cancellation and blocked clipboard at 360px",
+      "status": "passed",
+      "durationMs": 9726,
+      "report": "hub-sharing-shipping-delta-results.json"
+    },
+    {
+      "project": "webkit",
+      "file": "hub-sharing.spec.ts",
+      "title": "hub-sharing.spec.ts › desktop and 360px hub filters, searches and pages real courses without loading the game renderer",
+      "status": "passed",
+      "durationMs": 5671,
+      "report": "hub-sharing-shipping-delta-results.json"
+    },
+    {
+      "project": "webkit",
+      "file": "hub-sharing.spec.ts",
+      "title": "hub-sharing.spec.ts › sharing a running collection or Daily uses the public target, and private creator playtests have no public share action",
+      "status": "passed",
+      "durationMs": 12191,
+      "report": "hub-sharing-shipping-delta-results.json"
+    },
+    {
+      "project": "webkit",
+      "file": "portal-practice.spec.ts",
+      "title": "portal-practice.spec.ts › 360px practice controls fit, reject invalid input, cancel aim, rotate and pause without resetting a putt",
+      "status": "passed",
+      "durationMs": 5734,
+      "report": "hub-sharing-portal-final-results.json"
+    },
+    {
+      "project": "webkit",
+      "file": "portal-practice.spec.ts",
+      "title": "portal-practice.spec.ts › denied browser storage keeps a real clear and next green playable while explaining session-only progress",
+      "status": "passed",
+      "durationMs": 8028,
+      "report": "hub-sharing-portal-final-results.json"
+    },
+    {
+      "project": "webkit",
+      "file": "portal-practice.spec.ts",
+      "title": "portal-practice.spec.ts › malformed local progress recovers visibly and a subsequent real clear saves a usable replacement",
+      "status": "passed",
+      "durationMs": 7575,
+      "report": "hub-sharing-portal-final-results.json"
+    },
+    {
+      "project": "webkit",
+      "file": "portal-practice.spec.ts",
+      "title": "portal-practice.spec.ts › standalone Canvas compatibility renderer draws and clears when every WebGL context is unavailable",
+      "status": "passed",
+      "durationMs": 4477,
+      "report": "hub-sharing-portal-final-results.json"
+    },
+    {
+      "project": "webkit",
+      "file": "portal-practice.spec.ts",
+      "title": "portal-practice.spec.ts › standalone clear unlocks the next green and survives reload without API, account, remote assets or service worker",
+      "status": "passed",
+      "durationMs": 10408,
+      "report": "hub-sharing-portal-final-results.json"
+    },
+    {
+      "project": "webkit",
+      "file": "share-result-publish.spec.ts",
+      "title": "share-result-publish.spec.ts › a real one-stroke result shares the exact published version and Escape preserves the verified result",
+      "status": "passed",
+      "durationMs": 7647,
+      "report": "hub-sharing-result-final-results.json"
+    },
+    {
+      "project": "webkit",
+      "file": "share-result-publish.spec.ts",
+      "title": "share-result-publish.spec.ts › saving, clearing and publishing the default draft exposes its real PNG and restores publication-dialog focus",
+      "status": "passed",
+      "durationMs": 12854,
+      "report": "hub-sharing-result-final-results.json"
+    },
+    {
+      "project": "webkit",
+      "file": "short-codes.spec.ts",
+      "title": "short-codes.spec.ts › an immutable two-hole course opens from discovery and keeps its code, stage and verified scorecard",
+      "status": "passed",
+      "durationMs": 24996,
+      "report": "hub-sharing-regression-results.json"
+    },
+    {
+      "project": "webkit",
+      "file": "short-codes.spec.ts",
+      "title": "short-codes.spec.ts › course-code entry and lowercase short links preserve old and updated versions on reload",
+      "status": "passed",
+      "durationMs": 12449,
+      "report": "hub-sharing-regression-results.json"
+    }
+  ]
+}

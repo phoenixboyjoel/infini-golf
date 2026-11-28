@@ -1,0 +1,13 @@
+{
+  "startedAt": "2026-09-23T22:23:30.753Z",
+  "finishedAt": "2026-09-23T22:26:54.951Z",
+  "source": "private .env.cloud-validation direct URL; inherited TEST_DATABASE_URL overridden in child only",
+  "selection": "11 actual PostgreSQL tests; other cases intentionally unselected",
+  "workerCount": 1,
+  "fileParallelism": false,
+  "generatedSchemaPrefix": "infini_test_",
+  "cleanupVerified": true,
+  "newSchemasRemaining": 0,
+  "exitCode": 0,
+  "report": "docs/evidence/pending-cloud-results.json"
+}

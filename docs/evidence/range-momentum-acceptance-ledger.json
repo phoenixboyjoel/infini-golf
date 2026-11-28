@@ -1,0 +1,220 @@
+{
+  "at": "2026-09-24T22:45:12.767Z",
+  "reports": [
+    "range-momentum-preview-browser-results.json",
+    "range-momentum-final-browser-results.json",
+    "range-momentum-pinch-browser-results.json"
+  ],
+  "cases": [
+    {
+      "file": "meadow-range.spec.ts",
+      "title": "hub entry, genuine driver scoring, reload recovery and no competitive reward writes",
+      "project": "chromium",
+      "status": "passed",
+      "report": "range-momentum-final-browser-results.json"
+    },
+    {
+      "file": "meadow-range.spec.ts",
+      "title": "ten real shots complete exactly once, preserve best, share a fresh public round and restart",
+      "project": "chromium",
+      "status": "passed",
+      "report": "range-momentum-preview-browser-results.json"
+    },
+    {
+      "file": "meadow-range.spec.ts",
+      "title": "invalid values, cancel, pause and in-flight reload never add an accidental ball",
+      "project": "chromium",
+      "status": "passed",
+      "report": "range-momentum-preview-browser-results.json"
+    },
+    {
+      "file": "meadow-range.spec.ts",
+      "title": "hub entry, genuine driver scoring, reload recovery and no competitive reward writes",
+      "project": "webkit",
+      "status": "passed",
+      "report": "range-momentum-final-browser-results.json"
+    },
+    {
+      "file": "meadow-range.spec.ts",
+      "title": "ten real shots complete exactly once, preserve best, share a fresh public round and restart",
+      "project": "webkit",
+      "status": "passed",
+      "report": "range-momentum-preview-browser-results.json"
+    },
+    {
+      "file": "meadow-range.spec.ts",
+      "title": "invalid values, cancel, pause and in-flight reload never add an accidental ball",
+      "project": "webkit",
+      "status": "passed",
+      "report": "range-momentum-preview-browser-results.json"
+    },
+    {
+      "file": "range-alignment.spec.ts",
+      "title": "normal and rotated camera pulls each record one real shot; camera tools keep power predictable",
+      "project": "chromium",
+      "status": "passed",
+      "report": "range-momentum-preview-browser-results.json"
+    },
+    {
+      "file": "range-alignment.spec.ts",
+      "title": "dead zone, Escape, Cancel aim, blur and sharing interrupt held pulls without spending a ball",
+      "project": "chromium",
+      "status": "passed",
+      "report": "range-momentum-preview-browser-results.json"
+    },
+    {
+      "file": "range-alignment.spec.ts",
+      "title": "360px pull shows high-power feedback without overflow and touch cancellation remains free",
+      "project": "chromium",
+      "status": "passed",
+      "report": "range-momentum-pinch-browser-results.json"
+    },
+    {
+      "file": "range-alignment.spec.ts",
+      "title": "denied WebGL retains real fallback aiming, camera controls and target scoring",
+      "project": "chromium",
+      "status": "passed",
+      "report": "range-momentum-final-browser-results.json"
+    },
+    {
+      "file": "range-alignment.spec.ts",
+      "title": "an existing current-layout basket survives renderer context loss and appends only the next shot",
+      "project": "chromium",
+      "status": "passed",
+      "report": "range-momentum-preview-browser-results.json"
+    },
+    {
+      "file": "range-alignment.spec.ts",
+      "title": "normal and rotated camera pulls each record one real shot; camera tools keep power predictable",
+      "project": "webkit",
+      "status": "passed",
+      "report": "range-momentum-preview-browser-results.json"
+    },
+    {
+      "file": "range-alignment.spec.ts",
+      "title": "dead zone, Escape, Cancel aim, blur and sharing interrupt held pulls without spending a ball",
+      "project": "webkit",
+      "status": "passed",
+      "report": "range-momentum-preview-browser-results.json"
+    },
+    {
+      "file": "range-alignment.spec.ts",
+      "title": "360px pull shows high-power feedback without overflow and touch cancellation remains free",
+      "project": "webkit",
+      "status": "passed",
+      "report": "range-momentum-final-browser-results.json"
+    },
+    {
+      "file": "range-alignment.spec.ts",
+      "title": "denied WebGL retains real fallback aiming, camera controls and target scoring",
+      "project": "webkit",
+      "status": "passed",
+      "report": "range-momentum-final-browser-results.json"
+    },
+    {
+      "file": "range-alignment.spec.ts",
+      "title": "an existing current-layout basket survives renderer context loss and appends only the next shot",
+      "project": "webkit",
+      "status": "passed",
+      "report": "range-momentum-preview-browser-results.json"
+    },
+    {
+      "file": "range-flight.spec.ts",
+      "title": "1366px driver view follows a real drive, pauses, and returns to the tee",
+      "project": "chromium",
+      "status": "passed",
+      "report": "range-momentum-preview-browser-results.json"
+    },
+    {
+      "file": "range-flight.spec.ts",
+      "title": "360px driver view follows a real drive, pauses, and returns to the tee",
+      "project": "chromium",
+      "status": "passed",
+      "report": "range-momentum-preview-browser-results.json"
+    },
+    {
+      "file": "range-flight.spec.ts",
+      "title": "reduced motion keeps a stationary camera and an ordinary scoring result",
+      "project": "chromium",
+      "status": "passed",
+      "report": "range-momentum-preview-browser-results.json"
+    },
+    {
+      "file": "range-flight.spec.ts",
+      "title": "another numeric drive during the landing hold starts with the new ball on screen",
+      "project": "chromium",
+      "status": "passed",
+      "report": "range-momentum-preview-browser-results.json"
+    },
+    {
+      "file": "range-flight.spec.ts",
+      "title": "1366px driver view follows a real drive, pauses, and returns to the tee",
+      "project": "webkit",
+      "status": "passed",
+      "report": "range-momentum-preview-browser-results.json"
+    },
+    {
+      "file": "range-flight.spec.ts",
+      "title": "360px driver view follows a real drive, pauses, and returns to the tee",
+      "project": "webkit",
+      "status": "passed",
+      "report": "range-momentum-preview-browser-results.json"
+    },
+    {
+      "file": "range-flight.spec.ts",
+      "title": "reduced motion keeps a stationary camera and an ordinary scoring result",
+      "project": "webkit",
+      "status": "passed",
+      "report": "range-momentum-preview-browser-results.json"
+    },
+    {
+      "file": "range-flight.spec.ts",
+      "title": "another numeric drive during the landing hold starts with the new ball on screen",
+      "project": "webkit",
+      "status": "passed",
+      "report": "range-momentum-preview-browser-results.json"
+    },
+    {
+      "file": "range-roll.spec.ts",
+      "title": "WebGL shot bounces and rolls before scoring; rolling pause and reload preserve one ball",
+      "project": "chromium",
+      "status": "passed",
+      "report": "range-momentum-preview-browser-results.json"
+    },
+    {
+      "file": "range-roll.spec.ts",
+      "title": "Canvas shot bounces and rolls before scoring; rolling pause and reload preserve one ball",
+      "project": "chromium",
+      "status": "passed",
+      "report": "range-momentum-preview-browser-results.json"
+    },
+    {
+      "file": "range-roll.spec.ts",
+      "title": "earlier meadow records keep their original scores and bytes; new targets are available above the green",
+      "project": "chromium",
+      "status": "passed",
+      "report": "range-momentum-preview-browser-results.json"
+    },
+    {
+      "file": "range-roll.spec.ts",
+      "title": "WebGL shot bounces and rolls before scoring; rolling pause and reload preserve one ball",
+      "project": "webkit",
+      "status": "passed",
+      "report": "range-momentum-preview-browser-results.json"
+    },
+    {
+      "file": "range-roll.spec.ts",
+      "title": "Canvas shot bounces and rolls before scoring; rolling pause and reload preserve one ball",
+      "project": "webkit",
+      "status": "passed",
+      "report": "range-momentum-preview-browser-results.json"
+    },
+    {
+      "file": "range-roll.spec.ts",
+      "title": "earlier meadow records keep their original scores and bytes; new targets are available above the green",
+      "project": "webkit",
+      "status": "passed",
+      "report": "range-momentum-preview-browser-results.json"
+    }
+  ]
+}

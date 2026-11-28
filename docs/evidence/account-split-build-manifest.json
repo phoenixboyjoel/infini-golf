@@ -1,0 +1,39 @@
+{
+  "createdAt": "2026-09-23T00:28:48.496Z",
+  "preview": "https://infinigolf-mg9nnmx8l-joel-zacharys-projects.vercel.app",
+  "previewDeploymentId": "dpl_ERerqSdHnEtVE8g1LSaDYQU7nT5T",
+  "files": [
+    {
+      "path": "dist/web/index.html",
+      "sha256": "582572f6489a1aa6fec0ad7478e33ba968fbf8fac54d3a0186f9b7aaf4d96d1b"
+    },
+    {
+      "path": "dist/web/sw.js",
+      "sha256": "66f523162bcfcaebc2d171bf253797b78b8a5c637f851c7aae978c42cf7389e1"
+    },
+    {
+      "path": ".vercel/output/functions/game.func/handler.mjs",
+      "sha256": "51663897ba84ec977a5a26abf78bd4d777c6acff62c395bbf5317bb5020b0d1c"
+    },
+    {
+      "path": ".vercel/output/functions/game.func/verification-worker.mjs",
+      "sha256": "0efb98f4c5dc22e4f17bf4ca9dba07aab9597365f8bb7ece68df36cd8d7e188c"
+    },
+    {
+      "path": "dist/web/assets/index-CLCsaGa3.js",
+      "sha256": "d3c693b56cef631c30a36f2d8b7f65fc98f88fb92c2aef03d8ac6a9b4b3818ce"
+    },
+    {
+      "path": "dist/web/assets/jsx-runtime-D3jfb0Ew.js",
+      "sha256": "a2c68294426b0ded53fa2d6c97bb39c4a51f99e5e4b23e7953a2c69298e361f8"
+    },
+    {
+      "path": "dist/web/assets/api-CKZ_ZKeI.js",
+      "sha256": "1826f749f5d847d208c2883ed35156530d31a352547dbdee8fe6402d76659df9"
+    },
+    {
+      "path": "dist/web/assets/index-nsxsIZ9D.css",
+      "sha256": "3c2a768e0937cd35a6eaf3684dd932d4911e1a580314226062bbe838f10af18b"
+    }
+  ]
+}

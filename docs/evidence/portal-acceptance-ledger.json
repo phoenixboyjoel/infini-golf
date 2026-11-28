@@ -1,0 +1,970 @@
+{
+  "checkedAt": "2026-09-23T22:36:12.022Z",
+  "origin": "https://infinigolf-gewvpiwgk-joel-zacharys-projects.vercel.app",
+  "path": "/practice/nested/",
+  "archiveSha256": "d01eaa806f5d418d7d094d6667c49205826b4b2ade5167f8083c05b9031e5fff",
+  "counts": {
+    "passed": 31,
+    "failed": 0,
+    "skipped": 3,
+    "interrupted": 0
+  },
+  "cases": [
+    {
+      "file": "portal-boundaries.spec.ts",
+      "title": "all 23 allowlisted greens and hostile route/storage values stay inside the standalone boundary",
+      "project": "chromium",
+      "status": "passed",
+      "durationMs": 27920,
+      "report": "portal-expanded-candidate-results.json",
+      "annotations": []
+    },
+    {
+      "file": "portal-boundaries.spec.ts",
+      "title": "twelve actual short putts produce DNF without an unlock; a clear and replay preserve one local best",
+      "project": "chromium",
+      "status": "passed",
+      "durationMs": 24495,
+      "report": "portal-expanded-candidate-results.json",
+      "annotations": []
+    },
+    {
+      "file": "portal-boundaries.spec.ts",
+      "title": "visibility pause cancels an active aim and freezes a rolling ball until explicit resume",
+      "project": "chromium",
+      "status": "passed",
+      "durationMs": 7233,
+      "report": "portal-expanded-candidate-results.json",
+      "annotations": []
+    },
+    {
+      "file": "portal-boundaries.spec.ts",
+      "title": "mid-putt context loss retains the moving simulation and completes in Canvas",
+      "project": "chromium",
+      "status": "passed",
+      "durationMs": 4381,
+      "report": "portal-expanded-candidate-results.json",
+      "annotations": []
+    },
+    {
+      "file": "portal-boundaries.spec.ts",
+      "title": "trusted pointer shots clear the first two greens after top-down camera change",
+      "project": "chromium",
+      "status": "passed",
+      "durationMs": 11772,
+      "report": "portal-expanded-candidate-results.json",
+      "annotations": []
+    },
+    {
+      "file": "portal-boundaries.spec.ts",
+      "title": "DPR1 iframe matrix keeps all controls inside the game and a real drag never scrolls its parent",
+      "project": "chromium",
+      "status": "passed",
+      "durationMs": 8804,
+      "report": "portal-recovery-package-results.json",
+      "annotations": []
+    },
+    {
+      "file": "portal-boundaries.spec.ts",
+      "title": "recorded cold-cache Chromium first-putt timing under 10Mbps, 80ms latency and 4x CPU slowdown",
+      "project": "chromium",
+      "status": "passed",
+      "durationMs": 6723,
+      "report": "portal-expanded-candidate-results.json",
+      "annotations": []
+    },
+    {
+      "file": "portal-boundaries.spec.ts",
+      "title": "all 23 allowlisted greens and hostile route/storage values stay inside the standalone boundary",
+      "project": "webkit",
+      "status": "passed",
+      "durationMs": 13968,
+      "report": "portal-expanded-candidate-results.json",
+      "annotations": []
+    },
+    {
+      "file": "portal-boundaries.spec.ts",
+      "title": "twelve actual short putts produce DNF without an unlock; a clear and replay preserve one local best",
+      "project": "webkit",
+      "status": "passed",
+      "durationMs": 17541,
+      "report": "portal-expanded-candidate-results.json",
+      "annotations": []
+    },
+    {
+      "file": "portal-boundaries.spec.ts",
+      "title": "visibility pause cancels an active aim and freezes a rolling ball until explicit resume",
+      "project": "webkit",
+      "status": "passed",
+      "durationMs": 5109,
+      "report": "portal-expanded-candidate-results.json",
+      "annotations": []
+    },
+    {
+      "file": "portal-boundaries.spec.ts",
+      "title": "mid-putt context loss retains the moving simulation and completes in Canvas",
+      "project": "webkit",
+      "status": "passed",
+      "durationMs": 3795,
+      "report": "portal-expanded-candidate-results.json",
+      "annotations": []
+    },
+    {
+      "file": "portal-boundaries.spec.ts",
+      "title": "trusted pointer shots clear the first two greens after top-down camera change",
+      "project": "webkit",
+      "status": "passed",
+      "durationMs": 9173,
+      "report": "portal-expanded-candidate-results.json",
+      "annotations": []
+    },
+    {
+      "file": "portal-boundaries.spec.ts",
+      "title": "DPR1 iframe matrix keeps all controls inside the game and a real drag never scrolls its parent",
+      "project": "webkit",
+      "status": "passed",
+      "durationMs": 5324,
+      "report": "portal-recovery-package-results.json",
+      "annotations": []
+    },
+    {
+      "file": "portal-boundaries.spec.ts",
+      "title": "recorded cold-cache Chromium first-putt timing under 10Mbps, 80ms latency and 4x CPU slowdown",
+      "project": "webkit",
+      "status": "skipped",
+      "durationMs": 279,
+      "report": "portal-expanded-candidate-results.json",
+      "annotations": [
+        {
+          "type": "skip",
+          "description": "Network and CPU emulation are Chromium CDP measurements.",
+          "location": {
+            "file": "Q:\\Projects\\Infini-Golf\\tests\\e2e\\portal-boundaries.spec.ts",
+            "line": 90,
+            "column": 7
+          }
+        }
+      ]
+    },
+    {
+      "file": "portal-boundaries.spec.ts",
+      "title": "trusted Chromium touch clears the first two greens without page scrolling",
+      "project": "chromium",
+      "status": "passed",
+      "durationMs": 9887,
+      "report": "portal-expanded-candidate-results.json",
+      "annotations": []
+    },
+    {
+      "file": "portal-boundaries.spec.ts",
+      "title": "trusted Chromium touch clears the first two greens without page scrolling",
+      "project": "webkit",
+      "status": "skipped",
+      "durationMs": 201,
+      "report": "portal-expanded-candidate-results.json",
+      "annotations": [
+        {
+          "type": "skip",
+          "description": "Trusted touch-move dispatch is Chromium CDP, not physical-device evidence.",
+          "location": {
+            "file": "Q:\\Projects\\Infini-Golf\\tests\\e2e\\portal-boundaries.spec.ts",
+            "line": 74,
+            "column": 8
+          }
+        }
+      ]
+    },
+    {
+      "file": "portal-practice.spec.ts",
+      "title": "standalone clear unlocks the next green and survives reload without API, account, remote assets or service worker",
+      "project": "chromium",
+      "status": "passed",
+      "durationMs": 11444,
+      "report": "portal-recovery-package-results.json",
+      "annotations": []
+    },
+    {
+      "file": "portal-practice.spec.ts",
+      "title": "denied browser storage keeps a real clear and next green playable while explaining session-only progress",
+      "project": "chromium",
+      "status": "passed",
+      "durationMs": 8467,
+      "report": "portal-recovery-package-results.json",
+      "annotations": []
+    },
+    {
+      "file": "portal-practice.spec.ts",
+      "title": "malformed local progress recovers visibly and a subsequent real clear saves a usable replacement",
+      "project": "chromium",
+      "status": "passed",
+      "durationMs": 7292,
+      "report": "portal-recovery-package-results.json",
+      "annotations": []
+    },
+    {
+      "file": "portal-practice.spec.ts",
+      "title": "standalone Canvas compatibility renderer draws and clears when every WebGL context is unavailable",
+      "project": "chromium",
+      "status": "passed",
+      "durationMs": 3210,
+      "report": "portal-recovery-package-results.json",
+      "annotations": []
+    },
+    {
+      "file": "portal-practice.spec.ts",
+      "title": "360px practice controls fit, reject invalid input, cancel aim, rotate and pause without resetting a putt",
+      "project": "chromium",
+      "status": "passed",
+      "durationMs": 8513,
+      "report": "portal-recovery-package-results.json",
+      "annotations": []
+    },
+    {
+      "file": "portal-practice.spec.ts",
+      "title": "standalone clear unlocks the next green and survives reload without API, account, remote assets or service worker",
+      "project": "webkit",
+      "status": "passed",
+      "durationMs": 9922,
+      "report": "portal-recovery-package-results.json",
+      "annotations": []
+    },
+    {
+      "file": "portal-practice.spec.ts",
+      "title": "denied browser storage keeps a real clear and next green playable while explaining session-only progress",
+      "project": "webkit",
+      "status": "passed",
+      "durationMs": 7299,
+      "report": "portal-recovery-package-results.json",
+      "annotations": []
+    },
+    {
+      "file": "portal-practice.spec.ts",
+      "title": "malformed local progress recovers visibly and a subsequent real clear saves a usable replacement",
+      "project": "webkit",
+      "status": "passed",
+      "durationMs": 7124,
+      "report": "portal-recovery-package-results.json",
+      "annotations": []
+    },
+    {
+      "file": "portal-practice.spec.ts",
+      "title": "standalone Canvas compatibility renderer draws and clears when every WebGL context is unavailable",
+      "project": "webkit",
+      "status": "passed",
+      "durationMs": 4392,
+      "report": "portal-recovery-package-results.json",
+      "annotations": []
+    },
+    {
+      "file": "portal-practice.spec.ts",
+      "title": "360px practice controls fit, reject invalid input, cancel aim, rotate and pause without resetting a putt",
+      "project": "webkit",
+      "status": "passed",
+      "durationMs": 5869,
+      "report": "portal-recovery-package-results.json",
+      "annotations": []
+    },
+    {
+      "file": "portal-recovery-extra.spec.ts",
+      "title": "quota-exhausted storage keeps earned progress for the session and never sends it remotely",
+      "project": "chromium",
+      "status": "passed",
+      "durationMs": 5258,
+      "report": "portal-recovery-package-results.json",
+      "annotations": []
+    },
+    {
+      "file": "portal-recovery-extra.spec.ts",
+      "title": "a failed scene download gives local reload recovery without account or outbound actions",
+      "project": "chromium",
+      "status": "passed",
+      "durationMs": 5140,
+      "report": "portal-recovery-package-results.json",
+      "annotations": []
+    },
+    {
+      "file": "portal-recovery-extra.spec.ts",
+      "title": "sound mute and a suspended AudioContext recover through ordinary controls",
+      "project": "chromium",
+      "status": "passed",
+      "durationMs": 9950,
+      "report": "portal-video-audio-results.json",
+      "annotations": []
+    },
+    {
+      "file": "portal-recovery-extra.spec.ts",
+      "title": "60, 120, 144 and 165Hz synthetic animation timestamps preserve the same one-stroke score",
+      "project": "chromium",
+      "status": "passed",
+      "durationMs": 35141,
+      "report": "portal-recovery-package-results.json",
+      "annotations": []
+    },
+    {
+      "file": "portal-recovery-extra.spec.ts",
+      "title": "quota-exhausted storage keeps earned progress for the session and never sends it remotely",
+      "project": "webkit",
+      "status": "passed",
+      "durationMs": 5355,
+      "report": "portal-recovery-package-results.json",
+      "annotations": []
+    },
+    {
+      "file": "portal-recovery-extra.spec.ts",
+      "title": "a failed scene download gives local reload recovery without account or outbound actions",
+      "project": "webkit",
+      "status": "passed",
+      "durationMs": 5220,
+      "report": "portal-recovery-package-results.json",
+      "annotations": []
+    },
+    {
+      "file": "portal-recovery-extra.spec.ts",
+      "title": "sound mute and a suspended AudioContext recover through ordinary controls",
+      "project": "webkit",
+      "status": "skipped",
+      "durationMs": 1760,
+      "report": "portal-video-audio-results.json",
+      "annotations": [
+        {
+          "type": "skip",
+          "description": "This browser build exposes neither AudioContext nor webkitAudioContext; audible recovery needs another environment.",
+          "location": {
+            "file": "Q:\\Projects\\Infini-Golf\\tests\\e2e\\portal-recovery-extra.spec.ts",
+            "line": 24,
+            "column": 193
+          }
+        }
+      ]
+    },
+    {
+      "file": "portal-recovery-extra.spec.ts",
+      "title": "60, 120, 144 and 165Hz synthetic animation timestamps preserve the same one-stroke score",
+      "project": "webkit",
+      "status": "passed",
+      "durationMs": 49120,
+      "report": "portal-recovery-package-results.json",
+      "annotations": []
+    },
+    {
+      "file": "portal-video.spec.ts",
+      "title": "record silent real landscape practice gameplay",
+      "project": "chromium",
+      "status": "passed",
+      "durationMs": 32004,
+      "report": "portal-video-audio-results.json",
+      "annotations": []
+    },
+    {
+      "file": "portal-video.spec.ts",
+      "title": "record silent real portrait practice gameplay",
+      "project": "chromium",
+      "status": "failed",
+      "durationMs": 43259,
+      "report": "portal-video-audio-results.json",
+      "annotations": []
+    },
+    {
+      "file": "portal-video.spec.ts",
+      "title": "record silent real landscape practice gameplay",
+      "project": "webkit",
+      "status": "skipped",
+      "durationMs": 1,
+      "report": "portal-video-audio-results.json",
+      "annotations": [
+        {
+          "type": "skip",
+          "description": "Opt-in Chromium footage capture, not a publisher-preview check.",
+          "location": {
+            "file": "Q:\\Projects\\Infini-Golf\\tests\\e2e\\portal-video.spec.ts",
+            "line": 9,
+            "column": 8
+          }
+        }
+      ]
+    },
+    {
+      "file": "portal-video.spec.ts",
+      "title": "record silent real portrait practice gameplay",
+      "project": "webkit",
+      "status": "skipped",
+      "durationMs": 0,
+      "report": "portal-video-audio-results.json",
+      "annotations": [
+        {
+          "type": "skip",
+          "description": "Opt-in Chromium footage capture, not a publisher-preview check.",
+          "location": {
+            "file": "Q:\\Projects\\Infini-Golf\\tests\\e2e\\portal-video.spec.ts",
+            "line": 9,
+            "column": 8
+          }
+        }
+      ]
+    }
+  ],
+  "history": [
+    {
+      "file": "portal-boundaries.spec.ts",
+      "title": "all 23 allowlisted greens and hostile route/storage values stay inside the standalone boundary",
+      "project": "chromium",
+      "status": "passed",
+      "durationMs": 27920,
+      "report": "portal-expanded-candidate-results.json",
+      "annotations": []
+    },
+    {
+      "file": "portal-boundaries.spec.ts",
+      "title": "twelve actual short putts produce DNF without an unlock; a clear and replay preserve one local best",
+      "project": "chromium",
+      "status": "passed",
+      "durationMs": 24495,
+      "report": "portal-expanded-candidate-results.json",
+      "annotations": []
+    },
+    {
+      "file": "portal-boundaries.spec.ts",
+      "title": "visibility pause cancels an active aim and freezes a rolling ball until explicit resume",
+      "project": "chromium",
+      "status": "passed",
+      "durationMs": 7233,
+      "report": "portal-expanded-candidate-results.json",
+      "annotations": []
+    },
+    {
+      "file": "portal-boundaries.spec.ts",
+      "title": "mid-putt context loss retains the moving simulation and completes in Canvas",
+      "project": "chromium",
+      "status": "passed",
+      "durationMs": 4381,
+      "report": "portal-expanded-candidate-results.json",
+      "annotations": []
+    },
+    {
+      "file": "portal-boundaries.spec.ts",
+      "title": "trusted pointer shots clear the first two greens after top-down camera change",
+      "project": "chromium",
+      "status": "passed",
+      "durationMs": 11772,
+      "report": "portal-expanded-candidate-results.json",
+      "annotations": []
+    },
+    {
+      "file": "portal-boundaries.spec.ts",
+      "title": "DPR1 iframe matrix keeps all controls inside the game and a real drag never scrolls its parent",
+      "project": "chromium",
+      "status": "failed",
+      "durationMs": 14461,
+      "report": "portal-expanded-candidate-results.json",
+      "annotations": []
+    },
+    {
+      "file": "portal-boundaries.spec.ts",
+      "title": "recorded cold-cache Chromium first-putt timing under 10Mbps, 80ms latency and 4x CPU slowdown",
+      "project": "chromium",
+      "status": "passed",
+      "durationMs": 6723,
+      "report": "portal-expanded-candidate-results.json",
+      "annotations": []
+    },
+    {
+      "file": "portal-boundaries.spec.ts",
+      "title": "all 23 allowlisted greens and hostile route/storage values stay inside the standalone boundary",
+      "project": "webkit",
+      "status": "passed",
+      "durationMs": 13968,
+      "report": "portal-expanded-candidate-results.json",
+      "annotations": []
+    },
+    {
+      "file": "portal-boundaries.spec.ts",
+      "title": "twelve actual short putts produce DNF without an unlock; a clear and replay preserve one local best",
+      "project": "webkit",
+      "status": "passed",
+      "durationMs": 17541,
+      "report": "portal-expanded-candidate-results.json",
+      "annotations": []
+    },
+    {
+      "file": "portal-boundaries.spec.ts",
+      "title": "visibility pause cancels an active aim and freezes a rolling ball until explicit resume",
+      "project": "webkit",
+      "status": "passed",
+      "durationMs": 5109,
+      "report": "portal-expanded-candidate-results.json",
+      "annotations": []
+    },
+    {
+      "file": "portal-boundaries.spec.ts",
+      "title": "mid-putt context loss retains the moving simulation and completes in Canvas",
+      "project": "webkit",
+      "status": "passed",
+      "durationMs": 3795,
+      "report": "portal-expanded-candidate-results.json",
+      "annotations": []
+    },
+    {
+      "file": "portal-boundaries.spec.ts",
+      "title": "trusted pointer shots clear the first two greens after top-down camera change",
+      "project": "webkit",
+      "status": "passed",
+      "durationMs": 9173,
+      "report": "portal-expanded-candidate-results.json",
+      "annotations": []
+    },
+    {
+      "file": "portal-boundaries.spec.ts",
+      "title": "DPR1 iframe matrix keeps all controls inside the game and a real drag never scrolls its parent",
+      "project": "webkit",
+      "status": "passed",
+      "durationMs": 4536,
+      "report": "portal-expanded-candidate-results.json",
+      "annotations": []
+    },
+    {
+      "file": "portal-boundaries.spec.ts",
+      "title": "recorded cold-cache Chromium first-putt timing under 10Mbps, 80ms latency and 4x CPU slowdown",
+      "project": "webkit",
+      "status": "skipped",
+      "durationMs": 279,
+      "report": "portal-expanded-candidate-results.json",
+      "annotations": [
+        {
+          "type": "skip",
+          "description": "Network and CPU emulation are Chromium CDP measurements.",
+          "location": {
+            "file": "Q:\\Projects\\Infini-Golf\\tests\\e2e\\portal-boundaries.spec.ts",
+            "line": 90,
+            "column": 7
+          }
+        }
+      ]
+    },
+    {
+      "file": "portal-boundaries.spec.ts",
+      "title": "trusted Chromium touch clears the first two greens without page scrolling",
+      "project": "chromium",
+      "status": "passed",
+      "durationMs": 9887,
+      "report": "portal-expanded-candidate-results.json",
+      "annotations": []
+    },
+    {
+      "file": "portal-boundaries.spec.ts",
+      "title": "trusted Chromium touch clears the first two greens without page scrolling",
+      "project": "webkit",
+      "status": "skipped",
+      "durationMs": 201,
+      "report": "portal-expanded-candidate-results.json",
+      "annotations": [
+        {
+          "type": "skip",
+          "description": "Trusted touch-move dispatch is Chromium CDP, not physical-device evidence.",
+          "location": {
+            "file": "Q:\\Projects\\Infini-Golf\\tests\\e2e\\portal-boundaries.spec.ts",
+            "line": 74,
+            "column": 8
+          }
+        }
+      ]
+    },
+    {
+      "file": "portal-boundaries.spec.ts",
+      "title": "DPR1 iframe matrix keeps all controls inside the game and a real drag never scrolls its parent",
+      "project": "chromium",
+      "status": "passed",
+      "durationMs": 8804,
+      "report": "portal-recovery-package-results.json",
+      "annotations": []
+    },
+    {
+      "file": "portal-boundaries.spec.ts",
+      "title": "DPR1 iframe matrix keeps all controls inside the game and a real drag never scrolls its parent",
+      "project": "webkit",
+      "status": "passed",
+      "durationMs": 5324,
+      "report": "portal-recovery-package-results.json",
+      "annotations": []
+    },
+    {
+      "file": "portal-practice.spec.ts",
+      "title": "standalone clear unlocks the next green and survives reload without API, account, remote assets or service worker",
+      "project": "chromium",
+      "status": "passed",
+      "durationMs": 11444,
+      "report": "portal-recovery-package-results.json",
+      "annotations": []
+    },
+    {
+      "file": "portal-practice.spec.ts",
+      "title": "denied browser storage keeps a real clear and next green playable while explaining session-only progress",
+      "project": "chromium",
+      "status": "passed",
+      "durationMs": 8467,
+      "report": "portal-recovery-package-results.json",
+      "annotations": []
+    },
+    {
+      "file": "portal-practice.spec.ts",
+      "title": "malformed local progress recovers visibly and a subsequent real clear saves a usable replacement",
+      "project": "chromium",
+      "status": "passed",
+      "durationMs": 7292,
+      "report": "portal-recovery-package-results.json",
+      "annotations": []
+    },
+    {
+      "file": "portal-practice.spec.ts",
+      "title": "standalone Canvas compatibility renderer draws and clears when every WebGL context is unavailable",
+      "project": "chromium",
+      "status": "passed",
+      "durationMs": 3210,
+      "report": "portal-recovery-package-results.json",
+      "annotations": []
+    },
+    {
+      "file": "portal-practice.spec.ts",
+      "title": "360px practice controls fit, reject invalid input, cancel aim, rotate and pause without resetting a putt",
+      "project": "chromium",
+      "status": "passed",
+      "durationMs": 8513,
+      "report": "portal-recovery-package-results.json",
+      "annotations": []
+    },
+    {
+      "file": "portal-practice.spec.ts",
+      "title": "standalone clear unlocks the next green and survives reload without API, account, remote assets or service worker",
+      "project": "webkit",
+      "status": "passed",
+      "durationMs": 9922,
+      "report": "portal-recovery-package-results.json",
+      "annotations": []
+    },
+    {
+      "file": "portal-practice.spec.ts",
+      "title": "denied browser storage keeps a real clear and next green playable while explaining session-only progress",
+      "project": "webkit",
+      "status": "passed",
+      "durationMs": 7299,
+      "report": "portal-recovery-package-results.json",
+      "annotations": []
+    },
+    {
+      "file": "portal-practice.spec.ts",
+      "title": "malformed local progress recovers visibly and a subsequent real clear saves a usable replacement",
+      "project": "webkit",
+      "status": "passed",
+      "durationMs": 7124,
+      "report": "portal-recovery-package-results.json",
+      "annotations": []
+    },
+    {
+      "file": "portal-practice.spec.ts",
+      "title": "standalone Canvas compatibility renderer draws and clears when every WebGL context is unavailable",
+      "project": "webkit",
+      "status": "passed",
+      "durationMs": 4392,
+      "report": "portal-recovery-package-results.json",
+      "annotations": []
+    },
+    {
+      "file": "portal-practice.spec.ts",
+      "title": "360px practice controls fit, reject invalid input, cancel aim, rotate and pause without resetting a putt",
+      "project": "webkit",
+      "status": "passed",
+      "durationMs": 5869,
+      "report": "portal-recovery-package-results.json",
+      "annotations": []
+    },
+    {
+      "file": "portal-recovery-extra.spec.ts",
+      "title": "quota-exhausted storage keeps earned progress for the session and never sends it remotely",
+      "project": "chromium",
+      "status": "passed",
+      "durationMs": 5258,
+      "report": "portal-recovery-package-results.json",
+      "annotations": []
+    },
+    {
+      "file": "portal-recovery-extra.spec.ts",
+      "title": "a failed scene download gives local reload recovery without account or outbound actions",
+      "project": "chromium",
+      "status": "passed",
+      "durationMs": 5140,
+      "report": "portal-recovery-package-results.json",
+      "annotations": []
+    },
+    {
+      "file": "portal-recovery-extra.spec.ts",
+      "title": "sound mute and a suspended AudioContext recover through ordinary controls",
+      "project": "chromium",
+      "status": "passed",
+      "durationMs": 9580,
+      "report": "portal-recovery-package-results.json",
+      "annotations": []
+    },
+    {
+      "file": "portal-recovery-extra.spec.ts",
+      "title": "60, 120, 144 and 165Hz synthetic animation timestamps preserve the same one-stroke score",
+      "project": "chromium",
+      "status": "passed",
+      "durationMs": 35141,
+      "report": "portal-recovery-package-results.json",
+      "annotations": []
+    },
+    {
+      "file": "portal-recovery-extra.spec.ts",
+      "title": "quota-exhausted storage keeps earned progress for the session and never sends it remotely",
+      "project": "webkit",
+      "status": "passed",
+      "durationMs": 5355,
+      "report": "portal-recovery-package-results.json",
+      "annotations": []
+    },
+    {
+      "file": "portal-recovery-extra.spec.ts",
+      "title": "a failed scene download gives local reload recovery without account or outbound actions",
+      "project": "webkit",
+      "status": "passed",
+      "durationMs": 5220,
+      "report": "portal-recovery-package-results.json",
+      "annotations": []
+    },
+    {
+      "file": "portal-recovery-extra.spec.ts",
+      "title": "sound mute and a suspended AudioContext recover through ordinary controls",
+      "project": "webkit",
+      "status": "failed",
+      "durationMs": 15738,
+      "report": "portal-recovery-package-results.json",
+      "annotations": []
+    },
+    {
+      "file": "portal-recovery-extra.spec.ts",
+      "title": "60, 120, 144 and 165Hz synthetic animation timestamps preserve the same one-stroke score",
+      "project": "webkit",
+      "status": "passed",
+      "durationMs": 49120,
+      "report": "portal-recovery-package-results.json",
+      "annotations": []
+    },
+    {
+      "file": "portal-recovery-extra.spec.ts",
+      "title": "sound mute and a suspended AudioContext recover through ordinary controls",
+      "project": "chromium",
+      "status": "passed",
+      "durationMs": 9950,
+      "report": "portal-video-audio-results.json",
+      "annotations": []
+    },
+    {
+      "file": "portal-recovery-extra.spec.ts",
+      "title": "sound mute and a suspended AudioContext recover through ordinary controls",
+      "project": "webkit",
+      "status": "skipped",
+      "durationMs": 1760,
+      "report": "portal-video-audio-results.json",
+      "annotations": [
+        {
+          "type": "skip",
+          "description": "This browser build exposes neither AudioContext nor webkitAudioContext; audible recovery needs another environment.",
+          "location": {
+            "file": "Q:\\Projects\\Infini-Golf\\tests\\e2e\\portal-recovery-extra.spec.ts",
+            "line": 24,
+            "column": 193
+          }
+        }
+      ]
+    },
+    {
+      "file": "portal-video.spec.ts",
+      "title": "record silent real landscape practice gameplay",
+      "project": "chromium",
+      "status": "passed",
+      "durationMs": 32004,
+      "report": "portal-video-audio-results.json",
+      "annotations": []
+    },
+    {
+      "file": "portal-video.spec.ts",
+      "title": "record silent real portrait practice gameplay",
+      "project": "chromium",
+      "status": "failed",
+      "durationMs": 43259,
+      "report": "portal-video-audio-results.json",
+      "annotations": []
+    },
+    {
+      "file": "portal-video.spec.ts",
+      "title": "record silent real landscape practice gameplay",
+      "project": "webkit",
+      "status": "skipped",
+      "durationMs": 1,
+      "report": "portal-video-audio-results.json",
+      "annotations": [
+        {
+          "type": "skip",
+          "description": "Opt-in Chromium footage capture, not a publisher-preview check.",
+          "location": {
+            "file": "Q:\\Projects\\Infini-Golf\\tests\\e2e\\portal-video.spec.ts",
+            "line": 9,
+            "column": 8
+          }
+        }
+      ]
+    },
+    {
+      "file": "portal-video.spec.ts",
+      "title": "record silent real portrait practice gameplay",
+      "project": "webkit",
+      "status": "skipped",
+      "durationMs": 0,
+      "report": "portal-video-audio-results.json",
+      "annotations": [
+        {
+          "type": "skip",
+          "description": "Opt-in Chromium footage capture, not a publisher-preview check.",
+          "location": {
+            "file": "Q:\\Projects\\Infini-Golf\\tests\\e2e\\portal-video.spec.ts",
+            "line": 9,
+            "column": 8
+          }
+        }
+      ]
+    }
+  ],
+  "limitations": [
+    "No publisher preview or physical devices.",
+    "WebKit Windows has neither AudioContext nor webkitAudioContext; audio skipped.",
+    "Portrait full capture journey failed: second Bank on It shot not registered; explicit stroke-increment test-helper fix unrerun. Export uses successful Hello Cup and early Bank gameplay only.",
+    "Initial picker locator runner interrupted before results, then corrected without runtime change.",
+    "Initial Chromium synthetic iframe failed due to Lax preview-access cookie; isolated-context SameSite None adjustment passed."
+  ],
+  "supplementalEvidence": [
+    {
+      "id": "installed-browser-smoke",
+      "recordedAt": "2026-09-23T22:42:32.152Z",
+      "runStartedAt": "2026-09-23T22:39:59.450Z",
+      "report": "portal-installed-browsers-results.json",
+      "config": "data/browser-channels.config.ts",
+      "origin": "https://infinigolf-gewvpiwgk-joel-zacharys-projects.vercel.app",
+      "path": "/practice/nested/",
+      "archiveSha256": "d01eaa806f5d418d7d094d6667c49205826b4b2ade5167f8083c05b9031e5fff",
+      "credentialFixture": "data/portal-standalone-state.json (contents excluded)",
+      "counts": {
+        "passed": 4,
+        "browserLaunchFailed": 1,
+        "notRun": 1
+      },
+      "channels": [
+        {
+          "project": "chrome-installed",
+          "channel": "chrome",
+          "majorVersion": 153,
+          "passed": 2
+        },
+        {
+          "project": "edge-installed",
+          "channel": "msedge",
+          "majorVersion": 153,
+          "passed": 2
+        },
+        {
+          "project": "firefox",
+          "applicationExecuted": false,
+          "launchFailure": "spawn UNKNOWN",
+          "notRun": 1
+        }
+      ],
+      "cases": [
+        {
+          "file": "portal-practice.spec.ts",
+          "title": "standalone clear unlocks the next green and survives reload without API, account, remote assets or service worker",
+          "project": "chrome-installed",
+          "status": "passed",
+          "durationMs": 4435,
+          "scope": "Actual clear/unlock/reload or forced-Canvas clear in installed browser channel"
+        },
+        {
+          "file": "portal-practice.spec.ts",
+          "title": "standalone Canvas compatibility renderer draws and clears when every WebGL context is unavailable",
+          "project": "chrome-installed",
+          "status": "passed",
+          "durationMs": 2945,
+          "scope": "Actual clear/unlock/reload or forced-Canvas clear in installed browser channel"
+        },
+        {
+          "file": "portal-practice.spec.ts",
+          "title": "standalone clear unlocks the next green and survives reload without API, account, remote assets or service worker",
+          "project": "edge-installed",
+          "status": "passed",
+          "durationMs": 4546,
+          "scope": "Actual clear/unlock/reload or forced-Canvas clear in installed browser channel"
+        },
+        {
+          "file": "portal-practice.spec.ts",
+          "title": "standalone Canvas compatibility renderer draws and clears when every WebGL context is unavailable",
+          "project": "edge-installed",
+          "status": "passed",
+          "durationMs": 3093,
+          "scope": "Actual clear/unlock/reload or forced-Canvas clear in installed browser channel"
+        },
+        {
+          "file": "portal-practice.spec.ts",
+          "title": "standalone clear unlocks the next green and survives reload without API, account, remote assets or service worker",
+          "project": "firefox",
+          "status": "failed",
+          "durationMs": 2,
+          "scope": "Browser launch failed before application execution; second case not run.",
+          "error": "browserType.launch: spawn UNKNOWN",
+          "applicationExecuted": false
+        },
+        {
+          "file": "portal-practice.spec.ts",
+          "title": "standalone Canvas compatibility renderer draws and clears when every WebGL context is unavailable",
+          "project": "firefox",
+          "status": "not-run",
+          "durationMs": 0,
+          "scope": "Browser launch failed before application execution; second case not run."
+        }
+      ],
+      "limitations": [
+        "Two cases per installed Chrome/Edge channel; not a repetition of the full original suite.",
+        "Firefox failed before opening a page; no compatibility conclusion.",
+        "Original counts, cases and historical results are unchanged."
+      ]
+    }
+  ],
+  "supplements": [
+    {
+      "id": "touch-numeric-form",
+      "checkedAt": "2026-09-23T22:55:11.176Z",
+      "report": "portal-touch-numeric-results.json",
+      "counts": {
+        "passed": 2,
+        "failed": 0,
+        "skipped": 0
+      },
+      "cases": [
+        {
+          "file": "portal-boundaries.spec.ts",
+          "title": "touch numeric controls reject empty and invalid values then submit one real clear",
+          "project": "chromium",
+          "status": "passed",
+          "durationMs": 5051
+        },
+        {
+          "file": "portal-boundaries.spec.ts",
+          "title": "touch numeric controls reject empty and invalid values then submit one real clear",
+          "project": "webkit",
+          "status": "passed",
+          "durationMs": 4489
+        }
+      ],
+      "limitations": [
+        "Touch tap opens, focuses and submits; text is entered by browser automation, not a physical onscreen keyboard.",
+        "Historical functional counts and installed-browser supplement remain unchanged."
+      ]
+    }
+  ]
+}

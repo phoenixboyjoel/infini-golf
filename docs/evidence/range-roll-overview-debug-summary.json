@@ -1,0 +1,185 @@
+{
+  "preview": "infinigolf-foco6sx56-joel-zacharys-projects.vercel.app",
+  "report": "range-roll-overview-debug-browser-results.json",
+  "originalReport": "range-roll-paint-browser-results.json",
+  "originalFailureEvidence": "range-roll-overview-original/",
+  "runtimeChanges": false,
+  "assertionChanges": false,
+  "timeoutChanges": false,
+  "results": [
+    {
+      "status": "passed",
+      "durationMs": 12213,
+      "overviewClickStartedMs": 11145,
+      "overviewClickCompletedMs": 11282,
+      "overviewClickDurationMs": 137,
+      "overviewSamples": 10,
+      "overviewRects": [
+        {
+          "x": 142,
+          "y": 85.671875,
+          "width": 39,
+          "height": 39
+        }
+      ],
+      "overviewVisibility": [
+        "visible"
+      ],
+      "overviewDisabled": [
+        false
+      ],
+      "overviewHit": [
+        true
+      ],
+      "overviewEvents": [
+        {
+          "type": "phase",
+          "now": 11119,
+          "phase": "overview click"
+        },
+        {
+          "type": "pointerdown",
+          "now": 11244,
+          "phase": "overview click",
+          "button": "Overview",
+          "visibility": "visible"
+        },
+        {
+          "type": "pointerup",
+          "now": 11246,
+          "phase": "overview click",
+          "button": "Overview",
+          "visibility": "visible"
+        },
+        {
+          "type": "click",
+          "now": 11247,
+          "phase": "overview click",
+          "button": "Overview",
+          "visibility": "visible"
+        }
+      ],
+      "failures": [],
+      "run": 1,
+      "cumulativeMaxRafGapMsBeforeClick": 263
+    },
+    {
+      "status": "passed",
+      "durationMs": 11820,
+      "overviewClickStartedMs": 10938,
+      "overviewClickCompletedMs": 11074,
+      "overviewClickDurationMs": 136,
+      "overviewSamples": 12,
+      "overviewRects": [
+        {
+          "x": 142,
+          "y": 85.671875,
+          "width": 39,
+          "height": 39
+        }
+      ],
+      "overviewVisibility": [
+        "visible"
+      ],
+      "overviewDisabled": [
+        false
+      ],
+      "overviewHit": [
+        true
+      ],
+      "overviewEvents": [
+        {
+          "type": "phase",
+          "now": 10904,
+          "phase": "overview click"
+        },
+        {
+          "type": "pointerdown",
+          "now": 11031,
+          "phase": "overview click",
+          "button": "Overview",
+          "visibility": "visible"
+        },
+        {
+          "type": "pointerup",
+          "now": 11033,
+          "phase": "overview click",
+          "button": "Overview",
+          "visibility": "visible"
+        },
+        {
+          "type": "click",
+          "now": 11033,
+          "phase": "overview click",
+          "button": "Overview",
+          "visibility": "visible"
+        }
+      ],
+      "failures": [],
+      "run": 2,
+      "cumulativeMaxRafGapMsBeforeClick": 266
+    },
+    {
+      "status": "passed",
+      "durationMs": 11387,
+      "overviewClickStartedMs": 10551,
+      "overviewClickCompletedMs": 10664,
+      "overviewClickDurationMs": 113,
+      "overviewSamples": 11,
+      "overviewRects": [
+        {
+          "x": 142,
+          "y": 85.671875,
+          "width": 39,
+          "height": 39
+        }
+      ],
+      "overviewVisibility": [
+        "visible"
+      ],
+      "overviewDisabled": [
+        false
+      ],
+      "overviewHit": [
+        true
+      ],
+      "overviewEvents": [
+        {
+          "type": "phase",
+          "now": 10530,
+          "phase": "overview click"
+        },
+        {
+          "type": "pointerdown",
+          "now": 10634,
+          "phase": "overview click",
+          "button": "Overview",
+          "visibility": "visible"
+        },
+        {
+          "type": "pointerup",
+          "now": 10636,
+          "phase": "overview click",
+          "button": "Overview",
+          "visibility": "visible"
+        },
+        {
+          "type": "click",
+          "now": 10636,
+          "phase": "overview click",
+          "button": "Overview",
+          "visibility": "visible"
+        }
+      ],
+      "failures": [],
+      "run": 3,
+      "cumulativeMaxRafGapMsBeforeClick": 289
+    }
+  ],
+  "limitations": [
+    "The original 60-second timeout did not include button frame/visibility/action timing data, so its cause remains unresolved.",
+    "Three sequential successful runs do not establish that the intermittent fault is fixed or exclude concurrency-dependent browser behavior.",
+    "No force clicks, renderer changes or increased timeouts.",
+    "Diagnostic reads can change timing slightly; the original failed run had no equivalent instrumentation."
+  ]
+}

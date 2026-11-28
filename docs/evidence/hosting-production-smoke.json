@@ -1,0 +1,19 @@
+{
+  "deploymentId": "dpl_E1YbrfeWh7mxn1Xn7iJpJm3expV7",
+  "logs": "Error and 5xx queries immediately after deployment returned no entries; no sustained monitoring claim.",
+  "deploymentUrl": "https://infinigolf-qqybcznvy-joel-zacharys-projects.vercel.app",
+  "alias": "https://infinigolf.vercel.app",
+  "checkedAt": "2026-09-22T20:24:06.5062357Z",
+  "health": {
+    "ok": true,
+    "product": "infini.golf",
+    "database": "postgres",
+    "schemaVersion": 5
+  },
+  "clientAsset": "/assets/index-DL2ReTgL.js",
+  "manual": [
+    "Existing public Golfer F212 retained 25 coins and six starter parts after Save & reload.",
+    "Live Create a course opened the builder and saved a new private default draft.",
+    "Returned to the public homepage and marked the browser tab as the deliverable."
+  ]
+}

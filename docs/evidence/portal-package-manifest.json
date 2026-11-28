@@ -1,0 +1,61 @@
+{
+  "createdAt": "2026-09-30T06:23:17.3613214Z",
+  "artifact": "Infini-Golf-Portal-Practice.zip",
+  "status": "Development candidate; not submitted or approved by a publisher.",
+  "fileCount": 10,
+  "compressedBytes": 1444796,
+  "uncompressedBytes": 5209207,
+  "sha256": "90e936387bafac67782d5de001dcc9162c903e70e2d53eec2c57f36640e5f85c",
+  "files": [
+    {
+      "path": "THIRD_PARTY_NOTICES.txt",
+      "bytes": 25714,
+      "sha256": "e1aa9143d469598f83705c49152f6a5352812ba674bb7caf98bffe1b71f3757d"
+    },
+    {
+      "path": "index.html",
+      "bytes": 675,
+      "sha256": "bec562b929737fef6548f41cc9c1f54f0b19e2901f73e2b10994a13ecd6cba63"
+    },
+    {
+      "path": "assets/index-exsZSpbm.css",
+      "bytes": 12666,
+      "sha256": "fcad13b0c94ba2bc0280e57604f5e194f0bbc2932beb49b7d4e10bd4d716e5bf"
+    },
+    {
+      "path": "assets/index-BStnOdtC.js",
+      "bytes": 469395,
+      "sha256": "e8c196753cd212f501891328fdb208dc2a0d593f25ece47779acdb8eaf77c18c"
+    },
+    {
+      "path": "assets/dm-sans-latin-700-normal-DvUfVpUG.woff2",
+      "bytes": 14348,
+      "sha256": "35c5efa0e5daa52ee5c6500f5be354bf751fb65c4e49e1d6806c6eb5883e8fe9"
+    },
+    {
+      "path": "assets/dm-sans-latin-700-normal-CUSSCpQX.woff",
+      "bytes": 18504,
+      "sha256": "af422a448ac00679a8dbb13532db3616829c5a35b58d3eeea5903ce17ad2e36a"
+    },
+    {
+      "path": "assets/dm-sans-latin-400-normal-CW0RaeGs.woff2",
+      "bytes": 14200,
+      "sha256": "4ab51eb2cd7305d177187908d6397474d4520663f6c6e572feb0a64f4fa80006"
+    },
+    {
+      "path": "assets/dm-sans-latin-400-normal-BwCSEQnW.woff",
+      "bytes": 18356,
+      "sha256": "38702875fe179437d200e7ba6f7fab4d497ffe48117ef332029b2081751186ad"
+    },
+    {
+      "path": "assets/CourseScene-D_5Fph8c.js",
+      "bytes": 4634303,
+      "sha256": "702add049a20c033f8910105cf4fc6a2bf5fc4bdc6f6cc070de36ba8ef063868"
+    },
+    {
+      "path": "assets/CourseScene-DE5uQZTA.css",
+      "bytes": 1046,
+      "sha256": "eb815085d873566612e49abac1403c40123e42fbde59f1375e29c61d2f52a01e"
+    }
+  ]
+}

@@ -1,0 +1,630 @@
+{
+  "hello-cup": {
+    "physicsVersion": "rapier-deterministic-0.20.0-ig2",
+    "catalogVersion": "ig2",
+    "seed": 1,
+    "commands": [
+      {
+        "type": "shot",
+        "tick": 0,
+        "x": 431,
+        "y": -136
+      },
+      {
+        "type": "shot",
+        "tick": 338,
+        "x": -116,
+        "y": -383
+      }
+    ],
+    "endTick": 502
+  },
+  "bank-on-it": {
+    "physicsVersion": "rapier-deterministic-0.20.0-ig2",
+    "catalogVersion": "ig2",
+    "seed": 1,
+    "commands": [
+      {
+        "type": "shot",
+        "tick": 0,
+        "x": 494,
+        "y": -55
+      },
+      {
+        "type": "shot",
+        "tick": 370,
+        "x": 156,
+        "y": -886
+      }
+    ],
+    "endTick": 704
+  },
+  "sand-wishes": {
+    "physicsVersion": "rapier-deterministic-0.20.0-ig2",
+    "catalogVersion": "ig2",
+    "seed": 1,
+    "commands": [
+      {
+        "type": "shot",
+        "tick": 0,
+        "x": 749,
+        "y": -168
+      },
+      {
+        "type": "shot",
+        "tick": 211,
+        "x": -23,
+        "y": -550
+      }
+    ],
+    "endTick": 406
+  },
+  "rough-edges": {
+    "physicsVersion": "rapier-deterministic-0.20.0-ig2",
+    "catalogVersion": "ig2",
+    "seed": 1,
+    "commands": [
+      {
+        "type": "shot",
+        "tick": 0,
+        "x": 408,
+        "y": -208
+      },
+      {
+        "type": "shot",
+        "tick": 342,
+        "x": -282,
+        "y": -276
+      },
+      {
+        "type": "shot",
+        "tick": 639,
+        "x": 394,
+        "y": -69
+      }
+    ],
+    "endTick": 801
+  },
+  "waterline": {
+    "physicsVersion": "rapier-deterministic-0.20.0-ig2",
+    "catalogVersion": "ig2",
+    "seed": 1,
+    "commands": [
+      {
+        "type": "shot",
+        "tick": 0,
+        "x": 0,
+        "y": -562
+      },
+      {
+        "type": "shot",
+        "tick": 378,
+        "x": 642,
+        "y": 2
+      },
+      {
+        "type": "shot",
+        "tick": 809,
+        "x": -24,
+        "y": 499
+      }
+    ],
+    "endTick": 1024
+  },
+  "cold-feet": {
+    "physicsVersion": "rapier-deterministic-0.20.0-ig2",
+    "catalogVersion": "ig2",
+    "seed": 1,
+    "commands": [
+      {
+        "type": "shot",
+        "tick": 0,
+        "x": 646,
+        "y": -270
+      }
+    ],
+    "endTick": 486
+  },
+  "second-opinion": {
+    "physicsVersion": "rapier-deterministic-0.20.0-ig2",
+    "catalogVersion": "ig2",
+    "seed": 1,
+    "commands": [
+      {
+        "type": "shot",
+        "tick": 0,
+        "x": 0,
+        "y": -412
+      },
+      {
+        "type": "shot",
+        "tick": 310,
+        "x": 369,
+        "y": -2
+      }
+    ],
+    "endTick": 497
+  },
+  "express-lane": {
+    "physicsVersion": "rapier-deterministic-0.20.0-ig2",
+    "catalogVersion": "ig2",
+    "seed": 1,
+    "commands": [
+      {
+        "type": "shot",
+        "tick": 0,
+        "x": 0,
+        "y": -227
+      }
+    ],
+    "endTick": 258
+  },
+  "belt-and-suspenders": {
+    "physicsVersion": "rapier-deterministic-0.20.0-ig2",
+    "catalogVersion": "ig2",
+    "seed": 1,
+    "commands": [
+      {
+        "type": "shot",
+        "tick": 0,
+        "x": 49,
+        "y": -484
+      }
+    ],
+    "endTick": 159
+  },
+  "cross-breeze": {
+    "physicsVersion": "rapier-deterministic-0.20.0-ig2",
+    "catalogVersion": "ig2",
+    "seed": 1,
+    "commands": [
+      {
+        "type": "shot",
+        "tick": 0,
+        "x": -56,
+        "y": -554
+      }
+    ],
+    "endTick": 277
+  },
+  "spin-class": {
+    "physicsVersion": "rapier-deterministic-0.20.0-ig2",
+    "catalogVersion": "ig2",
+    "seed": 1,
+    "commands": [
+      {
+        "type": "shot",
+        "tick": 0,
+        "x": 377,
+        "y": -780
+      },
+      {
+        "type": "shot",
+        "tick": 456,
+        "x": -207,
+        "y": 14
+      }
+    ],
+    "endTick": 608
+  },
+  "opening-time": {
+    "physicsVersion": "rapier-deterministic-0.20.0-ig2",
+    "catalogVersion": "ig2",
+    "seed": 1,
+    "commands": [
+      {
+        "type": "shot",
+        "tick": 0,
+        "x": -643,
+        "y": -334
+      }
+    ],
+    "endTick": 246
+  },
+  "shortcut-department": {
+    "physicsVersion": "rapier-deterministic-0.20.0-ig2",
+    "catalogVersion": "ig2",
+    "seed": 1,
+    "commands": [
+      {
+        "type": "shot",
+        "tick": 0,
+        "x": 161,
+        "y": -705
+      }
+    ],
+    "endTick": 311
+  },
+  "switch-sides": {
+    "physicsVersion": "rapier-deterministic-0.20.0-ig2",
+    "catalogVersion": "ig2",
+    "seed": 1,
+    "commands": [
+      {
+        "type": "shot",
+        "tick": 0,
+        "x": 0,
+        "y": -412
+      }
+    ],
+    "endTick": 219
+  },
+  "two-ways-home": {
+    "physicsVersion": "rapier-deterministic-0.20.0-ig2",
+    "catalogVersion": "ig2",
+    "seed": 1,
+    "commands": [
+      {
+        "type": "shot",
+        "tick": 0,
+        "x": 87,
+        "y": -347
+      }
+    ],
+    "endTick": 181
+  },
+  "timing-is-everything": {
+    "physicsVersion": "rapier-deterministic-0.20.0-ig2",
+    "catalogVersion": "ig2",
+    "seed": 1,
+    "commands": [
+      {
+        "type": "shot",
+        "tick": 0,
+        "x": -509,
+        "y": -374
+      }
+    ],
+    "endTick": 339
+  },
+  "the-long-way-round": {
+    "physicsVersion": "rapier-deterministic-0.20.0-ig2",
+    "catalogVersion": "ig2",
+    "seed": 1,
+    "commands": [
+      {
+        "type": "shot",
+        "tick": 0,
+        "x": 39,
+        "y": -432
+      },
+      {
+        "type": "shot",
+        "tick": 325,
+        "x": 528,
+        "y": -19
+      }
+    ],
+    "endTick": 605
+  },
+  "box-of-tricks": {
+    "physicsVersion": "rapier-deterministic-0.20.0-ig2",
+    "catalogVersion": "ig2",
+    "seed": 1,
+    "commands": [
+      {
+        "type": "shot",
+        "tick": 0,
+        "x": 0,
+        "y": -233
+      },
+      {
+        "type": "shot",
+        "tick": 183,
+        "x": 273,
+        "y": -233
+      }
+    ],
+    "endTick": 487
+  },
+  "cap-hop": {
+    "physicsVersion": "rapier-deterministic-0.20.0-ig2",
+    "catalogVersion": "ig2",
+    "seed": 1,
+    "commands": [
+      {
+        "type": "shot",
+        "tick": 0,
+        "x": 506,
+        "y": -517
+      }
+    ],
+    "endTick": 391
+  },
+  "bottle-line": {
+    "physicsVersion": "rapier-deterministic-0.20.0-ig2",
+    "catalogVersion": "ig2",
+    "seed": 1,
+    "commands": [
+      {
+        "type": "shot",
+        "tick": 0,
+        "x": 309,
+        "y": -515
+      }
+    ],
+    "endTick": 303
+  },
+  "fizz-finale": {
+    "physicsVersion": "rapier-deterministic-0.20.0-ig2",
+    "catalogVersion": "ig2",
+    "seed": 1,
+    "commands": [
+      {
+        "type": "shot",
+        "tick": 0,
+        "x": 304,
+        "y": -354
+      }
+    ],
+    "endTick": 265
+  },
+  "stone-and-clover": {
+    "physicsVersion": "rapier-deterministic-0.20.0-ig2",
+    "catalogVersion": "ig2",
+    "seed": 1,
+    "commands": [
+      {
+        "type": "shot",
+        "tick": 0,
+        "x": 0,
+        "y": -487
+      }
+    ],
+    "endTick": 205
+  },
+  "the-quiet-path": {
+    "physicsVersion": "rapier-deterministic-0.20.0-ig2",
+    "catalogVersion": "ig2",
+    "seed": 1,
+    "commands": [
+      {
+        "type": "shot",
+        "tick": 0,
+        "x": 278,
+        "y": -575
+      }
+    ],
+    "endTick": 298
+  },
+  "garden-door": {
+    "physicsVersion": "rapier-deterministic-0.20.0-ig2",
+    "catalogVersion": "ig2",
+    "seed": 1,
+    "commands": [
+      {
+        "type": "shot",
+        "tick": 0,
+        "x": 0,
+        "y": -412
+      }
+    ],
+    "endTick": 219
+  },
+  "uphill-garden": {
+    "physicsVersion": "rapier-deterministic-0.20.0-ig2",
+    "catalogVersion": "ig2",
+    "seed": 1,
+    "commands": [
+      {
+        "type": "shot",
+        "tick": 0,
+        "x": 0,
+        "y": -670
+      }
+    ],
+    "endTick": 146
+  },
+  "skybridge": {
+    "physicsVersion": "rapier-deterministic-0.20.0-ig2",
+    "catalogVersion": "ig2",
+    "seed": 1,
+    "commands": [
+      {
+        "type": "shot",
+        "tick": 0,
+        "x": 825,
+        "y": 0
+      }
+    ],
+    "endTick": 284
+  },
+  "windmill-way": {
+    "physicsVersion": "rapier-deterministic-0.20.0-ig2",
+    "catalogVersion": "ig2",
+    "seed": 1,
+    "commands": [
+      {
+        "type": "shot",
+        "tick": 0,
+        "x": 364,
+        "y": -85
+      },
+      {
+        "type": "shot",
+        "tick": 275,
+        "x": 724,
+        "y": 88
+      }
+    ],
+    "endTick": 462
+  },
+  "loop-the-loop": {
+    "physicsVersion": "rapier-deterministic-0.20.0-ig2",
+    "catalogVersion": "ig2",
+    "seed": 1,
+    "commands": [
+      {
+        "type": "shot",
+        "tick": 0,
+        "x": 783,
+        "y": 0
+      }
+    ],
+    "endTick": 301
+  },
+  "catnap-meadows": {
+    "physicsVersion": "rapier-deterministic-0.20.0-ig2",
+    "catalogVersion": "ig2",
+    "seed": 1,
+    "commands": [
+      {
+        "type": "shot",
+        "tick": 0,
+        "x": 258,
+        "y": -301
+      },
+      {
+        "type": "shot",
+        "tick": 299,
+        "x": 738,
+        "y": 0
+      },
+      {
+        "type": "shot",
+        "tick": 839,
+        "x": 631,
+        "y": 367
+      }
+    ],
+    "endTick": 1011
+  },
+  "windmill-welcome": {
+    "physicsVersion": "rapier-deterministic-0.20.0-ig2",
+    "catalogVersion": "ig2",
+    "seed": 1,
+    "commands": [
+      {
+        "type": "shot",
+        "tick": 0,
+        "x": 204,
+        "y": -247
+      },
+      {
+        "type": "shot",
+        "tick": 245,
+        "x": 650,
+        "y": 2
+      }
+    ],
+    "endTick": 434
+  },
+  "waterfall-walk": {
+    "physicsVersion": "rapier-deterministic-0.20.0-ig2",
+    "catalogVersion": "ig2",
+    "seed": 1,
+    "commands": [
+      {
+        "type": "shot",
+        "tick": 0,
+        "x": 567,
+        "y": -759
+      },
+      {
+        "type": "shot",
+        "tick": 510,
+        "x": -375,
+        "y": -140
+      }
+    ],
+    "endTick": 741
+  },
+  "crooked-mill": {
+    "physicsVersion": "rapier-deterministic-0.20.0-ig2",
+    "catalogVersion": "ig2",
+    "seed": 1,
+    "commands": [
+      {
+        "type": "shot",
+        "tick": 0,
+        "x": 319,
+        "y": -681
+      },
+      {
+        "type": "shot",
+        "tick": 464,
+        "x": 969,
+        "y": -46
+      }
+    ],
+    "endTick": 756
+  },
+  "cascade-crossing": {
+    "physicsVersion": "rapier-deterministic-0.20.0-ig2",
+    "catalogVersion": "ig2",
+    "seed": 1,
+    "commands": [
+      {
+        "type": "shot",
+        "tick": 0,
+        "x": 834,
+        "y": -411
+      },
+      {
+        "type": "shot",
+        "tick": 792,
+        "x": -682,
+        "y": -311
+      }
+    ],
+    "endTick": 1165
+  },
+  "millpond-steps": {
+    "physicsVersion": "rapier-deterministic-0.20.0-ig2",
+    "catalogVersion": "ig2",
+    "seed": 1,
+    "commands": [
+      {
+        "type": "shot",
+        "tick": 0,
+        "x": 256,
+        "y": -274
+      },
+      {
+        "type": "shot",
+        "tick": 364,
+        "x": 952,
+        "y": 1
+      },
+      {
+        "type": "shot",
+        "tick": 805,
+        "x": 71,
+        "y": -291
+      }
+    ],
+    "endTick": 938
+  },
+  "waterfall-finale": {
+    "physicsVersion": "rapier-deterministic-0.20.0-ig2",
+    "catalogVersion": "ig2",
+    "seed": 1,
+    "commands": [
+      {
+        "type": "shot",
+        "tick": 0,
+        "x": 766,
+        "y": -212
+      },
+      {
+        "type": "shot",
+        "tick": 408,
+        "x": -747,
+        "y": -484
+      },
+      {
+        "type": "shot",
+        "tick": 860,
+        "x": 840,
+        "y": 59
+      },
+      {
+        "type": "shot",
+        "tick": 1332,
+        "x": 40,
+        "y": -418
+      }
+    ],
+    "endTick": 1506
+  }
+}

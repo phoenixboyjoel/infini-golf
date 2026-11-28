@@ -1,0 +1,341 @@
+{
+  "preview": "https://infinigolf-n9ax1839m-joel-zacharys-projects.vercel.app",
+  "deployment": "dpl_HAqxorGpPcG7SkRTsmTbfsRkK2mk",
+  "report": "docs/evidence/garden-polish-final-browser-results.json",
+  "stats": {
+    "startTime": "2026-09-30T06:13:33.722Z",
+    "duration": 196263.625,
+    "expected": 22,
+    "skipped": 0,
+    "unexpected": 0,
+    "flaky": 0
+  },
+  "cases": [
+    {
+      "title": "WebGL waterfall is visibly drawn with normal motion",
+      "project": "chromium",
+      "status": "expected",
+      "duration": 9055
+    },
+    {
+      "title": "WebGL waterfall is visibly drawn with reduced motion",
+      "project": "chromium",
+      "status": "expected",
+      "duration": 4375
+    },
+    {
+      "title": "Canvas waterfall is visibly drawn with normal motion",
+      "project": "chromium",
+      "status": "expected",
+      "duration": 2077
+    },
+    {
+      "title": "Canvas waterfall is visibly drawn with reduced motion",
+      "project": "chromium",
+      "status": "expected",
+      "duration": 2224
+    },
+    {
+      "title": "WebGL waterfall is visibly drawn with normal motion",
+      "project": "webkit",
+      "status": "expected",
+      "duration": 4601
+    },
+    {
+      "title": "WebGL waterfall is visibly drawn with reduced motion",
+      "project": "webkit",
+      "status": "expected",
+      "duration": 5218
+    },
+    {
+      "title": "Canvas waterfall is visibly drawn with normal motion",
+      "project": "webkit",
+      "status": "expected",
+      "duration": 3571
+    },
+    {
+      "title": "Canvas waterfall is visibly drawn with reduced motion",
+      "project": "webkit",
+      "status": "expected",
+      "duration": 3546
+    },
+    {
+      "title": "360px recovered Canvas notice clears the footer and real cup-skip feedback",
+      "project": "chromium",
+      "status": "expected",
+      "duration": 2683
+    },
+    {
+      "title": "360px recovered Canvas notice clears the footer and real cup-skip feedback",
+      "project": "webkit",
+      "status": "expected",
+      "duration": 3375
+    },
+    {
+      "title": "360px Canvas scenery previews and editing persist without changing the playable course",
+      "project": "chromium",
+      "status": "expected",
+      "duration": 13066
+    },
+    {
+      "title": "360px Canvas scenery previews and editing persist without changing the playable course",
+      "project": "webkit",
+      "status": "expected",
+      "duration": 23797
+    },
+    {
+      "title": "blocked WebGL still clears a real hole and opens a usable Canvas course builder",
+      "project": "chromium",
+      "status": "expected",
+      "duration": 6102
+    },
+    {
+      "title": "GPU context loss swaps to Canvas while preserving the current ball, strokes, and verified replay",
+      "project": "chromium",
+      "status": "expected",
+      "duration": 7447
+    },
+    {
+      "title": "blocked WebGL still clears a real hole and opens a usable Canvas course builder",
+      "project": "webkit",
+      "status": "expected",
+      "duration": 8308
+    },
+    {
+      "title": "GPU context loss swaps to Canvas while preserving the current ball, strokes, and verified replay",
+      "project": "webkit",
+      "status": "expected",
+      "duration": 11215
+    },
+    {
+      "title": "standalone Canvas compatibility renderer draws and clears when every WebGL context is unavailable",
+      "project": "chromium",
+      "status": "expected",
+      "duration": 4505
+    },
+    {
+      "title": "standalone Canvas compatibility renderer draws and clears when every WebGL context is unavailable",
+      "project": "webkit",
+      "status": "expected",
+      "duration": 5804
+    },
+    {
+      "title": "the old windmill code opts into the easier revision and its untimed route earns the part",
+      "project": "chromium",
+      "status": "expected",
+      "duration": 26478
+    },
+    {
+      "title": "360px compatibility view rotates and clears the relaxed windmill route",
+      "project": "chromium",
+      "status": "expected",
+      "duration": 8900
+    },
+    {
+      "title": "the old windmill code opts into the easier revision and its untimed route earns the part",
+      "project": "webkit",
+      "status": "expected",
+      "duration": 23275
+    },
+    {
+      "title": "360px compatibility view rotates and clears the relaxed windmill route",
+      "project": "webkit",
+      "status": "expected",
+      "duration": 10734
+    }
+  ],
+  "images": [
+    {
+      "title": "WebGL waterfall is visibly drawn with normal motion",
+      "project": "chromium",
+      "name": "waterfall-webgl-normal",
+      "path": "docs/evidence/garden-polish-images/final-chromium-waterfall-webgl-normal.png"
+    },
+    {
+      "title": "WebGL waterfall is visibly drawn with reduced motion",
+      "project": "chromium",
+      "name": "waterfall-webgl-reduced",
+      "path": "docs/evidence/garden-polish-images/final-chromium-waterfall-webgl-reduced.png"
+    },
+    {
+      "title": "Canvas waterfall is visibly drawn with normal motion",
+      "project": "chromium",
+      "name": "waterfall-canvas-normal",
+      "path": "docs/evidence/garden-polish-images/final-chromium-waterfall-canvas-normal.png"
+    },
+    {
+      "title": "Canvas waterfall is visibly drawn with reduced motion",
+      "project": "chromium",
+      "name": "waterfall-canvas-reduced",
+      "path": "docs/evidence/garden-polish-images/final-chromium-waterfall-canvas-reduced.png"
+    },
+    {
+      "title": "WebGL waterfall is visibly drawn with normal motion",
+      "project": "webkit",
+      "name": "waterfall-webgl-normal",
+      "path": "docs/evidence/garden-polish-images/final-webkit-waterfall-webgl-normal.png"
+    },
+    {
+      "title": "WebGL waterfall is visibly drawn with reduced motion",
+      "project": "webkit",
+      "name": "waterfall-webgl-reduced",
+      "path": "docs/evidence/garden-polish-images/final-webkit-waterfall-webgl-reduced.png"
+    },
+    {
+      "title": "Canvas waterfall is visibly drawn with normal motion",
+      "project": "webkit",
+      "name": "waterfall-canvas-normal",
+      "path": "docs/evidence/garden-polish-images/final-webkit-waterfall-canvas-normal.png"
+    },
+    {
+      "title": "Canvas waterfall is visibly drawn with reduced motion",
+      "project": "webkit",
+      "name": "waterfall-canvas-reduced",
+      "path": "docs/evidence/garden-polish-images/final-webkit-waterfall-canvas-reduced.png"
+    },
+    {
+      "title": "360px recovered Canvas notice clears the footer and real cup-skip feedback",
+      "project": "chromium",
+      "name": "garden-polish-mobile-notice-clearance",
+      "path": "docs/evidence/garden-polish-images/final-chromium-garden-polish-mobile-notice-clearance.png"
+    },
+    {
+      "title": "360px recovered Canvas notice clears the footer and real cup-skip feedback",
+      "project": "webkit",
+      "name": "garden-polish-mobile-notice-clearance",
+      "path": "docs/evidence/garden-polish-images/final-webkit-garden-polish-mobile-notice-clearance.png"
+    },
+    {
+      "title": "360px Canvas scenery previews and editing persist without changing the playable course",
+      "project": "chromium",
+      "name": "garden-polish-nearby-controls-mobile-canvas",
+      "path": "docs/evidence/garden-polish-images/final-chromium-garden-polish-nearby-controls-mobile-canvas.png"
+    },
+    {
+      "title": "360px Canvas scenery previews and editing persist without changing the playable course",
+      "project": "chromium",
+      "name": "garden-polish-scenery-library-mobile-canvas",
+      "path": "docs/evidence/garden-polish-images/final-chromium-garden-polish-scenery-library-mobile-canvas.png"
+    },
+    {
+      "title": "360px Canvas scenery previews and editing persist without changing the playable course",
+      "project": "chromium",
+      "name": "garden-polish-touch-nudges-mobile-canvas",
+      "path": "docs/evidence/garden-polish-images/final-chromium-garden-polish-touch-nudges-mobile-canvas.png"
+    },
+    {
+      "title": "360px Canvas scenery previews and editing persist without changing the playable course",
+      "project": "chromium",
+      "name": "garden-polish-custom-cottage-mobile-canvas",
+      "path": "docs/evidence/garden-polish-images/final-chromium-garden-polish-custom-cottage-mobile-canvas.png"
+    },
+    {
+      "title": "360px Canvas scenery previews and editing persist without changing the playable course",
+      "project": "chromium",
+      "name": "garden-polish-restored-selection-mobile-canvas",
+      "path": "docs/evidence/garden-polish-images/final-chromium-garden-polish-restored-selection-mobile-canvas.png"
+    },
+    {
+      "title": "360px Canvas scenery previews and editing persist without changing the playable course",
+      "project": "chromium",
+      "name": "garden-polish-custom-scenery-reopened-mobile-canvas",
+      "path": "docs/evidence/garden-polish-images/final-chromium-garden-polish-custom-scenery-reopened-mobile-canvas.png"
+    },
+    {
+      "title": "360px Canvas scenery previews and editing persist without changing the playable course",
+      "project": "webkit",
+      "name": "garden-polish-nearby-controls-mobile-canvas",
+      "path": "docs/evidence/garden-polish-images/final-webkit-garden-polish-nearby-controls-mobile-canvas.png"
+    },
+    {
+      "title": "360px Canvas scenery previews and editing persist without changing the playable course",
+      "project": "webkit",
+      "name": "garden-polish-scenery-library-mobile-canvas",
+      "path": "docs/evidence/garden-polish-images/final-webkit-garden-polish-scenery-library-mobile-canvas.png"
+    },
+    {
+      "title": "360px Canvas scenery previews and editing persist without changing the playable course",
+      "project": "webkit",
+      "name": "garden-polish-touch-nudges-mobile-canvas",
+      "path": "docs/evidence/garden-polish-images/final-webkit-garden-polish-touch-nudges-mobile-canvas.png"
+    },
+    {
+      "title": "360px Canvas scenery previews and editing persist without changing the playable course",
+      "project": "webkit",
+      "name": "garden-polish-custom-cottage-mobile-canvas",
+      "path": "docs/evidence/garden-polish-images/final-webkit-garden-polish-custom-cottage-mobile-canvas.png"
+    },
+    {
+      "title": "360px Canvas scenery previews and editing persist without changing the playable course",
+      "project": "webkit",
+      "name": "garden-polish-restored-selection-mobile-canvas",
+      "path": "docs/evidence/garden-polish-images/final-webkit-garden-polish-restored-selection-mobile-canvas.png"
+    },
+    {
+      "title": "360px Canvas scenery previews and editing persist without changing the playable course",
+      "project": "webkit",
+      "name": "garden-polish-custom-scenery-reopened-mobile-canvas",
+      "path": "docs/evidence/garden-polish-images/final-webkit-garden-polish-custom-scenery-reopened-mobile-canvas.png"
+    },
+    {
+      "title": "standalone Canvas compatibility renderer draws and clears when every WebGL context is unavailable",
+      "project": "chromium",
+      "name": "portal-canvas-clear",
+      "path": "docs/evidence/garden-polish-images/final-chromium-portal-canvas-clear.png"
+    },
+    {
+      "title": "standalone Canvas compatibility renderer draws and clears when every WebGL context is unavailable",
+      "project": "webkit",
+      "name": "portal-canvas-clear",
+      "path": "docs/evidence/garden-polish-images/final-webkit-portal-canvas-clear.png"
+    },
+    {
+      "title": "the old windmill code opts into the easier revision and its untimed route earns the part",
+      "project": "chromium",
+      "name": "windmill-relaxed-route-desktop",
+      "path": "docs/evidence/garden-polish-images/final-chromium-windmill-relaxed-route-desktop.png"
+    },
+    {
+      "title": "the old windmill code opts into the easier revision and its untimed route earns the part",
+      "project": "chromium",
+      "name": "garden-polish-final-windmill-close-0",
+      "path": "docs/evidence/garden-polish-images/final-chromium-garden-polish-final-windmill-close-0.png"
+    },
+    {
+      "title": "the old windmill code opts into the easier revision and its untimed route earns the part",
+      "project": "chromium",
+      "name": "garden-polish-final-windmill-close-180",
+      "path": "docs/evidence/garden-polish-images/final-chromium-garden-polish-final-windmill-close-180.png"
+    },
+    {
+      "title": "360px compatibility view rotates and clears the relaxed windmill route",
+      "project": "chromium",
+      "name": "windmill-relaxed-route-mobile-canvas",
+      "path": "docs/evidence/garden-polish-images/final-chromium-windmill-relaxed-route-mobile-canvas.png"
+    },
+    {
+      "title": "the old windmill code opts into the easier revision and its untimed route earns the part",
+      "project": "webkit",
+      "name": "windmill-relaxed-route-desktop",
+      "path": "docs/evidence/garden-polish-images/final-webkit-windmill-relaxed-route-desktop.png"
+    },
+    {
+      "title": "the old windmill code opts into the easier revision and its untimed route earns the part",
+      "project": "webkit",
+      "name": "garden-polish-final-windmill-close-0",
+      "path": "docs/evidence/garden-polish-images/final-webkit-garden-polish-final-windmill-close-0.png"
+    },
+    {
+      "title": "the old windmill code opts into the easier revision and its untimed route earns the part",
+      "project": "webkit",
+      "name": "garden-polish-final-windmill-close-180",
+      "path": "docs/evidence/garden-polish-images/final-webkit-garden-polish-final-windmill-close-180.png"
+    },
+    {
+      "title": "360px compatibility view rotates and clears the relaxed windmill route",
+      "project": "webkit",
+      "name": "windmill-relaxed-route-mobile-canvas",
+      "path": "docs/evidence/garden-polish-images/final-webkit-windmill-relaxed-route-mobile-canvas.png"
+    }
+  ]
+}

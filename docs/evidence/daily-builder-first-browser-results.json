@@ -1,0 +1,750 @@
+{
+  "config": {
+    "argv": [
+      "C:\\Program Files\\nodejs\\node.exe",
+      "Q:\\Projects\\Infini-Golf\\node_modules\\@playwright\\test\\cli.js",
+      "test",
+      "tests/e2e/daily-course.spec.ts",
+      "tests/e2e/daily-availability.spec.ts",
+      "tests/e2e/editor-placement.spec.ts",
+      "--project=chromium",
+      "--project=webkit",
+      "--output=test-results-daily-builder-first",
+      "--max-failures=3"
+    ],
+    "configFile": "Q:\\Projects\\Infini-Golf\\playwright.config.ts",
+    "rootDir": "Q:/Projects/Infini-Golf/tests/e2e",
+    "failOnFlakyTests": false,
+    "forbidOnly": false,
+    "fullyParallel": false,
+    "globalSetup": null,
+    "globalTeardown": null,
+    "globalTimeout": 0,
+    "grep": {},
+    "grepInvert": null,
+    "maxFailures": 3,
+    "metadata": {
+      "actualWorkers": 1
+    },
+    "preserveOutput": "always",
+    "projects": [
+      {
+        "outputDir": "Q:/Projects/Infini-Golf/test-results-daily-builder-first",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "id": "chromium",
+        "name": "chromium",
+        "testDir": "Q:/Projects/Infini-Golf/tests/e2e",
+        "testIgnore": [],
+        "testMatch": [
+          "**/*.@(spec|test).?(c|m)[jt]s?(x)"
+        ],
+        "timeout": 60000
+      },
+      {
+        "outputDir": "Q:/Projects/Infini-Golf/test-results-daily-builder-first",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "id": "firefox",
+        "name": "firefox",
+        "testDir": "Q:/Projects/Infini-Golf/tests/e2e",
+        "testIgnore": [],
+        "testMatch": [
+          "**/*.@(spec|test).?(c|m)[jt]s?(x)"
+        ],
+        "timeout": 60000
+      },
+      {
+        "outputDir": "Q:/Projects/Infini-Golf/test-results-daily-builder-first",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "id": "webkit",
+        "name": "webkit",
+        "testDir": "Q:/Projects/Infini-Golf/tests/e2e",
+        "testIgnore": [],
+        "testMatch": [
+          "**/*.@(spec|test).?(c|m)[jt]s?(x)"
+        ],
+        "timeout": 60000
+      }
+    ],
+    "quiet": false,
+    "reporter": [
+      [
+        "list",
+        null
+      ],
+      [
+        "json",
+        {
+          "outputFile": "docs/evidence/playwright-results.json"
+        }
+      ]
+    ],
+    "reportSlowTests": {
+      "max": 5,
+      "threshold": 300000
+    },
+    "shard": null,
+    "tags": [],
+    "updateSnapshots": "missing",
+    "updateSourceMethod": "patch",
+    "version": "1.63.0",
+    "workers": 1,
+    "webServer": null
+  },
+  "suites": [
+    {
+      "title": "daily-availability.spec.ts",
+      "file": "daily-availability.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [
+        {
+          "title": "Daily Course explains a service failure and retries without creating a run",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 60000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "chromium",
+              "projectName": "chromium",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 720,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-09-22T07:10:40.587Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "3c396574daa54b81aff6-061c82fca08bd8b4539b",
+          "file": "daily-availability.spec.ts",
+          "line": 5,
+          "column": 1
+        },
+        {
+          "title": "midnight countdown opens the new day and removes the stale shared date from the URL",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 60000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "chromium",
+              "projectName": "chromium",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 761,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-09-22T07:10:41.415Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "3c396574daa54b81aff6-fe10e12a2f8420f70a5e",
+          "file": "daily-availability.spec.ts",
+          "line": 12,
+          "column": 1
+        },
+        {
+          "title": "Daily Course explains a service failure and retries without creating a run",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 60000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "webkit",
+              "projectName": "webkit",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 1767,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-09-22T07:12:14.268Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "3c396574daa54b81aff6-21333944be42d8a81400",
+          "file": "daily-availability.spec.ts",
+          "line": 5,
+          "column": 1
+        },
+        {
+          "title": "midnight countdown opens the new day and removes the stale shared date from the URL",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 60000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "webkit",
+              "projectName": "webkit",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 3675,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-09-22T07:12:16.116Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "3c396574daa54b81aff6-5c0317f78851b39f1946",
+          "file": "daily-availability.spec.ts",
+          "line": 12,
+          "column": 1
+        }
+      ]
+    },
+    {
+      "title": "daily-course.spec.ts",
+      "file": "daily-course.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [
+        {
+          "title": "home exposes daily and creation, stays narrow, and defers the 3D engine until play",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 90000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "chromium",
+              "projectName": "chromium",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 1316,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-09-22T07:10:42.253Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "8ac0be0502d9e87d19de-c2f57af35bd6bd3acd5c",
+          "file": "daily-course.spec.ts",
+          "line": 18,
+          "column": 1
+        },
+        {
+          "title": "all four daily holes verify through visible controls, preserve a putt on reload, and publish a complete score",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 240000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "chromium",
+              "projectName": "chromium",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 53086,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-09-22T07:10:43.577Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "whole-course-result",
+                      "contentType": "application/json",
+                      "body": "eyJkYXRlIjoiMjAyNi0wOS0yMiIsInJ1biI6eyJpZCI6IjA3NzkyZGNmLWIxNTYtNGNiYS05MTg0LTk5ZjFhOGJmMzZkZiIsImRhdGUiOiIyMDI2LTA5LTIyIiwiY291cnNlSWQiOiJkYWlseS0yMDI2LTA5LTIyIiwic3RhdHVzIjoiY29tcGxldGVkIiwic3RhZ2UiOjQsInN0YXJ0ZWRBdCI6MTc5MDA2MTA0Mzk4MiwiZWxhcHNlZE1zIjo1MDYxNSwic3Ryb2tlcyI6MTAsInNjb3JlcyI6W3sic3RhZ2UiOjAsInN0cm9rZXMiOjIsImVsYXBzZWRNcyI6MTI2OTMsImNvbXBsZXRlZCI6dHJ1ZX0seyJzdGFnZSI6MSwic3Ryb2tlcyI6MiwiZWxhcHNlZE1zIjo3ODUzLCJjb21wbGV0ZWQiOnRydWV9LHsic3RhZ2UiOjIsInN0cm9rZXMiOjMsImVsYXBzZWRNcyI6MTMxNzAsImNvbXBsZXRlZCI6dHJ1ZX0seyJzdGFnZSI6Mywic3Ryb2tlcyI6MywiZWxhcHNlZE1zIjoxMzQ0NCwiY29tcGxldGVkIjp0cnVlfV0sInJlc2V0QXQiOiIyMDI2LTA5LTIzVDAwOjAwOjAwLjAwMFoifSwiYmVzdCI6eyJyYW5rIjoxLCJ1c2VySWQiOiI2ZDE3YTVkYS1hYmQ0LTRiY2YtYTYzYi1mOTVmNTJjZDYxMmIiLCJuYW1lIjoiR29sZmVyIDZEMTciLCJzdHJva2VzIjoxMCwiZWxhcHNlZE1zIjo1MDYxNSwiY29tcGxldGVkQXQiOiIyMDI2LTA5LTIyVDA3OjExOjM0LjU5N1oiLCJydW5JZCI6IjA3NzkyZGNmLWIxNTYtNGNiYS05MTg0LTk5ZjFhOGJmMzZkZiJ9fQ=="
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "8ac0be0502d9e87d19de-b0b5818ee0bf11502e45",
+          "file": "daily-course.spec.ts",
+          "line": 32,
+          "column": 1
+        },
+        {
+          "title": "restart retires a run and archive scorecards cannot start yesterday’s competition",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 60000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "chromium",
+              "projectName": "chromium",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 3210,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-09-22T07:11:36.678Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "8ac0be0502d9e87d19de-2970b36fa98de04b8ab2",
+          "file": "daily-course.spec.ts",
+          "line": 62,
+          "column": 1
+        },
+        {
+          "title": "home exposes daily and creation, stays narrow, and defers the 3D engine until play",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 90000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "webkit",
+              "projectName": "webkit",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 1859,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-09-22T07:12:19.879Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "8ac0be0502d9e87d19de-a976e8c1a8a20b6d09fb",
+          "file": "daily-course.spec.ts",
+          "line": 18,
+          "column": 1
+        },
+        {
+          "title": "all four daily holes verify through visible controls, preserve a putt on reload, and publish a complete score",
+          "ok": false,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 240000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "webkit",
+              "projectName": "webkit",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 0,
+                  "status": "failed",
+                  "duration": 28274,
+                  "error": {
+                    "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeEnabled\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator: getByRole('button', { name: 'Shoot', exact: true })\nExpected: enabled\nTimeout: 15000ms\nError: element(s) not found\n\nCall log:\n\u001b[2m  - Expect \"toBeEnabled\" getByRole('button', { name: 'Shoot', exact: true }) with timeout 15000ms\u001b[22m\n\u001b[2m  - waiting for getByRole('button', { name: 'Shoot', exact: true })\u001b[22m\n\u001b[2m    2 × locator resolved to <button disabled class=\"primary\">…</button>\u001b[22m\n\u001b[2m      - unexpected value \"disabled\"\u001b[22m\n",
+                    "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeEnabled\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator: getByRole('button', { name: 'Shoot', exact: true })\nExpected: enabled\nTimeout: 15000ms\nError: element(s) not found\n\nCall log:\n\u001b[2m  - Expect \"toBeEnabled\" getByRole('button', { name: 'Shoot', exact: true }) with timeout 15000ms\u001b[22m\n\u001b[2m  - waiting for getByRole('button', { name: 'Shoot', exact: true })\u001b[22m\n\u001b[2m    2 × locator resolved to <button disabled class=\"primary\">…</button>\u001b[22m\n\u001b[2m      - unexpected value \"disabled\"\u001b[22m\n\n    at putt (Q:\\Projects\\Infini-Golf\\tests\\e2e\\daily-course.spec.ts:9:67)\n    at Q:\\Projects\\Infini-Golf\\tests\\e2e\\daily-course.spec.ts:44:4",
+                    "location": {
+                      "file": "Q:\\Projects\\Infini-Golf\\tests\\e2e\\daily-course.spec.ts",
+                      "column": 67,
+                      "line": 9
+                    },
+                    "snippet": "   7 | async function putt(page:Page,command:Replay['commands'][number]){\n   8 |  if(!await page.getByLabel('Aim degrees',{exact:true}).isVisible())await page.getByRole('button',{name:'Aim controls',exact:true}).click();\n>  9 |  await expect(page.getByRole('button',{name:'Shoot',exact:true})).toBeEnabled();\n     |                                                                   ^\n  10 |  await page.getByLabel('Aim degrees',{exact:true}).fill(String(Math.atan2(command.y,command.x)*180/Math.PI));\n  11 |  await page.getByLabel('Power percent',{exact:true}).fill(String(Math.hypot(command.x,command.y)/10));\n  12 |  const previous=await page.getByTestId('strokes').innerText();"
+                  },
+                  "errors": [
+                    {
+                      "location": {
+                        "file": "Q:\\Projects\\Infini-Golf\\tests\\e2e\\daily-course.spec.ts",
+                        "column": 67,
+                        "line": 9
+                      },
+                      "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeEnabled\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator: getByRole('button', { name: 'Shoot', exact: true })\nExpected: enabled\nTimeout: 15000ms\nError: element(s) not found\n\nCall log:\n\u001b[2m  - Expect \"toBeEnabled\" getByRole('button', { name: 'Shoot', exact: true }) with timeout 15000ms\u001b[22m\n\u001b[2m  - waiting for getByRole('button', { name: 'Shoot', exact: true })\u001b[22m\n\u001b[2m    2 × locator resolved to <button disabled class=\"primary\">…</button>\u001b[22m\n\u001b[2m      - unexpected value \"disabled\"\u001b[22m\n\n\n   7 | async function putt(page:Page,command:Replay['commands'][number]){\n   8 |  if(!await page.getByLabel('Aim degrees',{exact:true}).isVisible())await page.getByRole('button',{name:'Aim controls',exact:true}).click();\n>  9 |  await expect(page.getByRole('button',{name:'Shoot',exact:true})).toBeEnabled();\n     |                                                                   ^\n  10 |  await page.getByLabel('Aim degrees',{exact:true}).fill(String(Math.atan2(command.y,command.x)*180/Math.PI));\n  11 |  await page.getByLabel('Power percent',{exact:true}).fill(String(Math.hypot(command.x,command.y)/10));\n  12 |  const previous=await page.getByTestId('strokes').innerText();\n    at putt (Q:\\Projects\\Infini-Golf\\tests\\e2e\\daily-course.spec.ts:9:67)\n    at Q:\\Projects\\Infini-Golf\\tests\\e2e\\daily-course.spec.ts:44:4"
+                    }
+                  ],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-09-22T07:12:21.746Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "screenshot",
+                      "contentType": "image/png",
+                      "path": "Q:\\Projects\\Infini-Golf\\test-results-daily-builder-first\\daily-course-all-four-dail-034e8-nd-publish-a-complete-score-webkit\\test-failed-1.png"
+                    },
+                    {
+                      "name": "error-context",
+                      "contentType": "text/markdown",
+                      "path": "Q:\\Projects\\Infini-Golf\\test-results-daily-builder-first\\daily-course-all-four-dail-034e8-nd-publish-a-complete-score-webkit\\error-context.md"
+                    },
+                    {
+                      "name": "trace",
+                      "contentType": "application/zip",
+                      "path": "Q:\\Projects\\Infini-Golf\\test-results-daily-builder-first\\daily-course-all-four-dail-034e8-nd-publish-a-complete-score-webkit\\trace.zip"
+                    }
+                  ],
+                  "errorLocation": {
+                    "file": "Q:\\Projects\\Infini-Golf\\tests\\e2e\\daily-course.spec.ts",
+                    "column": 67,
+                    "line": 9
+                  }
+                }
+              ],
+              "status": "unexpected"
+            }
+          ],
+          "id": "8ac0be0502d9e87d19de-20876bbddcfd9d491c1d",
+          "file": "daily-course.spec.ts",
+          "line": 32,
+          "column": 1
+        },
+        {
+          "title": "restart retires a run and archive scorecards cannot start yesterday’s competition",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 60000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "webkit",
+              "projectName": "webkit",
+              "results": [
+                {
+                  "workerIndex": 2,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 4691,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-09-22T07:12:50.881Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "8ac0be0502d9e87d19de-f0d1c8aec5de9502d8b0",
+          "file": "daily-course.spec.ts",
+          "line": 62,
+          "column": 1
+        }
+      ]
+    },
+    {
+      "title": "editor-placement.spec.ts",
+      "file": "editor-placement.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [
+        {
+          "title": "pick, rotate ghost, place, drag and duplicate without accidental extra parts",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 60000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "chromium",
+              "projectName": "chromium",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 16665,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-09-22T07:11:39.909Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "4fc0da98fe98ae9a392b-24f8d636f2f5db40495f",
+          "file": "editor-placement.spec.ts",
+          "line": 10,
+          "column": 1
+        },
+        {
+          "title": "a painted drag is one undo step and Escape cancels an unfinished stroke",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 60000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "chromium",
+              "projectName": "chromium",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 12149,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-09-22T07:11:56.586Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "4fc0da98fe98ae9a392b-7b2be4d7a831feca1855",
+          "file": "editor-placement.spec.ts",
+          "line": 33,
+          "column": 1
+        },
+        {
+          "title": "touch pinch cancels a pending brush stroke without stamping its first tile",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 60000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "chromium",
+              "projectName": "chromium",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 4999,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-09-22T07:12:08.747Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "4fc0da98fe98ae9a392b-7ba25b23ad7b65ffa3e2",
+          "file": "editor-placement.spec.ts",
+          "line": 45,
+          "column": 1
+        },
+        {
+          "title": "pick, rotate ghost, place, drag and duplicate without accidental extra parts",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 60000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "webkit",
+              "projectName": "webkit",
+              "results": [
+                {
+                  "workerIndex": 2,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 14320,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-09-22T07:12:55.677Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "4fc0da98fe98ae9a392b-c85ed5fd520c678f78ac",
+          "file": "editor-placement.spec.ts",
+          "line": 10,
+          "column": 1
+        },
+        {
+          "title": "a painted drag is one undo step and Escape cancels an unfinished stroke",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 60000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "webkit",
+              "projectName": "webkit",
+              "results": [
+                {
+                  "workerIndex": 2,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 10816,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-09-22T07:13:10.004Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "4fc0da98fe98ae9a392b-e1b9a90dc1972d12339d",
+          "file": "editor-placement.spec.ts",
+          "line": 33,
+          "column": 1
+        },
+        {
+          "title": "touch pinch cancels a pending brush stroke without stamping its first tile",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 60000,
+              "annotations": [
+                {
+                  "type": "skip",
+                  "description": "Native multi-touch dispatch uses Chromium CDP.",
+                  "location": {
+                    "file": "Q:\\Projects\\Infini-Golf\\tests\\e2e\\editor-placement.spec.ts",
+                    "line": 46,
+                    "column": 8
+                  }
+                }
+              ],
+              "expectedStatus": "skipped",
+              "projectId": "webkit",
+              "projectName": "webkit",
+              "results": [
+                {
+                  "workerIndex": 2,
+                  "parallelIndex": 0,
+                  "status": "skipped",
+                  "duration": 0,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-09-22T07:13:20.828Z",
+                  "annotations": [
+                    {
+                      "type": "skip",
+                      "description": "Native multi-touch dispatch uses Chromium CDP.",
+                      "location": {
+                        "file": "Q:\\Projects\\Infini-Golf\\tests\\e2e\\editor-placement.spec.ts",
+                        "line": 46,
+                        "column": 8
+                      }
+                    }
+                  ],
+                  "attachments": []
+                }
+              ],
+              "status": "skipped"
+            }
+          ],
+          "id": "4fc0da98fe98ae9a392b-4dd5949a4202d4cfe0e8",
+          "file": "editor-placement.spec.ts",
+          "line": 45,
+          "column": 1
+        }
+      ]
+    }
+  ],
+  "errors": [],
+  "stats": {
+    "startTime": "2026-09-22T07:10:39.845Z",
+    "duration": 161116.47600000002,
+    "expected": 14,
+    "skipped": 1,
+    "unexpected": 1,
+    "flaky": 0
+  }
+}

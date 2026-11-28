@@ -1,0 +1,368 @@
+{
+  "at": "2026-09-24T21:38:11.091Z",
+  "origin": "https://infini.golf",
+  "client": "/assets/index-zcRqX25b.js",
+  "checks": [
+    {
+      "path": "/",
+      "status": 200,
+      "type": "text/html; charset=utf-8",
+      "bytes": 2008
+    },
+    {
+      "path": "/club",
+      "status": 200,
+      "type": "text/html",
+      "bytes": 2294
+    },
+    {
+      "path": "/club/",
+      "status": 200,
+      "type": "text/html",
+      "bytes": 2294
+    },
+    {
+      "path": "/admin/club",
+      "status": 200,
+      "type": "text/html",
+      "bytes": 1365
+    },
+    {
+      "path": "/range",
+      "status": 200,
+      "type": "text/html",
+      "bytes": 2234
+    },
+    {
+      "path": "/range/",
+      "status": 200,
+      "type": "text/html",
+      "bytes": 2234
+    },
+    {
+      "path": "/Range",
+      "status": 200,
+      "type": "text/html",
+      "bytes": 2154
+    },
+    {
+      "path": "/RANGE/",
+      "status": 200,
+      "type": "text/html",
+      "bytes": 2156
+    },
+    {
+      "path": "/feedback",
+      "status": 200,
+      "type": "text/html",
+      "bytes": 1493
+    },
+    {
+      "path": "/admin/feedback",
+      "status": 200,
+      "type": "text/html",
+      "bytes": 1373
+    },
+    {
+      "path": "/sw.js",
+      "status": 200,
+      "type": "application/javascript; charset=utf-8",
+      "bytes": 1705
+    },
+    {
+      "path": "/assets/index-zcRqX25b.js",
+      "status": 200,
+      "type": "application/javascript; charset=utf-8",
+      "bytes": 373296
+    },
+    {
+      "path": "/assets/CourseScene-unXhsCNz.js",
+      "status": 200,
+      "type": "application/javascript; charset=utf-8",
+      "bytes": 94584
+    },
+    {
+      "path": "/assets/DrivingRange-B5T2Dk8Y.css",
+      "status": 200,
+      "type": "text/css; charset=utf-8",
+      "bytes": 14285
+    },
+    {
+      "path": "/assets/DrivingRange-Bfc1-9Hv.js",
+      "status": 200,
+      "type": "application/javascript; charset=utf-8",
+      "bytes": 50494
+    },
+    {
+      "path": "/assets/geometry-BE4KA2jc.js",
+      "status": 200,
+      "type": "application/javascript; charset=utf-8",
+      "bytes": 2800453
+    },
+    {
+      "path": "/",
+      "status": 200,
+      "type": "text/html; charset=utf-8",
+      "bytes": 2008
+    },
+    {
+      "path": "/api/health",
+      "status": 200,
+      "type": "application/json; charset=utf-8",
+      "bytes": 75
+    },
+    {
+      "path": "/api/session",
+      "status": 200,
+      "type": "application/json; charset=utf-8",
+      "bytes": 283
+    },
+    {
+      "path": "/api/saved-courses",
+      "status": 401,
+      "type": "application/json; charset=utf-8",
+      "bytes": 114
+    },
+    {
+      "path": "/api/saved-courses",
+      "status": 200,
+      "type": "application/json; charset=utf-8",
+      "bytes": 74
+    },
+    {
+      "path": "/api/saved-courses",
+      "status": 409,
+      "type": "application/json; charset=utf-8",
+      "bytes": 78
+    },
+    {
+      "path": "/api/admin/feedback",
+      "status": 401,
+      "type": "application/json; charset=utf-8",
+      "bytes": 114
+    },
+    {
+      "path": "/api/admin/feedback",
+      "status": 403,
+      "type": "application/json; charset=utf-8",
+      "bytes": 59
+    },
+    {
+      "path": "/api/admin/club",
+      "status": 401,
+      "type": "application/json; charset=utf-8",
+      "bytes": 114
+    },
+    {
+      "path": "/api/admin/club",
+      "status": 403,
+      "type": "application/json; charset=utf-8",
+      "bytes": 51
+    },
+    {
+      "path": "/api/club",
+      "status": 200,
+      "type": "application/json; charset=utf-8",
+      "bytes": 166
+    },
+    {
+      "path": "/art/infini-golf-landscape.png",
+      "status": 200,
+      "type": "image/png",
+      "bytes": 1725190
+    },
+    {
+      "path": "/art/infini-golf-portrait.png",
+      "status": 200,
+      "type": "image/png",
+      "bytes": 2209322
+    },
+    {
+      "path": "/art/infini-golf-square.png",
+      "status": 200,
+      "type": "image/png",
+      "bytes": 1853410
+    },
+    {
+      "path": "/club/?message=not-a-preview",
+      "status": 200,
+      "type": "text/html",
+      "bytes": 2294
+    },
+    {
+      "path": "/api/holes/hello-cup/share?v=1",
+      "status": 200,
+      "type": "application/json; charset=utf-8",
+      "bytes": 72
+    },
+    {
+      "path": "/api/links/resolve/75GJGTX",
+      "status": 200,
+      "type": "application/json; charset=utf-8",
+      "bytes": 44
+    },
+    {
+      "path": "/75GJGTX",
+      "status": 200,
+      "type": "text/html",
+      "bytes": 2236
+    },
+    {
+      "path": "/75gjgtx/",
+      "status": 200,
+      "type": "text/html",
+      "bytes": 2236
+    },
+    {
+      "path": "/api/holes/hello-cup/share?v=2",
+      "status": 200,
+      "type": "application/json; charset=utf-8",
+      "bytes": 72
+    },
+    {
+      "path": "/api/links/resolve/4H32ZMA",
+      "status": 200,
+      "type": "application/json; charset=utf-8",
+      "bytes": 44
+    },
+    {
+      "path": "/4H32ZMA",
+      "status": 200,
+      "type": "text/html",
+      "bytes": 2236
+    },
+    {
+      "path": "/4h32zma/",
+      "status": 200,
+      "type": "text/html",
+      "bytes": 2236
+    },
+    {
+      "path": "/api/holes/hello-cup/recommendations?v=2",
+      "status": 200,
+      "type": "application/json; charset=utf-8",
+      "bytes": 8534
+    },
+    {
+      "path": "/api/holes/bank-on-it?v=2",
+      "status": 200,
+      "type": "application/json; charset=utf-8",
+      "bytes": 2882
+    },
+    {
+      "path": "/api/holes/sand-wishes?v=2",
+      "status": 200,
+      "type": "application/json; charset=utf-8",
+      "bytes": 2788
+    },
+    {
+      "path": "/api/holes/rough-edges?v=2",
+      "status": 200,
+      "type": "application/json; charset=utf-8",
+      "bytes": 2751
+    },
+    {
+      "path": "/api/holes/hello-cup/recommendations?v=99999",
+      "status": 404,
+      "type": "application/json; charset=utf-8",
+      "bytes": 49
+    },
+    {
+      "path": "/api/holes/hello-cup/recommendations",
+      "status": 400,
+      "type": "application/json; charset=utf-8",
+      "bytes": 59
+    },
+    {
+      "path": "/api/daily",
+      "status": 200,
+      "type": "application/json; charset=utf-8",
+      "bytes": 16989
+    },
+    {
+      "path": "/share-images/home.png",
+      "status": 200,
+      "type": "image/png",
+      "bytes": 48813
+    },
+    {
+      "path": "/share-images/range.png",
+      "status": 200,
+      "type": "image/png",
+      "bytes": 52935
+    },
+    {
+      "path": "/share-images/holes/hello-cup.png?v=2",
+      "status": 200,
+      "type": "image/png",
+      "bytes": 48170
+    },
+    {
+      "path": "/share-images/daily.png?date=2026-09-24",
+      "status": 200,
+      "type": "image/png",
+      "bytes": 63945
+    },
+    {
+      "path": "/portal",
+      "status": 308,
+      "type": "text/plain",
+      "bytes": 15
+    },
+    {
+      "path": "/portal/",
+      "status": 200,
+      "type": "text/html; charset=utf-8",
+      "bytes": 675
+    },
+    {
+      "path": "/portal/assets/index-BF9ozo6r.js",
+      "status": 200,
+      "type": "application/javascript; charset=utf-8",
+      "bytes": 327454
+    },
+    {
+      "path": "/portal/assets/index-DFNPaExl.css",
+      "status": 200,
+      "type": "text/css; charset=utf-8",
+      "bytes": 12487
+    }
+  ],
+  "rangeAssets": [
+    "/sw.js",
+    "/assets/index-zcRqX25b.js",
+    "/assets/CourseScene-unXhsCNz.js",
+    "/assets/DrivingRange-B5T2Dk8Y.css",
+    "/assets/DrivingRange-Bfc1-9Hv.js",
+    "/assets/geometry-BE4KA2jc.js"
+  ],
+  "health": {
+    "ok": true,
+    "product": "infini.golf",
+    "database": "postgres",
+    "schemaVersion": 8
+  },
+  "savedCourses": {
+    "freshGuestEmpty": true,
+    "privateNoStore": true,
+    "staleIdentityRejected": true,
+    "limit": 100
+  },
+  "club": {
+    "guestRead": true,
+    "guestCanPost": false,
+    "messageCount": 0,
+    "peopleCount": 0
+  },
+  "recommendations": {
+    "count": 3,
+    "first": "bank-on-it",
+    "exactSnapshots": true,
+    "sourceVersionChecked": true
+  },
+  "aliases": [
+    "https://infinigolf.vercel.app/",
+    "https://infinigolf.vercel.app/range"
+  ],
+  "mainSHA256": "a4b2fa24e28245525ddc6c2c4fe36fc6fddff0dab761a7bce688629775766a93"
+}

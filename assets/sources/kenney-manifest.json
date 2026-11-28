@@ -1,0 +1,212 @@
+{
+  "sources": {
+    "nature": "https://kenney.nl/assets/nature-kit",
+    "minigolf": "https://kenney.nl/assets/minigolf-kit"
+  },
+  "models": [
+    {
+      "pack": "nature",
+      "name": "tree_oak",
+      "triangles": 196,
+      "materials": 1,
+      "sourceSha256": "1a1dba69f49a454492db2413110e0867dc6dc3d5fe412d2499047625c93a3c06",
+      "originalBounds": {
+        "min": [
+          -0.3202768862247467,
+          0,
+          -0.36982399225234985
+        ],
+        "max": [
+          0.3202770948410034,
+          1.2262400388717651,
+          0.36982399225234985
+        ]
+      },
+      "license": "CC0-1.0"
+    },
+    {
+      "pack": "nature",
+      "name": "tree_detailed",
+      "triangles": 402,
+      "materials": 1,
+      "sourceSha256": "0a67913edf811aabb1c2f54b671c0626eb7c17e6818536484f34d4444030a9c7",
+      "originalBounds": {
+        "min": [
+          -0.4146324098110199,
+          0,
+          -0.3894664943218231
+        ],
+        "max": [
+          0.43248260021209717,
+          1.3324170112609863,
+          0.3721359968185425
+        ]
+      },
+      "license": "CC0-1.0"
+    },
+    {
+      "pack": "nature",
+      "name": "tree_pineRoundC",
+      "triangles": 206,
+      "materials": 1,
+      "sourceSha256": "b88eeab1d9fe9a53c5bf948f607dd4f1f56312eb1927427e22b325ba86440f76",
+      "originalBounds": {
+        "min": [
+          -0.24019210040569305,
+          0,
+          -0.2773500084877014
+        ],
+        "max": [
+          0.24019210040569305,
+          1.2528530359268188,
+          0.2773500084877014
+        ]
+      },
+      "license": "CC0-1.0"
+    },
+    {
+      "pack": "nature",
+      "name": "plant_bushDetailed",
+      "triangles": 104,
+      "materials": 1,
+      "sourceSha256": "f657029e99a52f6933389c8d445699d352102990af574cfe190f4ec746de0b7d",
+      "originalBounds": {
+        "min": [
+          -0.30127188563346863,
+          0,
+          -0.30127188563346863
+        ],
+        "max": [
+          0.30127188563346863,
+          0.3604108989238739,
+          0.30127188563346863
+        ]
+      },
+      "license": "CC0-1.0"
+    },
+    {
+      "pack": "nature",
+      "name": "flower_redA",
+      "triangles": 76,
+      "materials": 1,
+      "sourceSha256": "50bcfeb7b6f8c361bc7e61ce55dfd0cc61ad95073351026476207b0db93c3121",
+      "originalBounds": {
+        "min": [
+          -0.054563019424676895,
+          0,
+          -0.09052953124046326
+        ],
+        "max": [
+          0.10453449934720993,
+          0.29249998927116394,
+          0.09052953124046326
+        ]
+      },
+      "license": "CC0-1.0"
+    },
+    {
+      "pack": "nature",
+      "name": "flower_yellowB",
+      "triangles": 154,
+      "materials": 1,
+      "sourceSha256": "3a9e9c5cbc05d33882bb48d1fccd650b88809d13b4884010e81a0099a304a86f",
+      "originalBounds": {
+        "min": [
+          -0.07860767096281052,
+          0,
+          -0.11958979815244675
+        ],
+        "max": [
+          0.12872689962387085,
+          0.15850000083446503,
+          0.11958979815244675
+        ]
+      },
+      "license": "CC0-1.0"
+    },
+    {
+      "pack": "nature",
+      "name": "flower_purpleA",
+      "triangles": 76,
+      "materials": 1,
+      "sourceSha256": "039c21db5a505edeb9d889077436b5f18055ae28b58ad89795b016ee29981479",
+      "originalBounds": {
+        "min": [
+          -0.054563019424676895,
+          0,
+          -0.09052953124046326
+        ],
+        "max": [
+          0.10453449934720993,
+          0.24250000715255737,
+          0.09052953124046326
+        ]
+      },
+      "license": "CC0-1.0"
+    },
+    {
+      "pack": "nature",
+      "name": "mushroom_redGroup",
+      "triangles": 144,
+      "materials": 1,
+      "sourceSha256": "926c3ec642195e4599ed09832c19624cabf5a9cc187e077667cad305de8ac50f",
+      "originalBounds": {
+        "min": [
+          -0.13330160081386566,
+          0,
+          -0.14218300580978394
+        ],
+        "max": [
+          0.13632939755916595,
+          0.2504880130290985,
+          0.11201360076665878
+        ]
+      },
+      "license": "CC0-1.0"
+    },
+    {
+      "pack": "nature",
+      "name": "rock_largeC",
+      "triangles": 72,
+      "materials": 1,
+      "sourceSha256": "e96d6790800163ab57547538b0500821693ea9c5d99a9664ab45e56390366c70",
+      "originalBounds": {
+        "min": [
+          -0.5322049260139465,
+          0,
+          -0.5078309774398804
+        ],
+        "max": [
+          0.5322049260139465,
+          0.3211120069026947,
+          0.5078309774398804
+        ]
+      },
+      "license": "CC0-1.0"
+    },
+    {
+      "pack": "minigolf",
+      "name": "structure-windmill",
+      "triangles": 346,
+      "materials": 1,
+      "sourceSha256": "a628ecf6726af02df7233abd644ad942943d07a9775864ea2077af02c4747a04",
+      "originalBounds": {
+        "min": [
+          -0.6022195219993591,
+          0,
+          -0.4916197955608368
+        ],
+        "max": [
+          0.6022195219993591,
+          1.495540976524353,
+          0.44995999336242676
+        ]
+      },
+      "license": "CC0-1.0"
+    }
+  ],
+  "totalTriangles": 1776,
+  "jsonBytes": 212188,
+  "gzipBytes": 20881,
+  "runtimeTextureRequests": 0
+}

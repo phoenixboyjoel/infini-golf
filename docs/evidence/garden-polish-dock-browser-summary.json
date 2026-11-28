@@ -1,0 +1,141 @@
+{
+  "preview": "https://infinigolf-o9uke7b3v-joel-zacharys-projects.vercel.app",
+  "deployment": "dpl_2J7VA7NuwpHh999DqMXaTP9nE8KC",
+  "report": "docs/evidence/garden-polish-dock-browser-results.json",
+  "stats": {
+    "startTime": "2026-09-30T06:20:14.523Z",
+    "duration": 30554.761000000002,
+    "expected": 4,
+    "skipped": 0,
+    "unexpected": 0,
+    "flaky": 0
+  },
+  "images": [
+    {
+      "title": "360px recovered Canvas notice clears the footer and real cup-skip feedback",
+      "project": "chromium",
+      "path": "docs/evidence/garden-polish-images/dock-chromium-garden-polish-mobile-notice-clearance.png"
+    },
+    {
+      "title": "360px recovered Canvas notice clears the footer and real cup-skip feedback",
+      "project": "webkit",
+      "path": "docs/evidence/garden-polish-images/dock-webkit-garden-polish-mobile-notice-clearance.png"
+    },
+    {
+      "title": "360px compatibility view rotates and clears the relaxed windmill route",
+      "project": "chromium",
+      "path": "docs/evidence/garden-polish-images/dock-chromium-windmill-relaxed-route-mobile-canvas.png"
+    },
+    {
+      "title": "360px compatibility view rotates and clears the relaxed windmill route",
+      "project": "webkit",
+      "path": "docs/evidence/garden-polish-images/dock-webkit-windmill-relaxed-route-mobile-canvas.png"
+    }
+  ],
+  "layouts": [
+    {
+      "project": "chromium",
+      "host": {
+        "top": 269.1875,
+        "bottom": 516.1875,
+        "left": 13,
+        "right": 347,
+        "height": 247
+      },
+      "caption": {
+        "top": 283.1875,
+        "bottom": 291.1875,
+        "left": 31,
+        "right": 102.0625,
+        "height": 8
+      },
+      "notice": {
+        "top": 403.40625,
+        "bottom": 450.1875,
+        "left": 25,
+        "right": 263,
+        "height": 46.78125
+      },
+      "actions": {
+        "top": 467.1875,
+        "bottom": 505.1875,
+        "left": 142.53125,
+        "right": 339,
+        "height": 38
+      },
+      "credit": {
+        "top": 486.1875,
+        "bottom": 500.1875,
+        "left": 28,
+        "right": 102.390625,
+        "height": 14
+      },
+      "dock": {
+        "top": 340.6875,
+        "bottom": 444.6875,
+        "left": 275,
+        "right": 339,
+        "height": 104
+      },
+      "cup": {
+        "top": 363.1875,
+        "bottom": 395.1875,
+        "left": 69.453125,
+        "right": 290.546875,
+        "height": 32
+      }
+    },
+    {
+      "project": "webkit",
+      "host": {
+        "top": 156.1875,
+        "bottom": 403.1875,
+        "left": 13,
+        "right": 347,
+        "height": 247
+      },
+      "caption": {
+        "top": 170.1875,
+        "bottom": 178.1875,
+        "left": 31,
+        "right": 102.0625,
+        "height": 8
+      },
+      "notice": {
+        "top": 290.40625,
+        "bottom": 337.1875,
+        "left": 25,
+        "right": 263,
+        "height": 46.78125
+      },
+      "actions": {
+        "top": 354.1875,
+        "bottom": 392.1875,
+        "left": 142.53125,
+        "right": 339,
+        "height": 38
+      },
+      "credit": {
+        "top": 373.1875,
+        "bottom": 387.1875,
+        "left": 28,
+        "right": 102.390625,
+        "height": 14
+      },
+      "dock": {
+        "top": 227.6875,
+        "bottom": 331.6875,
+        "left": 275,
+        "right": 339,
+        "height": 104
+      },
+      "cup": {
+        "top": 250.1875,
+        "bottom": 282.1875,
+        "left": 69.5,
+        "right": 290.59375,
+        "height": 32
+      }
+    }
+  ]
+}

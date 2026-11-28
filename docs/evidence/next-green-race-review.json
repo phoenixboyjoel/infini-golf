@@ -1,0 +1,11 @@
+{
+  "date": "2026-09-24",
+  "finding": "A pending exact-version next-green read outlived opening Share or Inspect. Its later success closed the overlay and replaced the verified result.",
+  "beforeFixPreview": "https://infinigolf-cmzo7k7dm-joel-zacharys-projects.vercel.app",
+  "reproductionReport": "next-green-race-before-fix-browser-results.json",
+  "observed": "The cancellation regression timed out after25s because the pending GET was not aborted. Its retained page snapshot had Bank on It,0/12 strokes, instead of the verified Hello Cup result and Share dialog.",
+  "secondaryHarnessError": "Cleanup called unroute after the timed-out page was closed. This is secondary to the missing cancellation; it does not explain the observed navigation.",
+  "repair": "Root passes active overlay state; NextGreen cancels the selected request, guards late results against current overlay state, and never opens automatically when the overlay closes.",
+  "finalPreview": "https://infinigolf-rk6wq9u0t-joel-zacharys-projects.vercel.app",
+  "verificationReport": "next-green-final-browser-results.json"
+}

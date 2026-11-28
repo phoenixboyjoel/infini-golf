@@ -1,0 +1,61 @@
+{
+  "at": "2026-09-23T00:12:18.775Z",
+  "origin": "https://infini.golf",
+  "client": "/assets/index-BLkOSgSN.js",
+  "checks": [
+    {
+      "path": "/",
+      "status": 200,
+      "cache": "public, max-age=0, must-revalidate",
+      "robots": null
+    },
+    {
+      "path": "/feedback",
+      "status": 200,
+      "cache": "private, no-store",
+      "robots": "noindex, nofollow"
+    },
+    {
+      "path": "/admin/feedback",
+      "status": 200,
+      "cache": "private, no-store",
+      "robots": "noindex, nofollow"
+    },
+    {
+      "path": "/api/health",
+      "status": 200,
+      "cache": "private, no-store",
+      "robots": null
+    },
+    {
+      "path": "/api/admin/feedback",
+      "status": 401,
+      "cache": "private, no-store",
+      "robots": "noindex, nofollow"
+    },
+    {
+      "path": "/api/session",
+      "status": 200,
+      "cache": "private, no-store",
+      "robots": null
+    },
+    {
+      "path": "/api/admin/feedback",
+      "status": 403,
+      "cache": "private, no-store",
+      "robots": "noindex, nofollow"
+    },
+    {
+      "path": "/api/feedback",
+      "status": 200,
+      "cache": "private, no-store",
+      "robots": null
+    }
+  ],
+  "health": {
+    "ok": true,
+    "product": "infini.golf",
+    "database": "postgres",
+    "schemaVersion": 6
+  }
+}

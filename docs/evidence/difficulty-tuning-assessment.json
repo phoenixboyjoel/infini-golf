@@ -1,0 +1,369 @@
+{
+  "method": "Each authored shot independently perturbed by -2,-1,0,+1,+2 degrees and -4,-2,0,+2,+4 percentage points of power, from its exact replay prefix. Recovery means zero penalties and stop within 1.25m of the nominal stop. This is local sensitivity, not player completion probability.",
+  "rows": [
+    {
+      "id": "spin-class",
+      "version": 2,
+      "stages": [
+        {
+          "shot": 1,
+          "recoveries": 21,
+          "clears": 1,
+          "penalties": 0,
+          "of": 25,
+          "nominalStop": {
+            "x": 5.740087509155273,
+            "y": 2.3825650215148926
+          }
+        },
+        {
+          "shot": 2,
+          "recoveries": 25,
+          "clears": 15,
+          "penalties": 0,
+          "of": 25,
+          "nominalStop": {
+            "x": 4,
+            "y": 2.5
+          }
+        }
+      ]
+    },
+    {
+      "id": "opening-time",
+      "version": 2,
+      "stages": [
+        {
+          "shot": 1,
+          "recoveries": 17,
+          "clears": 14,
+          "penalties": 0,
+          "of": 25,
+          "nominalStop": {
+            "x": 5.5,
+            "y": 2.5
+          }
+        }
+      ]
+    },
+    {
+      "id": "timing-is-everything",
+      "version": 2,
+      "stages": [
+        {
+          "shot": 1,
+          "recoveries": 22,
+          "clears": 6,
+          "penalties": 0,
+          "of": 25,
+          "nominalStop": {
+            "x": 4,
+            "y": 1.7000000476837158
+          }
+        }
+      ]
+    },
+    {
+      "id": "the-long-way-round",
+      "version": 2,
+      "stages": [
+        {
+          "shot": 1,
+          "recoveries": 15,
+          "clears": 0,
+          "penalties": 0,
+          "of": 25,
+          "nominalStop": {
+            "x": 2.4959239959716797,
+            "y": 2.0067386627197266
+          }
+        },
+        {
+          "shot": 2,
+          "recoveries": 22,
+          "clears": 8,
+          "penalties": 0,
+          "of": 25,
+          "nominalStop": {
+            "x": 8,
+            "y": 2.5
+          }
+        }
+      ]
+    },
+    {
+      "id": "box-of-tricks",
+      "version": 2,
+      "stages": [
+        {
+          "shot": 1,
+          "recoveries": 25,
+          "clears": 0,
+          "penalties": 0,
+          "of": 25,
+          "nominalStop": {
+            "x": 3,
+            "y": 5.9129638671875
+          }
+        },
+        {
+          "shot": 2,
+          "recoveries": 20,
+          "clears": 18,
+          "penalties": 0,
+          "of": 25,
+          "nominalStop": {
+            "x": 7,
+            "y": 2.5
+          }
+        }
+      ]
+    },
+    {
+      "id": "skybridge",
+      "version": 1,
+      "stages": [
+        {
+          "shot": 1,
+          "recoveries": 13,
+          "clears": 6,
+          "penalties": 12,
+          "of": 25,
+          "nominalStop": {
+            "x": 13.5,
+            "y": 5
+          }
+        }
+      ]
+    },
+    {
+      "id": "windmill-way",
+      "version": 1,
+      "stages": [
+        {
+          "shot": 1,
+          "recoveries": 25,
+          "clears": 0,
+          "penalties": 0,
+          "of": 25,
+          "nominalStop": {
+            "x": 5.840119361877441,
+            "y": 4.22441291809082
+          }
+        },
+        {
+          "shot": 2,
+          "recoveries": 25,
+          "clears": 14,
+          "penalties": 0,
+          "of": 25,
+          "nominalStop": {
+            "x": 9.300000190734863,
+            "y": 5
+          }
+        }
+      ]
+    },
+    {
+      "id": "loop-the-loop",
+      "version": 1,
+      "stages": [
+        {
+          "shot": 1,
+          "recoveries": 15,
+          "clears": 10,
+          "penalties": 0,
+          "of": 25,
+          "nominalStop": {
+            "x": 10.5,
+            "y": 5
+          }
+        }
+      ]
+    },
+    {
+      "id": "catnap-meadows",
+      "version": 1,
+      "stages": [
+        {
+          "shot": 1,
+          "recoveries": 25,
+          "clears": 0,
+          "penalties": 0,
+          "of": 25,
+          "nominalStop": {
+            "x": 5.997528076171875,
+            "y": 3.5029125213623047
+          }
+        },
+        {
+          "shot": 2,
+          "recoveries": 15,
+          "clears": 0,
+          "penalties": 0,
+          "of": 25,
+          "nominalStop": {
+            "x": 21.985549926757812,
+            "y": 3.5029125213623047
+          }
+        },
+        {
+          "shot": 3,
+          "recoveries": 25,
+          "clears": 16,
+          "penalties": 0,
+          "of": 25,
+          "nominalStop": {
+            "x": 28,
+            "y": 7
+          }
+        }
+      ]
+    },
+    {
+      "id": "crooked-mill",
+      "version": 1,
+      "stages": [
+        {
+          "shot": 1,
+          "recoveries": 25,
+          "clears": 0,
+          "penalties": 0,
+          "of": 25,
+          "nominalStop": {
+            "x": 5.21901798248291,
+            "y": 5.365530014038086
+          }
+        },
+        {
+          "shot": 2,
+          "recoveries": 1,
+          "clears": 1,
+          "penalties": 0,
+          "of": 25,
+          "nominalStop": {
+            "x": 11.800000190734863,
+            "y": 9.300000190734863
+          }
+        }
+      ]
+    },
+    {
+      "id": "cascade-crossing",
+      "version": 1,
+      "stages": [
+        {
+          "shot": 1,
+          "recoveries": 1,
+          "clears": 0,
+          "penalties": 11,
+          "of": 25,
+          "nominalStop": {
+            "x": 11.960551261901855,
+            "y": 8.964385986328125
+          }
+        },
+        {
+          "shot": 2,
+          "recoveries": 21,
+          "clears": 14,
+          "penalties": 0,
+          "of": 25,
+          "nominalStop": {
+            "x": 3,
+            "y": 2.5
+          }
+        }
+      ]
+    },
+    {
+      "id": "millpond-steps",
+      "version": 1,
+      "stages": [
+        {
+          "shot": 1,
+          "recoveries": 25,
+          "clears": 0,
+          "penalties": 0,
+          "of": 25,
+          "nominalStop": {
+            "x": 5.31273889541626,
+            "y": 5.489482879638672
+          }
+        },
+        {
+          "shot": 2,
+          "recoveries": 15,
+          "clears": 0,
+          "penalties": 0,
+          "of": 25,
+          "nominalStop": {
+            "x": 12.38626480102539,
+            "y": 5.509479522705078
+          }
+        },
+        {
+          "shot": 3,
+          "recoveries": 25,
+          "clears": 20,
+          "penalties": 0,
+          "of": 25,
+          "nominalStop": {
+            "x": 13,
+            "y": 3
+          }
+        }
+      ]
+    },
+    {
+      "id": "waterfall-finale",
+      "version": 1,
+      "stages": [
+        {
+          "shot": 1,
+          "recoveries": 23,
+          "clears": 0,
+          "penalties": 0,
+          "of": 25,
+          "nominalStop": {
+            "x": 17.987030029296875,
+            "y": 13.486213684082031
+          }
+        },
+        {
+          "shot": 2,
+          "recoveries": 13,
+          "clears": 0,
+          "penalties": 10,
+          "of": 25,
+          "nominalStop": {
+            "x": 4.864492893218994,
+            "y": 6.919612884521484
+          }
+        },
+        {
+          "shot": 3,
+          "recoveries": 13,
+          "clears": 0,
+          "penalties": 3,
+          "of": 25,
+          "nominalStop": {
+            "x": 17.941316604614258,
+            "y": 6.2238359451293945
+          }
+        },
+        {
+          "shot": 4,
+          "recoveries": 25,
+          "clears": 20,
+          "penalties": 0,
+          "of": 25,
+          "nominalStop": {
+            "x": 18.5,
+            "y": 2.5
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+node_modules
+data
+.git
+.env*
+!.env.example
+docs/evidence
+test-results*
+playwright-report
+reference-input
+Create_Golf_Astra_Max_Package
+fixtures
+*.zip
+*.log

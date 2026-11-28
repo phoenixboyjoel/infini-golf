@@ -1,0 +1,60 @@
+{
+  "waterfall-walk": {
+    "physicsVersion": "rapier-deterministic-0.20.0-ig2",
+    "catalogVersion": "ig2",
+    "seed": 1,
+    "commands": [
+      {
+        "type": "shot",
+        "tick": 0,
+        "x": 93,
+        "y": -350
+      },
+      {
+        "type": "shot",
+        "tick": 275,
+        "x": 255,
+        "y": 2
+      },
+      {
+        "type": "shot",
+        "tick": 474,
+        "x": -225,
+        "y": -268
+      }
+    ],
+    "endTick": 641
+  },
+  "cascade-crossing": {
+    "physicsVersion": "rapier-deterministic-0.20.0-ig2",
+    "catalogVersion": "ig2",
+    "seed": 1,
+    "commands": [
+      {
+        "type": "shot",
+        "tick": 0,
+        "x": 0,
+        "y": -340
+      },
+      {
+        "type": "shot",
+        "tick": 234,
+        "x": 625,
+        "y": 0
+      },
+      {
+        "type": "shot",
+        "tick": 661,
+        "x": -536,
+        "y": -153
+      },
+      {
+        "type": "shot",
+        "tick": 1073,
+        "x": -41,
+        "y": -348
+      }
+    ],
+    "endTick": 1249
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "preview": "infinigolf-jq4enxb1u-joel-zacharys-projects.vercel.app",
+  "scope": "Three controlled registration cases; real lazy range assets and UI; synthetic ServiceWorker events. Not an installed-old-worker reproduction.",
+  "report": "range-roll-update-final-debug-browser-results.json",
+  "result": {"engine":"webkit","workers":1,"passed":3,"failed":0,"durationSeconds":9.1},
+  "originalFailure": {"report":"range-roll-final-browser-results.json","case":"controlled update stays hidden during aiming and a paused shot, then preserves the pending basket through a safe homepage reload","phase":"initial direct range, before a synthetic update offer","observed":"Opening Meadow Range remained visible at the unchanged 15-second heading assertion.","cause":"Unresolved: the original failure did not capture request timings or synthetic registration diagnostics."},
+  "focusedEvidence": {"initialRangeScriptStatus":200,"initialRangeScriptMs":44,"initialRangeStylesheetStatus":200,"initialRangeStylesheetMs":28,"initialReadyMs":407,"pendingRequestsAtEnd":0,"pageErrors":0,"assetFailuresDuringInitialLoad":0},
+  "changes": ["Sanitized network and resource timings, pending requests, errors and registration checkpoints on every controlled case.","Explicit initial-load and post-reload steps identify which transition failed."],
+  "unchanged": ["Application runtime","15-second assertion timeout","Functional test assertions"],
+  "limitations": ["A successful focused run does not diagnose the earlier stall or establish that it is fixed.","Network delay, stylesheet/module loading and browser execution cannot be distinguished retrospectively from the old snapshot."],
+  "state": "All browser processes for this diagnostic run stopped. Temporary private storage-state copy removed. No production writes or runtime deployment."
+}

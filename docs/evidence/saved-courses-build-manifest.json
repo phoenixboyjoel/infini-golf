@@ -1,0 +1,108 @@
+{
+  "at": "2026-09-24T05:22:16.555Z",
+  "schema": 8,
+  "postgresMigration": 4,
+  "preview": "https://infinigolf-h6ba2eqi6-joel-zacharys-projects.vercel.app",
+  "files": [
+    {
+      "path": "packages/shared/src/index.ts",
+      "bytes": 12528,
+      "sha256": "ce45b88731386cb343b2b61110287f29f32df5d6a5651ec67ec4ce113702609f"
+    },
+    {
+      "path": "apps/web/src/saved-courses.tsx",
+      "bytes": 6106,
+      "sha256": "3716f7263e4f146414b282d40d87aaa75cd708d39763659263d2ceba9b8202dd"
+    },
+    {
+      "path": "apps/web/src/SavedCourses.tsx",
+      "bytes": 4066,
+      "sha256": "5407b63ce801e90b228956a47256264ab44ac847003e0b8d794a5f9081085be6"
+    },
+    {
+      "path": "apps/web/src/saved-courses.css",
+      "bytes": 5243,
+      "sha256": "d2f56defdf5765da9f4e9084866d188f61d70724ffa3ddf85ec28070c46861bf"
+    },
+    {
+      "path": "apps/web/src/App.tsx",
+      "bytes": 57774,
+      "sha256": "3cc2a84f8f07f3551c1551503dbd20972f5cf2a8bac96186e6e886a203c75679"
+    },
+    {
+      "path": "apps/web/src/Discovery.tsx",
+      "bytes": 16442,
+      "sha256": "a414d451be3c05cf1e91620619a322eddcc0c09713b4709229ec4fa027e23aaa"
+    },
+    {
+      "path": "apps/web/src/CourseOverview.tsx",
+      "bytes": 4754,
+      "sha256": "3a59b00afc60e56bbb0b0abf0e2ce87e548ecd7252274eac4db85c85d60b2653"
+    },
+    {
+      "path": "apps/server/src/saved-courses.ts",
+      "bytes": 5153,
+      "sha256": "207969fa4229ea614772fc95ebbacee1804184564cd77b98d63cc9c084894586"
+    },
+    {
+      "path": "apps/server/src/app.ts",
+      "bytes": 6853,
+      "sha256": "48ec6b541aea0f42f6f141611bb90fdceb7493bfefa46ceb2a847f3b21c86dfb"
+    },
+    {
+      "path": "apps/server/src/sqlite-schema.ts",
+      "bytes": 14807,
+      "sha256": "ded14090e8bfd7dbd739b6a59c137632d66d3228c287c1373cb9563eec7f2607"
+    },
+    {
+      "path": "apps/server/src/postgres-schema.ts",
+      "bytes": 27007,
+      "sha256": "4b93d480c1455b4e968d3a05413a0e275cef30ecdb571fae62dff0758044b04b"
+    },
+    {
+      "path": "apps/server/src/postgres.ts",
+      "bytes": 5228,
+      "sha256": "3591781cabf7085af73268f4807656c62d0c02911d94513c792f883cea23dd3b"
+    },
+    {
+      "path": "tests/server-saved-courses.test.ts",
+      "bytes": 20364,
+      "sha256": "7e79fd83e06760f7dbf085bce172834aece43472f426840b58c52038bfd29a9b"
+    },
+    {
+      "path": "tests/feedback.test.ts",
+      "bytes": 17334,
+      "sha256": "ada68922da25fd4287c479f94ead30820b8aa6e4a98048001140478fc1f57c52"
+    },
+    {
+      "path": "tests/server-club.test.ts",
+      "bytes": 24945,
+      "sha256": "7f8129593eec0c6bf982c8850cd6c39986832e9d72d84f4039367ee0377d6915"
+    },
+    {
+      "path": "tests/e2e/saved-courses.spec.ts",
+      "bytes": 16148,
+      "sha256": "8eddf05f6f89001d19a8e9d24dd25cdaed8e82f88098e62a423091b9c1bf2c1c"
+    },
+    {
+      "path": "dist/web/index.html",
+      "bytes": 1936,
+      "sha256": "4d79fe560a4519bac8aa00405da83355d67f053f9e5d7cf514f6d480e215c218"
+    },
+    {
+      "path": "dist/web/assets/index-B6XmujZC.css",
+      "bytes": 67466,
+      "sha256": "7debe077a7cf2d3cd17460fc91727cb59c0572e02ae6e52d7347ae5a25c34361"
+    },
+    {
+      "path": "dist/web/assets/index-B8DiPkso.js",
+      "bytes": 420320,
+      "sha256": "23239dfcfbeffeeb7508daeb88cfcd388380a9351b86d94f6ae1b5d014beceb9"
+    },
+    {
+      "path": ".vercel/output/functions/game.func/handler.mjs",
+      "bytes": 2470059,
+      "sha256": "410fd8ccf00ab9230fde75f5c26c1491d03b72ce70c3a137b72249fc6002c4a7"
+    }
+  ]
+}

@@ -1,0 +1,539 @@
+{
+  "config": {
+    "argv": [
+      "C:\\Program Files\\nodejs\\node.exe",
+      "Q:\\Projects\\Infini-Golf\\node_modules\\@playwright\\test\\cli.js",
+      "test",
+      "tests/e2e/mode-reload.spec.ts",
+      "tests/e2e/daily-unavailable.spec.ts",
+      "--project=chromium",
+      "--project=webkit",
+      "--grep",
+      "daily|archive entry",
+      "--reporter=list,json",
+      "--output=test-results-infini-daily"
+    ],
+    "configFile": "Q:\\Projects\\Infini-Golf\\playwright.config.ts",
+    "rootDir": "Q:/Projects/Infini-Golf/tests/e2e",
+    "failOnFlakyTests": false,
+    "forbidOnly": false,
+    "fullyParallel": false,
+    "globalSetup": null,
+    "globalTeardown": null,
+    "globalTimeout": 0,
+    "grep": {},
+    "grepInvert": null,
+    "maxFailures": 0,
+    "metadata": {
+      "actualWorkers": 1
+    },
+    "preserveOutput": "always",
+    "projects": [
+      {
+        "outputDir": "Q:/Projects/Infini-Golf/test-results-infini-daily",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "id": "chromium",
+        "name": "chromium",
+        "testDir": "Q:/Projects/Infini-Golf/tests/e2e",
+        "testIgnore": [],
+        "testMatch": [
+          "**/*.@(spec|test).?(c|m)[jt]s?(x)"
+        ],
+        "timeout": 60000
+      },
+      {
+        "outputDir": "Q:/Projects/Infini-Golf/test-results-infini-daily",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "id": "firefox",
+        "name": "firefox",
+        "testDir": "Q:/Projects/Infini-Golf/tests/e2e",
+        "testIgnore": [],
+        "testMatch": [
+          "**/*.@(spec|test).?(c|m)[jt]s?(x)"
+        ],
+        "timeout": 60000
+      },
+      {
+        "outputDir": "Q:/Projects/Infini-Golf/test-results-infini-daily",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "id": "webkit",
+        "name": "webkit",
+        "testDir": "Q:/Projects/Infini-Golf/tests/e2e",
+        "testIgnore": [],
+        "testMatch": [
+          "**/*.@(spec|test).?(c|m)[jt]s?(x)"
+        ],
+        "timeout": 60000
+      }
+    ],
+    "quiet": false,
+    "reporter": [
+      [
+        "list"
+      ],
+      [
+        "json"
+      ]
+    ],
+    "reportSlowTests": {
+      "max": 5,
+      "threshold": 300000
+    },
+    "shard": null,
+    "tags": [],
+    "updateSnapshots": "missing",
+    "updateSourceMethod": "patch",
+    "version": "1.63.0",
+    "workers": 1,
+    "webServer": null
+  },
+  "suites": [
+    {
+      "title": "daily-unavailable.spec.ts",
+      "file": "daily-unavailable.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [
+        {
+          "title": "a removed archive entry stays disabled while the real current daily remains playable",
+          "ok": false,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 60000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "chromium",
+              "projectName": "chromium",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "failed",
+                  "duration": 526,
+                  "error": {
+                    "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator: locator('.gm-daily-art').getByRole('img')\nExpected: visible\nError: strict mode violation: locator('.gm-daily-art').getByRole('img') resolved to 2 elements:\n    1) <svg width=\"18\" height=\"18\" fill=\"none\" stroke-width=\"2\" viewBox=\"0 0 24 24\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" xmlns=\"http://www.w3.org/2000/svg\" class=\"lucide lucide-calendar-days\">…</svg> aka locator('.lucide.lucide-calendar-days')\n    2) <svg class=\"hole-thumb\" viewBox=\"-1 -1 10 12\" aria-label=\"Express Lane course preview\">…</svg> aka getByRole('img', { name: 'Express Lane course preview' })\n\nCall log:\n\u001b[2m  - Expect \"toBeVisible\" locator('.gm-daily-art').getByRole('img') with timeout 15000ms\u001b[22m\n\u001b[2m  - waiting for locator('.gm-daily-art').getByRole('img')\u001b[22m\n",
+                    "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator: locator('.gm-daily-art').getByRole('img')\nExpected: visible\nError: strict mode violation: locator('.gm-daily-art').getByRole('img') resolved to 2 elements:\n    1) <svg width=\"18\" height=\"18\" fill=\"none\" stroke-width=\"2\" viewBox=\"0 0 24 24\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" xmlns=\"http://www.w3.org/2000/svg\" class=\"lucide lucide-calendar-days\">…</svg> aka locator('.lucide.lucide-calendar-days')\n    2) <svg class=\"hole-thumb\" viewBox=\"-1 -1 10 12\" aria-label=\"Express Lane course preview\">…</svg> aka getByRole('img', { name: 'Express Lane course preview' })\n\nCall log:\n\u001b[2m  - Expect \"toBeVisible\" locator('.gm-daily-art').getByRole('img') with timeout 15000ms\u001b[22m\n\u001b[2m  - waiting for locator('.gm-daily-art').getByRole('img')\u001b[22m\n\n    at Q:\\Projects\\Infini-Golf\\tests\\e2e\\daily-unavailable.spec.ts:22:63",
+                    "location": {
+                      "file": "Q:\\Projects\\Infini-Golf\\tests\\e2e\\daily-unavailable.spec.ts",
+                      "column": 63,
+                      "line": 22
+                    },
+                    "snippet": "  20 |  await expect(page.locator('.gm-archive-list button').first()).toContainText('Unavailable course');\n  21 |  await expect(page.getByRole('button',{name:'Take today’s putt',exact:true})).toBeEnabled();\n> 22 |  await expect(page.locator('.gm-daily-art').getByRole('img')).toBeVisible();\n     |                                                               ^\n  23 |  const started=page.waitForResponse(r=>r.url().endsWith('/api/attempts/start')&&r.request().method()==='POST');\n  24 |  await page.getByRole('button',{name:'Take today’s putt',exact:true}).click();\n  25 |  const ticket=await started;expect(ticket.ok()).toBe(true);"
+                  },
+                  "errors": [
+                    {
+                      "location": {
+                        "file": "Q:\\Projects\\Infini-Golf\\tests\\e2e\\daily-unavailable.spec.ts",
+                        "column": 63,
+                        "line": 22
+                      },
+                      "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator: locator('.gm-daily-art').getByRole('img')\nExpected: visible\nError: strict mode violation: locator('.gm-daily-art').getByRole('img') resolved to 2 elements:\n    1) <svg width=\"18\" height=\"18\" fill=\"none\" stroke-width=\"2\" viewBox=\"0 0 24 24\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" xmlns=\"http://www.w3.org/2000/svg\" class=\"lucide lucide-calendar-days\">…</svg> aka locator('.lucide.lucide-calendar-days')\n    2) <svg class=\"hole-thumb\" viewBox=\"-1 -1 10 12\" aria-label=\"Express Lane course preview\">…</svg> aka getByRole('img', { name: 'Express Lane course preview' })\n\nCall log:\n\u001b[2m  - Expect \"toBeVisible\" locator('.gm-daily-art').getByRole('img') with timeout 15000ms\u001b[22m\n\u001b[2m  - waiting for locator('.gm-daily-art').getByRole('img')\u001b[22m\n\n\n  20 |  await expect(page.locator('.gm-archive-list button').first()).toContainText('Unavailable course');\n  21 |  await expect(page.getByRole('button',{name:'Take today’s putt',exact:true})).toBeEnabled();\n> 22 |  await expect(page.locator('.gm-daily-art').getByRole('img')).toBeVisible();\n     |                                                               ^\n  23 |  const started=page.waitForResponse(r=>r.url().endsWith('/api/attempts/start')&&r.request().method()==='POST');\n  24 |  await page.getByRole('button',{name:'Take today’s putt',exact:true}).click();\n  25 |  const ticket=await started;expect(ticket.ok()).toBe(true);\n    at Q:\\Projects\\Infini-Golf\\tests\\e2e\\daily-unavailable.spec.ts:22:63"
+                    }
+                  ],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-09-22T05:12:24.188Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "screenshot",
+                      "contentType": "image/png",
+                      "path": "Q:\\Projects\\Infini-Golf\\test-results-infini-daily\\daily-unavailable-a-remove-1bb51-rent-daily-remains-playable-chromium\\test-failed-1.png"
+                    },
+                    {
+                      "name": "error-context",
+                      "contentType": "text/markdown",
+                      "path": "Q:\\Projects\\Infini-Golf\\test-results-infini-daily\\daily-unavailable-a-remove-1bb51-rent-daily-remains-playable-chromium\\error-context.md"
+                    },
+                    {
+                      "name": "trace",
+                      "contentType": "application/zip",
+                      "path": "Q:\\Projects\\Infini-Golf\\test-results-infini-daily\\daily-unavailable-a-remove-1bb51-rent-daily-remains-playable-chromium\\trace.zip"
+                    }
+                  ],
+                  "errorLocation": {
+                    "file": "Q:\\Projects\\Infini-Golf\\tests\\e2e\\daily-unavailable.spec.ts",
+                    "column": 63,
+                    "line": 22
+                  }
+                }
+              ],
+              "status": "unexpected"
+            }
+          ],
+          "id": "b416f42f22642f96c794-d8811e5240517b596bcd",
+          "file": "daily-unavailable.spec.ts",
+          "line": 7,
+          "column": 1
+        },
+        {
+          "title": "an unavailable current daily exposes no course geometry and permits an available archive",
+          "ok": false,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 60000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "chromium",
+              "projectName": "chromium",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 0,
+                  "status": "failed",
+                  "duration": 15771,
+                  "error": {
+                    "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoHaveCount\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator:  locator('.gm-daily-art').getByRole('img')\nExpected: \u001b[32m0\u001b[39m\nReceived: \u001b[31m1\u001b[39m\nTimeout:  15000ms\n\nCall log:\n\u001b[2m  - Expect \"toHaveCount\" locator('.gm-daily-art').getByRole('img') with timeout 15000ms\u001b[22m\n\u001b[2m  - waiting for locator('.gm-daily-art').getByRole('img')\u001b[22m\n\u001b[2m    33 × locator resolved to 1 element\u001b[22m\n\u001b[2m       - unexpected value \"1\"\u001b[22m\n",
+                    "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoHaveCount\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator:  locator('.gm-daily-art').getByRole('img')\nExpected: \u001b[32m0\u001b[39m\nReceived: \u001b[31m1\u001b[39m\nTimeout:  15000ms\n\nCall log:\n\u001b[2m  - Expect \"toHaveCount\" locator('.gm-daily-art').getByRole('img') with timeout 15000ms\u001b[22m\n\u001b[2m  - waiting for locator('.gm-daily-art').getByRole('img')\u001b[22m\n\u001b[2m    33 × locator resolved to 1 element\u001b[22m\n\u001b[2m       - unexpected value \"1\"\u001b[22m\n\n    at Q:\\Projects\\Infini-Golf\\tests\\e2e\\daily-unavailable.spec.ts:43:63",
+                    "location": {
+                      "file": "Q:\\Projects\\Infini-Golf\\tests\\e2e\\daily-unavailable.spec.ts",
+                      "column": 63,
+                      "line": 43
+                    },
+                    "snippet": "  41 |  await expect(page.getByRole('heading',{name:'This green is unavailable.',exact:true})).toBeVisible();\n  42 |  await expect(page.getByRole('button',{name:'Course unavailable',exact:true})).toBeDisabled();\n> 43 |  await expect(page.locator('.gm-daily-art').getByRole('img')).toHaveCount(0);\n     |                                                               ^\n  44 |  await expect(page.getByRole('button',{name:'Share this daily',exact:true})).toHaveCount(0);\n  45 |  expect(attempted).toEqual([]);\n  46 |  const availableIndex=original!.archive.findIndex(entry=>entry.available);"
+                  },
+                  "errors": [
+                    {
+                      "location": {
+                        "file": "Q:\\Projects\\Infini-Golf\\tests\\e2e\\daily-unavailable.spec.ts",
+                        "column": 63,
+                        "line": 43
+                      },
+                      "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoHaveCount\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator:  locator('.gm-daily-art').getByRole('img')\nExpected: \u001b[32m0\u001b[39m\nReceived: \u001b[31m1\u001b[39m\nTimeout:  15000ms\n\nCall log:\n\u001b[2m  - Expect \"toHaveCount\" locator('.gm-daily-art').getByRole('img') with timeout 15000ms\u001b[22m\n\u001b[2m  - waiting for locator('.gm-daily-art').getByRole('img')\u001b[22m\n\u001b[2m    33 × locator resolved to 1 element\u001b[22m\n\u001b[2m       - unexpected value \"1\"\u001b[22m\n\n\n  41 |  await expect(page.getByRole('heading',{name:'This green is unavailable.',exact:true})).toBeVisible();\n  42 |  await expect(page.getByRole('button',{name:'Course unavailable',exact:true})).toBeDisabled();\n> 43 |  await expect(page.locator('.gm-daily-art').getByRole('img')).toHaveCount(0);\n     |                                                               ^\n  44 |  await expect(page.getByRole('button',{name:'Share this daily',exact:true})).toHaveCount(0);\n  45 |  expect(attempted).toEqual([]);\n  46 |  const availableIndex=original!.archive.findIndex(entry=>entry.available);\n    at Q:\\Projects\\Infini-Golf\\tests\\e2e\\daily-unavailable.spec.ts:43:63"
+                    }
+                  ],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-09-22T05:12:25.262Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "screenshot",
+                      "contentType": "image/png",
+                      "path": "Q:\\Projects\\Infini-Golf\\test-results-infini-daily\\daily-unavailable-an-unava-6546c-ermits-an-available-archive-chromium\\test-failed-1.png"
+                    },
+                    {
+                      "name": "error-context",
+                      "contentType": "text/markdown",
+                      "path": "Q:\\Projects\\Infini-Golf\\test-results-infini-daily\\daily-unavailable-an-unava-6546c-ermits-an-available-archive-chromium\\error-context.md"
+                    },
+                    {
+                      "name": "trace",
+                      "contentType": "application/zip",
+                      "path": "Q:\\Projects\\Infini-Golf\\test-results-infini-daily\\daily-unavailable-an-unava-6546c-ermits-an-available-archive-chromium\\trace.zip"
+                    }
+                  ],
+                  "errorLocation": {
+                    "file": "Q:\\Projects\\Infini-Golf\\tests\\e2e\\daily-unavailable.spec.ts",
+                    "column": 63,
+                    "line": 43
+                  }
+                }
+              ],
+              "status": "unexpected"
+            }
+          ],
+          "id": "b416f42f22642f96c794-27c4734302ca155ba2ee",
+          "file": "daily-unavailable.spec.ts",
+          "line": 32,
+          "column": 1
+        },
+        {
+          "title": "a removed archive entry stays disabled while the real current daily remains playable",
+          "ok": false,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 60000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "webkit",
+              "projectName": "webkit",
+              "results": [
+                {
+                  "workerIndex": 3,
+                  "parallelIndex": 0,
+                  "status": "failed",
+                  "duration": 4478,
+                  "error": {
+                    "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator: locator('.gm-daily-art').getByRole('img')\nExpected: visible\nError: strict mode violation: locator('.gm-daily-art').getByRole('img') resolved to 2 elements:\n    1) <svg width=\"18\" height=\"18\" fill=\"none\" stroke-width=\"2\" viewBox=\"0 0 24 24\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" xmlns=\"http://www.w3.org/2000/svg\" class=\"lucide lucide-calendar-days\">…</svg> aka locator('.lucide.lucide-calendar-days')\n    2) <svg class=\"hole-thumb\" viewBox=\"-1 -1 10 12\" aria-label=\"Express Lane course preview\">…</svg> aka getByRole('img', { name: 'Express Lane course preview' })\n\nCall log:\n\u001b[2m  - Expect \"toBeVisible\" locator('.gm-daily-art').getByRole('img') with timeout 15000ms\u001b[22m\n\u001b[2m  - waiting for locator('.gm-daily-art').getByRole('img')\u001b[22m\n",
+                    "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator: locator('.gm-daily-art').getByRole('img')\nExpected: visible\nError: strict mode violation: locator('.gm-daily-art').getByRole('img') resolved to 2 elements:\n    1) <svg width=\"18\" height=\"18\" fill=\"none\" stroke-width=\"2\" viewBox=\"0 0 24 24\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" xmlns=\"http://www.w3.org/2000/svg\" class=\"lucide lucide-calendar-days\">…</svg> aka locator('.lucide.lucide-calendar-days')\n    2) <svg class=\"hole-thumb\" viewBox=\"-1 -1 10 12\" aria-label=\"Express Lane course preview\">…</svg> aka getByRole('img', { name: 'Express Lane course preview' })\n\nCall log:\n\u001b[2m  - Expect \"toBeVisible\" locator('.gm-daily-art').getByRole('img') with timeout 15000ms\u001b[22m\n\u001b[2m  - waiting for locator('.gm-daily-art').getByRole('img')\u001b[22m\n\n    at Q:\\Projects\\Infini-Golf\\tests\\e2e\\daily-unavailable.spec.ts:22:63",
+                    "location": {
+                      "file": "Q:\\Projects\\Infini-Golf\\tests\\e2e\\daily-unavailable.spec.ts",
+                      "column": 63,
+                      "line": 22
+                    },
+                    "snippet": "  20 |  await expect(page.locator('.gm-archive-list button').first()).toContainText('Unavailable course');\n  21 |  await expect(page.getByRole('button',{name:'Take today’s putt',exact:true})).toBeEnabled();\n> 22 |  await expect(page.locator('.gm-daily-art').getByRole('img',{name:/course preview/})).toBeVisible();\n     |                                                               ^\n  23 |  const started=page.waitForResponse(r=>r.url().endsWith('/api/attempts/start')&&r.request().method()==='POST');\n  24 |  await page.getByRole('button',{name:'Take today’s putt',exact:true}).click();\n  25 |  const ticket=await started;expect(ticket.ok()).toBe(true);"
+                  },
+                  "errors": [
+                    {
+                      "location": {
+                        "file": "Q:\\Projects\\Infini-Golf\\tests\\e2e\\daily-unavailable.spec.ts",
+                        "column": 63,
+                        "line": 22
+                      },
+                      "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator: locator('.gm-daily-art').getByRole('img')\nExpected: visible\nError: strict mode violation: locator('.gm-daily-art').getByRole('img') resolved to 2 elements:\n    1) <svg width=\"18\" height=\"18\" fill=\"none\" stroke-width=\"2\" viewBox=\"0 0 24 24\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" xmlns=\"http://www.w3.org/2000/svg\" class=\"lucide lucide-calendar-days\">…</svg> aka locator('.lucide.lucide-calendar-days')\n    2) <svg class=\"hole-thumb\" viewBox=\"-1 -1 10 12\" aria-label=\"Express Lane course preview\">…</svg> aka getByRole('img', { name: 'Express Lane course preview' })\n\nCall log:\n\u001b[2m  - Expect \"toBeVisible\" locator('.gm-daily-art').getByRole('img') with timeout 15000ms\u001b[22m\n\u001b[2m  - waiting for locator('.gm-daily-art').getByRole('img')\u001b[22m\n\n\n  20 |  await expect(page.locator('.gm-archive-list button').first()).toContainText('Unavailable course');\n  21 |  await expect(page.getByRole('button',{name:'Take today’s putt',exact:true})).toBeEnabled();\n> 22 |  await expect(page.locator('.gm-daily-art').getByRole('img',{name:/course preview/})).toBeVisible();\n     |                                                               ^\n  23 |  const started=page.waitForResponse(r=>r.url().endsWith('/api/attempts/start')&&r.request().method()==='POST');\n  24 |  await page.getByRole('button',{name:'Take today’s putt',exact:true}).click();\n  25 |  const ticket=await started;expect(ticket.ok()).toBe(true);\n    at Q:\\Projects\\Infini-Golf\\tests\\e2e\\daily-unavailable.spec.ts:22:63"
+                    }
+                  ],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-09-22T05:14:00.520Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "screenshot",
+                      "contentType": "image/png",
+                      "path": "Q:\\Projects\\Infini-Golf\\test-results-infini-daily\\daily-unavailable-a-remove-1bb51-rent-daily-remains-playable-webkit\\test-failed-1.png"
+                    },
+                    {
+                      "name": "error-context",
+                      "contentType": "text/markdown",
+                      "path": "Q:\\Projects\\Infini-Golf\\test-results-infini-daily\\daily-unavailable-a-remove-1bb51-rent-daily-remains-playable-webkit\\error-context.md"
+                    },
+                    {
+                      "name": "trace",
+                      "contentType": "application/zip",
+                      "path": "Q:\\Projects\\Infini-Golf\\test-results-infini-daily\\daily-unavailable-a-remove-1bb51-rent-daily-remains-playable-webkit\\trace.zip"
+                    }
+                  ],
+                  "errorLocation": {
+                    "file": "Q:\\Projects\\Infini-Golf\\tests\\e2e\\daily-unavailable.spec.ts",
+                    "column": 63,
+                    "line": 22
+                  }
+                }
+              ],
+              "status": "unexpected"
+            }
+          ],
+          "id": "b416f42f22642f96c794-a265c157de951a83c370",
+          "file": "daily-unavailable.spec.ts",
+          "line": 7,
+          "column": 1
+        },
+        {
+          "title": "an unavailable current daily exposes no course geometry and permits an available archive",
+          "ok": false,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 60000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "webkit",
+              "projectName": "webkit",
+              "results": [
+                {
+                  "workerIndex": 4,
+                  "parallelIndex": 0,
+                  "status": "failed",
+                  "duration": 19129,
+                  "error": {
+                    "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoHaveCount\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator:  locator('.gm-daily-art').getByRole('img')\nExpected: \u001b[32m0\u001b[39m\nReceived: \u001b[31m1\u001b[39m\nTimeout:  15000ms\n\nCall log:\n\u001b[2m  - Expect \"toHaveCount\" locator('.gm-daily-art').getByRole('img') with timeout 15000ms\u001b[22m\n\u001b[2m  - waiting for locator('.gm-daily-art').getByRole('img')\u001b[22m\n\u001b[2m    29 × locator resolved to 1 element\u001b[22m\n\u001b[2m       - unexpected value \"1\"\u001b[22m\n",
+                    "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoHaveCount\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator:  locator('.gm-daily-art').getByRole('img')\nExpected: \u001b[32m0\u001b[39m\nReceived: \u001b[31m1\u001b[39m\nTimeout:  15000ms\n\nCall log:\n\u001b[2m  - Expect \"toHaveCount\" locator('.gm-daily-art').getByRole('img') with timeout 15000ms\u001b[22m\n\u001b[2m  - waiting for locator('.gm-daily-art').getByRole('img')\u001b[22m\n\u001b[2m    29 × locator resolved to 1 element\u001b[22m\n\u001b[2m       - unexpected value \"1\"\u001b[22m\n\n    at Q:\\Projects\\Infini-Golf\\tests\\e2e\\daily-unavailable.spec.ts:43:63",
+                    "location": {
+                      "file": "Q:\\Projects\\Infini-Golf\\tests\\e2e\\daily-unavailable.spec.ts",
+                      "column": 63,
+                      "line": 43
+                    },
+                    "snippet": "  41 |  await expect(page.getByRole('heading',{name:'This green is unavailable.',exact:true})).toBeVisible();\n  42 |  await expect(page.getByRole('button',{name:'Course unavailable',exact:true})).toBeDisabled();\n> 43 |  await expect(page.locator('.gm-daily-art').getByRole('img',{name:/course preview/})).toHaveCount(0);\n     |                                                               ^\n  44 |  await expect(page.getByRole('button',{name:'Share this daily',exact:true})).toHaveCount(0);\n  45 |  expect(attempted).toEqual([]);\n  46 |  const availableIndex=original!.archive.findIndex(entry=>entry.available);"
+                  },
+                  "errors": [
+                    {
+                      "location": {
+                        "file": "Q:\\Projects\\Infini-Golf\\tests\\e2e\\daily-unavailable.spec.ts",
+                        "column": 63,
+                        "line": 43
+                      },
+                      "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoHaveCount\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator:  locator('.gm-daily-art').getByRole('img')\nExpected: \u001b[32m0\u001b[39m\nReceived: \u001b[31m1\u001b[39m\nTimeout:  15000ms\n\nCall log:\n\u001b[2m  - Expect \"toHaveCount\" locator('.gm-daily-art').getByRole('img') with timeout 15000ms\u001b[22m\n\u001b[2m  - waiting for locator('.gm-daily-art').getByRole('img')\u001b[22m\n\u001b[2m    29 × locator resolved to 1 element\u001b[22m\n\u001b[2m       - unexpected value \"1\"\u001b[22m\n\n\n  41 |  await expect(page.getByRole('heading',{name:'This green is unavailable.',exact:true})).toBeVisible();\n  42 |  await expect(page.getByRole('button',{name:'Course unavailable',exact:true})).toBeDisabled();\n> 43 |  await expect(page.locator('.gm-daily-art').getByRole('img',{name:/course preview/})).toHaveCount(0);\n     |                                                               ^\n  44 |  await expect(page.getByRole('button',{name:'Share this daily',exact:true})).toHaveCount(0);\n  45 |  expect(attempted).toEqual([]);\n  46 |  const availableIndex=original!.archive.findIndex(entry=>entry.available);\n    at Q:\\Projects\\Infini-Golf\\tests\\e2e\\daily-unavailable.spec.ts:43:63"
+                    }
+                  ],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-09-22T05:14:06.652Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "screenshot",
+                      "contentType": "image/png",
+                      "path": "Q:\\Projects\\Infini-Golf\\test-results-infini-daily\\daily-unavailable-an-unava-6546c-ermits-an-available-archive-webkit\\test-failed-1.png"
+                    },
+                    {
+                      "name": "error-context",
+                      "contentType": "text/markdown",
+                      "path": "Q:\\Projects\\Infini-Golf\\test-results-infini-daily\\daily-unavailable-an-unava-6546c-ermits-an-available-archive-webkit\\error-context.md"
+                    },
+                    {
+                      "name": "trace",
+                      "contentType": "application/zip",
+                      "path": "Q:\\Projects\\Infini-Golf\\test-results-infini-daily\\daily-unavailable-an-unava-6546c-ermits-an-available-archive-webkit\\trace.zip"
+                    }
+                  ],
+                  "errorLocation": {
+                    "file": "Q:\\Projects\\Infini-Golf\\tests\\e2e\\daily-unavailable.spec.ts",
+                    "column": 63,
+                    "line": 43
+                  }
+                }
+              ],
+              "status": "unexpected"
+            }
+          ],
+          "id": "b416f42f22642f96c794-5bfb6a222e411bb5aa3d",
+          "file": "daily-unavailable.spec.ts",
+          "line": 32,
+          "column": 1
+        }
+      ]
+    },
+    {
+      "title": "mode-reload.spec.ts",
+      "file": "mode-reload.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [
+        {
+          "title": "reload of an active daily keeps daily verification and its recorded best",
+          "ok": false,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 90000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "chromium",
+              "projectName": "chromium",
+              "results": [
+                {
+                  "workerIndex": 2,
+                  "parallelIndex": 0,
+                  "status": "failed",
+                  "duration": 54496,
+                  "error": {
+                    "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoContainText\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator: locator('.reward-row')\nExpected substring: \u001b[32m\"Verified\"\u001b[39m\nTimeout: 15000ms\nError: element(s) not found\n\nCall log:\n\u001b[2m  - Expect \"toContainText\" locator('.reward-row') with timeout 15000ms\u001b[22m\n\u001b[2m  - waiting for locator('.reward-row')\u001b[22m\n",
+                    "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoContainText\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator: locator('.reward-row')\nExpected substring: \u001b[32m\"Verified\"\u001b[39m\nTimeout: 15000ms\nError: element(s) not found\n\nCall log:\n\u001b[2m  - Expect \"toContainText\" locator('.reward-row') with timeout 15000ms\u001b[22m\n\u001b[2m  - waiting for locator('.reward-row')\u001b[22m\n\n    at Q:\\Projects\\Infini-Golf\\tests\\e2e\\mode-reload.spec.ts:47:44",
+                    "location": {
+                      "file": "Q:\\Projects\\Infini-Golf\\tests\\e2e\\mode-reload.spec.ts",
+                      "column": 44,
+                      "line": 47
+                    },
+                    "snippet": "  45 |   await expect(page.getByTestId('strokes')).not.toHaveText(before);\n  46 |  }\n> 47 |  await expect(page.locator('.reward-row')).toContainText('Verified');\n     |                                            ^\n  48 |  const resultResponse=await finished;expect(resultResponse.ok()).toBe(true);const result=await resultResponse.json();\n  49 |  expect(result.completed).toBe(true);\n  50 |  const recorded=await(await page.request.get('/api/daily')).json();"
+                  },
+                  "errors": [
+                    {
+                      "location": {
+                        "file": "Q:\\Projects\\Infini-Golf\\tests\\e2e\\mode-reload.spec.ts",
+                        "column": 44,
+                        "line": 47
+                      },
+                      "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoContainText\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator: locator('.reward-row')\nExpected substring: \u001b[32m\"Verified\"\u001b[39m\nTimeout: 15000ms\nError: element(s) not found\n\nCall log:\n\u001b[2m  - Expect \"toContainText\" locator('.reward-row') with timeout 15000ms\u001b[22m\n\u001b[2m  - waiting for locator('.reward-row')\u001b[22m\n\n\n  45 |   await expect(page.getByTestId('strokes')).not.toHaveText(before);\n  46 |  }\n> 47 |  await expect(page.locator('.reward-row')).toContainText('Verified');\n     |                                            ^\n  48 |  const resultResponse=await finished;expect(resultResponse.ok()).toBe(true);const result=await resultResponse.json();\n  49 |  expect(result.completed).toBe(true);\n  50 |  const recorded=await(await page.request.get('/api/daily')).json();\n    at Q:\\Projects\\Infini-Golf\\tests\\e2e\\mode-reload.spec.ts:47:44"
+                    }
+                  ],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-09-22T05:12:43.163Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "screenshot",
+                      "contentType": "image/png",
+                      "path": "Q:\\Projects\\Infini-Golf\\test-results-infini-daily\\mode-reload-reload-of-an-a-541f5-ation-and-its-recorded-best-chromium\\test-failed-1.png"
+                    },
+                    {
+                      "name": "error-context",
+                      "contentType": "text/markdown",
+                      "path": "Q:\\Projects\\Infini-Golf\\test-results-infini-daily\\mode-reload-reload-of-an-a-541f5-ation-and-its-recorded-best-chromium\\error-context.md"
+                    },
+                    {
+                      "name": "trace",
+                      "contentType": "application/zip",
+                      "path": "Q:\\Projects\\Infini-Golf\\test-results-infini-daily\\mode-reload-reload-of-an-a-541f5-ation-and-its-recorded-best-chromium\\trace.zip"
+                    }
+                  ],
+                  "errorLocation": {
+                    "file": "Q:\\Projects\\Infini-Golf\\tests\\e2e\\mode-reload.spec.ts",
+                    "column": 44,
+                    "line": 47
+                  }
+                }
+              ],
+              "status": "unexpected"
+            }
+          ],
+          "id": "eb313f7bc71bf0f80692-69fa9db37ab740ef62e5",
+          "file": "mode-reload.spec.ts",
+          "line": 15,
+          "column": 1
+        },
+        {
+          "title": "reload of an active daily keeps daily verification and its recorded best",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 90000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "webkit",
+              "projectName": "webkit",
+              "results": [
+                {
+                  "workerIndex": 5,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 19614,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-09-22T05:14:28.219Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "daily-context-after-reload",
+                      "contentType": "application/json",
+                      "body": "eyJkYWlseUlkIjoiZGFpbHktMjAyNi0wOS0yMiIsImhvbGVJZCI6ImV4cHJlc3MtbGFuZSIsInZlcnNpb24iOjEsImF0dGVtcHRJZCI6IjllNmQ0MWJhLWUxMGQtNDAxZS1hMDkwLWU0MTk4M2JmYjk2NSIsInN0cm9rZXMiOjEsImRhaWx5QmVzdCI6MX0="
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "eb313f7bc71bf0f80692-5378c1ede2390a8ecb40",
+          "file": "mode-reload.spec.ts",
+          "line": 15,
+          "column": 1
+        }
+      ]
+    }
+  ],
+  "errors": [],
+  "stats": {
+    "startTime": "2026-09-22T05:12:23.814Z",
+    "duration": 144803.653,
+    "expected": 1,
+    "skipped": 0,
+    "unexpected": 5,
+    "flaky": 0
+  }
+}

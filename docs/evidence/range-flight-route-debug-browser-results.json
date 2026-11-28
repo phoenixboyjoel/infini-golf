@@ -1,0 +1,193 @@
+{
+  "config": {
+    "argv": [
+      "C:\\Program Files\\nodejs\\node.exe",
+      "Q:\\Projects\\Infini-Golf\\node_modules\\@playwright\\test\\cli.js",
+      "test",
+      "tests/e2e/range-route-recovery.spec.ts",
+      "--project=webkit",
+      "--grep",
+      "one failed range chunk",
+      "--output=test-results-range-flight-route-debug",
+      "--reporter=list,json"
+    ],
+    "configFile": "Q:\\Projects\\Infini-Golf\\playwright.config.ts",
+    "rootDir": "Q:/Projects/Infini-Golf/tests/e2e",
+    "failOnFlakyTests": false,
+    "forbidOnly": false,
+    "fullyParallel": false,
+    "globalSetup": null,
+    "globalTeardown": null,
+    "globalTimeout": 0,
+    "grep": {},
+    "grepInvert": null,
+    "maxFailures": 0,
+    "metadata": {
+      "actualWorkers": 1
+    },
+    "preserveOutput": "always",
+    "projects": [
+      {
+        "outputDir": "Q:/Projects/Infini-Golf/test-results-range-flight-route-debug",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "id": "chromium",
+        "name": "chromium",
+        "testDir": "Q:/Projects/Infini-Golf/tests/e2e",
+        "testIgnore": [],
+        "testMatch": [
+          "**/*.@(spec|test).?(c|m)[jt]s?(x)"
+        ],
+        "timeout": 60000
+      },
+      {
+        "outputDir": "Q:/Projects/Infini-Golf/test-results-range-flight-route-debug",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "id": "firefox",
+        "name": "firefox",
+        "testDir": "Q:/Projects/Infini-Golf/tests/e2e",
+        "testIgnore": [],
+        "testMatch": [
+          "**/*.@(spec|test).?(c|m)[jt]s?(x)"
+        ],
+        "timeout": 60000
+      },
+      {
+        "outputDir": "Q:/Projects/Infini-Golf/test-results-range-flight-route-debug",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "id": "webkit",
+        "name": "webkit",
+        "testDir": "Q:/Projects/Infini-Golf/tests/e2e",
+        "testIgnore": [],
+        "testMatch": [
+          "**/*.@(spec|test).?(c|m)[jt]s?(x)"
+        ],
+        "timeout": 60000
+      }
+    ],
+    "quiet": false,
+    "reporter": [
+      [
+        "list"
+      ],
+      [
+        "json"
+      ]
+    ],
+    "reportSlowTests": {
+      "max": 5,
+      "threshold": 300000
+    },
+    "shard": null,
+    "tags": [],
+    "updateSnapshots": "missing",
+    "updateSourceMethod": "patch",
+    "version": "1.63.0",
+    "workers": 1,
+    "webServer": null
+  },
+  "suites": [
+    {
+      "title": "range-route-recovery.spec.ts",
+      "file": "range-route-recovery.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [
+        {
+          "title": "one failed range chunk offers a working document retry and preserves a paused pending basket",
+          "ok": false,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 60000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "webkit",
+              "projectName": "webkit",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "failed",
+                  "duration": 16429,
+                  "error": {
+                    "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator: getByRole('heading', { name: 'Meadow Range Driver practice', exact: true })\nExpected: visible\nTimeout: 15000ms\nError: element(s) not found\n\nCall log:\n\u001b[2m  - Expect \"toBeVisible\" getByRole('heading', { name: 'Meadow Range Driver practice', exact: true }) with timeout 15000ms\u001b[22m\n\u001b[2m  - waiting for getByRole('heading', { name: 'Meadow Range Driver practice', exact: true })\u001b[22m\n\u001b[2m    - waiting for \"https://infinigolf-hvnjqg8uf-joel-zacharys-projects.vercel.app/range\" navigation to finish...\u001b[22m\n\u001b[2m    - navigated to \"https://infinigolf-hvnjqg8uf-joel-zacharys-projects.vercel.app/range\"\u001b[22m\n",
+                    "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator: getByRole('heading', { name: 'Meadow Range Driver practice', exact: true })\nExpected: visible\nTimeout: 15000ms\nError: element(s) not found\n\nCall log:\n\u001b[2m  - Expect \"toBeVisible\" getByRole('heading', { name: 'Meadow Range Driver practice', exact: true }) with timeout 15000ms\u001b[22m\n\u001b[2m  - waiting for getByRole('heading', { name: 'Meadow Range Driver practice', exact: true })\u001b[22m\n\u001b[2m    - waiting for \"https://infinigolf-hvnjqg8uf-joel-zacharys-projects.vercel.app/range\" navigation to finish...\u001b[22m\n\u001b[2m    - navigated to \"https://infinigolf-hvnjqg8uf-joel-zacharys-projects.vercel.app/range\"\u001b[22m\n\n    at Q:\\Projects\\Infini-Golf\\tests\\e2e\\range-route-recovery.spec.ts:40:91",
+                    "location": {
+                      "file": "Q:\\Projects\\Infini-Golf\\tests\\e2e\\range-route-recovery.spec.ts",
+                      "column": 91,
+                      "line": 40
+                    },
+                    "snippet": "  38 |  expect(await page.evaluate(key=>JSON.parse(localStorage.getItem(key)!),SAVE_KEY)).toEqual(save);\n  39 |  await page.getByRole('button',{name:'Retry opening range',exact:true}).click();\n> 40 |  await expect(page.getByRole('heading',{name:'Meadow Range Driver practice',exact:true})).toBeVisible();\n     |                                                                                           ^\n  41 |  await expect(page.getByRole('button',{name:'Resume range',exact:true})).toBeVisible();\n  42 |  await expect(page.getByTestId('range-balls')).toHaveText('8 / 10');\n  43 |  expect(attempts).toBeGreaterThanOrEqual(2);"
+                  },
+                  "errors": [
+                    {
+                      "location": {
+                        "file": "Q:\\Projects\\Infini-Golf\\tests\\e2e\\range-route-recovery.spec.ts",
+                        "column": 91,
+                        "line": 40
+                      },
+                      "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator: getByRole('heading', { name: 'Meadow Range Driver practice', exact: true })\nExpected: visible\nTimeout: 15000ms\nError: element(s) not found\n\nCall log:\n\u001b[2m  - Expect \"toBeVisible\" getByRole('heading', { name: 'Meadow Range Driver practice', exact: true }) with timeout 15000ms\u001b[22m\n\u001b[2m  - waiting for getByRole('heading', { name: 'Meadow Range Driver practice', exact: true })\u001b[22m\n\u001b[2m    - waiting for \"https://infinigolf-hvnjqg8uf-joel-zacharys-projects.vercel.app/range\" navigation to finish...\u001b[22m\n\u001b[2m    - navigated to \"https://infinigolf-hvnjqg8uf-joel-zacharys-projects.vercel.app/range\"\u001b[22m\n\n\n  38 |  expect(await page.evaluate(key=>JSON.parse(localStorage.getItem(key)!),SAVE_KEY)).toEqual(save);\n  39 |  await page.getByRole('button',{name:'Retry opening range',exact:true}).click();\n> 40 |  await expect(page.getByRole('heading',{name:'Meadow Range Driver practice',exact:true})).toBeVisible();\n     |                                                                                           ^\n  41 |  await expect(page.getByRole('button',{name:'Resume range',exact:true})).toBeVisible();\n  42 |  await expect(page.getByTestId('range-balls')).toHaveText('8 / 10');\n  43 |  expect(attempts).toBeGreaterThanOrEqual(2);\n    at Q:\\Projects\\Infini-Golf\\tests\\e2e\\range-route-recovery.spec.ts:40:91"
+                    }
+                  ],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-09-24T20:32:26.756Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "sanitized-range-load-events",
+                      "contentType": "application/json",
+                      "body": "WwogIHsKICAgICJ0eXBlIjogInJlcXVlc3QiLAogICAgInBhdGgiOiAiL3JhbmdlIgogIH0sCiAgewogICAgInR5cGUiOiAicmVzcG9uc2UiLAogICAgInBhdGgiOiAiL3JhbmdlIiwKICAgICJzdGF0dXMiOiAyMDAKICB9LAogIHsKICAgICJ0eXBlIjogInJlcXVlc3QiLAogICAgInBhdGgiOiAiL2Fzc2V0cy9pbmRleC1QeURGWjFnMi5qcyIKICB9LAogIHsKICAgICJ0eXBlIjogInJlcXVlc3QiLAogICAgInBhdGgiOiAiL2Fzc2V0cy9qc3gtcnVudGltZS1EM2pmYjBFdy5qcyIKICB9LAogIHsKICAgICJ0eXBlIjogInJlcXVlc3QiLAogICAgInBhdGgiOiAiL2Fzc2V0cy9zcmMtQ0NtSmE0UVouanMiCiAgfSwKICB7CiAgICAidHlwZSI6ICJyZXF1ZXN0IiwKICAgICJwYXRoIjogIi9hc3NldHMvY3JlYXRlTHVjaWRlSWNvbi1EeEZ6d1VOXy5qcyIKICB9LAogIHsKICAgICJ0eXBlIjogInJlcXVlc3QiLAogICAgInBhdGgiOiAiL2Fzc2V0cy9pbmRleC1EQ1hRZ3N0Ti5jc3MiCiAgfSwKICB7CiAgICAidHlwZSI6ICJyZXNwb25zZSIsCiAgICAicGF0aCI6ICIvYXNzZXRzL2pzeC1ydW50aW1lLUQzamZiMEV3LmpzIiwKICAgICJzdGF0dXMiOiAyMDAKICB9LAogIHsKICAgICJ0eXBlIjogInJlc3BvbnNlIiwKICAgICJwYXRoIjogIi9hc3NldHMvaW5kZXgtUHlERloxZzIuanMiLAogICAgInN0YXR1cyI6IDIwMAogIH0sCiAgewogICAgInR5cGUiOiAicmVzcG9uc2UiLAogICAgInBhdGgiOiAiL2Fzc2V0cy9jcmVhdGVMdWNpZGVJY29uLUR4Rnp3VU5fLmpzIiwKICAgICJzdGF0dXMiOiAyMDAKICB9LAogIHsKICAgICJ0eXBlIjogInJlc3BvbnNlIiwKICAgICJwYXRoIjogIi9hc3NldHMvc3JjLUNDbUphNFFaLmpzIiwKICAgICJzdGF0dXMiOiAyMDAKICB9LAogIHsKICAgICJ0eXBlIjogInJlc3BvbnNlIiwKICAgICJwYXRoIjogIi9hc3NldHMvaW5kZXgtRENYUWdzdE4uY3NzIiwKICAgICJzdGF0dXMiOiAyMDAKICB9LAogIHsKICAgICJ0eXBlIjogInJlcXVlc3QiLAogICAgInBhdGgiOiAiL2Fzc2V0cy9Ecml2aW5nUmFuZ2UtZGJmOEl5RnYuanMiCiAgfSwKICB7CiAgICAidHlwZSI6ICJyZXF1ZXN0IiwKICAgICJwYXRoIjogIi9hc3NldHMvZmxvd2VyLTItQ0lCbFVSX2kuanMiCiAgfSwKICB7CiAgICAidHlwZSI6ICJyZXF1ZXN0IiwKICAgICJwYXRoIjogIi9hc3NldHMvZ2VvbWV0cnktQ3FIdElMcDIuanMiCiAgfSwKICB7CiAgICAidHlwZSI6ICJyZXF1ZXN0IiwKICAgICJwYXRoIjogIi9hc3NldHMvRHJpdmluZ1JhbmdlLURqT3ZnWVRaLmNzcyIKICB9LAogIHsKICAgICJ0eXBlIjogImZhaWxlZCIsCiAgICAicGF0aCI6ICIvYXNzZXRzL0RyaXZpbmdSYW5nZS1kYmY4SXlGdi5qcyIsCiAgICAiZXJyb3IiOiAiQmxvY2tlZCBieSBXZWIgSW5zcGVjdG9yIgogIH0sCiAgewogICAgInR5cGUiOiAicmVzcG9uc2UiLAogICAgInBhdGgiOiAiL2Fzc2V0cy9mbG93ZXItMi1DSUJsVVJfaS5qcyIsCiAgICAic3RhdHVzIjogMjAwCiAgfSwKICB7CiAgICAidHlwZSI6ICJyZXNwb25zZSIsCiAgICAicGF0aCI6ICIvYXNzZXRzL0RyaXZpbmdSYW5nZS1Eak92Z1lUWi5jc3MiLAogICAgInN0YXR1cyI6IDIwMAogIH0sCiAgewogICAgInR5cGUiOiAicmVzcG9uc2UiLAogICAgInBhdGgiOiAiL2Fzc2V0cy9nZW9tZXRyeS1DcUh0SUxwMi5qcyIsCiAgICAic3RhdHVzIjogMjAwCiAgfSwKICB7CiAgICAidHlwZSI6ICJyZXF1ZXN0IiwKICAgICJwYXRoIjogIi9yYW5nZSIKICB9LAogIHsKICAgICJ0eXBlIjogInJlc3BvbnNlIiwKICAgICJwYXRoIjogIi9yYW5nZSIsCiAgICAic3RhdHVzIjogMjAwCiAgfSwKICB7CiAgICAidHlwZSI6ICJyZXF1ZXN0IiwKICAgICJwYXRoIjogIi9hc3NldHMvaW5kZXgtUHlERloxZzIuanMiCiAgfSwKICB7CiAgICAidHlwZSI6ICJyZXF1ZXN0IiwKICAgICJwYXRoIjogIi9hc3NldHMvanN4LXJ1bnRpbWUtRDNqZmIwRXcuanMiCiAgfSwKICB7CiAgICAidHlwZSI6ICJyZXNwb25zZSIsCiAgICAicGF0aCI6ICIvYXNzZXRzL2pzeC1ydW50aW1lLUQzamZiMEV3LmpzIiwKICAgICJzdGF0dXMiOiAyMDAKICB9LAogIHsKICAgICJ0eXBlIjogInJlcXVlc3QiLAogICAgInBhdGgiOiAiL2Fzc2V0cy9zcmMtQ0NtSmE0UVouanMiCiAgfSwKICB7CiAgICAidHlwZSI6ICJyZXNwb25zZSIsCiAgICAicGF0aCI6ICIvYXNzZXRzL3NyYy1DQ21KYTRRWi5qcyIsCiAgICAic3RhdHVzIjogMjAwCiAgfSwKICB7CiAgICAidHlwZSI6ICJyZXF1ZXN0IiwKICAgICJwYXRoIjogIi9hc3NldHMvY3JlYXRlTHVjaWRlSWNvbi1EeEZ6d1VOXy5qcyIKICB9LAogIHsKICAgICJ0eXBlIjogInJlc3BvbnNlIiwKICAgICJwYXRoIjogIi9hc3NldHMvY3JlYXRlTHVjaWRlSWNvbi1EeEZ6d1VOXy5qcyIsCiAgICAic3RhdHVzIjogMjAwCiAgfSwKICB7CiAgICAidHlwZSI6ICJyZXF1ZXN0IiwKICAgICJwYXRoIjogIi9hc3NldHMvaW5kZXgtRENYUWdzdE4uY3NzIgogIH0sCiAgewogICAgInR5cGUiOiAicmVzcG9uc2UiLAogICAgInBhdGgiOiAiL2Fzc2V0cy9pbmRleC1QeURGWjFnMi5qcyIsCiAgICAic3RhdHVzIjogMjAwCiAgfSwKICB7CiAgICAidHlwZSI6ICJyZXNwb25zZSIsCiAgICAicGF0aCI6ICIvYXNzZXRzL2luZGV4LURDWFFnc3ROLmNzcyIsCiAgICAic3RhdHVzIjogMjAwCiAgfSwKICB7CiAgICAidHlwZSI6ICJyZXF1ZXN0IiwKICAgICJwYXRoIjogIi9hc3NldHMvZmxvd2VyLTItQ0lCbFVSX2kuanMiCiAgfSwKICB7CiAgICAidHlwZSI6ICJyZXNwb25zZSIsCiAgICAicGF0aCI6ICIvYXNzZXRzL2Zsb3dlci0yLUNJQmxVUl9pLmpzIiwKICAgICJzdGF0dXMiOiAyMDAKICB9LAogIHsKICAgICJ0eXBlIjogInJlcXVlc3QiLAogICAgInBhdGgiOiAiL2Fzc2V0cy9nZW9tZXRyeS1DcUh0SUxwMi5qcyIKICB9LAogIHsKICAgICJ0eXBlIjogInJlc3BvbnNlIiwKICAgICJwYXRoIjogIi9hc3NldHMvZ2VvbWV0cnktQ3FIdElMcDIuanMiLAogICAgInN0YXR1cyI6IDIwMAogIH0sCiAgewogICAgInR5cGUiOiAicmVxdWVzdCIsCiAgICAicGF0aCI6ICIvYXNzZXRzL0RyaXZpbmdSYW5nZS1Eak92Z1lUWi5jc3MiCiAgfSwKICB7CiAgICAidHlwZSI6ICJyZXNwb25zZSIsCiAgICAicGF0aCI6ICIvYXNzZXRzL0RyaXZpbmdSYW5nZS1Eak92Z1lUWi5jc3MiLAogICAgInN0YXR1cyI6IDIwMAogIH0KXQ=="
+                    },
+                    {
+                      "name": "screenshot",
+                      "contentType": "image/png",
+                      "path": "Q:\\Projects\\Infini-Golf\\test-results-range-flight-route-debug\\range-route-recovery-one-f-4b0f0-ves-a-paused-pending-basket-webkit\\test-failed-1.png"
+                    },
+                    {
+                      "name": "error-context",
+                      "contentType": "text/markdown",
+                      "path": "Q:\\Projects\\Infini-Golf\\test-results-range-flight-route-debug\\range-route-recovery-one-f-4b0f0-ves-a-paused-pending-basket-webkit\\error-context.md"
+                    }
+                  ],
+                  "errorLocation": {
+                    "file": "Q:\\Projects\\Infini-Golf\\tests\\e2e\\range-route-recovery.spec.ts",
+                    "column": 91,
+                    "line": 40
+                  }
+                }
+              ],
+              "status": "unexpected"
+            }
+          ],
+          "id": "6cea6c3612a7f3a5df90-d3464cc7dd1353bc221a",
+          "file": "range-route-recovery.spec.ts",
+          "line": 21,
+          "column": 1
+        }
+      ]
+    }
+  ],
+  "errors": [],
+  "stats": {
+    "startTime": "2026-09-24T20:32:26.349Z",
+    "duration": 17009.494,
+    "expected": 0,
+    "skipped": 0,
+    "unexpected": 1,
+    "flaky": 0
+  }
+}

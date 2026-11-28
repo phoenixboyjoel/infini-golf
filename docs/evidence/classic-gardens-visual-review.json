@@ -1,0 +1,16 @@
+{
+  "scope": "Manual inspection of browser-test captures from the accepted preview candidate",
+  "captures": [
+    "classic-gardens-final-preview-waterfall-webgl-normal-chromium.png",
+    "classic-gardens-final-preview-waterfall-canvas-normal-webkit.png",
+    "classic-gardens-final-preview-putting-charge-360-top-webkit.png",
+    "classic-gardens-final-preview-range-charge-1366-driver-chromium.png"
+  ],
+  "findings": [
+    "The waterfall has a visible turquoise shallow-current area, direction mark, supports and falling highlights in both renderers.",
+    "The narrow putting capture shows the power box behind the ball relative to the arrow, with both ball and arrow clear.",
+    "The driving range capture shows the power box below the tee, away from the forward arrow and camera controls.",
+    "The earlier-version notice exposes the updated-course action without changing the retained old layout."
+  ],
+  "limits": "Captures are automated Chromium/WebKit desktop and emulated narrow viewports. No physical-device or new human playtester claims."
+}

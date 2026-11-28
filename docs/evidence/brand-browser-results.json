@@ -1,0 +1,386 @@
+{
+  "config": {
+    "argv": [
+      "C:\\Program Files\\nodejs\\node.exe",
+      "Q:\\Projects\\Create-Golf\\node_modules\\@playwright\\test\\cli.js",
+      "test",
+      "tests/e2e/brand.spec.ts",
+      "--project=chromium",
+      "--project=webkit",
+      "--output=test-results-brand",
+      "--reporter=list,json"
+    ],
+    "configFile": "Q:\\Projects\\Create-Golf\\playwright.config.ts",
+    "rootDir": "Q:/Projects/Create-Golf/tests/e2e",
+    "failOnFlakyTests": false,
+    "forbidOnly": false,
+    "fullyParallel": false,
+    "globalSetup": null,
+    "globalTeardown": null,
+    "globalTimeout": 0,
+    "grep": {},
+    "grepInvert": null,
+    "maxFailures": 0,
+    "metadata": {
+      "actualWorkers": 1
+    },
+    "preserveOutput": "always",
+    "projects": [
+      {
+        "outputDir": "Q:/Projects/Create-Golf/test-results-brand",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "id": "chromium",
+        "name": "chromium",
+        "testDir": "Q:/Projects/Create-Golf/tests/e2e",
+        "testIgnore": [],
+        "testMatch": [
+          "**/*.@(spec|test).?(c|m)[jt]s?(x)"
+        ],
+        "timeout": 60000
+      },
+      {
+        "outputDir": "Q:/Projects/Create-Golf/test-results-brand",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "id": "firefox",
+        "name": "firefox",
+        "testDir": "Q:/Projects/Create-Golf/tests/e2e",
+        "testIgnore": [],
+        "testMatch": [
+          "**/*.@(spec|test).?(c|m)[jt]s?(x)"
+        ],
+        "timeout": 60000
+      },
+      {
+        "outputDir": "Q:/Projects/Create-Golf/test-results-brand",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "id": "webkit",
+        "name": "webkit",
+        "testDir": "Q:/Projects/Create-Golf/tests/e2e",
+        "testIgnore": [],
+        "testMatch": [
+          "**/*.@(spec|test).?(c|m)[jt]s?(x)"
+        ],
+        "timeout": 60000
+      }
+    ],
+    "quiet": false,
+    "reporter": [
+      [
+        "list"
+      ],
+      [
+        "json"
+      ]
+    ],
+    "reportSlowTests": {
+      "max": 5,
+      "threshold": 300000
+    },
+    "shard": null,
+    "tags": [],
+    "updateSnapshots": "missing",
+    "updateSourceMethod": "patch",
+    "version": "1.63.0",
+    "workers": 1,
+    "webServer": null
+  },
+  "suites": [
+    {
+      "title": "brand.spec.ts",
+      "file": "brand.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [
+        {
+          "title": "sample pack clears unlock a reusable style, numbered provenance and a published placement",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 150000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "chromium",
+              "projectName": "chromium",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 43653,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-09-22T03:55:35.905Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "persisted-campaign-provenance",
+                      "contentType": "application/json",
+                      "body": "ewogICJwbGF5ZXJJZCI6ICIzMDI0YzFjYS1hMGYzLTQ3M2UtYTk5MC1lNmVlOTQ2MmI3ODAiLAogICJzdHlsZUlkIjogImNsb3VkYmVycnktY2FwIiwKICAiZWRpdGlvbiI6IHsKICAgICJpZCI6ICI4MTdmNDM4Zi04MDhlLTRmMTItYTMwNy0zNjgyZTQzNTM3MmYiLAogICAgInNlcmllc0lkIjogImNsb3VkYmVycnktZmlyc3QtZWRpdGlvbiIsCiAgICAic2VyaWFsIjogMiwKICAgICJjYXAiOiAxNiwKICAgICJwYXJ0SWQiOiAiYnVtcGVyIiwKICAgICJzdHlsZUlkIjogImNsb3VkYmVycnktY2FwIiwKICAgICJvd25lck5hbWUiOiAiR29sZmVyIDMwMjQiLAogICAgImFjcXVpcmVkQXQiOiAiMjAyNi0wOS0yMlQwMzo1NjowMy4xNjhaIiwKICAgICJjYW1wYWlnbklkIjogImNsb3VkYmVycnkiLAogICAgImhvbGVJZCI6ICJmaXp6LWZpbmFsZSIsCiAgICAidmVyc2lvbiI6IDEKICB9LAogICJzaGFyZVVSTCI6ICJodHRwOi8vMTI3LjAuMC4xOjMxMDAvaC9lMWNhNzZkYy05NGI2LTRiYTAtYTYyZC1iMmUzMzM5ZDVlOWU/dj0zIiwKICAicHVibGlzaGVkSGFzaCI6ICIxNGZmNzZmNjliNTdmYWQ4NmE0MmMwZmNjYWMyOTEwYjZiMDg4NzE2ZTc2NjA4ZjgyODljNzRkOTk4MDllMjUzIgp9"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "7f66a5e57d790915269d-6ae4b3eac2f880c03e65",
+          "file": "brand.spec.ts",
+          "line": 46,
+          "column": 1
+        },
+        {
+          "title": "390px studio creates separate persistent organization and managed-brief records",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 60000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "chromium",
+              "projectName": "chromium",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 3731,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-09-22T03:56:19.700Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "managed-records",
+                      "contentType": "application/json",
+                      "body": "ewogICJvcmdhbml6YXRpb24iOiB7CiAgICAiaWQiOiAiYjIyZTJjNWEtODllYS00OGI4LWI3Y2YtMjNhZTJlZjljNmIxIiwKICAgICJuYW1lIjogIlNtYWxsIEdhcmRlbiBjaHJvbWl1bSAxNzkwMDQ5MzgxNDMwIiwKICAgICJzdGF0ZSI6ICJ2ZXJpZmljYXRpb25fcGVuZGluZyIsCiAgICAic2FtcGxlQnJhbmQiOiBmYWxzZQogIH0sCiAgImJyaWVmIjogewogICAgImlkIjogIjMwMjY3Zjk4LTc3YTUtNDE5OS05Yzg5LTM4YzA1MzQ1ZjMyNiIsCiAgICAiY29udGFjdCI6ICJMb2NhbCBicm93c2VyIFFBIOKAlCBubyBleHRlcm5hbCBjb250YWN0IiwKICAgICJ0aGVtZSI6ICJQb2NrZXQgc2N1bHB0dXJlIGNocm9taXVtIDE3OTAwNDkzODE0MzAiLAogICAgInJlcXVlc3RlZFBhcnRzIjogWwogICAgICAiYnVtcGVyIgogICAgXSwKICAgICJvYmplY3RpdmUiOiAiQSBxdWlldCBiYW5rIHNob3QgY291cnNlIHdpdGggYW4gb3JpZ2luYWwgY2FwIHJld2FyZC4gTG9jYWwgVUkgYWNjZXB0YW5jZSBvbmx5LiIsCiAgICAic3RhcnREYXRlIjogIjIwMjYtMDktMjIiLAogICAgImVuZERhdGUiOiAiMjAyNi0wOS0yMiIsCiAgICAic3RhdHVzIjogInN1Ym1pdHRlZCIsCiAgICAicXVvdGVDZW50cyI6IG51bGwsCiAgICAibm90ZSI6ICIiCiAgfQp9"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "7f66a5e57d790915269d-f80c81790e575fbb5e7e",
+          "file": "brand.spec.ts",
+          "line": 112,
+          "column": 1
+        },
+        {
+          "title": "explicit local staff fixture imports quarantined geometry and approves a usable catalog style",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 60000,
+              "annotations": [
+                {
+                  "type": "skip",
+                  "description": "Server fixture identities are explicitly disabled; production privilege checks must remain active.",
+                  "location": {
+                    "file": "Q:\\Projects\\Create-Golf\\tests\\e2e\\brand.spec.ts",
+                    "line": 147,
+                    "column": 8
+                  }
+                }
+              ],
+              "expectedStatus": "skipped",
+              "projectId": "chromium",
+              "projectName": "chromium",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "skipped",
+                  "duration": 1771,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-09-22T03:56:23.441Z",
+                  "annotations": [
+                    {
+                      "type": "skip",
+                      "description": "Server fixture identities are explicitly disabled; production privilege checks must remain active.",
+                      "location": {
+                        "file": "Q:\\Projects\\Create-Golf\\tests\\e2e\\brand.spec.ts",
+                        "line": 147,
+                        "column": 8
+                      }
+                    }
+                  ],
+                  "attachments": []
+                }
+              ],
+              "status": "skipped"
+            }
+          ],
+          "id": "7f66a5e57d790915269d-9126284a2ac9cfb8f862",
+          "file": "brand.spec.ts",
+          "line": 144,
+          "column": 1
+        },
+        {
+          "title": "sample pack clears unlock a reusable style, numbered provenance and a published placement",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 150000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "webkit",
+              "projectName": "webkit",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 38010,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-09-22T03:56:25.706Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "persisted-campaign-provenance",
+                      "contentType": "application/json",
+                      "body": "ewogICJwbGF5ZXJJZCI6ICIwNGJjN2M4NS0xMDAzLTQwMjUtYjE3NS00Mjk0MjM0ZjQxZDQiLAogICJzdHlsZUlkIjogImNsb3VkYmVycnktY2FwIiwKICAiZWRpdGlvbiI6IHsKICAgICJpZCI6ICI3NmI5NjVkMS0wOGRjLTQyN2YtYjdlNi04MmUwYjZjNjU0MGYiLAogICAgInNlcmllc0lkIjogImNsb3VkYmVycnktZmlyc3QtZWRpdGlvbiIsCiAgICAic2VyaWFsIjogMywKICAgICJjYXAiOiAxNiwKICAgICJwYXJ0SWQiOiAiYnVtcGVyIiwKICAgICJzdHlsZUlkIjogImNsb3VkYmVycnktY2FwIiwKICAgICJvd25lck5hbWUiOiAiR29sZmVyIDA0QkMiLAogICAgImFjcXVpcmVkQXQiOiAiMjAyNi0wOS0yMlQwMzo1Njo1MS4zODBaIiwKICAgICJjYW1wYWlnbklkIjogImNsb3VkYmVycnkiLAogICAgImhvbGVJZCI6ICJmaXp6LWZpbmFsZSIsCiAgICAidmVyc2lvbiI6IDEKICB9LAogICJzaGFyZVVSTCI6ICJodHRwOi8vMTI3LjAuMC4xOjMxMDAvaC8zNDMwNjQ1Ny0wYzQ4LTQ0ZTYtOWM2MS0xYTE2ODc4YzZjZDU/dj0xIiwKICAicHVibGlzaGVkSGFzaCI6ICIxNjdiYWI4YjEyYjBjMDYwYjRlNjYwZjE1YzNlMzI3ODhkYjQ0ZjU0NWU3MTM2YjU0YWQyOWJlOTg5MDNhNTVhIgp9"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "7f66a5e57d790915269d-35066aa542416f48ce77",
+          "file": "brand.spec.ts",
+          "line": 46,
+          "column": 1
+        },
+        {
+          "title": "390px studio creates separate persistent organization and managed-brief records",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 60000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "webkit",
+              "projectName": "webkit",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 4236,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-09-22T03:57:03.784Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "managed-records",
+                      "contentType": "application/json",
+                      "body": "ewogICJvcmdhbml6YXRpb24iOiB7CiAgICAiaWQiOiAiMWRlZGJiM2MtNjFkOS00MzY5LWI0OWItOGVmMzU2YWZjN2U5IiwKICAgICJuYW1lIjogIlNtYWxsIEdhcmRlbiB3ZWJraXQgMTc5MDA0OTQyNTUwMyIsCiAgICAic3RhdGUiOiAidmVyaWZpY2F0aW9uX3BlbmRpbmciLAogICAgInNhbXBsZUJyYW5kIjogZmFsc2UKICB9LAogICJicmllZiI6IHsKICAgICJpZCI6ICIyNmYzY2FkNS03ODkwLTQzOGEtYThlOC0wMDc4M2ZhNTgyNDgiLAogICAgImNvbnRhY3QiOiAiTG9jYWwgYnJvd3NlciBRQSDigJQgbm8gZXh0ZXJuYWwgY29udGFjdCIsCiAgICAidGhlbWUiOiAiUG9ja2V0IHNjdWxwdHVyZSB3ZWJraXQgMTc5MDA0OTQyNTUwMyIsCiAgICAicmVxdWVzdGVkUGFydHMiOiBbCiAgICAgICJidW1wZXIiCiAgICBdLAogICAgIm9iamVjdGl2ZSI6ICJBIHF1aWV0IGJhbmsgc2hvdCBjb3Vyc2Ugd2l0aCBhbiBvcmlnaW5hbCBjYXAgcmV3YXJkLiBMb2NhbCBVSSBhY2NlcHRhbmNlIG9ubHkuIiwKICAgICJzdGFydERhdGUiOiAiMjAyNi0wOS0yMiIsCiAgICAiZW5kRGF0ZSI6ICIyMDI2LTA5LTIyIiwKICAgICJzdGF0dXMiOiAic3VibWl0dGVkIiwKICAgICJxdW90ZUNlbnRzIjogbnVsbCwKICAgICJub3RlIjogIiIKICB9Cn0="
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "7f66a5e57d790915269d-025c19d11c9d4b1fc9b2",
+          "file": "brand.spec.ts",
+          "line": 112,
+          "column": 1
+        },
+        {
+          "title": "explicit local staff fixture imports quarantined geometry and approves a usable catalog style",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 60000,
+              "annotations": [
+                {
+                  "type": "skip",
+                  "description": "Server fixture identities are explicitly disabled; production privilege checks must remain active.",
+                  "location": {
+                    "file": "Q:\\Projects\\Create-Golf\\tests\\e2e\\brand.spec.ts",
+                    "line": 147,
+                    "column": 8
+                  }
+                }
+              ],
+              "expectedStatus": "skipped",
+              "projectId": "webkit",
+              "projectName": "webkit",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 0,
+                  "status": "skipped",
+                  "duration": 2233,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-09-22T03:57:08.027Z",
+                  "annotations": [
+                    {
+                      "type": "skip",
+                      "description": "Server fixture identities are explicitly disabled; production privilege checks must remain active.",
+                      "location": {
+                        "file": "Q:\\Projects\\Create-Golf\\tests\\e2e\\brand.spec.ts",
+                        "line": 147,
+                        "column": 8
+                      }
+                    }
+                  ],
+                  "attachments": []
+                }
+              ],
+              "status": "skipped"
+            }
+          ],
+          "id": "7f66a5e57d790915269d-00cd4ac025d5a8a04c85",
+          "file": "brand.spec.ts",
+          "line": 144,
+          "column": 1
+        }
+      ]
+    }
+  ],
+  "errors": [],
+  "stats": {
+    "startTime": "2026-09-22T03:55:35.213Z",
+    "duration": 95182.86899999999,
+    "expected": 4,
+    "skipped": 2,
+    "unexpected": 0,
+    "flaky": 0
+  }
+}

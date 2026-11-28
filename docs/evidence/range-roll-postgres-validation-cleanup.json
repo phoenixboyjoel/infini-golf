@@ -1,0 +1,8 @@
+{
+  "scope": "Existing PostgreSQL adapter tests against private validation database, each using a generated disposable schema",
+  "testExitCode": 0,
+  "beforeTestSchemas": 0,
+  "afterTestSchemas": 0,
+  "newRetainedTestSchemas": 0,
+  "cleanupVerified": true
+}

@@ -1,0 +1,11 @@
+{
+  "date": "2026-09-24",
+  "origin": "https://infini.golf/range",
+  "deployment": "dpl_2AW6oTqVVgoGVgz9FtZreBbxUYEg",
+  "surface": "existing in-app browser through browser-client",
+  "before": {"points": 300, "ballsLeft": 9, "player": "Golfer C2B9", "coins": 25, "phase": "tee"},
+  "update": {"reloadThenSaveAndReload": true, "pointsPreserved": 300, "ballsLeftPreserved": 9, "teeCameraY": 3.6},
+  "shot": {"input": "visible numeric aim controls", "angleDegrees": -4.1, "powerPercent": 83.2, "observedAirborneDistanceMeters": 15, "result": "Bluebell center", "carryMeters": 250, "totalMeters": 279, "pointsAdded": 300},
+  "afterReload": {"points": 600, "ballsLeft": 8, "player": "Golfer C2B9", "coins": 25, "teeCameraY": 3.6, "phase": "tee"},
+  "limits": ["Manual pass observed launch and settled return; intermediate follow, bounce and roll frames are covered by automated browser journeys.", "No physical phone, actual assistive technology or sustained performance benchmark was tested."]
+}

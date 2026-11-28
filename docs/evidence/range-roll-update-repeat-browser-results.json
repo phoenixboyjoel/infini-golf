@@ -1,0 +1,258 @@
+{
+  "config": {
+    "argv": [
+      "C:\\Program Files\\nodejs\\node.exe",
+      "Q:\\Projects\\Infini-Golf\\node_modules\\@playwright\\test\\cli.js",
+      "test",
+      "tests/e2e/range-update.spec.ts",
+      "--project=webkit",
+      "--grep",
+      "discovers an update",
+      "--repeat-each=3",
+      "--output=test-results-range-roll-update-repeat"
+    ],
+    "configFile": "Q:\\Projects\\Infini-Golf\\playwright.config.ts",
+    "rootDir": "Q:/Projects/Infini-Golf/tests/e2e",
+    "failOnFlakyTests": false,
+    "forbidOnly": false,
+    "fullyParallel": false,
+    "globalSetup": null,
+    "globalTeardown": null,
+    "globalTimeout": 0,
+    "grep": {},
+    "grepInvert": null,
+    "maxFailures": 0,
+    "metadata": {
+      "actualWorkers": 1
+    },
+    "preserveOutput": "always",
+    "projects": [
+      {
+        "outputDir": "Q:/Projects/Infini-Golf/test-results-range-roll-update-repeat",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "id": "chromium",
+        "name": "chromium",
+        "testDir": "Q:/Projects/Infini-Golf/tests/e2e",
+        "testIgnore": [],
+        "testMatch": [
+          "**/*.@(spec|test).?(c|m)[jt]s?(x)"
+        ],
+        "timeout": 60000
+      },
+      {
+        "outputDir": "Q:/Projects/Infini-Golf/test-results-range-roll-update-repeat",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "id": "firefox",
+        "name": "firefox",
+        "testDir": "Q:/Projects/Infini-Golf/tests/e2e",
+        "testIgnore": [],
+        "testMatch": [
+          "**/*.@(spec|test).?(c|m)[jt]s?(x)"
+        ],
+        "timeout": 60000
+      },
+      {
+        "outputDir": "Q:/Projects/Infini-Golf/test-results-range-roll-update-repeat",
+        "repeatEach": 3,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "id": "webkit",
+        "name": "webkit",
+        "testDir": "Q:/Projects/Infini-Golf/tests/e2e",
+        "testIgnore": [],
+        "testMatch": [
+          "**/*.@(spec|test).?(c|m)[jt]s?(x)"
+        ],
+        "timeout": 60000
+      }
+    ],
+    "quiet": false,
+    "reporter": [
+      [
+        "list",
+        null
+      ],
+      [
+        "json",
+        {
+          "outputFile": "docs/evidence/playwright-results.json"
+        }
+      ]
+    ],
+    "reportSlowTests": {
+      "max": 5,
+      "threshold": 300000
+    },
+    "shard": null,
+    "tags": [],
+    "updateSnapshots": "missing",
+    "updateSourceMethod": "patch",
+    "version": "1.63.0",
+    "workers": 1,
+    "webServer": null
+  },
+  "suites": [
+    {
+      "title": "range-update.spec.ts",
+      "file": "range-update.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [
+        {
+          "title": "controlled registration discovers an update on range entry and waits for an explicit idle reload",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 60000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "webkit",
+              "projectName": "webkit",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 2684,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-09-24T21:11:47.548Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "controlled-update-scope",
+                      "contentType": "text/plain",
+                      "body": "UmVhbCBhcHAvVUkvc2F2ZSBmbG93IHdpdGggc3ludGhldGljIFNlcnZpY2VXb3JrZXIgZXZlbnRzOyBub3QgYW4gaW5zdGFsbGVkLW9sZC13b3JrZXIgcmVwcm9kdWN0aW9uLg=="
+                    },
+                    {
+                      "name": "controlled-registration-events",
+                      "contentType": "application/json",
+                      "body": "ewogICJldmVudHMiOiBbCiAgICB7CiAgICAgICJ0eXBlIjogInJlZ2lzdGVyIiwKICAgICAgIm5vdyI6IDE3OTAyODQzMDk3MzcKICAgIH0KICBdLAogICJub3ciOiAxNzkwMjg0MzEwMTAwLAogICJvZmZzZXQiOiAwLAogICJhdmFpbGFibGUiOiBmYWxzZSwKICAiY2hlY2tzIjogMCwKICAicmVnaXN0cmF0aW9ucyI6IDEsCiAgImNvbnRyb2xsZXIiOiAiYWN0aXZhdGVkIiwKICAidmlzaWJpbGl0eSI6ICJ2aXNpYmxlIiwKICAicGF0aCI6ICIvcmFuZ2UiCn0="
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "c15ffd791625df683bac-bccdbdee74bf4881a050",
+          "file": "range-update.spec.ts",
+          "line": 38,
+          "column": 1
+        },
+        {
+          "title": "controlled registration discovers an update on range entry and waits for an explicit idle reload",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 60000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "webkit",
+              "projectName": "webkit",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 2659,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-09-24T21:11:50.705Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "controlled-update-scope",
+                      "contentType": "text/plain",
+                      "body": "UmVhbCBhcHAvVUkvc2F2ZSBmbG93IHdpdGggc3ludGhldGljIFNlcnZpY2VXb3JrZXIgZXZlbnRzOyBub3QgYW4gaW5zdGFsbGVkLW9sZC13b3JrZXIgcmVwcm9kdWN0aW9uLg=="
+                    },
+                    {
+                      "name": "controlled-registration-events",
+                      "contentType": "application/json",
+                      "body": "ewogICJldmVudHMiOiBbCiAgICB7CiAgICAgICJ0eXBlIjogInJlZ2lzdGVyIiwKICAgICAgIm5vdyI6IDE3OTAyODQzMTI4NTcKICAgIH0KICBdLAogICJub3ciOiAxNzkwMjg0MzEzMjIwLAogICJvZmZzZXQiOiAwLAogICJhdmFpbGFibGUiOiBmYWxzZSwKICAiY2hlY2tzIjogMCwKICAicmVnaXN0cmF0aW9ucyI6IDEsCiAgImNvbnRyb2xsZXIiOiAiYWN0aXZhdGVkIiwKICAidmlzaWJpbGl0eSI6ICJ2aXNpYmxlIiwKICAicGF0aCI6ICIvcmFuZ2UiCn0="
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "c15ffd791625df683bac-6fa10b1dbeb09e262ce5",
+          "file": "range-update.spec.ts",
+          "line": 38,
+          "column": 1
+        },
+        {
+          "title": "controlled registration discovers an update on range entry and waits for an explicit idle reload",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 60000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "webkit",
+              "projectName": "webkit",
+              "results": [
+                {
+                  "workerIndex": 2,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 2696,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-09-24T21:11:53.825Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "controlled-update-scope",
+                      "contentType": "text/plain",
+                      "body": "UmVhbCBhcHAvVUkvc2F2ZSBmbG93IHdpdGggc3ludGhldGljIFNlcnZpY2VXb3JrZXIgZXZlbnRzOyBub3QgYW4gaW5zdGFsbGVkLW9sZC13b3JrZXIgcmVwcm9kdWN0aW9uLg=="
+                    },
+                    {
+                      "name": "controlled-registration-events",
+                      "contentType": "application/json",
+                      "body": "ewogICJldmVudHMiOiBbCiAgICB7CiAgICAgICJ0eXBlIjogInJlZ2lzdGVyIiwKICAgICAgIm5vdyI6IDE3OTAyODQzMTYwMjQKICAgIH0KICBdLAogICJub3ciOiAxNzkwMjg0MzE2NDMzLAogICJvZmZzZXQiOiAwLAogICJhdmFpbGFibGUiOiBmYWxzZSwKICAiY2hlY2tzIjogMCwKICAicmVnaXN0cmF0aW9ucyI6IDEsCiAgImNvbnRyb2xsZXIiOiAiYWN0aXZhdGVkIiwKICAidmlzaWJpbGl0eSI6ICJ2aXNpYmxlIiwKICAicGF0aCI6ICIvcmFuZ2UiCn0="
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "c15ffd791625df683bac-dee4d2b7089e214d7357",
+          "file": "range-update.spec.ts",
+          "line": 38,
+          "column": 1
+        }
+      ]
+    }
+  ],
+  "errors": [],
+  "stats": {
+    "startTime": "2026-09-24T21:11:47.202Z",
+    "duration": 9490.137999999999,
+    "expected": 3,
+    "skipped": 0,
+    "unexpected": 0,
+    "flaky": 0
+  }
+}

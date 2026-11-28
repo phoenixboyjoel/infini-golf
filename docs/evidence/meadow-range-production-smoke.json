@@ -1,0 +1,176 @@
+{
+  "at": "2026-09-23T22:47:04.094Z",
+  "origin": "https://infini.golf",
+  "client": "/assets/index-BOP7EMrC.js",
+  "checks": [
+    {
+      "path": "/",
+      "status": 200,
+      "type": "text/html; charset=utf-8",
+      "bytes": 1920
+    },
+    {
+      "path": "/range",
+      "status": 200,
+      "type": "text/html",
+      "bytes": 2162
+    },
+    {
+      "path": "/range/",
+      "status": 200,
+      "type": "text/html",
+      "bytes": 2162
+    },
+    {
+      "path": "/feedback",
+      "status": 200,
+      "type": "text/html",
+      "bytes": 1421
+    },
+    {
+      "path": "/admin/feedback",
+      "status": 200,
+      "type": "text/html",
+      "bytes": 1301
+    },
+    {
+      "path": "/",
+      "status": 200,
+      "type": "text/html; charset=utf-8",
+      "bytes": 1920
+    },
+    {
+      "path": "/api/health",
+      "status": 200,
+      "type": "application/json; charset=utf-8",
+      "bytes": 75
+    },
+    {
+      "path": "/api/session",
+      "status": 200,
+      "type": "application/json; charset=utf-8",
+      "bytes": 283
+    },
+    {
+      "path": "/api/admin/feedback",
+      "status": 401,
+      "type": "application/json; charset=utf-8",
+      "bytes": 114
+    },
+    {
+      "path": "/api/admin/feedback",
+      "status": 403,
+      "type": "application/json; charset=utf-8",
+      "bytes": 59
+    },
+    {
+      "path": "/api/holes/hello-cup/share?v=1",
+      "status": 200,
+      "type": "application/json; charset=utf-8",
+      "bytes": 72
+    },
+    {
+      "path": "/api/links/resolve/75GJGTX",
+      "status": 200,
+      "type": "application/json; charset=utf-8",
+      "bytes": 44
+    },
+    {
+      "path": "/75GJGTX",
+      "status": 200,
+      "type": "text/html",
+      "bytes": 2164
+    },
+    {
+      "path": "/75gjgtx/",
+      "status": 200,
+      "type": "text/html",
+      "bytes": 2164
+    },
+    {
+      "path": "/api/holes/hello-cup/share?v=2",
+      "status": 200,
+      "type": "application/json; charset=utf-8",
+      "bytes": 72
+    },
+    {
+      "path": "/api/links/resolve/4H32ZMA",
+      "status": 200,
+      "type": "application/json; charset=utf-8",
+      "bytes": 44
+    },
+    {
+      "path": "/4H32ZMA",
+      "status": 200,
+      "type": "text/html",
+      "bytes": 2164
+    },
+    {
+      "path": "/4h32zma/",
+      "status": 200,
+      "type": "text/html",
+      "bytes": 2164
+    },
+    {
+      "path": "/api/daily",
+      "status": 200,
+      "type": "application/json; charset=utf-8",
+      "bytes": 15441
+    },
+    {
+      "path": "/share-images/home.png",
+      "status": 200,
+      "type": "image/png",
+      "bytes": 48813
+    },
+    {
+      "path": "/share-images/range.png",
+      "status": 200,
+      "type": "image/png",
+      "bytes": 52935
+    },
+    {
+      "path": "/share-images/holes/hello-cup.png?v=2",
+      "status": 200,
+      "type": "image/png",
+      "bytes": 48170
+    },
+    {
+      "path": "/share-images/daily.png?date=2026-09-23",
+      "status": 200,
+      "type": "image/png",
+      "bytes": 62759
+    },
+    {
+      "path": "/portal",
+      "status": 308,
+      "type": "text/plain",
+      "bytes": 15
+    },
+    {
+      "path": "/portal/",
+      "status": 200,
+      "type": "text/html; charset=utf-8",
+      "bytes": 675
+    },
+    {
+      "path": "/portal/assets/index-LorrUDIJ.js",
+      "status": 200,
+      "type": "application/javascript; charset=utf-8",
+      "bytes": 327454
+    },
+    {
+      "path": "/portal/assets/index-DFNPaExl.css",
+      "status": 200,
+      "type": "text/css; charset=utf-8",
+      "bytes": 12487
+    }
+  ],
+  "health": {
+    "ok": true,
+    "product": "infini.golf",
+    "database": "postgres",
+    "schemaVersion": 6
+  },
+  "mainSHA256": "c86591d00281baa8b0b528f7f994767eb3f8d0b80aee8bd822e2578610827097"
+}

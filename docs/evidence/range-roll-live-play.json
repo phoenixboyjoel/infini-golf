@@ -1,0 +1,27 @@
+{
+  "date": "2026-09-24",
+  "origin": "https://infini.golf/range",
+  "client": "index-zcRqX25b.js",
+  "method": "Visible in-app browser actions and read-only rendered DOM; no direct player-storage edits.",
+  "update": {
+    "publicTabsRefreshed": 2,
+    "explicitSaveAndReloadApplied": true,
+    "playerRetained": "Golfer C2B9",
+    "coinsRetained": 25,
+    "newLayoutStartedWith": {"points":0,"balls":10},
+    "oldRecord": {"points":320,"settledBalls":4}
+  },
+  "shot": {
+    "targetButton": "Bluebell",
+    "directionDegrees": -4.1,
+    "powerPercent": 83.2,
+    "launch": "Visible Swing driver button",
+    "observedBounce": {"distanceMeters":263.223476011632,"score":0},
+    "observedRoll": {"distanceMeters":273.14733042633276,"score":0},
+    "settled": {"totalMeters":279,"carryMeters":250,"score":300},
+    "afterReload": {"score":300,"ballsLeft":9,"camera":"behind-ball","phase":"tee"},
+    "oldRecordAfterReload": {"points":320,"settledBalls":4}
+  },
+  "visuals": "Low tee perspective, no target flags, broad meadow, target picker above field, rotating ball seam, bounce/roll and following camera observed.",
+  "limitations": ["No physical-device or frame-rate benchmark", "Earlier exact cached screenshot state was not reproduced", "This is device-local practice and did not grant a competitive reward"]
+}

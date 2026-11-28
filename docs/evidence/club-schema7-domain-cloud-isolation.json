@@ -1,0 +1,10 @@
+{
+  "startedAt": "2026-09-24T03:21:13.461Z",
+  "finishedAt": "2026-09-24T03:23:57.144Z",
+  "source": "private validation file, direct connection, generated disposable schemas only",
+  "expectedCloudCases": 9,
+  "cleanupVerified": true,
+  "newSchemasRemaining": 0,
+  "exitCode": 0,
+  "report": "docs/evidence/club-schema7-domain-cloud-results.json"
+}

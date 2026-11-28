@@ -1,0 +1,282 @@
+{
+  "at": "2026-09-29T05:30:44.109Z",
+  "preview": "dpl_8tDyFZGRxjX16UkqodWCMVZqsXyy",
+  "production": "dpl_EMRv8rSEEtwzUsdVEwswyausBXJR",
+  "files": [
+    {
+      "path": "apps/web/src/App.tsx",
+      "bytes": 60267,
+      "sha256": "fb8395cab1408fd5028ee642f21125f8729a44eac4975033f5886e651f2ae301"
+    },
+    {
+      "path": "apps/web/src/PortalApp.tsx",
+      "bytes": 18820,
+      "sha256": "3f451f2e334d39bb63742ee6ce8c20b1efdb15c8d43f921e603c8325c9443deb"
+    },
+    {
+      "path": "apps/web/src/cup-result.css",
+      "bytes": 314,
+      "sha256": "3a059c7051bea799dcff65d6c8a57b278b94aa5e4074bb511e2f30523eb47dea"
+    },
+    {
+      "path": "apps/web/src/CourseScene.tsx",
+      "bytes": 45213,
+      "sha256": "4e73952243e2a04cbf943d10cfe7640f64890ebd82184fed5b905f252ab934c7"
+    },
+    {
+      "path": "apps/web/src/RangeScene.tsx",
+      "bytes": 25890,
+      "sha256": "4159391ab2a5210c807fcab7e677040ec69f74c02af77908e290fac8c2a716de"
+    },
+    {
+      "path": "apps/web/src/geometry.ts",
+      "bytes": 21192,
+      "sha256": "65be17a7c4053a6fb2c72ee259b778c2b1ea2d0cd56ae7ace550ec2270188b76"
+    },
+    {
+      "path": "apps/web/src/scenery-animation.ts",
+      "bytes": 8077,
+      "sha256": "0d2fbb3112b89694f4ce51cb424b79dd4c9c36aff7bfc6b11c776312a4007c3a"
+    },
+    {
+      "path": "apps/web/src/ball-feedback.ts",
+      "bytes": 9967,
+      "sha256": "66fbef4e5d8cfb6ded2ffed06c2fdd89324df1b76f8f06e05fb2a6d1dee02bf0"
+    },
+    {
+      "path": "apps/web/src/animation-clock.ts",
+      "bytes": 436,
+      "sha256": "a9d9a2dce0593231fac716dc34628ccad1ca9f277c7deb1835aa7363d79c58ab"
+    },
+    {
+      "path": "apps/web/src/course-renderer.ts",
+      "bytes": 21349,
+      "sha256": "41aab3aba34c4294183df92ddb5de3e1e6af7f6245a221864185bad965fc9ae0"
+    },
+    {
+      "path": "apps/web/src/range-scene-renderer.ts",
+      "bytes": 10944,
+      "sha256": "91a2346288351726aae2be724bea6ccfc953c341dcf6bc2c2204088aa5c1f3e4"
+    },
+    {
+      "path": "packages/content/src/classics.ts",
+      "bytes": 7990,
+      "sha256": "5df831cd87f70743a2fe70bfb24d4b3ac9b9b61cd17d58928ee3550d2fc17ae0"
+    },
+    {
+      "path": "packages/content/src/solutions.json",
+      "bytes": 11523,
+      "sha256": "c4443370374878f977bf1d93d3d7900620883431c66ebd5e2840c0ed60248836"
+    },
+    {
+      "path": "dist/web/index.html",
+      "bytes": 1936,
+      "sha256": "fe747cdc5efe2c66ec3fc500434d3a473d2bf01ec5f0d013a0b1bb713aa5a72c"
+    },
+    {
+      "path": "dist/web/sw.js",
+      "bytes": 1705,
+      "sha256": "25992d97e51cc4afee085b3a191f36fa4636b57ef84804eeb52bea29b5fba5e8"
+    },
+    {
+      "path": "dist/web/assets/AdminClub-CjdodX9Z.js",
+      "bytes": 12464,
+      "sha256": "03e12bda383bd3fe3708cc0d568e3197ed09450ca6771928d3c43b41de11dc81"
+    },
+    {
+      "path": "dist/web/assets/AdminFeedback-DFRpvr5A.js",
+      "bytes": 9482,
+      "sha256": "dbfcdb38abd9aebe3c5f8ec6a7b41276219b535331fcb705e60de0856803386f"
+    },
+    {
+      "path": "dist/web/assets/animation-clock-sKPe8zaE.js",
+      "bytes": 3021629,
+      "sha256": "502ec863a8b7fcc8c4d145f804457fdf939f6076c6f076584bdc6ea0ebdcbb7c"
+    },
+    {
+      "path": "dist/web/assets/arrow-down-B4gQoAe-.js",
+      "bytes": 164,
+      "sha256": "3bf91a6f14d093d01486161ace3d68b6b17aba67a796324c167c4f0dec7aa550"
+    },
+    {
+      "path": "dist/web/assets/BrandStudio-C6CR_fme.js",
+      "bytes": 38728,
+      "sha256": "e8e3446a469e6ce4823bdae68a0ef18f03dc2b83c1e965219e8cfd57c934eb99"
+    },
+    {
+      "path": "dist/web/assets/BrandStudio-stHc_ovt.css",
+      "bytes": 12442,
+      "sha256": "f51cac36494e3b3ee696d88f9924a72d4d2d28fcc1594aa681519d651a069f7f"
+    },
+    {
+      "path": "dist/web/assets/chevron-left-B6k3dq4J.js",
+      "bytes": 129,
+      "sha256": "a5a5d75611713e84c2969b326301bc6d7799bef76511b422163cc458406fa457"
+    },
+    {
+      "path": "dist/web/assets/circle-check-B1PGJzwH.js",
+      "bytes": 177,
+      "sha256": "98f2fe4a9ce6ce998a117bec511080ef282f926e731d1f2fd75d6f778f937440"
+    },
+    {
+      "path": "dist/web/assets/club-9PeJ2wxA.css",
+      "bytes": 18543,
+      "sha256": "f53b20d0d1dde67072224dc187ed379f32e5c01eee04370e6c0803863fb3c137"
+    },
+    {
+      "path": "dist/web/assets/Club-9ZMabWXj.js",
+      "bytes": 21481,
+      "sha256": "adc3465fe8cc9a77a2fa118903ed1b1567a1317c377955e9c621c7853d348433"
+    },
+    {
+      "path": "dist/web/assets/CourseScene-DbptT65X.js",
+      "bytes": 103276,
+      "sha256": "5dbdda9e5fa519ff99299bead851b3f49a3b24570e0821916a40bed9abf441b9"
+    },
+    {
+      "path": "dist/web/assets/createLucideIcon-DxFzwUN_.js",
+      "bytes": 908,
+      "sha256": "079736dd02675cc50ccdd04d0ec53ab4369c223cd10c8cb63f0bc3f6656922ec"
+    },
+    {
+      "path": "dist/web/assets/DailyCourse-Df7MjgTE.js",
+      "bytes": 10471,
+      "sha256": "76b14547ac445b669b03c6441f5dc0dd072109e4c1977ed3e74cd51ab2a156bf"
+    },
+    {
+      "path": "dist/web/assets/DrivingRange-DzfzJyBk.js",
+      "bytes": 53817,
+      "sha256": "c36a4c0a1235c5320102122aa71431cdd731e11d75ba76d71900f98d68154f4d"
+    },
+    {
+      "path": "dist/web/assets/DrivingRange-svx49KKY.css",
+      "bytes": 14123,
+      "sha256": "4d2caa9f3037d8a6f4638fd61f23f4f3caef491847e5f62522b2d1369d958001"
+    },
+    {
+      "path": "dist/web/assets/Editor-DQ7wiFvf.css",
+      "bytes": 32976,
+      "sha256": "9d5f7571420ecd0c24f7da320680eedc8f4782fbe1b9b67cd6c17ee6a54dc6a4"
+    },
+    {
+      "path": "dist/web/assets/Editor-jHiYG_zy.js",
+      "bytes": 54851,
+      "sha256": "a41c27e7197b62e7a0c9f6a9c21512d3b907fd573c7f34c91db2a7c4d662ed24"
+    },
+    {
+      "path": "dist/web/assets/feedback--z2ExypY.js",
+      "bytes": 4970,
+      "sha256": "6bd5f7106aeaa83e6451ebb3ba9bdfdc1954b48a7734d6f7b92eeb1afe0818bb"
+    },
+    {
+      "path": "dist/web/assets/feedback-B3396c_2.css",
+      "bytes": 9265,
+      "sha256": "8decf1870dd237f521e1dbf9853d969431c5808cbd9c9b3853043ee0a94b5580"
+    },
+    {
+      "path": "dist/web/assets/Feedback-BUYFclLj.js",
+      "bytes": 7486,
+      "sha256": "631f16a2da9c34aea85604ae4b015d815654e7039338f3086bdc8406b2ba24af"
+    },
+    {
+      "path": "dist/web/assets/flower-2-CIBlUR_i.js",
+      "bytes": 442,
+      "sha256": "93035e2438be05b83e3f8a1ee3f912251f487cf4bc3f0a61cf278939721c0ec2"
+    },
+    {
+      "path": "dist/web/assets/GameModes-C5vfn88t.css",
+      "bytes": 33362,
+      "sha256": "602f9c9be2787e5eecadd68d863aee56196c58841054a6a836c74fef657b8d78"
+    },
+    {
+      "path": "dist/web/assets/GameModes-DfCnrtUc.js",
+      "bytes": 32485,
+      "sha256": "42c128a678df9dcf8bfd441930f481f014b91dd00904189107d4d9bcc994213b"
+    },
+    {
+      "path": "dist/web/assets/gift-BmIA152v.js",
+      "bytes": 356,
+      "sha256": "12a8c8a901c6cb733eee0e3d9b2928824f8af6f3ab2e190af575281bafa84120"
+    },
+    {
+      "path": "dist/web/assets/index-CFSHPLxP.js",
+      "bytes": 568149,
+      "sha256": "ee86eba964bb304bcd38ed5990da3071b4e28767c1587f0cf6dae0e125c2e341"
+    },
+    {
+      "path": "dist/web/assets/index-DbH7GSd7.css",
+      "bytes": 76068,
+      "sha256": "2d37e4636a988143de119709d694b785264d2d6634853915c9507b04240df92c"
+    },
+    {
+      "path": "dist/web/assets/jsx-runtime-D3jfb0Ew.js",
+      "bytes": 8901,
+      "sha256": "a2c68294426b0ded53fa2d6c97bb39c4a51f99e5e4b23e7953a2c69298e361f8"
+    },
+    {
+      "path": "dist/web/assets/loader-circle-Bl6QH1V8.js",
+      "bytes": 143,
+      "sha256": "5cad23cf6ad0e4bf1f6891065ff3c7717c8fcef1475c5148bb395fe575f0880d"
+    },
+    {
+      "path": "dist/web/assets/send-DhQ7Rq0W.js",
+      "bytes": 290,
+      "sha256": "a1b51701b16abe109ec6f60206989ab4674a2b9fa3bc2ce17f6b15bed3c7141e"
+    },
+    {
+      "path": "dist/web/assets/shield-check-BiOH7Xav.js",
+      "bytes": 319,
+      "sha256": "4229f724bafac1e1a9f2c8115ae1f71d3914caee3d60f6e665cd331af5345240"
+    },
+    {
+      "path": "dist/web/assets/trash-2-BbjvrO4Z.js",
+      "bytes": 357,
+      "sha256": "04c76fa09ce24b982ba78e609809d46983a35f8dd1f86cdc599f65ae4698d5e6"
+    },
+    {
+      "path": "dist/web/assets/trophy-BMrXzLLS.js",
+      "bytes": 905,
+      "sha256": "71e98c733abba4e3a62db428cf5262e32090cbde2ccd1ec6491bbd5bdfcdc67c"
+    },
+    {
+      "path": "dist/web/assets/upload-D5J4TaH0.js",
+      "bytes": 257,
+      "sha256": "be3c76a316969d9d0baf792ea8b92075df4bd3c984ba5afb1c7ab183ff62028d"
+    },
+    {
+      "path": "dist/web/assets/zap-pNn9GKY6.js",
+      "bytes": 1018,
+      "sha256": "77f296b35d79ee569e4dffe89c55f1de882ae92424c93e6d240fe726b65cf479"
+    },
+    {
+      "path": "dist/portal/index.html",
+      "bytes": 675,
+      "sha256": "dde250d1cc230f04ab9df244b3ee64ab29e72f7efa7e7b3e79a918fbd12a0f4e"
+    },
+    {
+      "path": "dist/portal/THIRD_PARTY_NOTICES.txt",
+      "bytes": 25253,
+      "sha256": "7d8625dbb2eca310c36f1e53cf3312cc4215635b77d0e18bbefe2f1d9b9aa491"
+    },
+    {
+      "path": "dist/portal/assets/CourseScene-BYIw7q-W.js",
+      "bytes": 3117687,
+      "sha256": "ff2527336914ecc03335614bd14d5edb65efe20d15b9173f3db6d0240271dcb7"
+    },
+    {
+      "path": "dist/portal/assets/CourseScene-DE5uQZTA.css",
+      "bytes": 1046,
+      "sha256": "eb815085d873566612e49abac1403c40123e42fbde59f1375e29c61d2f52a01e"
+    },
+    {
+      "path": "dist/portal/assets/index-DoDvJQ9P.js",
+      "bytes": 466537,
+      "sha256": "e174d4f62ba112ab5af0e40a9fab187f29fc7b8e20616f094f6466c23142787d"
+    },
+    {
+      "path": "dist/portal/assets/index-exsZSpbm.css",
+      "bytes": 12666,
+      "sha256": "fcad13b0c94ba2bc0280e57604f5e194f0bbc2932beb49b7d4e10bd4d716e5bf"
+    }
+  ]
+}

@@ -1,0 +1,243 @@
+{
+  "at": "2026-09-25T04:53:35.103Z",
+  "cases": [
+    {
+      "file": "camera-drag.spec.ts",
+      "title": "linked Windmill Welcome rotates smoothly and retains an existing putt, zoom and top view",
+      "project": "chromium",
+      "status": "passed",
+      "report": "camera-rotation-browser-results.json"
+    },
+    {
+      "file": "camera-drag.spec.ts",
+      "title": "right button interrupts a charged putt; both chord release orders and Escape never shoot",
+      "project": "chromium",
+      "status": "passed",
+      "report": "camera-rotation-browser-results.json"
+    },
+    {
+      "file": "camera-drag.spec.ts",
+      "title": "360px touch rotation is labeled, clear of the course and preserves play (default)",
+      "project": "chromium",
+      "status": "passed",
+      "report": "camera-rotation-browser-results.json"
+    },
+    {
+      "file": "camera-drag.spec.ts",
+      "title": "360px touch rotation is labeled, clear of the course and preserves play (Canvas)",
+      "project": "chromium",
+      "status": "passed",
+      "report": "camera-rotation-browser-results.json"
+    },
+    {
+      "file": "camera-drag.spec.ts",
+      "title": "range right drag clears numeric aim and preserves a genuinely scored drive",
+      "project": "chromium",
+      "status": "passed",
+      "report": "camera-rotation-final-browser-results.json"
+    },
+    {
+      "file": "camera-drag.spec.ts",
+      "title": "standalone Canvas right drag survives interruption and does not add strokes",
+      "project": "chromium",
+      "status": "passed",
+      "report": "camera-rotation-browser-results.json"
+    },
+    {
+      "file": "camera-drag.spec.ts",
+      "title": "linked Windmill Welcome rotates smoothly and retains an existing putt, zoom and top view",
+      "project": "webkit",
+      "status": "passed",
+      "report": "camera-rotation-browser-results.json"
+    },
+    {
+      "file": "camera-drag.spec.ts",
+      "title": "right button interrupts a charged putt; both chord release orders and Escape never shoot",
+      "project": "webkit",
+      "status": "passed",
+      "report": "camera-rotation-browser-results.json"
+    },
+    {
+      "file": "camera-drag.spec.ts",
+      "title": "360px touch rotation is labeled, clear of the course and preserves play (default)",
+      "project": "webkit",
+      "status": "passed",
+      "report": "camera-rotation-browser-results.json"
+    },
+    {
+      "file": "camera-drag.spec.ts",
+      "title": "360px touch rotation is labeled, clear of the course and preserves play (Canvas)",
+      "project": "webkit",
+      "status": "passed",
+      "report": "camera-rotation-browser-results.json"
+    },
+    {
+      "file": "camera-drag.spec.ts",
+      "title": "range right drag clears numeric aim and preserves a genuinely scored drive",
+      "project": "webkit",
+      "status": "passed",
+      "report": "camera-rotation-final-browser-results.json"
+    },
+    {
+      "file": "camera-drag.spec.ts",
+      "title": "standalone Canvas right drag survives interruption and does not add strokes",
+      "project": "webkit",
+      "status": "passed",
+      "report": "camera-rotation-browser-results.json"
+    },
+    {
+      "file": "camera-charge.spec.ts",
+      "title": "1366px camera rotation preserves a putt and cancels numeric and pointer aim",
+      "project": "chromium",
+      "status": "passed",
+      "report": "camera-rotation-regression-browser-results.json"
+    },
+    {
+      "file": "camera-charge.spec.ts",
+      "title": "1366px charging shows readable power clear of the arrow and a growing arrow without cancel misfires",
+      "project": "chromium",
+      "status": "passed",
+      "report": "camera-rotation-regression-browser-results.json"
+    },
+    {
+      "file": "camera-charge.spec.ts",
+      "title": "360px camera rotation preserves a putt and cancels numeric and pointer aim",
+      "project": "chromium",
+      "status": "passed",
+      "report": "camera-rotation-regression-browser-results.json"
+    },
+    {
+      "file": "camera-charge.spec.ts",
+      "title": "360px charging shows readable power clear of the arrow and a growing arrow without cancel misfires",
+      "project": "chromium",
+      "status": "passed",
+      "report": "camera-rotation-regression-browser-results.json"
+    },
+    {
+      "file": "camera-charge.spec.ts",
+      "title": "1366px camera rotation preserves a putt and cancels numeric and pointer aim",
+      "project": "webkit",
+      "status": "passed",
+      "report": "camera-rotation-regression-browser-results.json"
+    },
+    {
+      "file": "camera-charge.spec.ts",
+      "title": "1366px charging shows readable power clear of the arrow and a growing arrow without cancel misfires",
+      "project": "webkit",
+      "status": "passed",
+      "report": "camera-rotation-regression-browser-results.json"
+    },
+    {
+      "file": "camera-charge.spec.ts",
+      "title": "360px camera rotation preserves a putt and cancels numeric and pointer aim",
+      "project": "webkit",
+      "status": "passed",
+      "report": "camera-rotation-regression-browser-results.json"
+    },
+    {
+      "file": "camera-charge.spec.ts",
+      "title": "360px charging shows readable power clear of the arrow and a growing arrow without cancel misfires",
+      "project": "webkit",
+      "status": "passed",
+      "report": "camera-rotation-regression-browser-results.json"
+    },
+    {
+      "file": "charge-placement.spec.ts",
+      "title": "1366px putting power stays clear across shot directions and rotated top-down cameras",
+      "project": "chromium",
+      "status": "passed",
+      "report": "camera-rotation-regression-browser-results.json"
+    },
+    {
+      "file": "charge-placement.spec.ts",
+      "title": "1366px range drag power clears the arrow in driver, rotated and overview cameras",
+      "project": "chromium",
+      "status": "passed",
+      "report": "camera-rotation-final-browser-results.json"
+    },
+    {
+      "file": "charge-placement.spec.ts",
+      "title": "360px putting power stays clear across shot directions and rotated top-down cameras",
+      "project": "chromium",
+      "status": "passed",
+      "report": "camera-rotation-regression-browser-results.json"
+    },
+    {
+      "file": "charge-placement.spec.ts",
+      "title": "360px range drag power clears the arrow in driver, rotated and overview cameras",
+      "project": "chromium",
+      "status": "passed",
+      "report": "camera-rotation-final-browser-results.json"
+    },
+    {
+      "file": "charge-placement.spec.ts",
+      "title": "360px standalone Canvas practice keeps rotated drag power clear without firing",
+      "project": "chromium",
+      "status": "passed",
+      "report": "camera-rotation-regression-browser-results.json"
+    },
+    {
+      "file": "charge-placement.spec.ts",
+      "title": "1366px putting power stays clear across shot directions and rotated top-down cameras",
+      "project": "webkit",
+      "status": "passed",
+      "report": "camera-rotation-regression-browser-results.json"
+    },
+    {
+      "file": "charge-placement.spec.ts",
+      "title": "1366px range drag power clears the arrow in driver, rotated and overview cameras",
+      "project": "webkit",
+      "status": "passed",
+      "report": "camera-rotation-final-browser-results.json"
+    },
+    {
+      "file": "charge-placement.spec.ts",
+      "title": "360px putting power stays clear across shot directions and rotated top-down cameras",
+      "project": "webkit",
+      "status": "passed",
+      "report": "camera-rotation-regression-browser-results.json"
+    },
+    {
+      "file": "charge-placement.spec.ts",
+      "title": "360px range drag power clears the arrow in driver, rotated and overview cameras",
+      "project": "webkit",
+      "status": "passed",
+      "report": "camera-rotation-final-browser-results.json"
+    },
+    {
+      "file": "charge-placement.spec.ts",
+      "title": "360px standalone Canvas practice keeps rotated drag power clear without firing",
+      "project": "webkit",
+      "status": "passed",
+      "report": "camera-rotation-regression-browser-results.json"
+    },
+    {
+      "file": "editor-rotation.spec.ts",
+      "title": "camera and part rotation have visible separate controls at 1280px",
+      "project": "chromium",
+      "status": "passed",
+      "report": "camera-rotation-regression-browser-results.json"
+    },
+    {
+      "file": "editor-rotation.spec.ts",
+      "title": "camera and part rotation have visible separate controls at 360px",
+      "project": "chromium",
+      "status": "passed",
+      "report": "camera-rotation-regression-browser-results.json"
+    },
+    {
+      "file": "editor-rotation.spec.ts",
+      "title": "camera and part rotation have visible separate controls at 1280px",
+      "project": "webkit",
+      "status": "passed",
+      "report": "camera-rotation-regression-browser-results.json"
+    },
+    {
+      "file": "editor-rotation.spec.ts",
+      "title": "camera and part rotation have visible separate controls at 360px",
+      "project": "webkit",
+      "status": "passed",
+      "report": "camera-rotation-regression-browser-results.json"
+    }
+  ]
+}

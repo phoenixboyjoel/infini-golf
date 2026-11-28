@@ -1,0 +1,393 @@
+{
+  "share": {
+    "code": "PGWXMS5",
+    "path": "/PGWXMS5",
+    "url": "https://infini.golf/PGWXMS5"
+  },
+  "at": "2026-09-28T23:15:07.301Z",
+  "client": "/assets/index-BWOTazS5.js",
+  "resolution": {
+    "kind": "hole",
+    "id": "windmill-welcome",
+    "version": 1
+  },
+  "health": {
+    "ok": true,
+    "product": "infini.golf",
+    "database": "postgres",
+    "schemaVersion": 8
+  },
+  "checks": [
+    {
+      "path": "/",
+      "status": 200,
+      "bytes": 1936
+    },
+    {
+      "path": "/5A4EVJG",
+      "status": 200,
+      "bytes": 2302
+    },
+    {
+      "path": "/h/windmill-welcome?v=1",
+      "status": 200,
+      "bytes": 2302
+    },
+    {
+      "path": "/range",
+      "status": 200,
+      "bytes": 2162
+    },
+    {
+      "path": "/feedback",
+      "status": 200,
+      "bytes": 1421
+    },
+    {
+      "path": "/api/links/resolve/5A4EVJG",
+      "status": 200,
+      "bytes": 51
+    },
+    {
+      "path": "/api/health",
+      "status": 200,
+      "bytes": 75
+    },
+    {
+      "path": "/api/holes/windmill-welcome?v=1",
+      "status": 200,
+      "bytes": 4980
+    },
+    {
+      "path": "/h/windmill-welcome?v=1",
+      "status": 200,
+      "bytes": 2302
+    },
+    {
+      "path": "/api/holes/windmill-welcome?v=2",
+      "status": 200,
+      "bytes": 4982
+    },
+    {
+      "path": "/h/windmill-welcome?v=2",
+      "status": 200,
+      "bytes": 2317
+    },
+    {
+      "path": "/api/holes/skybridge?v=1",
+      "status": 200,
+      "bytes": 5996
+    },
+    {
+      "path": "/h/skybridge?v=1",
+      "status": 200,
+      "bytes": 2258
+    },
+    {
+      "path": "/api/holes/skybridge?v=2",
+      "status": 200,
+      "bytes": 6028
+    },
+    {
+      "path": "/h/skybridge?v=2",
+      "status": 200,
+      "bytes": 2258
+    },
+    {
+      "path": "/api/holes/crooked-mill?v=1",
+      "status": 200,
+      "bytes": 5741
+    },
+    {
+      "path": "/h/crooked-mill?v=1",
+      "status": 200,
+      "bytes": 2255
+    },
+    {
+      "path": "/api/holes/crooked-mill?v=2",
+      "status": 200,
+      "bytes": 5729
+    },
+    {
+      "path": "/h/crooked-mill?v=2",
+      "status": 200,
+      "bytes": 2255
+    },
+    {
+      "path": "/api/holes/cascade-crossing?v=1",
+      "status": 200,
+      "bytes": 6439
+    },
+    {
+      "path": "/h/cascade-crossing?v=1",
+      "status": 200,
+      "bytes": 2377
+    },
+    {
+      "path": "/api/holes/cascade-crossing?v=2",
+      "status": 200,
+      "bytes": 6443
+    },
+    {
+      "path": "/h/cascade-crossing?v=2",
+      "status": 200,
+      "bytes": 2377
+    },
+    {
+      "path": "/api/holes/waterfall-finale?v=1",
+      "status": 200,
+      "bytes": 13338
+    },
+    {
+      "path": "/h/waterfall-finale?v=1",
+      "status": 200,
+      "bytes": 2350
+    },
+    {
+      "path": "/api/holes/waterfall-finale?v=2",
+      "status": 200,
+      "bytes": 13344
+    },
+    {
+      "path": "/h/waterfall-finale?v=2",
+      "status": 200,
+      "bytes": 2350
+    },
+    {
+      "path": "/assets/AdminClub-Cmu3URuj.js",
+      "status": 200,
+      "bytes": 12464
+    },
+    {
+      "path": "/assets/AdminFeedback-DqfVob7A.js",
+      "status": 200,
+      "bytes": 9482
+    },
+    {
+      "path": "/assets/arrow-down-B4gQoAe-.js",
+      "status": 200,
+      "bytes": 164
+    },
+    {
+      "path": "/assets/BrandStudio-BlUryJHB.js",
+      "status": 200,
+      "bytes": 38728
+    },
+    {
+      "path": "/assets/BrandStudio-stHc_ovt.css",
+      "status": 200,
+      "bytes": 12442
+    },
+    {
+      "path": "/assets/chevron-left-B6k3dq4J.js",
+      "status": 200,
+      "bytes": 129
+    },
+    {
+      "path": "/assets/circle-check-B1PGJzwH.js",
+      "status": 200,
+      "bytes": 177
+    },
+    {
+      "path": "/assets/club-9PeJ2wxA.css",
+      "status": 200,
+      "bytes": 18543
+    },
+    {
+      "path": "/assets/Club-VMNnTVzE.js",
+      "status": 200,
+      "bytes": 21481
+    },
+    {
+      "path": "/assets/CourseScene-D3ydHk7y.js",
+      "status": 200,
+      "bytes": 96627
+    },
+    {
+      "path": "/assets/createLucideIcon-DxFzwUN_.js",
+      "status": 200,
+      "bytes": 908
+    },
+    {
+      "path": "/assets/DailyCourse-deCwwFta.js",
+      "status": 200,
+      "bytes": 10471
+    },
+    {
+      "path": "/assets/DrivingRange-B0sPjALc.js",
+      "status": 200,
+      "bytes": 53141
+    },
+    {
+      "path": "/assets/DrivingRange-svx49KKY.css",
+      "status": 200,
+      "bytes": 14123
+    },
+    {
+      "path": "/assets/Editor-B5ECnjgY.js",
+      "status": 200,
+      "bytes": 54851
+    },
+    {
+      "path": "/assets/Editor-DQ7wiFvf.css",
+      "status": 200,
+      "bytes": 32976
+    },
+    {
+      "path": "/assets/feedback-B3396c_2.css",
+      "status": 200,
+      "bytes": 9265
+    },
+    {
+      "path": "/assets/Feedback-ByANTMTI.js",
+      "status": 200,
+      "bytes": 7486
+    },
+    {
+      "path": "/assets/feedback-DpcOeT9O.js",
+      "status": 200,
+      "bytes": 4970
+    },
+    {
+      "path": "/assets/flower-2-CIBlUR_i.js",
+      "status": 200,
+      "bytes": 442
+    },
+    {
+      "path": "/assets/GameModes-BmsrPkgA.js",
+      "status": 200,
+      "bytes": 32485
+    },
+    {
+      "path": "/assets/GameModes-C5vfn88t.css",
+      "status": 200,
+      "bytes": 33362
+    },
+    {
+      "path": "/assets/geometry-COv-dr76.js",
+      "status": 200,
+      "bytes": 3016312
+    },
+    {
+      "path": "/assets/gift-BmIA152v.js",
+      "status": 200,
+      "bytes": 356
+    },
+    {
+      "path": "/assets/index-BWOTazS5.js",
+      "status": 200,
+      "bytes": 568013
+    },
+    {
+      "path": "/assets/index-DdH-Vgf2.css",
+      "status": 200,
+      "bytes": 75872
+    },
+    {
+      "path": "/assets/jsx-runtime-D3jfb0Ew.js",
+      "status": 200,
+      "bytes": 8901
+    },
+    {
+      "path": "/assets/loader-circle-Bl6QH1V8.js",
+      "status": 200,
+      "bytes": 143
+    },
+    {
+      "path": "/assets/send-DhQ7Rq0W.js",
+      "status": 200,
+      "bytes": 290
+    },
+    {
+      "path": "/assets/shield-check-BiOH7Xav.js",
+      "status": 200,
+      "bytes": 319
+    },
+    {
+      "path": "/assets/trash-2-BbjvrO4Z.js",
+      "status": 200,
+      "bytes": 357
+    },
+    {
+      "path": "/assets/trophy-BMrXzLLS.js",
+      "status": 200,
+      "bytes": 905
+    },
+    {
+      "path": "/assets/upload-D5J4TaH0.js",
+      "status": 200,
+      "bytes": 257
+    },
+    {
+      "path": "/assets/zap-pNn9GKY6.js",
+      "status": 200,
+      "bytes": 1018
+    },
+    {
+      "path": "/portal/assets/CourseScene-BvOD7ys4.js",
+      "status": 200,
+      "bytes": 3104844
+    },
+    {
+      "path": "/portal/assets/CourseScene-DE5uQZTA.css",
+      "status": 200,
+      "bytes": 1046
+    },
+    {
+      "path": "/portal/assets/index-BaGX9Wpa.js",
+      "status": 200,
+      "bytes": 466362
+    },
+    {
+      "path": "/portal/assets/index-CBMkU8R1.css",
+      "status": 200,
+      "bytes": 12470
+    },
+    {
+      "path": "/sw.js",
+      "status": 200,
+      "bytes": 1705
+    },
+    {
+      "path": "/portal/",
+      "status": 200,
+      "bytes": 675
+    },
+    {
+      "path": "/ASSET_CREDITS.txt",
+      "status": 200,
+      "bytes": 603
+    },
+    {
+      "path": "/portal/THIRD_PARTY_NOTICES.txt",
+      "status": 200,
+      "bytes": 25253
+    },
+    {
+      "path": "https://www.infini.golf/range",
+      "status": 200,
+      "bytes": 2162
+    },
+    {
+      "path": "https://infinigolf.vercel.app/range",
+      "status": 200,
+      "bytes": 2162
+    },
+    {
+      "path": "/api/holes/windmill-welcome/share?v=2",
+      "status": 200,
+      "bytes": 72
+    },
+    {
+      "path": "/api/links/resolve/PGWXMS5",
+      "status": 200,
+      "bytes": 51
+    },
+    {
+      "path": "/PGWXMS5",
+      "status": 200,
+      "bytes": 2317
+    }
+  ],
+  "mainSHA256": "41af397d0b842f217d18820a71e97d06e9a78d63bea939ee63a53f455d781f66"
+}

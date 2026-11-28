@@ -1,0 +1,119 @@
+{
+  "oldProofOnCandidate": {
+    "valid": true,
+    "completed": true,
+    "strokes": 2,
+    "penalties": 0,
+    "endTick": 434,
+    "events": [
+      {
+        "tick": 0,
+        "type": "shot"
+      },
+      {
+        "tick": 245,
+        "type": "shot"
+      },
+      {
+        "tick": 279,
+        "type": "windmill",
+        "objectId": "classic-mill"
+      },
+      {
+        "tick": 386,
+        "type": "rail",
+        "objectId": "edge-7"
+      },
+      {
+        "tick": 434,
+        "type": "cup",
+        "objectId": "cup"
+      }
+    ]
+  },
+  "safeProof": {
+    "physicsVersion": "rapier-deterministic-0.20.0-ig2",
+    "catalogVersion": "ig2",
+    "seed": 1,
+    "commands": [
+      {
+        "type": "shot",
+        "tick": 0,
+        "x": 208,
+        "y": 184
+      },
+      {
+        "type": "shot",
+        "tick": 215,
+        "x": 392,
+        "y": 0
+      },
+      {
+        "type": "shot",
+        "tick": 511,
+        "x": 45,
+        "y": -360
+      }
+    ],
+    "endTick": 694
+  },
+  "safeVerified": {
+    "valid": true,
+    "completed": true,
+    "strokes": 3,
+    "penalties": 0,
+    "endTick": 694,
+    "events": [
+      {
+        "tick": 0,
+        "type": "shot"
+      },
+      {
+        "tick": 215,
+        "type": "shot"
+      },
+      {
+        "tick": 511,
+        "type": "shot"
+      },
+      {
+        "tick": 694,
+        "type": "cup",
+        "objectId": "cup"
+      }
+    ]
+  },
+  "layout": {
+    "mill": {
+      "id": "classic-mill",
+      "partId": "windmill",
+      "x": 6,
+      "y": 6.2,
+      "rotation": 0,
+      "config": {
+        "width": 2.4,
+        "speed": "slow"
+      }
+    },
+    "upper": {
+      "id": "mill-upper-fence",
+      "partId": "rail",
+      "x": 6,
+      "y": 3,
+      "rotation": 90,
+      "config": {
+        "length": 4
+      }
+    },
+    "lower": {
+      "id": "mill-lower-fence",
+      "partId": "rail",
+      "x": 6,
+      "y": 8.2,
+      "rotation": 90,
+      "config": {
+        "length": 1.6
+      }
+    }
+  }
+}

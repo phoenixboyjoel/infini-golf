@@ -1,0 +1,20 @@
+{
+  "deployment": "dpl_9kwBy4MjrTbvLyXfL8fjWo2479c2",
+  "time": "2026-09-24T21:29:45.964Z",
+  "path": "/club",
+  "status": 500,
+  "observed": [
+    "Connection terminated unexpectedly",
+    "Client has encountered a connection error and is not queryable",
+    "Node.js process exited with exit status: 129"
+  ],
+  "subsequentChecks": {
+    "club": 200,
+    "health": 200,
+    "range": 200,
+    "fullProductionSmoke": 54,
+    "aliasesPassed": true
+  },
+  "assessment": "The Vercel bootstrap clears a rejected startup promise. Existing manually checked-out PostgreSQL clients lacked their own error listener, allowing connection loss to emit an uncaught client error; the pool error listener covers idle clients only. This was not introduced by range changes. The exact checkout/query and reason for the disconnect remain unknown.",
+  "source": "Read-only Vercel runtime log inspection and installed pg/pg-pool source inspection. No database credentials or full request logs retained here."
+}

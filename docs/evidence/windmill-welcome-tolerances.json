@@ -1,0 +1,438 @@
+{
+  "methods": {
+    "local": "Each shot independently: angle -2..2deg by1, power -4..4 percentage points by2, from exact proof prefix. Nearby stop<=1.25m. Clean means no rail or windmill events anywhere in replay.",
+    "timing": "120 runs, independently varied waits before each of3shots: (i*2)%240,(i*7)%240,(i*11)%240 ticks. All commands otherwise identical.",
+    "roundErrors": "One shot perturbed per run;75runs. Fixed vectors compared with a transparent re-aim at each waypoint, power scaled by sqrt(new distance/reference distance). No search or simulator feedback used to pick recovery putts.",
+    "aperture": "Tee temporarily at(4.4,6.2+offset), offset -1.2..1.2m by.1; start tick180, shot(450,0). Candidate and original identical inputs. Passage counts crossing x6.3, not a cup clear."
+  },
+  "local": [
+    {
+      "name": "original",
+      "shot": 1,
+      "samples": 25,
+      "nearby": 25,
+      "clears": 0,
+      "penalties": 0,
+      "clean": 25,
+      "farSideAtRest": 0
+    },
+    {
+      "name": "original",
+      "shot": 2,
+      "samples": 25,
+      "nearby": 19,
+      "clears": 19,
+      "penalties": 0,
+      "clean": 0,
+      "farSideAtRest": 25
+    },
+    {
+      "name": "bypass",
+      "shot": 1,
+      "samples": 25,
+      "nearby": 25,
+      "clears": 0,
+      "penalties": 0,
+      "clean": 25,
+      "farSideAtRest": 0
+    },
+    {
+      "name": "bypass",
+      "shot": 2,
+      "samples": 25,
+      "nearby": 25,
+      "clears": 0,
+      "penalties": 0,
+      "clean": 25,
+      "farSideAtRest": 25
+    },
+    {
+      "name": "bypass",
+      "shot": 3,
+      "samples": 25,
+      "nearby": 25,
+      "clears": 20,
+      "penalties": 0,
+      "clean": 25,
+      "farSideAtRest": 25
+    }
+  ],
+  "timing": {
+    "samples": 120,
+    "clears": 120,
+    "clean": 120
+  },
+  "roundErrors": [
+    {
+      "reaim": false,
+      "samples": 75,
+      "clears": 45,
+      "penalties": 0,
+      "clean": 75,
+      "nearCup": 75,
+      "byShot": [
+        {
+          "perturbedShot": 1,
+          "clears": 15,
+          "samples": 25
+        },
+        {
+          "perturbedShot": 2,
+          "clears": 10,
+          "samples": 25
+        },
+        {
+          "perturbedShot": 3,
+          "clears": 20,
+          "samples": 25
+        }
+      ]
+    },
+    {
+      "reaim": true,
+      "samples": 75,
+      "clears": 70,
+      "penalties": 0,
+      "clean": 75,
+      "nearCup": 75,
+      "byShot": [
+        {
+          "perturbedShot": 1,
+          "clears": 25,
+          "samples": 25
+        },
+        {
+          "perturbedShot": 2,
+          "clears": 25,
+          "samples": 25
+        },
+        {
+          "perturbedShot": 3,
+          "clears": 20,
+          "samples": 25
+        }
+      ]
+    }
+  ],
+  "aperture": [
+    {
+      "name": "original",
+      "shots": 25,
+      "passed": 17,
+      "clean": 15,
+      "samples": [
+        {
+          "offset": -1.2,
+          "passed": false,
+          "clean": false
+        },
+        {
+          "offset": -1.1,
+          "passed": false,
+          "clean": false
+        },
+        {
+          "offset": -1,
+          "passed": false,
+          "clean": false
+        },
+        {
+          "offset": -0.9,
+          "passed": false,
+          "clean": false
+        },
+        {
+          "offset": -0.8,
+          "passed": true,
+          "clean": false
+        },
+        {
+          "offset": -0.7,
+          "passed": true,
+          "clean": true
+        },
+        {
+          "offset": -0.6,
+          "passed": true,
+          "clean": true
+        },
+        {
+          "offset": -0.5,
+          "passed": true,
+          "clean": true
+        },
+        {
+          "offset": -0.4,
+          "passed": true,
+          "clean": true
+        },
+        {
+          "offset": -0.3,
+          "passed": true,
+          "clean": true
+        },
+        {
+          "offset": -0.2,
+          "passed": true,
+          "clean": true
+        },
+        {
+          "offset": -0.1,
+          "passed": true,
+          "clean": true
+        },
+        {
+          "offset": 0,
+          "passed": true,
+          "clean": true
+        },
+        {
+          "offset": 0.1,
+          "passed": true,
+          "clean": true
+        },
+        {
+          "offset": 0.2,
+          "passed": true,
+          "clean": true
+        },
+        {
+          "offset": 0.3,
+          "passed": true,
+          "clean": true
+        },
+        {
+          "offset": 0.4,
+          "passed": true,
+          "clean": true
+        },
+        {
+          "offset": 0.5,
+          "passed": true,
+          "clean": true
+        },
+        {
+          "offset": 0.6,
+          "passed": true,
+          "clean": true
+        },
+        {
+          "offset": 0.7,
+          "passed": true,
+          "clean": true
+        },
+        {
+          "offset": 0.8,
+          "passed": true,
+          "clean": false
+        },
+        {
+          "offset": 0.9,
+          "passed": false,
+          "clean": false
+        },
+        {
+          "offset": 1,
+          "passed": false,
+          "clean": false
+        },
+        {
+          "offset": 1.1,
+          "passed": false,
+          "clean": false
+        },
+        {
+          "offset": 1.2,
+          "passed": false,
+          "clean": false
+        }
+      ]
+    },
+    {
+      "name": "candidate",
+      "shots": 25,
+      "passed": 23,
+      "clean": 21,
+      "samples": [
+        {
+          "offset": -1.2,
+          "passed": false,
+          "clean": false
+        },
+        {
+          "offset": -1.1,
+          "passed": true,
+          "clean": false
+        },
+        {
+          "offset": -1,
+          "passed": true,
+          "clean": true
+        },
+        {
+          "offset": -0.9,
+          "passed": true,
+          "clean": true
+        },
+        {
+          "offset": -0.8,
+          "passed": true,
+          "clean": true
+        },
+        {
+          "offset": -0.7,
+          "passed": true,
+          "clean": true
+        },
+        {
+          "offset": -0.6,
+          "passed": true,
+          "clean": true
+        },
+        {
+          "offset": -0.5,
+          "passed": true,
+          "clean": true
+        },
+        {
+          "offset": -0.4,
+          "passed": true,
+          "clean": true
+        },
+        {
+          "offset": -0.3,
+          "passed": true,
+          "clean": true
+        },
+        {
+          "offset": -0.2,
+          "passed": true,
+          "clean": true
+        },
+        {
+          "offset": -0.1,
+          "passed": true,
+          "clean": true
+        },
+        {
+          "offset": 0,
+          "passed": true,
+          "clean": true
+        },
+        {
+          "offset": 0.1,
+          "passed": true,
+          "clean": true
+        },
+        {
+          "offset": 0.2,
+          "passed": true,
+          "clean": true
+        },
+        {
+          "offset": 0.3,
+          "passed": true,
+          "clean": true
+        },
+        {
+          "offset": 0.4,
+          "passed": true,
+          "clean": true
+        },
+        {
+          "offset": 0.5,
+          "passed": true,
+          "clean": true
+        },
+        {
+          "offset": 0.6,
+          "passed": true,
+          "clean": true
+        },
+        {
+          "offset": 0.7,
+          "passed": true,
+          "clean": true
+        },
+        {
+          "offset": 0.8,
+          "passed": true,
+          "clean": true
+        },
+        {
+          "offset": 0.9,
+          "passed": true,
+          "clean": true
+        },
+        {
+          "offset": 1,
+          "passed": true,
+          "clean": true
+        },
+        {
+          "offset": 1.1,
+          "passed": true,
+          "clean": false
+        },
+        {
+          "offset": 1.2,
+          "passed": false,
+          "clean": false
+        }
+      ]
+    }
+  ],
+  "verified": {
+    "valid": true,
+    "completed": true,
+    "strokes": 3,
+    "penalties": 0,
+    "state": {
+      "tick": 694,
+      "position": {
+        "x": 9.300000190734863,
+        "y": 6.199999809265137
+      },
+      "velocity": {
+        "x": 0,
+        "y": 0
+      },
+      "elevation": 0,
+      "verticalVelocity": 0,
+      "grounded": true,
+      "strokes": 3,
+      "penalties": 0,
+      "status": "holed",
+      "events": [
+        {
+          "tick": 0,
+          "type": "shot"
+        },
+        {
+          "tick": 215,
+          "type": "shot"
+        },
+        {
+          "tick": 511,
+          "type": "shot"
+        },
+        {
+          "tick": 694,
+          "type": "cup",
+          "objectId": "cup"
+        }
+      ],
+      "switches": [],
+      "consumedPerks": [],
+      "movingObjects": {
+        "classic-mill": {
+          "x": 6,
+          "y": 6.2,
+          "rotation": 260.25,
+          "open": true,
+          "elevation": 0
+        }
+      }
+    }
+  }
+}

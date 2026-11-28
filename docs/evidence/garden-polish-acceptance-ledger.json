@@ -1,0 +1,307 @@
+{
+  "generatedAt": "2026-09-30T06:24:33.528Z",
+  "method": "Latest executed result for each project/file/suite/title, in report start-time order. Earlier failures remain in the source reports. Unrun fail-fast entries never replace an executed result.",
+  "counts": {
+    "passed": 32
+  },
+  "reports": [
+    {
+      "name": "garden-polish-initial-browser-results.json",
+      "startTime": "2026-09-30T05:54:39.504Z",
+      "duration": 409540.446,
+      "expected": 30,
+      "skipped": 0,
+      "unexpected": 0,
+      "flaky": 0,
+      "runnerErrorCount": 0
+    },
+    {
+      "name": "garden-polish-final-browser-results.json",
+      "startTime": "2026-09-30T06:13:33.722Z",
+      "duration": 196263.625,
+      "expected": 22,
+      "skipped": 0,
+      "unexpected": 0,
+      "flaky": 0,
+      "runnerErrorCount": 0
+    },
+    {
+      "name": "garden-polish-dock-browser-results.json",
+      "startTime": "2026-09-30T06:20:14.523Z",
+      "duration": 30554.761000000002,
+      "expected": 4,
+      "skipped": 0,
+      "unexpected": 0,
+      "flaky": 0,
+      "runnerErrorCount": 0
+    },
+    {
+      "name": "garden-polish-overlay-browser-results.json",
+      "startTime": "2026-09-30T06:23:33.733Z",
+      "duration": 27852.556999999997,
+      "expected": 4,
+      "skipped": 0,
+      "unexpected": 0,
+      "flaky": 0,
+      "runnerErrorCount": 0
+    }
+  ],
+  "cases": [
+    {
+      "project": "chromium",
+      "file": "classic-gardens.spec.ts",
+      "title": "classic-gardens.spec.ts › a real waterfall lesson clear earns its part, then the builder rotates, configures and saves it",
+      "status": "passed",
+      "durationMs": 20509,
+      "report": "garden-polish-initial-browser-results.json"
+    },
+    {
+      "project": "chromium",
+      "file": "classic-gardens.spec.ts",
+      "title": "classic-gardens.spec.ts › Canvas waterfall is visibly drawn with normal motion",
+      "status": "passed",
+      "durationMs": 2077,
+      "report": "garden-polish-final-browser-results.json"
+    },
+    {
+      "project": "chromium",
+      "file": "classic-gardens.spec.ts",
+      "title": "classic-gardens.spec.ts › Canvas waterfall is visibly drawn with reduced motion",
+      "status": "passed",
+      "durationMs": 2224,
+      "report": "garden-polish-final-browser-results.json"
+    },
+    {
+      "project": "chromium",
+      "file": "classic-gardens.spec.ts",
+      "title": "classic-gardens.spec.ts › WebGL waterfall is visibly drawn with normal motion",
+      "status": "passed",
+      "durationMs": 9055,
+      "report": "garden-polish-final-browser-results.json"
+    },
+    {
+      "project": "chromium",
+      "file": "classic-gardens.spec.ts",
+      "title": "classic-gardens.spec.ts › WebGL waterfall is visibly drawn with reduced motion",
+      "status": "passed",
+      "durationMs": 4375,
+      "report": "garden-polish-final-browser-results.json"
+    },
+    {
+      "project": "chromium",
+      "file": "cozy-kit.spec.ts",
+      "title": "cozy-kit.spec.ts › 360px recovered Canvas notice clears the footer and real cup-skip feedback",
+      "status": "passed",
+      "durationMs": 3849,
+      "report": "garden-polish-overlay-browser-results.json"
+    },
+    {
+      "project": "chromium",
+      "file": "cozy-kit.spec.ts",
+      "title": "cozy-kit.spec.ts › Desktop scenery › Desktop WebGL scenery previews and editing persist without changing the playable course",
+      "status": "passed",
+      "durationMs": 57548,
+      "report": "garden-polish-initial-browser-results.json"
+    },
+    {
+      "project": "chromium",
+      "file": "cozy-kit.spec.ts",
+      "title": "cozy-kit.spec.ts › Touch scenery › 360px Canvas scenery previews and editing persist without changing the playable course",
+      "status": "passed",
+      "durationMs": 13066,
+      "report": "garden-polish-final-browser-results.json"
+    },
+    {
+      "project": "chromium",
+      "file": "graphics-compatibility.spec.ts",
+      "title": "graphics-compatibility.spec.ts › blocked WebGL still clears a real hole and opens a usable Canvas course builder",
+      "status": "passed",
+      "durationMs": 6102,
+      "report": "garden-polish-final-browser-results.json"
+    },
+    {
+      "project": "chromium",
+      "file": "graphics-compatibility.spec.ts",
+      "title": "graphics-compatibility.spec.ts › GPU context loss swaps to Canvas while preserving the current ball, strokes, and verified replay",
+      "status": "passed",
+      "durationMs": 7447,
+      "report": "garden-polish-final-browser-results.json"
+    },
+    {
+      "project": "chromium",
+      "file": "portal-practice.spec.ts",
+      "title": "portal-practice.spec.ts › standalone Canvas compatibility renderer draws and clears when every WebGL context is unavailable",
+      "status": "passed",
+      "durationMs": 4505,
+      "report": "garden-polish-final-browser-results.json"
+    },
+    {
+      "project": "chromium",
+      "file": "portal-practice.spec.ts",
+      "title": "portal-practice.spec.ts › standalone clear unlocks the next green and survives reload without API, account, remote assets or service worker",
+      "status": "passed",
+      "durationMs": 10650,
+      "report": "garden-polish-initial-browser-results.json"
+    },
+    {
+      "project": "chromium",
+      "file": "range-roll.spec.ts",
+      "title": "range-roll.spec.ts › Canvas shot bounces and rolls before scoring; rolling pause and reload preserve one ball",
+      "status": "passed",
+      "durationMs": 15301,
+      "report": "garden-polish-initial-browser-results.json"
+    },
+    {
+      "project": "chromium",
+      "file": "range-roll.spec.ts",
+      "title": "range-roll.spec.ts › WebGL shot bounces and rolls before scoring; rolling pause and reload preserve one ball",
+      "status": "passed",
+      "durationMs": 18270,
+      "report": "garden-polish-initial-browser-results.json"
+    },
+    {
+      "project": "chromium",
+      "file": "windmill-welcome.spec.ts",
+      "title": "windmill-welcome.spec.ts › 360px compatibility view rotates and clears the relaxed windmill route",
+      "status": "passed",
+      "durationMs": 9559,
+      "report": "garden-polish-overlay-browser-results.json"
+    },
+    {
+      "project": "chromium",
+      "file": "windmill-welcome.spec.ts",
+      "title": "windmill-welcome.spec.ts › the old windmill code opts into the easier revision and its untimed route earns the part",
+      "status": "passed",
+      "durationMs": 26478,
+      "report": "garden-polish-final-browser-results.json"
+    },
+    {
+      "project": "webkit",
+      "file": "classic-gardens.spec.ts",
+      "title": "classic-gardens.spec.ts › a real waterfall lesson clear earns its part, then the builder rotates, configures and saves it",
+      "status": "passed",
+      "durationMs": 18943,
+      "report": "garden-polish-initial-browser-results.json"
+    },
+    {
+      "project": "webkit",
+      "file": "classic-gardens.spec.ts",
+      "title": "classic-gardens.spec.ts › Canvas waterfall is visibly drawn with normal motion",
+      "status": "passed",
+      "durationMs": 3571,
+      "report": "garden-polish-final-browser-results.json"
+    },
+    {
+      "project": "webkit",
+      "file": "classic-gardens.spec.ts",
+      "title": "classic-gardens.spec.ts › Canvas waterfall is visibly drawn with reduced motion",
+      "status": "passed",
+      "durationMs": 3546,
+      "report": "garden-polish-final-browser-results.json"
+    },
+    {
+      "project": "webkit",
+      "file": "classic-gardens.spec.ts",
+      "title": "classic-gardens.spec.ts › WebGL waterfall is visibly drawn with normal motion",
+      "status": "passed",
+      "durationMs": 4601,
+      "report": "garden-polish-final-browser-results.json"
+    },
+    {
+      "project": "webkit",
+      "file": "classic-gardens.spec.ts",
+      "title": "classic-gardens.spec.ts › WebGL waterfall is visibly drawn with reduced motion",
+      "status": "passed",
+      "durationMs": 5218,
+      "report": "garden-polish-final-browser-results.json"
+    },
+    {
+      "project": "webkit",
+      "file": "cozy-kit.spec.ts",
+      "title": "cozy-kit.spec.ts › 360px recovered Canvas notice clears the footer and real cup-skip feedback",
+      "status": "passed",
+      "durationMs": 3051,
+      "report": "garden-polish-overlay-browser-results.json"
+    },
+    {
+      "project": "webkit",
+      "file": "cozy-kit.spec.ts",
+      "title": "cozy-kit.spec.ts › Desktop scenery › Desktop WebGL scenery previews and editing persist without changing the playable course",
+      "status": "passed",
+      "durationMs": 54322,
+      "report": "garden-polish-initial-browser-results.json"
+    },
+    {
+      "project": "webkit",
+      "file": "cozy-kit.spec.ts",
+      "title": "cozy-kit.spec.ts › Touch scenery › 360px Canvas scenery previews and editing persist without changing the playable course",
+      "status": "passed",
+      "durationMs": 23797,
+      "report": "garden-polish-final-browser-results.json"
+    },
+    {
+      "project": "webkit",
+      "file": "graphics-compatibility.spec.ts",
+      "title": "graphics-compatibility.spec.ts › blocked WebGL still clears a real hole and opens a usable Canvas course builder",
+      "status": "passed",
+      "durationMs": 8308,
+      "report": "garden-polish-final-browser-results.json"
+    },
+    {
+      "project": "webkit",
+      "file": "graphics-compatibility.spec.ts",
+      "title": "graphics-compatibility.spec.ts › GPU context loss swaps to Canvas while preserving the current ball, strokes, and verified replay",
+      "status": "passed",
+      "durationMs": 11215,
+      "report": "garden-polish-final-browser-results.json"
+    },
+    {
+      "project": "webkit",
+      "file": "portal-practice.spec.ts",
+      "title": "portal-practice.spec.ts › standalone Canvas compatibility renderer draws and clears when every WebGL context is unavailable",
+      "status": "passed",
+      "durationMs": 5804,
+      "report": "garden-polish-final-browser-results.json"
+    },
+    {
+      "project": "webkit",
+      "file": "portal-practice.spec.ts",
+      "title": "portal-practice.spec.ts › standalone clear unlocks the next green and survives reload without API, account, remote assets or service worker",
+      "status": "passed",
+      "durationMs": 9450,
+      "report": "garden-polish-initial-browser-results.json"
+    },
+    {
+      "project": "webkit",
+      "file": "range-roll.spec.ts",
+      "title": "range-roll.spec.ts › Canvas shot bounces and rolls before scoring; rolling pause and reload preserve one ball",
+      "status": "passed",
+      "durationMs": 26696,
+      "report": "garden-polish-initial-browser-results.json"
+    },
+    {
+      "project": "webkit",
+      "file": "range-roll.spec.ts",
+      "title": "range-roll.spec.ts › WebGL shot bounces and rolls before scoring; rolling pause and reload preserve one ball",
+      "status": "passed",
+      "durationMs": 28899,
+      "report": "garden-polish-initial-browser-results.json"
+    },
+    {
+      "project": "webkit",
+      "file": "windmill-welcome.spec.ts",
+      "title": "windmill-welcome.spec.ts › 360px compatibility view rotates and clears the relaxed windmill route",
+      "status": "passed",
+      "durationMs": 9898,
+      "report": "garden-polish-overlay-browser-results.json"
+    },
+    {
+      "project": "webkit",
+      "file": "windmill-welcome.spec.ts",
+      "title": "windmill-welcome.spec.ts › the old windmill code opts into the easier revision and its untimed route earns the part",
+      "status": "passed",
+      "durationMs": 23275,
+      "report": "garden-polish-final-browser-results.json"
+    }
+  ]
+}

@@ -1,0 +1,305 @@
+{
+  "config": {
+    "argv": [
+      "C:\\Program Files\\nodejs\\node.exe",
+      "Q:\\Projects\\Infini-Golf\\node_modules\\@playwright\\test\\cli.js",
+      "test",
+      "tests/e2e/cozy-kit.spec.ts",
+      "--project=chromium",
+      "--project=webkit",
+      "--trace=off",
+      "--max-failures=2",
+      "--output=test-results-cozy-kit-editor"
+    ],
+    "configFile": "Q:\\Projects\\Infini-Golf\\playwright.config.ts",
+    "rootDir": "Q:/Projects/Infini-Golf/tests/e2e",
+    "failOnFlakyTests": false,
+    "forbidOnly": false,
+    "fullyParallel": false,
+    "globalSetup": null,
+    "globalTeardown": null,
+    "globalTimeout": 0,
+    "grep": {},
+    "grepInvert": null,
+    "maxFailures": 2,
+    "metadata": {
+      "actualWorkers": 1
+    },
+    "preserveOutput": "always",
+    "projects": [
+      {
+        "outputDir": "Q:/Projects/Infini-Golf/test-results-cozy-kit-editor",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "id": "chromium",
+        "name": "chromium",
+        "testDir": "Q:/Projects/Infini-Golf/tests/e2e",
+        "testIgnore": [],
+        "testMatch": [
+          "**/*.@(spec|test).?(c|m)[jt]s?(x)"
+        ],
+        "timeout": 60000
+      },
+      {
+        "outputDir": "Q:/Projects/Infini-Golf/test-results-cozy-kit-editor",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "id": "firefox",
+        "name": "firefox",
+        "testDir": "Q:/Projects/Infini-Golf/tests/e2e",
+        "testIgnore": [],
+        "testMatch": [
+          "**/*.@(spec|test).?(c|m)[jt]s?(x)"
+        ],
+        "timeout": 60000
+      },
+      {
+        "outputDir": "Q:/Projects/Infini-Golf/test-results-cozy-kit-editor",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "id": "webkit",
+        "name": "webkit",
+        "testDir": "Q:/Projects/Infini-Golf/tests/e2e",
+        "testIgnore": [],
+        "testMatch": [
+          "**/*.@(spec|test).?(c|m)[jt]s?(x)"
+        ],
+        "timeout": 60000
+      }
+    ],
+    "quiet": false,
+    "reporter": [
+      [
+        "list",
+        null
+      ],
+      [
+        "json",
+        {
+          "outputFile": "docs/evidence/playwright-results.json"
+        }
+      ]
+    ],
+    "reportSlowTests": {
+      "max": 5,
+      "threshold": 300000
+    },
+    "shard": null,
+    "tags": [],
+    "updateSnapshots": "missing",
+    "updateSourceMethod": "patch",
+    "version": "1.63.0",
+    "workers": 1,
+    "webServer": null
+  },
+  "suites": [
+    {
+      "title": "cozy-kit.spec.ts",
+      "file": "cozy-kit.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [
+        {
+          "title": "Desktop WebGL scenery previews and editing persist without changing the playable course",
+          "ok": false,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 120000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "chromium",
+              "projectName": "chromium",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "failed",
+                  "duration": 20405,
+                  "error": {
+                    "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator: getByRole('region', { name: 'Course builder', exact: true })\nExpected: visible\nTimeout: 15000ms\nError: element(s) not found\n\nCall log:\n\u001b[2m  - Expect \"toBeVisible\" getByRole('region', { name: 'Course builder', exact: true }) with timeout 15000ms\u001b[22m\n\u001b[2m  - waiting for getByRole('region', { name: 'Course builder', exact: true })\u001b[22m\n",
+                    "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator: getByRole('region', { name: 'Course builder', exact: true })\nExpected: visible\nTimeout: 15000ms\nError: element(s) not found\n\nCall log:\n\u001b[2m  - Expect \"toBeVisible\" getByRole('region', { name: 'Course builder', exact: true }) with timeout 15000ms\u001b[22m\n\u001b[2m  - waiting for getByRole('region', { name: 'Course builder', exact: true })\u001b[22m\n\n    at enterBuilder (Q:\\Projects\\Infini-Golf\\tests\\e2e\\cozy-kit.spec.ts:12:142)\n    at Q:\\Projects\\Infini-Golf\\tests\\e2e\\cozy-kit.spec.ts:38:164",
+                    "location": {
+                      "file": "Q:\\Projects\\Infini-Golf\\tests\\e2e\\cozy-kit.spec.ts",
+                      "column": 142,
+                      "line": 12
+                    },
+                    "snippet": "  10 | const selected=(page:Page)=>page.getByRole('region',{name:'Selected scenery controls',exact:true});\n  11 | async function enterBuilder(page:Page){\n> 12 |  await page.getByRole('button',{name:'Create',exact:true}).click();await expect(page.getByRole('region',{name:'Course builder',exact:true})).toBeVisible();await expect(page.locator('.scene-status')).toHaveCount(0);await expect(page.getByLabel('Hole title',{exact:true})).toBeEnabled();\n     |                                                                                                                                              ^\n  13 | }\n  14 | async function save(page:Page,title:string):Promise<Draft>{\n  15 |  await page.getByLabel('Hole title',{exact:true}).fill(title);const button=page.getByTitle('Save draft now');await expect(button).toBeEnabled();await button.click();await expect(button).toHaveText('Saved');"
+                  },
+                  "errors": [
+                    {
+                      "location": {
+                        "file": "Q:\\Projects\\Infini-Golf\\tests\\e2e\\cozy-kit.spec.ts",
+                        "column": 142,
+                        "line": 12
+                      },
+                      "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator: getByRole('region', { name: 'Course builder', exact: true })\nExpected: visible\nTimeout: 15000ms\nError: element(s) not found\n\nCall log:\n\u001b[2m  - Expect \"toBeVisible\" getByRole('region', { name: 'Course builder', exact: true }) with timeout 15000ms\u001b[22m\n\u001b[2m  - waiting for getByRole('region', { name: 'Course builder', exact: true })\u001b[22m\n\n\n  10 | const selected=(page:Page)=>page.getByRole('region',{name:'Selected scenery controls',exact:true});\n  11 | async function enterBuilder(page:Page){\n> 12 |  await page.getByRole('button',{name:'Create',exact:true}).click();await expect(page.getByRole('region',{name:'Course builder',exact:true})).toBeVisible();await expect(page.locator('.scene-status')).toHaveCount(0);await expect(page.getByLabel('Hole title',{exact:true})).toBeEnabled();\n     |                                                                                                                                              ^\n  13 | }\n  14 | async function save(page:Page,title:string):Promise<Draft>{\n  15 |  await page.getByLabel('Hole title',{exact:true}).fill(title);const button=page.getByTitle('Save draft now');await expect(button).toBeEnabled();await button.click();await expect(button).toHaveText('Saved');\n    at enterBuilder (Q:\\Projects\\Infini-Golf\\tests\\e2e\\cozy-kit.spec.ts:12:142)\n    at Q:\\Projects\\Infini-Golf\\tests\\e2e\\cozy-kit.spec.ts:38:164"
+                    }
+                  ],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-09-30T04:13:05.248Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "screenshot",
+                      "contentType": "image/png",
+                      "path": "Q:\\Projects\\Infini-Golf\\test-results-cozy-kit-editor\\cozy-kit-Desktop-WebGL-sce-eff0c-hanging-the-playable-course-chromium\\test-failed-1.png"
+                    },
+                    {
+                      "name": "error-context",
+                      "contentType": "text/markdown",
+                      "path": "Q:\\Projects\\Infini-Golf\\test-results-cozy-kit-editor\\cozy-kit-Desktop-WebGL-sce-eff0c-hanging-the-playable-course-chromium\\error-context.md"
+                    }
+                  ],
+                  "errorLocation": {
+                    "file": "Q:\\Projects\\Infini-Golf\\tests\\e2e\\cozy-kit.spec.ts",
+                    "column": 142,
+                    "line": 12
+                  }
+                }
+              ],
+              "status": "unexpected"
+            }
+          ],
+          "id": "087280eb52dd24952c53-c06d8a48b922ec3e3d93",
+          "file": "cozy-kit.spec.ts",
+          "line": 34,
+          "column": 41
+        },
+        {
+          "title": "360px Canvas scenery previews and editing persist without changing the playable course",
+          "ok": false,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 120000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "chromium",
+              "projectName": "chromium",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 0,
+                  "status": "failed",
+                  "duration": 15613,
+                  "error": {
+                    "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator: getByRole('region', { name: 'Course builder', exact: true })\nExpected: visible\nTimeout: 15000ms\nError: element(s) not found\n\nCall log:\n\u001b[2m  - Expect \"toBeVisible\" getByRole('region', { name: 'Course builder', exact: true }) with timeout 15000ms\u001b[22m\n\u001b[2m  - waiting for getByRole('region', { name: 'Course builder', exact: true })\u001b[22m\n",
+                    "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator: getByRole('region', { name: 'Course builder', exact: true })\nExpected: visible\nTimeout: 15000ms\nError: element(s) not found\n\nCall log:\n\u001b[2m  - Expect \"toBeVisible\" getByRole('region', { name: 'Course builder', exact: true }) with timeout 15000ms\u001b[22m\n\u001b[2m  - waiting for getByRole('region', { name: 'Course builder', exact: true })\u001b[22m\n\n    at enterBuilder (Q:\\Projects\\Infini-Golf\\tests\\e2e\\cozy-kit.spec.ts:12:142)\n    at Q:\\Projects\\Infini-Golf\\tests\\e2e\\cozy-kit.spec.ts:38:164",
+                    "location": {
+                      "file": "Q:\\Projects\\Infini-Golf\\tests\\e2e\\cozy-kit.spec.ts",
+                      "column": 142,
+                      "line": 12
+                    },
+                    "snippet": "  10 | const selected=(page:Page)=>page.getByRole('region',{name:'Selected scenery controls',exact:true});\n  11 | async function enterBuilder(page:Page){\n> 12 |  await page.getByRole('button',{name:'Create',exact:true}).click();await expect(page.getByRole('region',{name:'Course builder',exact:true})).toBeVisible();await expect(page.locator('.scene-status')).toHaveCount(0);await expect(page.getByLabel('Hole title',{exact:true})).toBeEnabled();\n     |                                                                                                                                              ^\n  13 | }\n  14 | async function save(page:Page,title:string):Promise<Draft>{\n  15 |  await page.getByLabel('Hole title',{exact:true}).fill(title);const button=page.getByTitle('Save draft now');await expect(button).toBeEnabled();await button.click();await expect(button).toHaveText('Saved');"
+                  },
+                  "errors": [
+                    {
+                      "location": {
+                        "file": "Q:\\Projects\\Infini-Golf\\tests\\e2e\\cozy-kit.spec.ts",
+                        "column": 142,
+                        "line": 12
+                      },
+                      "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator: getByRole('region', { name: 'Course builder', exact: true })\nExpected: visible\nTimeout: 15000ms\nError: element(s) not found\n\nCall log:\n\u001b[2m  - Expect \"toBeVisible\" getByRole('region', { name: 'Course builder', exact: true }) with timeout 15000ms\u001b[22m\n\u001b[2m  - waiting for getByRole('region', { name: 'Course builder', exact: true })\u001b[22m\n\n\n  10 | const selected=(page:Page)=>page.getByRole('region',{name:'Selected scenery controls',exact:true});\n  11 | async function enterBuilder(page:Page){\n> 12 |  await page.getByRole('button',{name:'Create',exact:true}).click();await expect(page.getByRole('region',{name:'Course builder',exact:true})).toBeVisible();await expect(page.locator('.scene-status')).toHaveCount(0);await expect(page.getByLabel('Hole title',{exact:true})).toBeEnabled();\n     |                                                                                                                                              ^\n  13 | }\n  14 | async function save(page:Page,title:string):Promise<Draft>{\n  15 |  await page.getByLabel('Hole title',{exact:true}).fill(title);const button=page.getByTitle('Save draft now');await expect(button).toBeEnabled();await button.click();await expect(button).toHaveText('Saved');\n    at enterBuilder (Q:\\Projects\\Infini-Golf\\tests\\e2e\\cozy-kit.spec.ts:12:142)\n    at Q:\\Projects\\Infini-Golf\\tests\\e2e\\cozy-kit.spec.ts:38:164"
+                    }
+                  ],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-09-30T04:13:27.082Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "screenshot",
+                      "contentType": "image/png",
+                      "path": "Q:\\Projects\\Infini-Golf\\test-results-cozy-kit-editor\\cozy-kit-360px-Canvas-scen-2d0aa-hanging-the-playable-course-chromium\\test-failed-1.png"
+                    },
+                    {
+                      "name": "error-context",
+                      "contentType": "text/markdown",
+                      "path": "Q:\\Projects\\Infini-Golf\\test-results-cozy-kit-editor\\cozy-kit-360px-Canvas-scen-2d0aa-hanging-the-playable-course-chromium\\error-context.md"
+                    }
+                  ],
+                  "errorLocation": {
+                    "file": "Q:\\Projects\\Infini-Golf\\tests\\e2e\\cozy-kit.spec.ts",
+                    "column": 142,
+                    "line": 12
+                  }
+                }
+              ],
+              "status": "unexpected"
+            }
+          ],
+          "id": "087280eb52dd24952c53-816a74578dd4e6344f70",
+          "file": "cozy-kit.spec.ts",
+          "line": 34,
+          "column": 41
+        },
+        {
+          "title": "Desktop WebGL scenery previews and editing persist without changing the playable course",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 60000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "webkit",
+              "projectName": "webkit",
+              "results": [],
+              "status": "skipped"
+            }
+          ],
+          "id": "087280eb52dd24952c53-11cb381c69b85851aeeb",
+          "file": "cozy-kit.spec.ts",
+          "line": 34,
+          "column": 41
+        },
+        {
+          "title": "360px Canvas scenery previews and editing persist without changing the playable course",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 60000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "webkit",
+              "projectName": "webkit",
+              "results": [],
+              "status": "skipped"
+            }
+          ],
+          "id": "087280eb52dd24952c53-4f984a6be79d741be682",
+          "file": "cozy-kit.spec.ts",
+          "line": 34,
+          "column": 41
+        }
+      ]
+    }
+  ],
+  "errors": [
+    {
+      "message": "\u001b[31mTesting stopped early after 2 maximum allowed failures.\u001b[39m"
+    }
+  ],
+  "stats": {
+    "startTime": "2026-09-30T04:13:04.638Z",
+    "duration": 38625.724,
+    "expected": 0,
+    "skipped": 2,
+    "unexpected": 2,
+    "flaky": 0
+  }
+}

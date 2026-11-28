@@ -1,0 +1,13 @@
+{
+  "date": "2026-09-24",
+  "timezone": "America/Los_Angeles",
+  "origin": "https://infini.golf",
+  "method": "Manual visible UI through the in-app browser; DOM snapshots in task history",
+  "update": "Reload then Save & reload",
+  "retained": {"playerName":"Golfer C2B9","coinsBefore":25,"coinsAfter":25},
+  "completed": {"title":"Hello, Cup","strokes":1,"aimDegrees":-90,"powerPercent":41.2,"verified":true,"rewardXP":0,"rewardCoins":0},
+  "continuation": {"suggested":"Bank on It","clicked":"Play next green: Bank on It","url":"https://infini.golf/9R7D58X","strokes":0,"strokeLimit":12,"rendererReady":true},
+  "productionChatPosts": 0,
+  "finalScreen": "Bank on It, ready for the next putt",
+  "limits": ["Desktop in-app browser only", "No physical device or traffic-scale test"]
+}

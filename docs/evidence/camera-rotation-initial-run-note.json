@@ -1,0 +1,5 @@
+{
+  "kind": "harness-abort-note",
+  "reason": "Production code 5A4EVJG is not present in the isolated preview database. The first four Chromium cases failed at course lookup before any input assertions. The run was stopped and tests changed to the same Windmill Welcome v1 through /h/windmill-welcome?v=1. Production short-code resolution is checked separately.",
+  "report": "No JSON report was emitted on interruption; the prior run report was left in place and must not be counted."
+}

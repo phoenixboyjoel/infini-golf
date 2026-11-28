@@ -1,0 +1,10 @@
+{
+  "startedAt": "2026-09-24T03:14:11.658Z",
+  "finishedAt": "2026-09-24T03:15:00.470Z",
+  "source": "private validation file, direct connection, generated disposable schema only",
+  "expectedCloudCases": 2,
+  "cleanupVerified": true,
+  "newSchemasRemaining": 0,
+  "exitCode": 0,
+  "report": "docs/evidence/club-feedback-cloud-results.json"
+}

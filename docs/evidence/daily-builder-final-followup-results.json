@@ -1,0 +1,648 @@
+{
+  "config": {
+    "argv": [
+      "C:\\Program Files\\nodejs\\node.exe",
+      "Q:\\Projects\\Infini-Golf\\node_modules\\@playwright\\test\\cli.js",
+      "test",
+      "tests/e2e/recovery.spec.ts",
+      "tests/e2e/daily-course.spec.ts",
+      "tests/e2e/daily-recovery.spec.ts",
+      "tests/e2e/creator.spec.ts",
+      "tests/e2e/social.spec.ts",
+      "--grep",
+      "iframe|slow identity|all four daily|late save|failed putt|delayed finish|three distinct",
+      "--project=chromium",
+      "--project=webkit",
+      "--output=test-results-daily-builder-final-followup",
+      "--max-failures=2"
+    ],
+    "configFile": "Q:\\Projects\\Infini-Golf\\playwright.config.ts",
+    "rootDir": "Q:/Projects/Infini-Golf/tests/e2e",
+    "failOnFlakyTests": false,
+    "forbidOnly": false,
+    "fullyParallel": false,
+    "globalSetup": null,
+    "globalTeardown": null,
+    "globalTimeout": 0,
+    "grep": {},
+    "grepInvert": null,
+    "maxFailures": 2,
+    "metadata": {
+      "actualWorkers": 1
+    },
+    "preserveOutput": "always",
+    "projects": [
+      {
+        "outputDir": "Q:/Projects/Infini-Golf/test-results-daily-builder-final-followup",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "id": "chromium",
+        "name": "chromium",
+        "testDir": "Q:/Projects/Infini-Golf/tests/e2e",
+        "testIgnore": [],
+        "testMatch": [
+          "**/*.@(spec|test).?(c|m)[jt]s?(x)"
+        ],
+        "timeout": 60000
+      },
+      {
+        "outputDir": "Q:/Projects/Infini-Golf/test-results-daily-builder-final-followup",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "id": "firefox",
+        "name": "firefox",
+        "testDir": "Q:/Projects/Infini-Golf/tests/e2e",
+        "testIgnore": [],
+        "testMatch": [
+          "**/*.@(spec|test).?(c|m)[jt]s?(x)"
+        ],
+        "timeout": 60000
+      },
+      {
+        "outputDir": "Q:/Projects/Infini-Golf/test-results-daily-builder-final-followup",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "id": "webkit",
+        "name": "webkit",
+        "testDir": "Q:/Projects/Infini-Golf/tests/e2e",
+        "testIgnore": [],
+        "testMatch": [
+          "**/*.@(spec|test).?(c|m)[jt]s?(x)"
+        ],
+        "timeout": 60000
+      }
+    ],
+    "quiet": false,
+    "reporter": [
+      [
+        "list",
+        null
+      ],
+      [
+        "json",
+        {
+          "outputFile": "docs/evidence/playwright-results.json"
+        }
+      ]
+    ],
+    "reportSlowTests": {
+      "max": 5,
+      "threshold": 300000
+    },
+    "shard": null,
+    "tags": [],
+    "updateSnapshots": "missing",
+    "updateSourceMethod": "patch",
+    "version": "1.63.0",
+    "workers": 1,
+    "webServer": null
+  },
+  "suites": [
+    {
+      "title": "creator.spec.ts",
+      "file": "creator.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [
+        {
+          "title": "slow identity shows loading and putting works once the verified course mounts",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 60000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "chromium",
+              "projectName": "chromium",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 4574,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-09-22T07:52:56.990Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "52f43aa405535c78cd0d-f5bc9b9bf6f922852998",
+          "file": "creator.spec.ts",
+          "line": 52,
+          "column": 1
+        },
+        {
+          "title": "slow identity shows loading and putting works once the verified course mounts",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 60000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "webkit",
+              "projectName": "webkit",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 4531,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-09-22T07:54:48.735Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "52f43aa405535c78cd0d-89e49f9a86b12995529e",
+          "file": "creator.spec.ts",
+          "line": 52,
+          "column": 1
+        }
+      ]
+    },
+    {
+      "title": "daily-course.spec.ts",
+      "file": "daily-course.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [
+        {
+          "title": "all four daily holes verify through visible controls, preserve a putt on reload, and publish a complete score",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 240000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "chromium",
+              "projectName": "chromium",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 49955,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-09-22T07:53:01.748Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "whole-course-result",
+                      "contentType": "application/json",
+                      "body": "eyJkYXRlIjoiMjAyNi0wOS0yMiIsInJ1biI6eyJpZCI6IjdjMTNiZjllLWQ5ZjctNDdjOS04YmI4LTE5YzgzZDQ3NzFmYiIsImRhdGUiOiIyMDI2LTA5LTIyIiwiY291cnNlSWQiOiJkYWlseS0yMDI2LTA5LTIyIiwic3RhdHVzIjoiY29tcGxldGVkIiwic3RhZ2UiOjQsInN0YXJ0ZWRBdCI6MTc5MDA2MzU4MjM3NiwiZWxhcHNlZE1zIjo0NzQ3NCwic3Ryb2tlcyI6MTAsInNjb3JlcyI6W3sic3RhZ2UiOjAsInN0cm9rZXMiOjIsImVsYXBzZWRNcyI6MTE1NTAsImNvbXBsZXRlZCI6dHJ1ZX0seyJzdGFnZSI6MSwic3Ryb2tlcyI6MiwiZWxhcHNlZE1zIjo3NTU3LCJjb21wbGV0ZWQiOnRydWV9LHsic3RhZ2UiOjIsInN0cm9rZXMiOjMsImVsYXBzZWRNcyI6MTIzNDUsImNvbXBsZXRlZCI6dHJ1ZX0seyJzdGFnZSI6Mywic3Ryb2tlcyI6MywiZWxhcHNlZE1zIjoxMjY4NCwiY29tcGxldGVkIjp0cnVlfV0sInJlc2V0QXQiOiIyMDI2LTA5LTIzVDAwOjAwOjAwLjAwMFoifSwiYmVzdCI6eyJyYW5rIjozLCJ1c2VySWQiOiIzOWI0MGQzMC04MDA1LTQyZmMtODNmYi1mOWIyYjMzNjc3MTciLCJuYW1lIjoiR29sZmVyIDM5QjQiLCJzdHJva2VzIjoxMCwiZWxhcHNlZE1zIjo0NzQ3NCwiY29tcGxldGVkQXQiOiIyMDI2LTA5LTIyVDA3OjUzOjQ5Ljg1MFoiLCJydW5JZCI6IjdjMTNiZjllLWQ5ZjctNDdjOS04YmI4LTE5YzgzZDQ3NzFmYiJ9fQ=="
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "8ac0be0502d9e87d19de-b0b5818ee0bf11502e45",
+          "file": "daily-course.spec.ts",
+          "line": 32,
+          "column": 1
+        },
+        {
+          "title": "all four daily holes verify through visible controls, preserve a putt on reload, and publish a complete score",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 240000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "webkit",
+              "projectName": "webkit",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 42562,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-09-22T07:54:53.416Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "whole-course-result",
+                      "contentType": "application/json",
+                      "body": "eyJkYXRlIjoiMjAyNi0wOS0yMiIsInJ1biI6eyJpZCI6ImJiY2ZlMzk0LTAzYjctNDQwNy05MDM1LTI5NmJjNDkwOWJkNiIsImRhdGUiOiIyMDI2LTA5LTIyIiwiY291cnNlSWQiOiJkYWlseS0yMDI2LTA5LTIyIiwic3RhdHVzIjoiY29tcGxldGVkIiwic3RhZ2UiOjQsInN0YXJ0ZWRBdCI6MTc5MDA2MzY5NDc5OCwiZWxhcHNlZE1zIjozODU2OSwic3Ryb2tlcyI6MTAsInNjb3JlcyI6W3sic3RhZ2UiOjAsInN0cm9rZXMiOjIsImVsYXBzZWRNcyI6MTA1NDEsImNvbXBsZXRlZCI6dHJ1ZX0seyJzdGFnZSI6MSwic3Ryb2tlcyI6MiwiZWxhcHNlZE1zIjo2MjIyLCJjb21wbGV0ZWQiOnRydWV9LHsic3RhZ2UiOjIsInN0cm9rZXMiOjMsImVsYXBzZWRNcyI6OTY2NywiY29tcGxldGVkIjp0cnVlfSx7InN0YWdlIjozLCJzdHJva2VzIjozLCJlbGFwc2VkTXMiOjk5MDgsImNvbXBsZXRlZCI6dHJ1ZX1dLCJyZXNldEF0IjoiMjAyNi0wOS0yM1QwMDowMDowMC4wMDBaIn0sImJlc3QiOnsicmFuayI6MSwidXNlcklkIjoiYTUwMGM3MzMtZTEyYy00ZjM0LTg2NTUtZDU2MzE3ZDFiMjUzIiwibmFtZSI6IkdvbGZlciBBNTAwIiwic3Ryb2tlcyI6MTAsImVsYXBzZWRNcyI6Mzg1NjksImNvbXBsZXRlZEF0IjoiMjAyNi0wOS0yMlQwNzo1NTozMy4zNjdaIiwicnVuSWQiOiJiYmNmZTM5NC0wM2I3LTQ0MDctOTAzNS0yOTZiYzQ5MDliZDYifX0="
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "8ac0be0502d9e87d19de-20876bbddcfd9d491c1d",
+          "file": "daily-course.spec.ts",
+          "line": 32,
+          "column": 1
+        }
+      ]
+    },
+    {
+      "title": "daily-recovery.spec.ts",
+      "file": "daily-recovery.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [
+        {
+          "title": "a late save from an abandoned run cannot freeze the new daily round",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 60000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "chromium",
+              "projectName": "chromium",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 5581,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-09-22T07:53:51.726Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "6d15b8b9b50287e82730-3a4290406bb28b5a741c",
+          "file": "daily-recovery.spec.ts",
+          "line": 24,
+          "column": 1
+        },
+        {
+          "title": "a failed putt save blocks more input and retries the retained shot",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 60000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "chromium",
+              "projectName": "chromium",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 4617,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-09-22T07:53:57.314Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "6d15b8b9b50287e82730-65748ede27333316ecdd",
+          "file": "daily-recovery.spec.ts",
+          "line": 44,
+          "column": 1
+        },
+        {
+          "title": "a delayed finish response cannot replace the next hole after returning through the scorecard",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 90000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "chromium",
+              "projectName": "chromium",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 9878,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-09-22T07:54:01.940Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "6d15b8b9b50287e82730-f61498c6b220d4336219",
+          "file": "daily-recovery.spec.ts",
+          "line": 54,
+          "column": 1
+        },
+        {
+          "title": "a late save from an abandoned run cannot freeze the new daily round",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 60000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "webkit",
+              "projectName": "webkit",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 6037,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-09-22T07:55:36.001Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "6d15b8b9b50287e82730-5d73560bfab8114e9003",
+          "file": "daily-recovery.spec.ts",
+          "line": 24,
+          "column": 1
+        },
+        {
+          "title": "a failed putt save blocks more input and retries the retained shot",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 60000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "webkit",
+              "projectName": "webkit",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 5542,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-09-22T07:55:42.045Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "6d15b8b9b50287e82730-41ac3f6797edbb2a3852",
+          "file": "daily-recovery.spec.ts",
+          "line": 44,
+          "column": 1
+        },
+        {
+          "title": "a delayed finish response cannot replace the next hole after returning through the scorecard",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 90000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "webkit",
+              "projectName": "webkit",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 10373,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-09-22T07:55:47.593Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "6d15b8b9b50287e82730-5f0271ad9d5e2a300f8d",
+          "file": "daily-recovery.spec.ts",
+          "line": 54,
+          "column": 1
+        }
+      ]
+    },
+    {
+      "title": "recovery.spec.ts",
+      "file": "recovery.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [
+        {
+          "title": "iframe on a separate local host is click-to-play and offers full-page identity",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 60000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "chromium",
+              "projectName": "chromium",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 4030,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-09-22T07:54:11.848Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "ef78f3da5c9c24fceacf-f088c526fe183a5b5577",
+          "file": "recovery.spec.ts",
+          "line": 38,
+          "column": 1
+        },
+        {
+          "title": "iframe on a separate local host is click-to-play and offers full-page identity",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 60000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "webkit",
+              "projectName": "webkit",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 4785,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-09-22T07:55:57.983Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "ef78f3da5c9c24fceacf-381362e26ebfe70a6e14",
+          "file": "recovery.spec.ts",
+          "line": 38,
+          "column": 1
+        }
+      ]
+    },
+    {
+      "title": "social.spec.ts",
+      "file": "social.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [
+        {
+          "title": "three distinct frozen holes support two friends, partial resume, verified totals and rematch",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 180000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "chromium",
+              "projectName": "chromium",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 32264,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-09-22T07:54:15.894Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "3bd26b923e159664f17e-fd2d767bc59d3fdcf164",
+          "file": "social.spec.ts",
+          "line": 35,
+          "column": 1
+        },
+        {
+          "title": "three distinct frozen holes support two friends, partial resume, verified totals and rematch",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 180000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "webkit",
+              "projectName": "webkit",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 37851,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-09-22T07:56:02.789Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "3bd26b923e159664f17e-40dbe0ce4b76d54763de",
+          "file": "social.spec.ts",
+          "line": 35,
+          "column": 1
+        }
+      ]
+    }
+  ],
+  "errors": [],
+  "stats": {
+    "startTime": "2026-09-22T07:52:56.416Z",
+    "duration": 224440.22999999998,
+    "expected": 14,
+    "skipped": 0,
+    "unexpected": 0,
+    "flaky": 0
+  }
+}

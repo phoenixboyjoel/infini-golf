@@ -1,0 +1,8 @@
+{
+  "status": "interrupted",
+  "preview": "https://infinigolf-ecgtwuuw6-joel-zacharys-projects.vercel.app",
+  "plannedCases": 22,
+  "outputDirectory": "test-results-classic-gardens-harness-retry",
+  "reason": "Stopped on lead instruction when the content package JSON import fix became available. The temporary test import workaround was reverted.",
+  "evidenceLimit": "The runner announced 22 cases but printed no completed case before interruption. It did not produce a JSON completion report. No acceptance result is claimed for this interrupted run."
+}

@@ -1,0 +1,163 @@
+{
+  "generatedAt": "2026-09-23T00:06:29.175Z",
+  "method": "Latest executed result for each project/file/suite/title, in report start-time order. Earlier failures remain in the source reports. Unrun fail-fast entries never replace an executed result.",
+  "counts": {
+    "passed": 14
+  },
+  "reports": [
+    {
+      "name": "feedback-preview-results.json",
+      "startTime": "2026-09-23T00:01:08.834Z",
+      "duration": 155.98699999999997,
+      "expected": 0,
+      "skipped": 0,
+      "unexpected": 0,
+      "flaky": 0,
+      "runnerErrorCount": 1
+    },
+    {
+      "name": "feedback-preview-run3-results.json",
+      "startTime": "2026-09-23T00:03:16.448Z",
+      "duration": 20375.744000000002,
+      "expected": 1,
+      "skipped": 6,
+      "unexpected": 1,
+      "flaky": 0,
+      "runnerErrorCount": 1
+    },
+    {
+      "name": "feedback-final-preview-results.json",
+      "startTime": "2026-09-23T00:04:27.831Z",
+      "duration": 59731.141,
+      "expected": 10,
+      "skipped": 0,
+      "unexpected": 0,
+      "flaky": 0,
+      "runnerErrorCount": 0
+    },
+    {
+      "name": "feedback-game-regression-results.json",
+      "startTime": "2026-09-23T00:05:40.623Z",
+      "duration": 23791.031,
+      "expected": 4,
+      "skipped": 0,
+      "unexpected": 0,
+      "flaky": 0,
+      "runnerErrorCount": 0
+    }
+  ],
+  "cases": [
+    {
+      "project": "chromium",
+      "file": "aiming.spec.ts",
+      "title": "aiming.spec.ts › 360px pointer aiming: off-center grab, dead zone, warning, clamp, cancel and real shot",
+      "status": "passed",
+      "durationMs": 5998,
+      "report": "feedback-game-regression-results.json"
+    },
+    {
+      "project": "chromium",
+      "file": "feedback-navigation.spec.ts",
+      "title": "feedback-navigation.spec.ts › all five navigation tabs fit phone, tablet and desktop widths and feedback survives browser history",
+      "status": "passed",
+      "durationMs": 4754,
+      "report": "feedback-final-preview-results.json"
+    },
+    {
+      "project": "chromium",
+      "file": "feedback.spec.ts",
+      "title": "feedback.spec.ts › 360px feedback retains a lost-response submission for retry and stores it only once",
+      "status": "passed",
+      "durationMs": 2507,
+      "report": "feedback-final-preview-results.json"
+    },
+    {
+      "project": "chromium",
+      "file": "feedback.spec.ts",
+      "title": "feedback.spec.ts › players see only their feedback and neither guests nor registered players can open the staff inbox",
+      "status": "passed",
+      "durationMs": 5547,
+      "report": "feedback-final-preview-results.json"
+    },
+    {
+      "project": "chromium",
+      "file": "feedback.spec.ts",
+      "title": "feedback.spec.ts › public navigation submits feedback with a receipt and private history that survives reload",
+      "status": "passed",
+      "durationMs": 3889,
+      "report": "feedback-final-preview-results.json"
+    },
+    {
+      "project": "chromium",
+      "file": "feedback.spec.ts",
+      "title": "feedback.spec.ts › registered preview staff › the owner replies and resolves a message, and its player sees the persisted response",
+      "status": "passed",
+      "durationMs": 7605,
+      "report": "feedback-final-preview-results.json"
+    },
+    {
+      "project": "chromium",
+      "file": "graphics-compatibility.spec.ts",
+      "title": "graphics-compatibility.spec.ts › reported Garden Door link verifies a clear even when WebGL is completely unavailable",
+      "status": "passed",
+      "durationMs": 4577,
+      "report": "feedback-game-regression-results.json"
+    },
+    {
+      "project": "webkit",
+      "file": "aiming.spec.ts",
+      "title": "aiming.spec.ts › 360px pointer aiming: off-center grab, dead zone, warning, clamp, cancel and real shot",
+      "status": "passed",
+      "durationMs": 5135,
+      "report": "feedback-game-regression-results.json"
+    },
+    {
+      "project": "webkit",
+      "file": "feedback-navigation.spec.ts",
+      "title": "feedback-navigation.spec.ts › all five navigation tabs fit phone, tablet and desktop widths and feedback survives browser history",
+      "status": "passed",
+      "durationMs": 5839,
+      "report": "feedback-final-preview-results.json"
+    },
+    {
+      "project": "webkit",
+      "file": "feedback.spec.ts",
+      "title": "feedback.spec.ts › 360px feedback retains a lost-response submission for retry and stores it only once",
+      "status": "passed",
+      "durationMs": 2935,
+      "report": "feedback-final-preview-results.json"
+    },
+    {
+      "project": "webkit",
+      "file": "feedback.spec.ts",
+      "title": "feedback.spec.ts › players see only their feedback and neither guests nor registered players can open the staff inbox",
+      "status": "passed",
+      "durationMs": 5988,
+      "report": "feedback-final-preview-results.json"
+    },
+    {
+      "project": "webkit",
+      "file": "feedback.spec.ts",
+      "title": "feedback.spec.ts › public navigation submits feedback with a receipt and private history that survives reload",
+      "status": "passed",
+      "durationMs": 4488,
+      "report": "feedback-final-preview-results.json"
+    },
+    {
+      "project": "webkit",
+      "file": "feedback.spec.ts",
+      "title": "feedback.spec.ts › registered preview staff › the owner replies and resolves a message, and its player sees the persisted response",
+      "status": "passed",
+      "durationMs": 10020,
+      "report": "feedback-final-preview-results.json"
+    },
+    {
+      "project": "webkit",
+      "file": "graphics-compatibility.spec.ts",
+      "title": "graphics-compatibility.spec.ts › reported Garden Door link verifies a clear even when WebGL is completely unavailable",
+      "status": "passed",
+      "durationMs": 6864,
+      "report": "feedback-game-regression-results.json"
+    }
+  ]
+}

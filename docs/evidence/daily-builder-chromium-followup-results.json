@@ -1,0 +1,1100 @@
+{
+  "config": {
+    "argv": [
+      "C:\\Program Files\\nodejs\\node.exe",
+      "Q:\\Projects\\Infini-Golf\\node_modules\\@playwright\\test\\cli.js",
+      "test",
+      "tests/e2e/brand.spec.ts",
+      "tests/e2e/creator.spec.ts",
+      "tests/e2e/expansion-editor.spec.ts",
+      "tests/e2e/recovery.spec.ts",
+      "tests/e2e/shop.spec.ts",
+      "tests/e2e/short-codes.spec.ts",
+      "tests/e2e/social.spec.ts",
+      "tests/e2e/toybox-play.spec.ts",
+      "--project=chromium",
+      "--output=test-results-daily-builder-chromium-followup",
+      "--max-failures=3"
+    ],
+    "configFile": "Q:\\Projects\\Infini-Golf\\playwright.config.ts",
+    "rootDir": "Q:/Projects/Infini-Golf/tests/e2e",
+    "failOnFlakyTests": false,
+    "forbidOnly": false,
+    "fullyParallel": false,
+    "globalSetup": null,
+    "globalTeardown": null,
+    "globalTimeout": 0,
+    "grep": {},
+    "grepInvert": null,
+    "maxFailures": 3,
+    "metadata": {
+      "actualWorkers": 1
+    },
+    "preserveOutput": "always",
+    "projects": [
+      {
+        "outputDir": "Q:/Projects/Infini-Golf/test-results-daily-builder-chromium-followup",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "id": "chromium",
+        "name": "chromium",
+        "testDir": "Q:/Projects/Infini-Golf/tests/e2e",
+        "testIgnore": [],
+        "testMatch": [
+          "**/*.@(spec|test).?(c|m)[jt]s?(x)"
+        ],
+        "timeout": 60000
+      },
+      {
+        "outputDir": "Q:/Projects/Infini-Golf/test-results-daily-builder-chromium-followup",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "id": "firefox",
+        "name": "firefox",
+        "testDir": "Q:/Projects/Infini-Golf/tests/e2e",
+        "testIgnore": [],
+        "testMatch": [
+          "**/*.@(spec|test).?(c|m)[jt]s?(x)"
+        ],
+        "timeout": 60000
+      },
+      {
+        "outputDir": "Q:/Projects/Infini-Golf/test-results-daily-builder-chromium-followup",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "id": "webkit",
+        "name": "webkit",
+        "testDir": "Q:/Projects/Infini-Golf/tests/e2e",
+        "testIgnore": [],
+        "testMatch": [
+          "**/*.@(spec|test).?(c|m)[jt]s?(x)"
+        ],
+        "timeout": 60000
+      }
+    ],
+    "quiet": false,
+    "reporter": [
+      [
+        "list",
+        null
+      ],
+      [
+        "json",
+        {
+          "outputFile": "docs/evidence/playwright-results.json"
+        }
+      ]
+    ],
+    "reportSlowTests": {
+      "max": 5,
+      "threshold": 300000
+    },
+    "shard": null,
+    "tags": [],
+    "updateSnapshots": "missing",
+    "updateSourceMethod": "patch",
+    "version": "1.63.0",
+    "workers": 1,
+    "webServer": null
+  },
+  "suites": [
+    {
+      "title": "brand.spec.ts",
+      "file": "brand.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [
+        {
+          "title": "sample pack clears unlock a reusable style, numbered provenance and a published placement",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 150000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "chromium",
+              "projectName": "chromium",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 39152,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-09-22T07:34:28.523Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "persisted-campaign-provenance",
+                      "contentType": "application/json",
+                      "body": "ewogICJwbGF5ZXJJZCI6ICJjMDY3NWE1Yy1lZmRkLTQ0NTctOWJmZC03ZWY4ZWMwZDI0MjUiLAogICJzdHlsZUlkIjogImNsb3VkYmVycnktY2FwIiwKICAiZWRpdGlvbiI6IHsKICAgICJpZCI6ICIyY2M3MDliYi02OTFmLTQ0MDgtYWM3NS1mNTFmMTMxNGQwNTUiLAogICAgInNlcmllc0lkIjogImNsb3VkYmVycnktZmlyc3QtZWRpdGlvbiIsCiAgICAic2VyaWFsIjogMiwKICAgICJjYXAiOiAxNiwKICAgICJwYXJ0SWQiOiAiYnVtcGVyIiwKICAgICJzdHlsZUlkIjogImNsb3VkYmVycnktY2FwIiwKICAgICJvd25lck5hbWUiOiAiR29sZmVyIEMwNjciLAogICAgImFjcXVpcmVkQXQiOiAiMjAyNi0wOS0yMlQwNzozNDo1MC40NzFaIiwKICAgICJjYW1wYWlnbklkIjogImNsb3VkYmVycnkiLAogICAgImhvbGVJZCI6ICJmaXp6LWZpbmFsZSIsCiAgICAidmVyc2lvbiI6IDIKICB9LAogICJzaGFyZVVSTCI6ICJodHRwOi8vMTI3LjAuMC4xOjMxMDAvWUtWTEpQNSIsCiAgInB1Ymxpc2hlZEhhc2giOiAiZWFiYmZiZWVmZDIwMjUyOTQ1ZWE5MzQ1NmQ0M2MyOWZhOGU4ZTIwNjAwNDkwYmUwNjk0ZDI3NTAyZGYwOTRiYSIKfQ=="
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "7f66a5e57d790915269d-6ae4b3eac2f880c03e65",
+          "file": "brand.spec.ts",
+          "line": 46,
+          "column": 1
+        },
+        {
+          "title": "390px studio creates separate persistent organization and managed-brief records",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 60000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "chromium",
+              "projectName": "chromium",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 2826,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-09-22T07:35:07.778Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "managed-records",
+                      "contentType": "application/json",
+                      "body": "ewogICJvcmdhbml6YXRpb24iOiB7CiAgICAiaWQiOiAiMDI0YTZmZWQtOThkZC00Nzk5LWJkZjEtYmVjMzFmMTk3NmNlIiwKICAgICJuYW1lIjogIlNtYWxsIEdhcmRlbiBjaHJvbWl1bSAxNzkwMDYyNTA5NjEwIiwKICAgICJzdGF0ZSI6ICJ2ZXJpZmljYXRpb25fcGVuZGluZyIsCiAgICAic2FtcGxlQnJhbmQiOiBmYWxzZQogIH0sCiAgImJyaWVmIjogewogICAgImlkIjogImMyYzgzYWYwLWY2ZDItNDQxYi05MWFiLWZmOWJhMThjZGRhNCIsCiAgICAiY29udGFjdCI6ICJMb2NhbCBicm93c2VyIFFBIOKAlCBubyBleHRlcm5hbCBjb250YWN0IiwKICAgICJ0aGVtZSI6ICJQb2NrZXQgc2N1bHB0dXJlIGNocm9taXVtIDE3OTAwNjI1MDk2MTAiLAogICAgInJlcXVlc3RlZFBhcnRzIjogWwogICAgICAiYnVtcGVyIgogICAgXSwKICAgICJvYmplY3RpdmUiOiAiQSBxdWlldCBiYW5rIHNob3QgY291cnNlIHdpdGggYW4gb3JpZ2luYWwgY2FwIHJld2FyZC4gTG9jYWwgVUkgYWNjZXB0YW5jZSBvbmx5LiIsCiAgICAic3RhcnREYXRlIjogIjIwMjYtMDktMjIiLAogICAgImVuZERhdGUiOiAiMjAyNi0wOS0yMiIsCiAgICAic3RhdHVzIjogInN1Ym1pdHRlZCIsCiAgICAicXVvdGVDZW50cyI6IG51bGwsCiAgICAibm90ZSI6ICIiCiAgfQp9"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "7f66a5e57d790915269d-f80c81790e575fbb5e7e",
+          "file": "brand.spec.ts",
+          "line": 133,
+          "column": 1
+        },
+        {
+          "title": "explicit local staff fixture quarantines, approves and lists imported catalog geometry",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 60000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "chromium",
+              "projectName": "chromium",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 4550,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-09-22T07:35:10.612Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "approved-import",
+                      "contentType": "application/json",
+                      "body": "ewogICJpZCI6ICIyOTZlYjhmYy0xODJjLTQ1YjgtOTk2Yy01YTFhZmJkNTFlZTkiLAogICJzdGF0ZSI6ICJhcHByb3ZlZCIsCiAgInRyaWFuZ2xlcyI6IDQ4LAogICJyZXR1cm5lZFBsYXllcklkIjogIjRjNzYyYWY2LTEyYTAtNGVlOC1hMjFiLTc1NzQyZDQ2YmVhMSIKfQ=="
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "7f66a5e57d790915269d-0774e1da966499918e62",
+          "file": "brand.spec.ts",
+          "line": 165,
+          "column": 1
+        }
+      ]
+    },
+    {
+      "title": "creator.spec.ts",
+      "file": "creator.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [
+        {
+          "title": "slow identity shows loading and putting works once the verified course mounts",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 60000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "chromium",
+              "projectName": "chromium",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 4816,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-09-22T07:35:15.201Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "52f43aa405535c78cd0d-f5bc9b9bf6f922852998",
+          "file": "creator.spec.ts",
+          "line": 52,
+          "column": 1
+        },
+        {
+          "title": "earned part -> creator clear -> immutable publish -> independent visitor clear -> proof invalidation",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 150000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "chromium",
+              "projectName": "chromium",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 36379,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-09-22T07:35:20.026Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "two-session-persisted-result",
+                      "contentType": "application/json",
+                      "body": "ewogICJjcmVhdG9ySWQiOiAiZjYwMzg4NDAtOWJhOS00Y2NhLTk0MWItMGY4ZWU1NzU1ZjJiIiwKICAidmlzaXRvcklkIjogIjVhMjFkZWE2LWU5MjgtNDEyNy1hMGVhLWY0ZGY2OTUwYzlhZiIsCiAgImRyYWZ0SWQiOiAiMzc3NDNmM2UtMWYzYi00MWIxLTkyOGEtY2IyZmMyNmQ0ZTk2IiwKICAicHVibGlzaGVkVmVyc2lvbiI6IDIsCiAgInNoYXJlUGF0aCI6ICIvQzJaUkFLSyIsCiAgInNjb3JlcyI6IFsKICAgIHsKICAgICAgIm5hbWUiOiAiR29sZmVyIDVBMjEiLAogICAgICAic3Ryb2tlcyI6IDEsCiAgICAgICJwZW5hbHRpZXMiOiAwLAogICAgICAiZWxhcHNlZE1zIjogMzU3NywKICAgICAgInRpbWluZ0NsYXNzIjogImNvbm5lY3RlZCIsCiAgICAgICJjcmVhdGVkQXQiOiAiMjAyNi0wOS0yMlQwNzozNTo0OC44ODBaIgogICAgfQogIF0KfQ=="
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "52f43aa405535c78cd0d-363c3c7679e59fd9b30a",
+          "file": "creator.spec.ts",
+          "line": 76,
+          "column": 1
+        },
+        {
+          "title": "360px touch builder supports place, select, rotate, delete, undo, verified clear and publish",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 120000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "chromium",
+              "projectName": "chromium",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 14828,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-09-22T07:35:56.416Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "touch-publication",
+                      "contentType": "application/json",
+                      "body": "eyJ3aWR0aCI6MzYwLCJoYXNUb3VjaCI6dHJ1ZSwidGl0bGUiOiJUb3VjaCBnYXJkZW4gY2hyb21pdW0gMTc5MDA2MjU2Mzk5MSIsInNoYXJlUGF0aCI6Ii9DUEdORDRYIiwiZHJhZnRJZCI6IjY5N2UxOWU5LTdmYzktNDM1Zi05NDg3LTc3ZjIxMDMxN2U0NyIsInZlcnNpb24iOjMsImhhc2giOiJmOWE4YzE4NDMyNDM2ODgwYzNkOGFlODc2ZTA1M2I2MTg3YjAyMjcyNzlmMjBlMTIwZTgzZWM0NDU4MjBhYmJiIn0="
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "52f43aa405535c78cd0d-1dc0e859b00d9497893d",
+          "file": "creator.spec.ts",
+          "line": 184,
+          "column": 1
+        },
+        {
+          "title": "a two-finger canvas pinch never stamps a construction part",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 60000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "chromium",
+              "projectName": "chromium",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 5363,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-09-22T07:36:11.256Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "52f43aa405535c78cd0d-dc706e56867409fbc52c",
+          "file": "creator.spec.ts",
+          "line": 241,
+          "column": 1
+        }
+      ]
+    },
+    {
+      "title": "expansion-editor.spec.ts",
+      "file": "expansion-editor.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [
+        {
+          "title": "touch builder grows to 64 tiles, retains elevated terrain and prevents a destructive shrink",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 90000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "chromium",
+              "projectName": "chromium",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 15235,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-09-22T07:36:16.657Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "raised-layout-retained",
+                      "contentType": "application/json",
+                      "body": "eyJkcmFmdElkIjoiN2RkMWZhN2YtYzdlNi00MTFhLTkyNjMtYjRiNDU5OTE2MGNkIiwid2lkdGgiOjY0LCJoZWlnaHQiOjY0LCJmbG9vciI6eyJ4Ijo0MCwieSI6NDIsImVsZXZhdGlvbiI6Miwia2luZCI6ImZhaXJ3YXkifSwicGFydCI6eyJpZCI6IjM2YmZhMWQ2LTNlNWYtNDllZC1hOTY0LTlhNWYzMjc1ZGMzZCIsInBhcnRJZCI6InJhaWwiLCJ4Ijo0MC41LCJ5Ijo0Mi41LCJlbGV2YXRpb24iOjMsInJvdGF0aW9uIjo0NSwiY29uZmlnIjp7Imxlbmd0aCI6MX19fQ=="
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "d5fd2fea43958973504e-3b41c8deb26f4d72457c",
+          "file": "expansion-editor.spec.ts",
+          "line": 33,
+          "column": 1
+        },
+        {
+          "title": "the explicit large-board template creates a full rendered green and Undo restores the original",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 60000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "chromium",
+              "projectName": "chromium",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 7262,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-09-22T07:36:31.902Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "d5fd2fea43958973504e-79a3db3385b3e5d71cb7",
+          "file": "expansion-editor.spec.ts",
+          "line": 83,
+          "column": 1
+        },
+        {
+          "title": "a real uphill clear earns the ramp, windmill, loop and cat for configurable raised construction",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 90000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "chromium",
+              "projectName": "chromium",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 19293,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-09-22T07:36:39.174Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "d5fd2fea43958973504e-0d380ff1f7b4ab697b66",
+          "file": "expansion-editor.spec.ts",
+          "line": 96,
+          "column": 1
+        }
+      ]
+    },
+    {
+      "title": "recovery.spec.ts",
+      "file": "recovery.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [
+        {
+          "title": "offline completion survives reload and reconnecting twice grants exactly once",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 60000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "chromium",
+              "projectName": "chromium",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 6594,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-09-22T07:36:58.495Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "ef78f3da5c9c24fceacf-4b4fbda92532974727cf",
+          "file": "recovery.spec.ts",
+          "line": 8,
+          "column": 1
+        },
+        {
+          "title": "a service-worker update waits until the round and editor are left",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 60000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "chromium",
+              "projectName": "chromium",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 3763,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-09-22T07:37:05.097Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "ef78f3da5c9c24fceacf-1f6dd6b64e16d332c752",
+          "file": "recovery.spec.ts",
+          "line": 24,
+          "column": 1
+        },
+        {
+          "title": "iframe on a separate local host is click-to-play and offers full-page identity",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 60000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "chromium",
+              "projectName": "chromium",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 3451,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-09-22T07:37:08.868Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "ef78f3da5c9c24fceacf-f088c526fe183a5b5577",
+          "file": "recovery.spec.ts",
+          "line": 38,
+          "column": 1
+        },
+        {
+          "title": "offline draft edits survive reload and save after reconnect",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 60000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "chromium",
+              "projectName": "chromium",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 5898,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-09-22T07:37:12.325Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "ef78f3da5c9c24fceacf-5885160d106bae311426",
+          "file": "recovery.spec.ts",
+          "line": 46,
+          "column": 1
+        },
+        {
+          "title": "storage denial preserves online putting and explains draft export recovery",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 60000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "chromium",
+              "projectName": "chromium",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 6555,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-09-22T07:37:18.230Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "ef78f3da5c9c24fceacf-75fd3504ef221013f4e5",
+          "file": "recovery.spec.ts",
+          "line": 53,
+          "column": 1
+        }
+      ]
+    },
+    {
+      "title": "shop.spec.ts",
+      "file": "shop.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [
+        {
+          "title": "earned coins buy Coral Pop once and equipped ownership survives reload",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 150000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "chromium",
+              "projectName": "chromium",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 27431,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-09-22T07:37:24.805Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "persisted-earned-purchase",
+                      "contentType": "application/json",
+                      "body": "ewogICJwbGF5ZXJJZCI6ICIxOGU0NmVhMi1kMmUyLTQ0ZWUtYjY1OC01YmE1ZDg0N2JlZGMiLAogICJjbGVhcmVkSG9sZXMiOiBbCiAgICAiaGVsbG8tY3VwIiwKICAgICJiYW5rLW9uLWl0IiwKICAgICJzYW5kLXdpc2hlcyIsCiAgICAicm91Z2gtZWRnZXMiLAogICAgImNvbGQtZmVldCIKICBdLAogICJlYXJuZWQiOiAxMjUsCiAgInByaWNlIjogMTIwLAogICJyZW1haW5pbmciOiA1LAogICJvd25lZENvdW50IjogMSwKICAiZXF1aXBwZWQiOiAiYmFsbC1jb3JhbCIKfQ=="
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "f3cfbb30272ae2b01352-8b7fa0975eaf99c1288b",
+          "file": "shop.spec.ts",
+          "line": 27,
+          "column": 1
+        }
+      ]
+    },
+    {
+      "title": "short-codes.spec.ts",
+      "file": "short-codes.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [
+        {
+          "title": "course-code entry and lowercase short links preserve old and updated versions on reload",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 60000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "chromium",
+              "projectName": "chromium",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 5069,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-09-22T07:37:52.264Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "75608156f9c5dbb8042a-44221d4f667155bd02e7",
+          "file": "short-codes.spec.ts",
+          "line": 7,
+          "column": 1
+        },
+        {
+          "title": "an immutable two-hole course opens from discovery and keeps its code, stage and verified scorecard",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 120000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "chromium",
+              "projectName": "chromium",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 10326,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-09-22T07:37:57.342Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "75608156f9c5dbb8042a-446bc1124d5aee1c9e85",
+          "file": "short-codes.spec.ts",
+          "line": 20,
+          "column": 1
+        }
+      ]
+    },
+    {
+      "title": "social.spec.ts",
+      "file": "social.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [
+        {
+          "title": "three distinct frozen holes support two friends, partial resume, verified totals and rematch",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 180000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "chromium",
+              "projectName": "chromium",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 33739,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-09-22T07:38:07.703Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "3bd26b923e159664f17e-fd2d767bc59d3fdcf164",
+          "file": "social.spec.ts",
+          "line": 34,
+          "column": 1
+        },
+        {
+          "title": "seeded expedition branch, verified budget, perk and refresh resume remain separate from classic rewards",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 90000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "chromium",
+              "projectName": "chromium",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 6707,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-09-22T07:38:41.452Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "3bd26b923e159664f17e-0cddb6dc07edee42d0da",
+          "file": "social.spec.ts",
+          "line": 100,
+          "column": 1
+        }
+      ]
+    },
+    {
+      "title": "toybox-play.spec.ts",
+      "file": "toybox-play.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [
+        {
+          "title": "uphill-garden renders and clears through visible putting controls with server verification",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 90000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "chromium",
+              "projectName": "chromium",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 5201,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-09-22T07:38:48.188Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "new-hole-verified",
+                      "contentType": "application/json",
+                      "body": "eyJpZCI6InVwaGlsbC1nYXJkZW4iLCJzdHJva2VzIjoiMSAvIDEyIiwicmVzdWx0IjoiTklDRSBMSVRUTEUgUFVUVFxuSG9sZSBpbiBvbmUhXG5cbjEgc3Ryb2tlIMK3IFBhciAzIMK3IC0yIHRvIHBhclxuXG5WZXJpZmllZFxuKzE1MCBYUFxuKzI1IGNvaW5zXG5BRERFRCBUTyBZT1VSIENPTExFQ1RJT05cbjQgbmV3IHBpZWNlc1xuXG5HYXJkZW4gcmFtcCDCtyBXaW5kbWlsbCDCtyBMb29wLWRlLWxvb3AgwrcgU2xlZXB5IGNhdFxuXG5CdWlsZCB3aXRoIHRoaXNcbk5leHQgaG9sZVxuRXhwbG9yZSB0aGUgcGllY2VzIGluIHRoaXMgaG9sZSJ9"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "7a8c87f36a1906e2536c-775f47e58a206daa0703",
+          "file": "toybox-play.spec.ts",
+          "line": 11,
+          "column": 2
+        },
+        {
+          "title": "skybridge renders and clears through visible putting controls with server verification",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 90000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "chromium",
+              "projectName": "chromium",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 6587,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-09-22T07:38:53.397Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "new-hole-verified",
+                      "contentType": "application/json",
+                      "body": "eyJpZCI6InNreWJyaWRnZSIsInN0cm9rZXMiOiIxIC8gMTIiLCJyZXN1bHQiOiJOSUNFIExJVFRMRSBQVVRUXG5Ib2xlIGluIG9uZSFcblxuMSBzdHJva2UgwrcgUGFyIDQgwrcgLTMgdG8gcGFyXG5cblZlcmlmaWVkXG4rMTUwIFhQXG4rMjUgY29pbnNcbkJ1aWxkIHdpdGggdGhpc1xuTmV4dCBob2xlXG5FeHBsb3JlIHRoZSBwaWVjZXMgaW4gdGhpcyBob2xlIn0="
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "7a8c87f36a1906e2536c-49eeadfc7bbc27b121ac",
+          "file": "toybox-play.spec.ts",
+          "line": 11,
+          "column": 2
+        },
+        {
+          "title": "loop-the-loop renders and clears through visible putting controls with server verification",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 90000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "chromium",
+              "projectName": "chromium",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 6355,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-09-22T07:38:59.992Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "new-hole-verified",
+                      "contentType": "application/json",
+                      "body": "eyJpZCI6Imxvb3AtdGhlLWxvb3AiLCJzdHJva2VzIjoiMSAvIDEyIiwicmVzdWx0IjoiTklDRSBMSVRUTEUgUFVUVFxuSG9sZSBpbiBvbmUhXG5cbjEgc3Ryb2tlIMK3IFBhciAzIMK3IC0yIHRvIHBhclxuXG5WZXJpZmllZFxuKzE1MCBYUFxuKzI1IGNvaW5zXG5CdWlsZCB3aXRoIHRoaXNcbk5leHQgaG9sZVxuRXhwbG9yZSB0aGUgcGllY2VzIGluIHRoaXMgaG9sZSJ9"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "7a8c87f36a1906e2536c-9e0bf67e8cda6e331ccc",
+          "file": "toybox-play.spec.ts",
+          "line": 11,
+          "column": 2
+        },
+        {
+          "title": "catnap-meadows renders and clears through visible putting controls with server verification",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 90000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "chromium",
+              "projectName": "chromium",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 15452,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-09-22T07:39:06.357Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "new-hole-verified",
+                      "contentType": "application/json",
+                      "body": "eyJpZCI6ImNhdG5hcC1tZWFkb3dzIiwic3Ryb2tlcyI6IjMgLyAxMiIsInJlc3VsdCI6Ik5JQ0UgTElUVExFIFBVVFRcbkJlYXV0aWZ1bGx5IGRvbmUuXG5cbjMgc3Ryb2tlcyDCtyBQYXIgNiDCtyAtMyB0byBwYXJcblxuVmVyaWZpZWRcbisxNTAgWFBcbisyNSBjb2luc1xuQnVpbGQgd2l0aCB0aGlzXG5FeHBsb3JlIHRoZSBwaWVjZXMgaW4gdGhpcyBob2xlIn0="
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "7a8c87f36a1906e2536c-a9fb5baca41dc6590b24",
+          "file": "toybox-play.spec.ts",
+          "line": 11,
+          "column": 2
+        },
+        {
+          "title": "windmill renders and accepts a real putt without errors",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 60000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "chromium",
+              "projectName": "chromium",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 6142,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-09-22T07:39:21.818Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "7a8c87f36a1906e2536c-a93c6ebb7c2199300c5c",
+          "file": "toybox-play.spec.ts",
+          "line": 19,
+          "column": 1
+        }
+      ]
+    }
+  ],
+  "errors": [],
+  "stats": {
+    "startTime": "2026-09-22T07:34:27.848Z",
+    "duration": 300639.498,
+    "expected": 25,
+    "skipped": 0,
+    "unexpected": 0,
+    "flaky": 0
+  }
+}
